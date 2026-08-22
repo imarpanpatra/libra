@@ -18,11 +18,34 @@ export class ApiError extends Error {
   }
 }
 
+/**
+ * Pulls a readable sentence out of an error body.
+ *
+ * This API answers `{ error: 'a string' }`. The platform in front of it does
+ * not: when a function fails to boot, Vercel returns its own
+ * `{ error: { code, message } }` — and it only does so because this client
+ * sends `Accept: application/json`. Handing that object to `new Error()` is
+ * what puts "[object Object]" in front of a user, so both shapes are read.
+ */
+function messageIn(body: unknown): string | null {
+  if (typeof body !== 'object' || body === null) return null;
+  const error: unknown = (body as { error?: unknown }).error;
+  if (typeof error === 'string' && error !== '') return error;
+  if (typeof error === 'object' && error !== null) {
+    const nested: unknown = (error as { message?: unknown }).message;
+    if (typeof nested === 'string' && nested !== '') return nested;
+  }
+  return null;
+}
+
 async function getJson<T>(path: string, signal: AbortSignal): Promise<T> {
   const response = await fetch(path, { signal, headers: { Accept: 'application/json' } });
   if (!response.ok) {
-    const body = (await response.json().catch(() => ({}))) as { error?: string };
-    throw new ApiError(response.status, body.error ?? `Request failed with ${response.status}.`);
+    const body: unknown = await response.json().catch(() => null);
+    throw new ApiError(
+      response.status,
+      messageIn(body) ?? `Request failed with ${response.status}.`,
+    );
   }
   return (await response.json()) as T;
 }

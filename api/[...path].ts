@@ -26,6 +26,7 @@
  * re-read the whole corpus on every call.
  */
 
+import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Config } from '../apps/api/src/config.ts';
 import { createServer } from '../apps/api/src/server.ts';
@@ -43,13 +44,46 @@ const config: Config = {
   artifactsDir: join(root, 'artifacts'),
 };
 
-const store = CollectionStore.load(config);
+/**
+ * Everything the store reads is pulled in by `includeFiles` in vercel.json. If
+ * that glob ever stops matching, `CollectionStore.load` throws while this
+ * module is still evaluating, and a module-scope throw in a Vercel function is
+ * reported as FUNCTION_INVOCATION_FAILED — the same opaque 500 on every route,
+ * naming neither the file nor the reason.
+ *
+ * So the failure is caught and turned into an answer. The endpoint that would
+ * have served data instead describes what it found on disk, which is the one
+ * fact needed to fix the glob and is not otherwise visible from outside.
+ */
+function boot(): (request: never, response: never) => void {
+  try {
+    const store = CollectionStore.load(config);
+    console.log(
+      `Libra API ready: ${store.registry.sources.length} source(s), ` +
+        `${store.topics().length} topic(s) from ${config.fixturesDir}`,
+    );
+    return createServer(config, store) as never;
+  } catch (error) {
+    const detail = {
+      error: 'The API could not read its data files.',
+      reason: error instanceof Error ? error.message : String(error),
+      cwd: root,
+      present: {
+        'sources.yaml': existsSync(join(root, 'sources.yaml')),
+        fixtures: existsSync(config.fixturesDir),
+        contracts: existsSync(config.contractsDir),
+        artifacts: existsSync(config.artifactsDir),
+      },
+      cwdContains: existsSync(root) ? readdirSync(root).slice(0, 40) : [],
+    };
+    console.error('Libra API failed to boot', detail);
 
-// Logged once per cold start. If a deploy ever bundles without the data files,
-// this line says so in the function log before any request looks broken.
-console.log(
-  `Libra API ready: ${store.registry.sources.length} source(s), ` +
-    `${store.topics().length} topic(s) from ${config.fixturesDir}`,
-);
+    return ((_request: never, response: { statusCode: number; setHeader: (k: string, v: string) => void; end: (b: string) => void }) => {
+      response.statusCode = 503;
+      response.setHeader('Content-Type', 'application/json');
+      response.end(JSON.stringify(detail, null, 2));
+    }) as never;
+  }
+}
 
-export default createServer(config, store);
+export default boot();

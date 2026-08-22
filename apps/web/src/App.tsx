@@ -52,10 +52,16 @@ function Failed({ message }: { message: string }): JSX.Element {
         That did not load.
       </p>
       <p>{message}</p>
-      <p className="mt-2" style={{ color: 'var(--ink-faint)' }}>
-        The API runs separately from this page. Start it with{' '}
-        <code className="font-mono">npm run dev</code> in the repository root.
-      </p>
+      {/* Only true on a developer's machine. On the deployed site the API is
+          part of the same deployment, so the advice would send a visitor
+          looking for a terminal that isn't theirs. Vite strips this branch
+          from the production bundle. */}
+      {import.meta.env.DEV && (
+        <p className="mt-2" style={{ color: 'var(--ink-faint)' }}>
+          The API runs separately from this page. Start it with{' '}
+          <code className="font-mono">npm run dev</code> in the repository root.
+        </p>
+      )}
     </motion.div>
   );
 }
