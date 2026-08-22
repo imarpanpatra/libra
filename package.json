@@ -1,0 +1,35 @@
+{
+  "name": "libra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Every topic, from school desk to research desk. A licence-aware learning ladder built on self-healing Bright Data collectors.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm:dev:api\" \"npm:dev:web\"",
+    "build": "npm run build --workspace @libra/web",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint:sources": "tsx scripts/check-source-eligibility.ts",
+    "collectors:create": "tsx scripts/create-collectors.ts",
+    "collect": "tsx scripts/collect.ts",
+    "heal": "tsx scripts/heal-loop.ts",
+    "dev:api": "npm run dev --workspace @libra/api",
+    "dev:web": "npm run dev --workspace @libra/web",
+    "check": "npm run lint:sources && npm run typecheck && npm test",
+    "check:query": "tsx scripts/check-query-sensitivity.ts",
+    "testbed": "tsx scripts/testbed-dryrun.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.21"
+  }
+}

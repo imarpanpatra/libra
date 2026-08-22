@@ -1,0 +1,153 @@
+import { useCallback, useEffect, useState } from 'react';
+import type { HealReplay, Ladder, Reliability, SourcesResponse } from './types.ts';
+
+/**
+ * Data fetching.
+ *
+ * Small enough to do by hand: three endpoints, no mutations, no cache
+ * invalidation. A query library here would be more code than it saves.
+ */
+
+export class ApiError extends Error {
+  constructor(
+    readonly status: number,
+    message: string,
+  ) {
+    super(message);
+    this.name = 'ApiError';
+  }
+}
+
+async function getJson<T>(path: string, signal: AbortSignal): Promise<T> {
+  const response = await fetch(path, { signal, headers: { Accept: 'application/json' } });
+  if (!response.ok) {
+    const body = (await response.json().catch(() => ({}))) as { error?: string };
+    throw new ApiError(response.status, body.error ?? `Request failed with ${response.status}.`);
+  }
+  return (await response.json()) as T;
+}
+
+export type AsyncState<T> =
+  | { status: 'loading' }
+  | { status: 'ready'; data: T }
+  | { status: 'error'; message: string };
+
+/**
+ * Fetches a path, cancelling the previous request when the path changes.
+ *
+ * The abort matters more than it looks: typing in the search box changes the
+ * topic on every keystroke, and without cancellation a slow early response can
+ * land after a fast later one and overwrite it.
+ */
+function useJson<T>(path: string | null): AsyncState<T> {
+  const [state, setState] = useState<AsyncState<T>>({ status: 'loading' });
+
+  useEffect(() => {
+    if (path === null) return;
+    const controller = new AbortController();
+    setState({ status: 'loading' });
+
+    getJson<T>(path, controller.signal)
+      .then((data) => setState({ status: 'ready', data }))
+      .catch((error: unknown) => {
+        // An abort is this hook doing its job, not a failure to report.
+        if (error instanceof DOMException && error.name === 'AbortError') return;
+        setState({
+          status: 'error',
+          message: error instanceof Error ? error.message : 'Something went wrong.',
+        });
+      });
+
+    return () => controller.abort();
+  }, [path]);
+
+  return state;
+}
+
+export function useLadder(topic: string): AsyncState<Ladder> {
+  const trimmed = topic.trim();
+  return useJson<Ladder>(trimmed === '' ? null : `/api/ladder?topic=${encodeURIComponent(trimmed)}`);
+}
+
+export function useReliability(): AsyncState<Reliability> {
+  return useJson<Reliability>('/api/reliability');
+}
+
+export function useSources(): AsyncState<SourcesResponse> {
+  return useJson<SourcesResponse>('/api/sources');
+}
+
+export function useTopics(): AsyncState<{ topics: string[] }> {
+  return useJson<{ topics: string[] }>('/api/topics');
+}
+
+/**
+ * Keeps a value in the query string so a ladder can be linked to and shared.
+ *
+ * Uses `replaceState` while typing so the back button steps out of the page
+ * rather than through every keystroke.
+ */
+export function useQueryParam(key: string, fallback: string): [string, (next: string) => void] {
+  const read = useCallback(
+    () => new URLSearchParams(window.location.search).get(key) ?? fallback,
+    [key, fallback],
+  );
+  const [value, setValue] = useState(read);
+
+  useEffect(() => {
+    const onPop = (): void => setValue(read());
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, [read]);
+
+  const update = useCallback(
+    (next: string) => {
+      setValue(next);
+      const params = new URLSearchParams(window.location.search);
+      if (next.trim() === '') params.delete(key);
+      else params.set(key, next);
+      const query = params.toString();
+      window.history.replaceState(null, '', query === '' ? window.location.pathname : `?${query}`);
+    },
+    [key],
+  );
+
+  return [value, update];
+}
+
+/**
+ * Fetches on demand rather than on mount.
+ *
+ * The heal replay runs the oracle over a few hundred rows per source, and the
+ * point of the console is that someone presses a button and watches it happen.
+ * Loading it at boot would do the work where nobody is looking and turn the
+ * button into a reveal of something already finished.
+ */
+export function useHealReplay(sourceId: string): {
+  state: AsyncState<HealReplay> | null;
+  /** Milliseconds the recompute took, measured across the request. */
+  elapsedMs: number | null;
+  run: () => void;
+} {
+  const [state, setState] = useState<AsyncState<HealReplay> | null>(null);
+  const [elapsedMs, setElapsedMs] = useState<number | null>(null);
+
+  const run = useCallback(() => {
+    const started = performance.now();
+    setState({ status: 'loading' });
+    setElapsedMs(null);
+    getJson<HealReplay>(`/api/heals/${encodeURIComponent(sourceId)}`, new AbortController().signal)
+      .then((data) => {
+        setElapsedMs(Math.round(performance.now() - started));
+        setState({ status: 'ready', data });
+      })
+      .catch((error: unknown) => {
+        setState({
+          status: 'error',
+          message: error instanceof Error ? error.message : 'Something went wrong.',
+        });
+      });
+  }, [sourceId]);
+
+  return { state, elapsedMs, run };
+}

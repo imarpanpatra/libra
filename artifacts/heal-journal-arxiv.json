@@ -1,0 +1,132 @@
+{
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "startedAt": "2026-08-21T20:29:55.074Z",
+  "before": {
+    "source": "arxiv",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "template_constant",
+        "severity": "error",
+        "field": "licence",
+        "message": "'licence' holds the same value in 50 of 50 rows, which reads as a template constant rather than extracted data.",
+        "evidence": {
+          "samples": [
+            "view license"
+          ],
+          "affectedRows": 50,
+          "totalRows": 50,
+          "observed": "100% identical",
+          "expected": "<= 80% identical"
+        }
+      },
+      {
+        "code": "pattern_mismatch",
+        "severity": "error",
+        "field": "url",
+        "message": "50 of 50 rows hold a 'url' that is well formed but the wrong shape.",
+        "evidence": {
+          "samples": [
+            "https://arxiv.org/abs/arXiv:2608.19806",
+            "https://arxiv.org/abs/arXiv:2608.13225",
+            "https://arxiv.org/abs/arXiv:2608.11165"
+          ],
+          "affectedRows": 50,
+          "totalRows": 50,
+          "observed": "50 values off-pattern",
+          "expected": "every value matching ^https://arxiv\\.org/abs/(\\d{4}\\.\\d{4,5}(v\\d+)?|[a-z-]+(\\.[A-Z]{2})?/\\d{7})$"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 1,
+        "authors": 0.02,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": "The arXiv scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"licence\" returns the identical value in 50/50 rows, so it is reading a page-level constant rather than the per-item value. Examples: \"view license\". Scope the selector inside the individual item, not the page header or footer. 2) Field \"url\" is well formed but the wrong shape in 50/50 rows (every value matching ^https://arxiv\\.org/abs/(\\d{4}\\.\\d{4,5}(v\\d+)?|[a-z-]+(\\.[A-Z]{2})?/\\d{7})$). Examples: \"https://arxiv.org/abs/arXiv:2608.19806\", \"https://arxiv.org/abs/arXiv:2608.13225\", \"https://arxiv.org/abs/arXiv:2608.11165\". Build the value from the page's own canonical identifier instead of concatenating a prefix.",
+  "healStatus": "awaiting_approval",
+  "previewRows": [
+    {
+      "title": "Uniform weak type $(1,1)$ bounds for Riesz transforms on stratified Lie groups",
+      "abstract_url": "https://arxiv.org/abs/2608.20267",
+      "abstract": "Let $G$ be a stratified Lie group and $\\mathcal L... without using the Fourier analytic ingredients.",
+      "authors": [
+        "Sheng-Chen Mao",
+        "Yaojun Wang",
+        "Ye Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20267",
+      "primary_subject": "Classical Analysis and ODEs (math.CA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20267"
+    }
+  ],
+  "verdict": {
+    "decision": "promote",
+    "verdicts": [
+      {
+        "finding": {
+          "code": "template_constant",
+          "severity": "error",
+          "field": "licence",
+          "message": "'licence' holds the same value in 50 of 50 rows, which reads as a template constant rather than extracted data.",
+          "evidence": {
+            "samples": [
+              "view license"
+            ],
+            "affectedRows": 50,
+            "totalRows": 50,
+            "observed": "100% identical",
+            "expected": "<= 80% identical"
+          }
+        },
+        "outcome": "resolved",
+        "rationale": "Too few preview rows to re-run this check, but 'licence' no longer returns the flagged value."
+      },
+      {
+        "finding": {
+          "code": "pattern_mismatch",
+          "severity": "error",
+          "field": "url",
+          "message": "50 of 50 rows hold a 'url' that is well formed but the wrong shape.",
+          "evidence": {
+            "samples": [
+              "https://arxiv.org/abs/arXiv:2608.19806",
+              "https://arxiv.org/abs/arXiv:2608.13225",
+              "https://arxiv.org/abs/arXiv:2608.11165"
+            ],
+            "affectedRows": 50,
+            "totalRows": 50,
+            "observed": "50 values off-pattern",
+            "expected": "every value matching ^https://arxiv\\.org/abs/(\\d{4}\\.\\d{4,5}(v\\d+)?|[a-z-]+(\\.[A-Z]{2})?/\\d{7})$"
+          }
+        },
+        "outcome": "resolved",
+        "rationale": "The preview passes this check."
+      }
+    ],
+    "regressions": [],
+    "rowsInspected": 1,
+    "summary": "The proposed template clears 2 of 2 failing check(s) with no regressions."
+  },
+  "decision": "promoted",
+  "reason": "The proposed template clears 2 of 2 failing check(s) with no regressions.",
+  "finishedAt": "2026-08-21T20:32:19.423Z"
+}

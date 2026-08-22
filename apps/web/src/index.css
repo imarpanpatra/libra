@@ -1,0 +1,198 @@
+@import 'tailwindcss';
+
+/**
+ * Libra's visual language.
+ *
+ * Warm paper, white surfaces raised off it, and one muted blue. The paper is
+ * barely off-white on purpose — the definition between a card and the page
+ * comes from its rule, not from a colour step — and the accent belongs to the
+ * climb and the primary action, never to decoration.
+ *
+ * Every colour is defined as a token on bare `:root` first and only redefined
+ * for dark mode, so no colour has its sole definition inside a media query.
+ */
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, monospace;
+}
+
+:root {
+  /* Ground: the paper the whole page is printed on. */
+  --ground: oklch(98.5% 0.008 85);
+  --ground-deep: oklch(96.5% 0.012 85);
+
+  /* Surfaces: cards raised off the paper. */
+  --surface: oklch(100% 0 0);
+  --surface-sunk: oklch(98.5% 0.008 85);
+
+  --ink: oklch(23% 0.02 65);
+  --ink-soft: oklch(48% 0.015 65);
+  --ink-faint: oklch(65% 0.012 65);
+
+  --line: oklch(90% 0.01 75);
+  --line-strong: oklch(82% 0.015 75);
+
+  /* The one accent. */
+  --accent: oklch(52% 0.15 250);
+  --accent-strong: oklch(45% 0.15 250);
+  --accent-ink: oklch(38% 0.14 250);
+  --accent-wash: oklch(94% 0.03 250);
+  --accent-edge: oklch(86% 0.06 250);
+  --on-accent: oklch(100% 0 0);
+
+  --ok: oklch(52% 0.13 150);
+  --ok-wash: oklch(94% 0.04 150);
+  --ok-edge: oklch(86% 0.06 150);
+  --warn: oklch(62% 0.14 70);
+  --warn-wash: oklch(95% 0.05 70);
+  --warn-edge: oklch(87% 0.08 70);
+  --bad: oklch(54% 0.18 25);
+  --bad-wash: oklch(95% 0.04 25);
+  --bad-edge: oklch(88% 0.07 25);
+
+  --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.04);
+  --shadow-md: 0 1px 2px oklch(0% 0 0 / 0.04), 0 4px 16px oklch(0% 0 0 / 0.04);
+  --shadow-lift: 0 1px 2px oklch(0% 0 0 / 0.05), 0 10px 28px -10px oklch(0% 0 0 / 0.12);
+  --shadow-float: 0 1px 2px oklch(0% 0 0 / 0.04), 0 22px 52px -24px oklch(0% 0 0 / 0.18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --ground: oklch(17% 0.012 265);
+    --ground-deep: oklch(14% 0.012 265);
+
+    --surface: oklch(21% 0.014 265);
+    --surface-sunk: oklch(17% 0.012 265);
+
+    --ink: oklch(94% 0.008 90);
+    --ink-soft: oklch(72% 0.012 90);
+    --ink-faint: oklch(56% 0.012 90);
+
+    --line: oklch(28% 0.014 265);
+    --line-strong: oklch(36% 0.016 265);
+
+    --accent: oklch(72% 0.14 250);
+    --accent-strong: oklch(80% 0.12 250);
+    --accent-ink: oklch(82% 0.11 250);
+    --accent-wash: oklch(28% 0.06 250);
+    --accent-edge: oklch(38% 0.09 250);
+    /* The accent is lighter than the page in dark mode, so what sits on it has
+       to be dark. The old button hardcoded white here and lost its contrast. */
+    --on-accent: oklch(17% 0.03 265);
+
+    --ok: oklch(72% 0.14 150);
+    --ok-wash: oklch(26% 0.05 150);
+    --ok-edge: oklch(35% 0.07 150);
+    --warn: oklch(78% 0.13 70);
+    --warn-wash: oklch(28% 0.05 70);
+    --warn-edge: oklch(37% 0.07 70);
+    --bad: oklch(70% 0.16 25);
+    --bad-wash: oklch(27% 0.06 25);
+    --bad-edge: oklch(36% 0.08 25);
+
+    --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.3);
+    --shadow-md: 0 1px 2px oklch(0% 0 0 / 0.3), 0 4px 16px oklch(0% 0 0 / 0.25);
+    --shadow-lift: 0 1px 2px oklch(0% 0 0 / 0.3), 0 10px 28px -10px oklch(0% 0 0 / 0.45);
+    --shadow-float: 0 1px 2px oklch(0% 0 0 / 0.3), 0 22px 52px -24px oklch(0% 0 0 / 0.55);
+  }
+}
+
+html {
+  color-scheme: light dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/**
+ * The display setting.
+ *
+ * Large type needs tighter tracking than body copy or the words drift apart;
+ * this is the one place the interface raises its voice, so it is defined once
+ * and reused rather than re-tuned per heading.
+ */
+.display {
+  font-weight: 700;
+  letter-spacing: -0.042em;
+  line-height: 0.98;
+}
+
+/* Instrument Serif is a display face: it needs no tracking correction and its
+   italic is the point of using it at all. */
+.serif-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+/**
+ * A pointer on everything that can be clicked.
+ *
+ * Tailwind 4 dropped the v3 preflight rule that gave buttons `cursor: pointer`
+ * and now follows the browser default, which is an arrow. Every button in this
+ * interface — tabs, chips, Climb, the provenance toggle — silently lost its
+ * pointer in the upgrade. Declared once here rather than as a utility class on
+ * each element, so a control added later cannot forget it.
+ */
+:where(
+  button,
+  summary,
+  select,
+  [role='button'],
+  [role='tab'],
+  [role='checkbox'],
+  [role='switch'],
+  input[type='button'],
+  input[type='submit'],
+  input[type='reset'],
+  input[type='checkbox'],
+  input[type='radio'],
+  label:has(> input[type='checkbox']),
+  label:has(> input[type='radio'])
+) {
+  cursor: pointer;
+}
+
+/* A disabled control is still a control; it should say "not now", not "click
+   me". This has to out-specify the rule above, so it is not wrapped in
+   `:where()`. */
+button:disabled,
+select:disabled,
+input:disabled,
+[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
+/* Visible focus everywhere, because keyboard users are users. */
+:where(a, button, input, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* The search field owns its own focus treatment, so the default ring would
+   draw a second, misaligned rectangle inside the pill. */
+.search-field:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

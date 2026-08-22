@@ -1,0 +1,1268 @@
+{
+  "runId": "run_20260821215120_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "optics",
+  "sourceUrl": "https://arxiv.org/search/?query=optics&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T21:51:20.240Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 0.96,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.5208333333333334,
+        "authors": 0.04,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Point Spread Function Engineering Using Implicit Neural Representations",
+      "abstract_url": "https://arxiv.org/abs/2608.20277",
+      "abstract": "Point spread function (PSF) engineering through pupil plane modulation is a technique used in microscopy to achieve specific imaging properties, such as depth encoding or extended depth of field. Existing PSF design methods often rely on extensive domain knowledge and task-specific basis functions, making it difficult to generalize across different applications. We treat the PSF engineering task as a phase retrieval problem and propose a neural field pupil design method that optimizes a phase profile for any arbitrary, user-defined 3D PSF distribution. This provides a flexible framework for 3D PSF engineering for various applications with implicit regularization that proves robust to initialization compared to pixel-wise optimization methods",
+      "authors": [
+        "Suet Ying Chan",
+        "Mitchell Gilmore",
+        "Qilin Deng",
+        "Guorong Hu",
+        "Joseph Greene",
+        "Ruipeng Guo",
+        "Lei Tian"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20277",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20277",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Simultaneous 3D co-registered perfusion and oxygenation with ULM, photoacoustic imaging, and a planar matrix array",
+      "abstract_url": "https://arxiv.org/abs/2608.19823",
+      "abstract": "Objective. Joint assessment of tissue oxygenation and microvascular perfusion could offer valuable insights into vascular function across a wide range of biomedical applications. Multispectral photoacoustic imaging enables the evaluation of blood oxygenation, while ultrasound localization microscopy provides sub-diffraction visualization of the microvasculature and blood perfusion. Here, we combine these two complementary modalities to simultaneously generate co-registered, volumetric maps of blood oxygenation and perfusion. Approach. Photoacoustic imaging and ultrasound localization microscopy are both ultrasound-based techniques. We developed an imaging platform that integrates the two modalities using a single planar ultrasonic matrix array, a state-of-the-art array for 3D ultrasound localization microscopy. The bimodal platform was validated in vitro using vessel-mimicking phantoms, then in vivo in mice. Main results. In vitro bimodal images of tubes injected with contrast agents demonstrated a coregistration accuracy of 20 $\\mu$m and revealed complementary structural and functional information. Multispectral photoacoustic imaging achieved oxygen saturation measurements spanning the physiological range (60-95 %) with 5 % accuracy using only five optical wavelengths. In vivo imaging of healthy mouse tissues with known vascular anatomy further demonstrated the ability of the proposed platform to jointly characterize blood oxygenation and microvascular perfusion. Significance. This work experimentally validates a bimodal photoacoustic imaging-ultrasound localization microscopy approach using a planar ultrasound array. We characterized the functional imaging performance of this platform and identified limited-view artifacts inherent to this array configuration in photoacoustic imaging. These findings establish a foundation for adopting the platform in future studies of murine models and for advancing this promising bimodal approach.",
+      "authors": [
+        "Léa Davenet",
+        "Jacques Battaglia",
+        "Franck Lager",
+        "Pascal Dargent",
+        "Charlotte Lussey-Lepoutre",
+        "Bertrand Tavitian",
+        "Olivier Couture",
+        "Lori Bridal",
+        "Jérôme Gateau"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19823",
+      "primary_subject": "Medical Physics (physics.med-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19823",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "A Unified Theoretical Framework for Photoemission and Its Inverse: Reciprocity, Spin, and Photon Polarization",
+      "abstract_url": "https://arxiv.org/abs/2608.20192",
+      "abstract": "We present a unified theoretical framework for spin- and angle-resolved photoemission spectroscopy (SARPES) and its inverse process (SARIPES), treating both on an equal footing. The formulation is based on a response tensor that encodes the reciprocity between the two processes. We show that polarization tomography within SARPES calculations provides a systematic route for reconstructing the tensor elements. The number of independent components is significantly reduced by symmetry constraints, which in turn allows for explicit expressions describing spin-reversal processes and intensity modulations. The formalism is illustrated for the W(110) surface. The resulting framework provides a symmetry-adapted description of spin-dependent optical transitions at surfaces and enables the direct prediction of SARIPES intensities from SARPES calculations.",
+      "authors": [
+        "Frank O. Schumann",
+        "Jürgen Henk"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20192",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20192",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Pressure-tuning of electronic structure of CeTe3 probed by femtosecond collective mode spectroscopy",
+      "abstract_url": "https://arxiv.org/abs/2608.20057",
+      "abstract": "We use femtosecond optical spectroscopy to study the evolution of coherent order-parameter dynamics in the prototypical charge-density-wave (CDW) system CeTe3 under hydrostatic pressure. The CDW transition temperature decreases from approximately 570 K at ambient pressure to near room temperature at approximately 6 GPa. The pressure dependence of the order-parameter recovery dynamics indicates enhanced electron-phonon coupling with increasing pressure, implying that CDW suppression is driven predominantly by the reduction in Fermi-surface nesting. Above 7 GPa, no evidence of CDW order is observed down to cryogenic temperatures. Concurrently, the relaxation dynamics exhibit significant slowing down at low-temperatures, consistent with emerging heavy-electron behaviour due to pressure-enhanced hybridization between localized Ce 4f levels and itinerant carriers.",
+      "authors": [
+        "Chandra V. Kotyada",
+        "Priyanka Yogi",
+        "Amon P. Lanz",
+        "Rolf Heid",
+        "Jonas Tauch",
+        "Manuel Obergfell",
+        "Hanjo Schaefer",
+        "Paula Giraldo-Gallo",
+        "Ian R. Fisher",
+        "Alexej Pashkin",
+        "Jure Demsar"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20057",
+      "primary_subject": "Strongly Correlated Electrons (cond-mat.str-el)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20057",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Photogalvanic transport of nonreciprocal Cooper-pair fluctuations",
+      "abstract_url": "https://arxiv.org/abs/2608.20166",
+      "abstract": "We develop a theory of the nonlinear optical and transport responses of two-dimensional noncentrosymmetric superconductors in the fluctuation regime above the transition temperature, encompassing the photogalvanic effect, second-harmonic generation, and the photovoltaic Hall effect. In the vicinity of the transition these responses are strongly enhanced by preformed Cooper pairs, whose nonreciprocity enters the time-dependent Ginzburg-Landau description in two physically distinct ways: through thermodynamic Lifshitz invariants, which encode an asymmetric pair spectrum, and through kinetic Lifshitz invariants, which encode an asymmetric pair relaxation and are locked to the Langevin noise by the fluctuation-dissipation theorem. We derive generalized master formulas for the paraconductivity (Aslamazov-Larkin) and the quantum-interference (Maki-Thompson) channels of the nonlinear current, valid at arbitrary drive frequency and to linear order in the nonreciprocal perturbations, and reduce them to closed-form dimensionless functions. Circular polarization discriminates sharply between the mechanisms: for reciprocal momentum-structureless noise the Aslamazov-Larkin channel is polarization insensitive and its circular photogalvanic response vanishes for any pair spectrum, whereas the Maki-Thompson channel and the nonreciprocal noise support helicity-odd rectified currents, including a fluctuation photovoltaic Hall current flowing transverse to the strain axis. Applications to Rashba-type ($C_{3v}$) and Ising-type ($D_{3h}$) superconductors demonstrate how the point-group symmetry dictates the allowed vector structures of the nonlinear currents, and how polarization analysis together with the frequency and dephasing dependences can be used to separate the individual channels experimentally.",
+      "authors": [
+        "Joaquim Telles de Miranda",
+        "Alex Levchenko"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20166",
+      "primary_subject": "Superconductivity (cond-mat.supr-con)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20166",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Nonlinear tunnel oscillations of light in spherical Bragg resonators",
+      "abstract_url": "https://arxiv.org/abs/2608.19731",
+      "abstract": "A weakly nonlinear regime of radial tunneling is theoretically considered for a light wave in a spherical dielectric Bragg resonator containing a set of ``shell'' eigenmodes (both TE and TM) with different azimuthal numbers $l\\geq 1$, which are concentrated near a defect of the Bragg structure, several layers away from the origin. A single radial mode with $l=1$ is present at the resonator center, either TM or TE. Nonlinearity of the Kerr type in the main approximation is actual for the central mode only, while all the shell modes remain in the linear regime. The tunneling occurs between the central mode and the shell $l=1$ mode of the same symmetry. Nontrivial part of the dynamics of optical field is described by a Hamiltonian system of ordinary differential equations for complex vectors ${\\bf C}_{1}(t)$ and ${\\bf C}_{2}(t)$, which determine the magnitude and spatial orientation of the wave structures at the center and at the shell, respectively. Depending on ``asymmetry parameter'' of tunnel coupling, the system demonstrates different variants of nonlinear behavior.",
+      "authors": [
+        "Victor P. Ruban"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19731",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19731",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Lensing and enhanced single atom detection via a single-pixel nanostructure",
+      "abstract_url": "https://arxiv.org/abs/2608.20032",
+      "abstract": "We propose and demonstrate a general mechanism for nanoscale lensing based on the phase gradient imposed by a single nanostructure scattering light in its near-field. We verify this effect using an optical waveguide on a substrate, with single atoms serving as quantum probes that sample the near-field intensity through their fluorescence. This quantum probing technique provides a unique, non-destructive approach to characterizing focused optical fields and reveals a 4-fold enhancement in single atom detection efficiency. This work establishes on-chip nanostructures as a multi-functional quantum optics platform that can efficiently route photons, localize fields, and enhance atom-photon coupling, offering new opportunities for trapping and manipulating single atoms and realizing hybrid nanophotonic-atomic systems for quantum applications.",
+      "authors": [
+        "Ling-Xiao Wang",
+        "Lei Xu",
+        "Ai-Ping Liu",
+        "Guang-Jie Chen",
+        "Yuan-Hao Yang",
+        "Jia-Qi Wang",
+        "Xin-Biao Xu",
+        "Guang-Can Guo",
+        "Chang-Ling Zou",
+        "Guo-Yong Xiang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20032",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20032",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Resonant state expansion for acoustic resonators. Part I. Eigenvalue problem",
+      "abstract_url": "https://arxiv.org/abs/2608.19979",
+      "abstract": "Resonant-state expansion (RSE) is a powerful modal framework for the perturbative analysis of open resonant systems, providing direct access to complex eigenfrequencies and eigenmodes. While RSE is well developed in electromagnetism, a comparably systematic formulation for acoustics remains less established. Here, we develop a general Green-function-based formalism for acoustic RSE and illustrate it for a class of two-dimensional acoustic resonators. Using the resonant states of an analytically solvable cylindrical reference system as a basis, we derive explicit perturbation matrix elements for uniform, radial, and sectoral variations of density and compressibility, representing homogeneous tuning, graded profiles, and symmetry-induced modal coupling. The resulting complex eigenfrequencies and eigenmodes are validated against exact analytical solutions and finite-element simulations, showing excellent quantitative agreement. The framework provides a systematic and physically transparent approach for analyzing perturbed open acoustic resonators and establishes a basis for resonant-state methods in acoustic metamaterials and non-Hermitian acoustics.",
+      "authors": [
+        "Egor Domoratskii",
+        "Vladimir Igoshin",
+        "Nikolay Solodovchenko",
+        "Mingzhao Song",
+        "Yong Li",
+        "Mihail Petrov",
+        "Andrey Bogdanov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19979",
+      "primary_subject": "Computational Physics (physics.comp-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19979",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Valley- and Spin-Dependent Electronic and Transport Properties of Two-Dimensional Altermagnetic Titanium-Based Chalcogenide Halides",
+      "abstract_url": "https://arxiv.org/abs/2608.19734",
+      "abstract": "Altermagnets (AMs) combine fully compensated magnetization with momentum-dependent spin splitting, yet intrinsic altermagnetic materials exhibiting exceptional valley characteristics remain scarce. Here, we identify monolayer titanium-based chalcogenide halides, Ti$_2X_2Y$ ($X$ = F, Cl, Br, I; $Y$ = O, S, Se, Te), as a new family of two-dimensional altermagnetic valley materials. These monolayers exhibit robust $d$-wave altermagnetic order, semiconducting band gaps, and pronounced spin-polarized valley characteristics. We show that uniaxial strain breaks the valley degeneracy, inducing giant valley polarization together with a tunable piezomagnetic response. An in-plane electric field generates noncollinear spin currents, while spin--orbit coupling gives rise to the anomalous Hall effect, valley-selective linear dichroism, and the magneto-optical Kerr effect. These findings establish Ti$_2X_2Y$ monolayers as a versatile platform for exploring spin- and valley-dependent electronic, optical, and transport phenomena in two-dimensional altermagnets.",
+      "authors": [
+        "Ruo-Yu Ning",
+        "Zhi-Hua Yan",
+        "Jin-Yang Li",
+        "Yong-Kun Wang",
+        "Si Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19734",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19734",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Robust Cross-Modal Foundation Model Perception for Underwater Robots under Degraded Visual Conditions",
+      "abstract_url": "https://arxiv.org/abs/2608.19710",
+      "abstract": "Reliable underwater robotic perception remains difficult because optical imagery degrades under turbidity, wavelength-dependent attenuation, low illumination, scattering, and blur. Although sonar provides complementary information that is less affected by optical visibility, prior visual-sonar research has largely focused on feature alignment and nominal detection performance. We investigate cross-modal robustness as visual reliability deteriorates and assess whether pretrained visual foundation-model representations can be complemented by sonar under severe degradation. We use frozen DINOv2 as the visual encoder and construct a controlled five-level benchmark ranging from clean to extreme visual conditions. We compare conventional visual detection, frozen foundation-model representations, sonar context, fixed multimodal fusion, clean-trained adaptive gating, and degradation-aware gated fusion. Our method trains the fusion mechanism across the full range of degradation while keeping the visual and sonar encoders frozen, allowing modality contributions to adapt without fine-tuning the pretrained backbone. Under extreme combined degradation, the DINOv2 baseline achieves 0.4610 balanced accuracy, while degradation-aware visual-sonar fusion reaches 0.6152, a 33.5% relative improvement. The learned sonar contribution increases from 14.2% under clean conditions to 41.3% under extreme degradation, demonstrating adaptive redistribution of cross-modal reliance. Fusion provides the largest gains under severe turbidity and blur, whereas color attenuation alone yields little additional benefit. These results show that foundation-model representations remain valuable but insufficient under severe information loss, and that explicitly adapting fusion to modality reliability can improve robust underwater multimodal perception.",
+      "authors": [
+        "Mohammad Arif Ul Alam"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19710",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19710",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "The SPT-3G+ receiver design",
+      "abstract_url": "https://arxiv.org/abs/2608.20235",
+      "abstract": "We present the thermo-mechanical design of the cryostat and camera optics for SPT-3G+, a new receiver being developed for the South Pole Telescope (SPT). The receiver consists of 14 detector arrays of 90/150 GHz dichroic polarization-sensitive pixels, totaling 24,080 transition-edge sensor detectors. Each detector array lies at the end of an optics tube, each approximately 240 mm in diameter and 772 mm in length, which are arranged in a hexagonal close-packed configuration to achieve a 4 degree diameter field of view. Each optics tube contains four anti-reflection coated lenses fabricated from different materials (alumina, silicon, and nylon) that are designed to also provide infrared filtering that reduces the radiative loading on the cryogenic stages. The optics and detectors are cooled by a combination of a pulse tube cooler for the 40 K and 4 K stages, and a dilution refrigerator for the 1 K and 100 mK stages. Thermal modeling predicts the heat load to be less than 26 W and 1 W for the 40 K and 4 K stages, respectively. The 1,550 kg cryostat has a 1.1 meter diameter at the vacuum window, which is located near the telescope Gregorian focus, and 1.75 meters in height and length. Fabrication of the cryostat will begin in 2026, with installation on the SPT scheduled for the 2028-29 austral summer, ahead of the 2029 winter observing season.",
+      "authors": [
+        "H. Athreya",
+        "Z. Ahmed",
+        "J. E. Austermann",
+        "K. Bae",
+        "A. Bapat",
+        "D. R. Barron",
+        "P. S. Barry",
+        "A. N. Bender",
+        "B. A. Benson",
+        "L. E. Bleem",
+        "J. E. Carlstrom",
+        "T. W. Cecil",
+        "C. L. Chang",
+        "S. Cisneros",
+        "A. Coerver",
+        "J. Cornelison",
+        "R. Datta",
+        "K. R. Dibert",
+        "W. Dominguez",
+        "S. M. Duff",
+        "K. Fichman",
+        "J. P. Filippini",
+        "L. Gades",
+        "P. A. Gallardo",
+        "S. Galli",
+        "N. W. Halverson",
+        "Q. Hao",
+        "S. Henderson",
+        "R. Herbst",
+        "W. L. Holzapfel",
+        "A. Hryciuk",
+        "J. Hubmayr",
+        "D. Jones",
+        "V. Kabra",
+        "K. S. Karkare",
+        "C. King",
+        "M. A. Koc",
+        "A. M. Kofman",
+        "R. A. Lew",
+        "M. J. Link",
+        "T. J. Lucas",
+        "A. Mangu",
+        "E. S. Martsen",
+        "J. J. McMahon",
+        "J. Montgomery",
+        "J. M. Nagy",
+        "T. Natoli",
+        "H. Nguyen",
+        "V. Novosad",
+        "S. Padin",
+        "T. Pinsonneault-Marotte",
+        "S. Raghunathan",
+        "A. S. Rahlin",
+        "C. L. Reichardt",
+        "L. Ruckman",
+        "J. E. Ruhl",
+        "M. S. Sarwar",
+        "S. Simon",
+        "R. Singh",
+        "J. A. Sobrin",
+        "A. A. Stark",
+        "Q. Taylor",
+        "C. Tucker",
+        "J. Ullom",
+        "J. Van Lanen",
+        "J. D. Vieira",
+        "A. G. Vieregg",
+        "M. R. Vissers",
+        "G. Wang",
+        "W. L. K. Wu",
+        "V. Yefremenko",
+        "E. Yilmaz",
+        "C. Yu",
+        "J. Zivick"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20235",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20235",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Cluster finding with outskirt stellar masses and percolation",
+      "abstract_url": "https://arxiv.org/abs/2608.19768",
+      "abstract": "The abundance of galaxy clusters is a powerful cosmological probe, but optical cluster cosmology is limited by selection systematics, in particular the projection effects that affect cluster finders based on galaxy populations such as the red sequence. The outer stellar mass ($M_\\mathrm{out}$) of cluster central galaxies -- e.g., the stellar mass in a 50-100 kpc annulus -- offers an alternative selection that relies only on the central galaxy and is therefore largely free from projection effects. Its primary systematic is instead satellite contamination, since massive clusters can host more than one galaxy with high outer stellar mass. Using the IllustrisTNG300 simulation at $z=0.4$, we quantify this contamination and investigate a simple, proximity-based percolation method to mitigate it, in which galaxies with lower outer stellar mass lying within a given radius of a more massive galaxy are removed from the sample. We find that the satellite fraction defined by the friends-of-friends (FoF) algorithm is modest even without percolation ($\\leq 15\\%$ for $M_\\mathrm{out} > 10^{10}\\,\\mathrm{M}_\\odot$ and $<10\\%$ for $M_\\mathrm{out} > 10^{11}\\,\\mathrm{M}_\\odot$), and that percolation reduces it further, with the improvement increasing for percolation radii up to $3.0\\,R_{200c}$. For a moderately high outer stellar mass cut ($\\sim 4\\times10^{10}\\,\\mathrm{M}_\\odot$) and percolation radius ($\\sim 2.0\\,R_{200c}$), we recover a cluster sample that is both highly complete and pure for halo masses $\\gtrsim 10^{14}\\,\\mathrm{M}_\\odot$. These results indicate that outer stellar mass, combined with simple percolation, has the potential to provide a clean and readily calibratable selection of massive galaxy clusters.",
+      "authors": [
+        "Pablo Avalos",
+        "Conghao Zhou",
+        "Tesla Jeltema",
+        "Katya Leidig",
+        "Shuo Xu",
+        "Benedikt Diemer",
+        "Song Huang",
+        "Alexie Leauthaud"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19768",
+      "primary_subject": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19768",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Resonant state expansion for acoustic resonators. Part II. Scattering problem",
+      "abstract_url": "https://arxiv.org/abs/2608.19992",
+      "abstract": "We develop a resonant-state expansion formulation for acoustic scattering by individual resonators. The scattered pressure and particle-velocity fields are expanded over the resonant states of the system, with excitation amplitudes determined by overlap integrals between the incident field and the resonant states over the resonator volume. Using the acoustic energy flux, we derive expressions for the extinction, scattering, and absorption cross-sections and show that the extinction spectrum can be resolved into contributions from individual resonant states. The formulation is first validated for a homogeneous two-dimensional cylinder, where it reproduces the analytical Mie-theory solution. We then consider a sectorally perturbed cylinder with coupled azimuthal modes and demonstrate agreement with finite-element simulations. Finally, we combine the eigenvalue and scattering formulations for a material-programmed hard-wall annular metaatom and reproduce its scattering spectra and near fields. The developed framework provides a physically transparent modal approach to acoustic scattering by open resonators with reduced symmetry and spatially structured material parameters.",
+      "authors": [
+        "Egor Domoratskii",
+        "Vladimir Igoshin",
+        "Nikolay Solodovchenko",
+        "Mingzhao Song",
+        "Yong Li",
+        "Mihail Petrov",
+        "Andrey Bogdanov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19992",
+      "primary_subject": "Computational Physics (physics.comp-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19992",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Squeezed- and coherent-state quantum key distribution over a deployed hybrid fibre-free-space channel",
+      "abstract_url": "https://arxiv.org/abs/2608.20088",
+      "abstract": "Quantum networks will combine optical fibre with free-space links, yet continuous-variable quantum key distribution (CV-QKD) has been developed predominantly for one medium or the other, while operation across concatenated fibre-free-space channels remains largely unexplored. The two media impose contrasting requirements: fibre transmission is stable and permits long processing intervals, whereas atmospheric propagation imposes transmittance fluctuations that degrade security and must be resolved on short timescales. Here we demonstrate a locally generated local oscillator CV-QKD with both Gaussian-modulated coherent and squeezed states over a deployed hybrid channel comprising a 620-m free-space link and 2 km of deployed fibre, with a total loss up to 20 dB. Rather than adapting the optics to each medium, we move channel adaptation to the post-processing, through a unified adaptive post-processing framework coupling transmittance-based clustering, residual-fading mitigation by covariance-matrix averaging or de-fading, and rate-adaptive blind reconciliation, which alone recovers up to 19% additional key. The same adaptive-processing principle is applied to both protocols, while accounting for their different security analyses and statistical requirements, yielding asymptotic secret-key rates of 0.42 Mbit per sec for the coherent-state protocol and 0.93 Mbit per sec for the squeezed-state protocol under the respective channel conditions, and establishing squeezed-state CV-QKD over a deployed atmospheric channel. These results show that adaptation to the transmission medium can largely be transferred to the data-processing layer, providing a route towards heterogeneous quantum networks spanning fibre, terrestrial free-space and satellite links.",
+      "authors": [
+        "Dnan A.E. Hajomer",
+        "Huy Q. Nguyen",
+        "Ivan Derkach",
+        "Andreas B. Kidmose",
+        "Edoardo Rossi",
+        "Mattia Sabatini",
+        "Yoann Pietri",
+        "Marco Avesani",
+        "Francesco Vedovato",
+        "Michael Hentschel",
+        "Radim Filip",
+        "Giuseppe Vallone",
+        "Vladyslav Usenko",
+        "Tobias Gehring",
+        "Soren Forchhammer",
+        "Paolo Villoresi",
+        "Ulrik L. Andersen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20088",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20088",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Ultrafast optical coherence elastography for volumetric and dynamic in vivo imaging",
+      "abstract_url": "https://arxiv.org/abs/2608.19566",
+      "abstract": "Imaging the mechanical properties of biological tissues in vivo with high spatial and temporal resolution is essential for understanding physiological function and disease progression. Optical coherence elastography (OCE) provides label-free, micrometer-scale mapping of tissue biomechanics, but its application to dynamic and volumetric measurements has been limited by slow acquisition speeds and susceptibility to motion artifacts. Here we introduce ultrafast optical coherence elastography (ultrafast OCE), a general framework for real-time volumetric biomechanical imaging in vivo. By combining synchronized multi-phase acquisition with a demodulation strategy intrinsically robust to spectral aliasing, ultrafast OCE decouples mechanical excitation from acquisition speed, enabling reconstruction of full wave fields from only three sequential B-mode images. The method achieves frame rates up to two orders of magnitude higher than conventional approaches while preserving high sensitivity over frequencies ranging from the acoustic to ultrasonic regimes. We further develop a motion-correction strategy that compensates for bulk tissue motion under physiological conditions. We validate ultrafast OCE in dynamically stretched phantoms and pulsatile arteries and demonstrate sub-second volumetric imaging of the cornea and skin in vivo. Ultrafast OCE enables real-time interrogation of tissue biomechanics across space and time, opening new opportunities for mechanobiology, cardiovascular research, and clinical diagnostics.",
+      "authors": [
+        "Yongkang Zhao",
+        "Guo-Yang Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19566",
+      "primary_subject": "Applied Physics (physics.app-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19566",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Optomechanically induced transparency in the presence of a strong Duffing nonlinearity",
+      "abstract_url": "https://arxiv.org/abs/2608.19811",
+      "abstract": "We consider the combined effect of a Duffing nonlinearity and the optomechanical interaction on the cavity density of states (DOS), which is directly observable in optomechanically induced transparency (OMIT) experiments. Both nonlinearities introduce the same type of interaction between polaritons, producing a distinct feature in the optical response. We derive the resonant condition that enhances the nonlinear scattering between polaritons and study the parameter dependence of the cavity DOS in detail. This allows us to characterize the typical strength and optimal conditions for observing the quantum effects of the Duffing nonlinearity in OMIT experiments.",
+      "authors": [
+        "Rong Zhang",
+        "Jing Qiu",
+        "Stefano Chesi",
+        "Yingdan Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19811",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19811",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Oscillator-driven broadband femtosecond transient microspectroscopy with supercontinuum probes generated in a photonic crystal fiber",
+      "abstract_url": "https://arxiv.org/abs/2608.19967",
+      "abstract": "We present an oscillator-driven femtosecond transient microspectroscopy system based on supercontinuum generation in a photonic crystal fiber (PCF). The system operates at 80 MHz without pulse amplification, enabling high-sensitivity measurements with a detection sensitivity better than $10^{-4}$ while using low pulse energies suitable for microspectroscopy. Optimization of the PCF length ($\\leq 50$ mm) suppresses dispersion-induced chirp, achieving nearly uniform temporal resolution below 100 fs across 450-900 nm. The high-repetition-rate operation allows rapid spectral acquisition and efficient noise reduction. The developed system provides micrometer-scale spatial resolution and supports both reflection and transmission configurations. Ultrafast carrier dynamics in multilayer and monolayer MoS$_2$ are successfully resolved, including spatially dependent relaxation within a single monolayer flake. These results demonstrate a versatile platform for probing local ultrafast dynamics in low-dimensional materials.",
+      "authors": [
+        "Rikuto Fukuda",
+        "Kyosuke Kishihata",
+        "Ryo Man-nami",
+        "Hiroaki Atsumi",
+        "Borja Cirera",
+        "DaeGwi Kim",
+        "Masahiro Shibuta"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19967",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19967",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "SN 2021pfs: A Type Ia Supernova Likely Affected by Progenitor Metallicity, as Revealed by Comparison with Its Twin Counterpart",
+      "abstract_url": "https://arxiv.org/abs/2608.19929",
+      "abstract": "We present extensive photometric and spectroscopic observations of the normal type Ia supernovae (SNe Ia) 2021pfs, which occurred in the Seyfert 2 galaxy NGC 5427 at a redshift 0.009. SN 2021pfs reached an absolute \\textit{B}-band peak magnitude of $M_{\\rm max}(B)=$-19.28 $\\pm$ 0.40 mag. The mag and a post-peak decline rate of $\\Delta m_{15}(B)=$1.13 $\\pm$ 0.06 mag. The observed properties of this nearby SN Ia closely resemble those of SN 2011fe, including the main optical spectroscopic features and photometric evolution. Despite their similar decline rates, SN 2021pfs rose more rapidly in the $U$ band but more slowly in the $r$ and $i$ bands compared to SN 2011fe in very early phases. This photometric difference, particularly at short wavelengths, can introduce a systematic uncertainty of up to $\\sim$12% in distance estimates. Analysis of the host galaxy's local and global environment shows an environment consistent with producing a higher-metallicity progenitor for SN 2021pfs than that of SN this http URL higher progenitor metallicity may explain the observed photometric discrepancy and the resulting distance between SN 2021pfs and SN 2011fe, though a larger sample of such \"twin\" SNe Ia is needed to confirm this trend and assess its impact on cosmological measurements.",
+      "authors": [
+        "Abdusamatjan Iskandar",
+        "Xiaofeng Wang",
+        "Ali Esamdin",
+        "Wenxiong Li",
+        "Xiangyun Zeng",
+        "Ruifeng Huang",
+        "Guoliang Lu",
+        "D. Andrew Howell",
+        "Curtis McCully",
+        "Samuel Wyatt",
+        "Daichi Hiramatsu",
+        "Estefania Padilla Gonzalez",
+        "Craig Pellegrino",
+        "Megan Newsome",
+        "Lluis Galbany",
+        "David J. Sand",
+        "Nathan Smith",
+        "Huei Sears"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19929",
+      "primary_subject": "Solar and Stellar Astrophysics (astro-ph.SR)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19929",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Coulomb blockade-like transport and enhanced memory in organic transistors embedded with sub-nm Pt nanoparticles for neuromorphic computing",
+      "abstract_url": "https://arxiv.org/abs/2608.20245",
+      "abstract": "Organic transistors are playing an increasingly important role for neuromorphic applications. However, devices that rely solely on ferroelectric switching or on interface traps for their multi-conductance states exhibit limited memory windows. Here, we introduce an ultrathin oxide layer with a uniform distribution of sub-nm platinum nanoparticles (PtNPs) at the interface of a polymer semiconducting and a ferroelectric dielectric in a thin film transistor architecture. The interfacial stack, Al$_2$O$_3$/PtNP/Al$_2$O$_3$, provides a viable route for localized charge trapping and de-trapping in a region where it can most effectively influence the channel conductance. The organic transistors display a large memory window (> 20 V) in their current-voltage characteristics. The sub-nm PtNPs give rise to features that are consistent with room temperature Coulomb blockade-like transport, supporting discrete and well-separated levels within the memory window. The devices support multimodal programming using electrical and optical stimuli with both long-term plasticity and enhanced short-term plasticity (STP) phenomena. These results open new directions for implementing STP in the development of neuromorphic computing.",
+      "authors": [
+        "Arash Ghobadi",
+        "Thomas B. Kallaos",
+        "Abhi Abhijeet",
+        "Stephen C. Klue",
+        "Joseph C. Mathai",
+        "Carsten A. Ullrich",
+        "Shubhra Gangopadhyay",
+        "Suchismita Guha"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20245",
+      "primary_subject": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20245",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Anomalous behavior of native point defects in C2-ordered antiferromagnet $α$-MnO$_2$",
+      "abstract_url": "https://arxiv.org/abs/2608.20039",
+      "abstract": "$\\alpha$-MnO$_2$ is an emerging material for electronic, optoelectronic, and energy applications, owing to its structural flexibility and defect-driven functionality. During synthesis of $\\alpha$-MnO$_2$, native oxygen vacancies readily form and are typically compensated by foreign dopants. A thorough understanding of intrinsic defects is therefore essential for enabling controlled extrinsic doping and optimizing material performance. Using density functional approach, we investigate the structural, electronic, magnetic, and optical properties of the ground state C2-type antiferromagnetic $\\alpha$-MnO$_2$ in the presence of native point defects, including interstitials, vacancies, and antisites. We compute their thermodynamic stability, incorporating electrostatic corrections to eliminate spurious long-range interactions. Mn interstitial (Mn$_\\text{i}$) and Mn antisite O (Mn$_\\text{O}$) introduce shallow donor levels, whereas O-vacancy (V$_\\text{O}$) exhibit amphoteric behavior and act as compensating centers. The calculated defect formation energies reveal pronounced competition between donor- and acceptor-type native defects, leading to strong intrinsic defect compensation under both Mn-rich and O-rich growth conditions. Mn vacancy (V$_\\text{Mn}$) remains ionized across the band gap and behaves as a shallow acceptor, suggesting its potential role under suitable non-equilibrium growth conditions, whereas O antisite Mn (O$_\\text{Mn}$) forms deep acceptor levels. BSE@G$_0$$W_0$ calculations reveal a strongly anisotropic optical response in stoichiometric $\\alpha$-MnO$_2$, while native point defects introduce pronounced sub-gap excitations and enhanced dielectric screening, with vacancies producing the largest effect.",
+      "authors": [
+        "Archana Sharma",
+        "Brahmananda Chakraborty"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20039",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20039",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Cavity-Enhanced Activation of Radiatively Suppressed Light-Hole Exciton Emission in Colloidal Nanoplatelets",
+      "abstract_url": "https://arxiv.org/abs/2608.19681",
+      "abstract": "Light-hole (LH) excitons provide access to well-defined polarization and spin degrees of freedom that are central to quantum photonics and chiral light-matter interactions. Achieving LH emission is challenging because LH states are energetically unfavoured and typically relax non-radiatively. Existing strategies to access LH excitons rely on modifying the electronic band structure through strain, shape anisotropy, or piezoelectric fields, approaches that are material-specific and offer limited post-synthesis tunability. Here we demonstrate an all-photonic route to activate LH exciton emission in colloidal CdSe-CdS nanoplatelets (NPLs) using a distributed Bragg reflector (DBR) cavity, without altering the underlying band structure. In the absence of a cavity mode, the system exhibits amplified spontaneous emission from heavy-hole (HH) states without detectable LH emission at low excitation powers. By spectrally matching a cavity resonance to the LH exciton, cavity-coupled LH emission emerges at significantly lower excitation powers. Temperature-dependent spectroscopy reveals reversible switching between LH- and HH-coupled emission through exciton-cavity detuning, while polarization-resolved and spectrally resolved time-resolved photoluminescence measurements provide independent evidence distinguishing the cavity-coupled LH and HH emission channels. These findings establish cavity engineering as a general materials-level approach for accessing radiatively suppressed optical states.",
+      "authors": [
+        "Komal Sharma",
+        "Riya Dutta",
+        "Prathmesh Deshmukh",
+        "Vinod M.Menon",
+        "Jaydeep K. Basu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19681",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19681",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Low-complexity Soft-decision LLR Calculations for Next-generation IM-DD Systems with RIN",
+      "abstract_url": "https://arxiv.org/abs/2608.20102",
+      "abstract": "The demand for higher speeds in intra-data center interconnects will eventually require high-order pulse amplitude modulation (PAM) combined with soft-decision (SD) forward error correction (FEC). The laser relative intensity noise (RIN) is an important noise impairment that limits the performance of high-speed intensity-modulation (IM) and direct-detection (DD) systems, as it induces a channel with signal-dependent noise. In this paper, we show that an accurate calculation of the log-likelihood ratios (LLRs) is critical for the performance of the SD-FEC decoder in RIN-dominated IM-DD systems. First, we show that assuming signal-independent additive white Gaussian noise (AWGN) statistics to compute LLRs results in a significant penalty in performance. As an alternative, we propose a low-complexity piecewise linear approximation of the exact LLRs for PAM-4 and PAM-8. We show using the generalized mutual information that our approximation results in no performance loss versus using exact LLRs, unlike the AWGN-like assumption. Furthermore, we validate the analysis with bit error rate (BER) performance of SD decoding. We show that our approximation matches the BERs achieved using exact LLRs. Therefore, our approximation avoids a BER penalty of up to 7.2 times using an extended Hamming code, and up to 2.41 dB of optical modulation amplitude penalty using low-density parity-check codes for the same target BER.",
+      "authors": [
+        "Felipe Villenas",
+        "Yunus Can Gültekin",
+        "Alex Alvarado"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20102",
+      "primary_subject": "Signal Processing (eess.SP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20102",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "High fidelity control of superconducting qubits with optical transmitted signal",
+      "abstract_url": "https://arxiv.org/abs/2608.19602",
+      "abstract": "Superconducting circuits exhibit remarkable potential for constructing large-scale quantum simulation and computation systems, featuring numerous qubits, extended coherence time, and precise control. Nevertheless, the growing number of signal cables poses a challenge in dilution refrigerators due to space and heat load constraints. To overcome this issue, we experimentally implemented an optically-assisted transmission line as an alternative to coaxial cables. By modulating microwave signals on laser intensities at room temperature and regenerating the signals at a cryogenic plate within the dilution refrigerator, we demonstrated full control of superconducting qubits using photocurrent. We demonstrate and benchmark both single-qubit and two-qubit gates on frequency tunable transmon qubits, achieving fidelities of 99.915% $\\pm$ 0.005% and 99.676% $\\pm$ 0.041%, respectively, which have reached the requirement of the surface code.",
+      "authors": [
+        "Yu-Huai Li",
+        "Daojin Fan",
+        "Na Li",
+        "Fusheng Chen",
+        "Shaowei Li",
+        "Dong-Dong Li",
+        "Yu Xu",
+        "Jin Lin",
+        "Ming Gong",
+        "He-Liang Huang",
+        "Hui Deng",
+        "Yulin Wu",
+        "Haoran Qian",
+        "Shaojun Guo",
+        "Futian Liang",
+        "Xiaobo Zhu",
+        "Cheng-Zhi Peng",
+        "Jian-Wei Pan"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19602",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19602",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Signatures of a light-induced exciton condensate exhibiting BEC-BCS crossover",
+      "abstract_url": "https://arxiv.org/abs/2608.20310",
+      "abstract": "Exciton condensates provide a platform to study quasiparticle pairing, Bose-Einstein condensation-Bardeen-Cooper-Schrieffer (BEC-BCS) crossover, and excitonic topological phenomena. Achieving a nonequilibrium exciton condensate allows the ultimate tunability of these emergent phenomena. Yet, evidence of a light-induced, nonequilibrium exciton condensate and its BEC-BCS crossover remains elusive. Here, we use time- and angle-resolved photoemission spectroscopy to demonstrate signatures of a non-equilibrium exciton condensate and its BEC-BCS crossover in monolayer MnBi2Te4. Following optical excitation, a distinctive hole-like dispersion representing excitons emerges and persists for >20 ps. Strikingly, energy-domain sharpening in the valence band occurs 2 ps after time zero and exhibits a sharp onset at a threshold pump fluence of 0.84 mJ/cm2. The delayed and strongly nonlinear response is difficult to reconcile with transient field effects or conventional carrier-induced band shifts but is consistent with a model of exciton condensation governed by a Berezinskii-Kosterlitz-Thouless transition. The estimated threshold exciton density agrees quantitatively with the Nelson-Kosterlitz critical density. At higher fluences, the exciton feature develops a camel-back-shaped dispersion, consistent with the BEC-BCS crossover in the condensate framework. Our work establishes ultrathin MnBi2Te4 as a model system for studying nonequilibrium exciton condensates with a connection to superconductivity and exciton-driven topological phases.",
+      "authors": [
+        "Khanh Duy Nguyen",
+        "Gabriele Berruto",
+        "Yunhe Bai",
+        "Thomas Marchese",
+        "Woojoo Lee",
+        "Haoran Lin",
+        "Jiangang Yang",
+        "Chong Liu",
+        "Y. Shirley Meng",
+        "Shuolong Yang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20310",
+      "primary_subject": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20310",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Full frame denoising for pyramid wavefront sensors",
+      "abstract_url": "https://arxiv.org/abs/2608.19934",
+      "abstract": "Adaptive optics systems operating under low-flux conditions face significant challenges, as photon and detector noise in particular degrade wavefront measurements and ultimately limit correction performance. While pyramid wavefront sensors (PyWFSs) offer greater sensitivity than conventional wavefront sensors such as the Shack-Hartmann sensor in many operating regimes, obtaining accurate wavefront estimates under photon-starved conditions remains a key challenge. We present a full-frame image denoising strategy for the PyWFS that exploits the nonlocal self-similarity of wavefront sensor image patches through FFT-accelerated patch grouping and global collaborative 3D wavelet filtering, applied directly to the raw PyWFS intensity frame prior to slope computation. Specifically, the method suppresses noise while preserving structural features required for accurate wavefront reconstruction. The approach is evaluated using end-to-end simulations of a VLT-scale SCAO system. The results show improved performance in low signal-to-noise regimes, with typical Strehl ratio gains of up to 12% and an increase in limiting magnitude of approximately 0.5 in median seeing conditions. Modal analysis indicates reduced variance across most controlled modes. The improved PSF quality enables a reduction in the FWHM and an enhanced contrast. These results demonstrate that image-domain denoising can improve the robustness of PyWFS-based AO systems and extend their operational range toward fainter guide stars.",
+      "authors": [
+        "Noah Schwartz",
+        "Samuel Pinilla",
+        "Charlotte Z. Bond",
+        "Ben Buky",
+        "Gianfelice Cinque",
+        "Robert Rambo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19934",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19934",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Quasi-periodic Eruptions from Recurrent Satellite Black Hole Transits through Magnetized Galactic Nucleus Accretion Disks",
+      "abstract_url": "https://arxiv.org/abs/2608.19796",
+      "abstract": "Quasi-periodic eruptions (QPEs) are recurrent soft X-ray flares from galactic nuclei, but their origin remains uncertain. The delayed ultraviolet (UV) counterpart detected in Ansky provides a new constraint on viable models. We present a two-channel model in which a satellite black hole (sBH) repeatedly crosses a nuclear accretion disk threaded by a large-scale magnetic field. Gravitational focusing and dynamical drag generate hot, optically thick ejecta whose expansion and photon diffusion power the soft X-ray QPE. For fiducial Bondi-scale parameters, the model yields a characteristic X-ray duration of $\\sim10^3\\ \\mathrm{s}$ and luminosity of $\\sim10^{42}\\ \\mathrm{erg\\,s^{-1}}$; at lower orbital inclinations, the duration extends to the day-long scale observed in Ansky. Simultaneously, the sBH motion compresses and bends the background magnetic field, triggering in-disk reconnection. The dissipated energy then emerges after photon diffusion as a broader, delayed UV response. The resulting thermal power is comparable to the variable UV luminosity of Ansky. Unfavorable magnetic fields or diffusion times longer than the QPE recurrence period can weaken or smear out the UV signal, potentially explaining the lack of clear UV counterparts in other QPE sources.",
+      "authors": [
+        "Na Wang",
+        "Jing-Tong Xing",
+        "Tong Liu",
+        "Ya-Ping Li",
+        "Shuang-Liang Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19796",
+      "primary_subject": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+      "product_page_url": "https://arxiv.org/abs/2608.19796",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Analyzing Quasi-normal modes spectrum in asymptotically de Sitter black bounces and their optical appearance",
+      "abstract_url": "https://arxiv.org/abs/2608.20081",
+      "abstract": "This work explores asymptotically de Sitter black-bounce spacetimes, obtained as a regular extension of the Schwarzschild-de Sitter geometry via the Simpson-Visser prescription. The resulting family of solutions provides a smooth interpolation between regular black holes, extremal configurations, and traversable wormholes within a single geometrical framework. In particular, we verify the regularity of the spacetime by showing that (some of) curvature invariants, including the Kretschmann and Ricci scalars, remain finite at the origin for any non-vanishing value of the regularization parameter $a$, ensuring geodesic completeness. An analysis of the effective stress-energy tensor reveals a violation of the null energy condition, which can be consistently interpreted in terms of a composite source involving a phantom scalar field coupled to nonlinear electrodynamics. Subsequently, we investigate the observational signatures of these geometries by studying: i) null geodesic propagation and ii) constructing the associated optical appearance. In particular, we determine the shadow radius and characterize the structure of photon rings through numerical ray-tracing procedure. Finally, we compute the spectrum of axial gravitational perturbations using a pseudospectral approach, obtaining the quasinormal mode frequencies and their overtones. Our results show a non-trivial interplay between the cosmological constant and the regularization scale $a$, which imprints itself on both the light-ring structure and the quasinormal spectrum. These features suggest potential observational discriminants that could distinguish these regular spacetimes from their singular counterparts in future gravitational-wave and high-resolution electromagnetic observations.",
+      "authors": [
+        "G. Alencar",
+        "Albert Duran-Cabacés",
+        "A. Lima",
+        "Ángel Rincón",
+        "Diego Sáez-Chillón Gómez"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20081",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20081",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Multiplexing of Continuous-Variable and Discrete-Variable Quantum Key Distribution Systems over Fibered and Free-Space Channels",
+      "abstract_url": "https://arxiv.org/abs/2608.19745",
+      "abstract": "Future quantum communication infrastructures will need to serve heterogeneous users on shared physical channels: short-range, high-throughput links favor Continuous-Variable Quantum Key Distribution (CV-QKD), while long-reach, high-loss links remain the domain of Discrete-Variable QKD (DV-QKD). Wavelength-division multiplexing (WDM) of the two protocols on a common channel would address both regimes simultaneously, but their markedly different noise sensitivities make coexistence non-trivial and, to date, experimentally untested. Here we report the first simultaneous operation of two independent CV- and DV-QKD systems on a common optical channel, using standard C-band DWDM filters at 1550.12 nm (CV) and 1545.32 nm (DV). We demonstrate joint operation on both optical fiber and a 620 m urban daylight free-space link. On fiber, the two systems exhibit the expected complementarity, crossing over at 7.56 dB of channel loss where both deliver $\\sim$1.43 Mbit/s; in daylight free-space, both sustain Mbit/s key rates under time-varying atmospheric attenuation. Across all configurations we observe no measurable multiplexing-induced penalty in QBER or excess noise. These results establish hybrid CV-DV WDM as a practical building block for heterogeneous quantum communication networks, where metropolitan high-throughput users and long-reach backbone links can be served on a single physical infrastructure.",
+      "authors": [
+        "Mattia Sabatini",
+        "Edoardo Rossi",
+        "Matías R. Bolaños",
+        "Francesco Vedovato",
+        "Thomas Liege",
+        "Eleni Diamanti",
+        "Giuseppe Vallone",
+        "Paolo Villoresi",
+        "Yoann Piétri",
+        "Marco Avesani"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19745",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19745",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Wavefront shaping of terahertz radiation using two-color flying-focus pulses with time-dependent focal velocities",
+      "abstract_url": "https://arxiv.org/abs/2608.20142",
+      "abstract": "Properly phased two-color laser pulses drive photoionization currents that emit broadband THz radiation. With a conventional two-color pulse, the ionization front travels at a nearly constant superluminal velocity, generating THz radiation with conical wavefronts at a Cherenkov-like angle. Here we show that the dynamic intensity peak of a two-color ultrashort flying-focus pulse can be used to control the shape of the THz wavefronts. Simulations demonstrate that non-uniform motion of the intensity peak and the ionization front it drives result in a time-dependent emission angle that determines the wavefront shape. A decelerating intensity peak, in particular, enables the generation of THz radiation with parabolic wavefronts that are well suited for collection and focusing.",
+      "authors": [
+        "A.L. Elliott",
+        "H. Markland",
+        "K.G. Miller",
+        "S.W. Jolly",
+        "J.J. Pigeon",
+        "J.P. Palastro"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20142",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20142",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "A Non-Hermitian Biorthogonal Encoding Paradigm for Physical-Layer Secure Computational Imaging",
+      "abstract_url": "https://arxiv.org/abs/2608.19878",
+      "abstract": "The conventional paradigm of computational imaging, rooted in Hermitian systems, is fundamentally constrained by rigid orthogonal basis transformations, which bottleneck the balance between reconstruction fidelity, computational load, and physical-layer security. In this work, we propose a generalized secure computational imaging framework based on non-Hermitian biorthogonal symmetry breaking. By mapping spatial information into a biorthogonal operator space, we establish an asymmetric sensing architecture governed by distinct left-basis $\\langle\\phi_{m}\\vert{}$ and right-basis $\\vert{}\\psi_{n}\\rangle$ modes, satisfying the biorthogonality relation $\\langle\\phi_{m}\\vert{}\\psi_{n}\\rangle = \\delta_{mn}$. Within this manifold, precise tuning of the non-Hermitian parameter $\\gamma$ establishes a physical-layer cryptographic gate, where high-fidelity retrieval is exclusively enabled by matching the dual basis; any parameter mismatch triggers deterministic inter-modal crosstalk that effectively neutralizes unauthorized access. Notably, this architecture intrinsically supports direct, iteration-free image retrieval across a wide range of sampling ratios, significantly reducing the computational overhead compared to conventional iterative reconstruction. We validate this framework on a single-pixel imaging platform, demonstrating a fundamental paradigm shift: by embedding security directly into the measurement physics, we transform image retrieval from a software-dependent task into a parameter-sensitive physical decryption process that ensures architecture-intrinsic confidentiality.",
+      "authors": [
+        "Xi-Hao Chen",
+        "Kan-Xu Jia",
+        "En-Rui Zhang",
+        "Yi-Zhu Zhang",
+        "Xin-Peng Wei",
+        "Bu-Ran Yu",
+        "Qian-Qian Bao",
+        "Shao-Ying Meng"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19878",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19878",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Programmable cavity QED with a fiber-integrated atomic array",
+      "abstract_url": "https://arxiv.org/abs/2608.20291",
+      "abstract": "Strong atom-photon interactions in optical cavities are a key resource for quantum information processing, quantum networking, and the exploration of quantum optical effects. Optical tweezer arrays offer scalable, site-resolved control of neutral atoms, but their integration with high-cooperativity cavity QED systems remains challenging. Here we combine a twelve-site $^{87}$Rb optical tweezer array with a high-cooperativity fiber Fabry-Pérot microcavity. The array is positioned within the cavity mode and individual sites are controlled with subwavelength precision, enabling continuous tuning of the single-atom coupling strength via deterministic displacement through the standing-wave field. For up to five atoms coupled to the cavity, we measure collectively enhanced vacuum Rabi splitting and implement cavity-based non-destructive readout of the number of coupled atoms. These results establish a scalable architecture for cavity-mediated entanglement generation and many-body cavity QED with single-atom control, and they lay the foundation for fiber-integrated quantum network nodes.",
+      "authors": [
+        "Stephan Roschinski",
+        "Johannes Schabbauer",
+        "Franz von Silva-Tarouca",
+        "Marvin Holten",
+        "Damien Bloch",
+        "Julian Léonard"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20291",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20291",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Geometric Control of Cat States in High Harmonic Generation",
+      "abstract_url": "https://arxiv.org/abs/2608.20119",
+      "abstract": "High-harmonic generation (HHG) provides a powerful platform for exploring the interaction between intense laser fields and matter on ultrafast timescales. Beyond its conventional description in terms of emitted radiation and electron dynamics, a fully quantum treatment of HHG reveals that the nonlinear light-matter interaction can modify the quantum state of the driving field itself, establishing correlations between the fundamental and harmonic modes. This perspective opens new possibilities for using HHG as a tool to engineer and control nonclassical states of light. In this work, we investigate the geometric properties of optical Schroedinger cat states generated in HHG via conditioning and post-selection. By analyzing the coherent-state displacements induced by different structured driving fields, we characterize the resulting phase-space evolution and the associated geometric phases of the generated quantum states. Particular emphasis is placed on how the polarization and spatial-mode structure of the driving light influence the geometry and evolution of displaced coherent states. Our results demonstrate that structured light offers a versatile means of controlling the geometric dynamics of HHG-generated cat states across the parameter space. Furthermore, we discuss the prospects for realizing genuinely topological optical cat states by exploiting more complex structured light configurations.",
+      "authors": [
+        "Arti Gaharwar",
+        "Rocío Borrego-Varillas",
+        "Marcelo F. Ciappina",
+        "Anna G. Ciriolo",
+        "Javier Rivera-Dean",
+        "Philipp Stammer",
+        "Paraskevas Tzallas",
+        "Emilio Pisanty",
+        "Maciej Lewenstein"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20119",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20119",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Computational Methods of Wave Propagation for Semiclassical Models of High Harmonic Generation in Bulk Solids",
+      "abstract_url": "https://arxiv.org/abs/2608.20306",
+      "abstract": "We present a theoretical framework for self consistent treatment of nonlinear light-matter interactions in the ultra-fast strong-field regime based on numerical solution of Maxwell's equations and semiconductor Bloch equations. This framework is shown to describe high-order harmonic generation and propagation in bulk semiconductors, investigating differences in reflected and transmitted harmonic spectra due to propagation effects. We show that the propagation of the combined field of the driving laser pulse and generated harmonics in a bulk semiconductor significantly modifies the harmonic spectra, affecting interpretation of experimental results relating the transmitted harmonic spectra to the underlying electronic structure of the material. This model allows the self-consistent description of strong-field light-matter interactions in the non-perturbative regime, opening the way to explore the transition between fully classical and quantum regimes of interaction, tunneling and multiphoton regimes of material ionization, and perturbative and non-perturbative regimes of harmonic generation in bulk materials.",
+      "authors": [
+        "Ava N. Hejazi",
+        "Nicholas Karpowicz",
+        "Gregory D. Scholes",
+        "Julia M. Mikhailova"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20306",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20306",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Asymmetric Aerosol Distribution on the Terminators of the Warm Saturn WASP-69 b Revealed by JWST NIRISS/SOSS",
+      "abstract_url": "https://arxiv.org/abs/2608.19756",
+      "abstract": "How aerosols form, are transported, and cycle between condensation and evaporation across exoplanet temperature regimes remains poorly understood. Recent models and observations suggest that warm giant planets near $800$--$1000$ K may span a transition between homogeneous and longitudinally heterogeneous aerosol distributions. We present a robust detection of aerosol asymmetry in a giant planet with $T_{\\rm eq}\\lesssim1000$ K, using the $0.86$--$2.82~\\mu$m JWST NIRISS/SOSS transmission spectrum of WASP-69 b. The evening limb shows prominent 1.4 $\\mu$m H$_2$O absorption ($\\Delta\\mathrm{BIC}_{\\rm H_2O}=+22.7$), whereas H$_2$O is not detected on the morning limb ($\\Delta\\mathrm{BIC}_{\\rm H_2O}=-8.7$). Atmospheric retrievals reveal significant aerosol opacity on both limbs, with high-altitude, optically thick clouds muting molecular features on the morning limb and lower cloud opacity allowing H$_2$O to emerge on the evening limb. The evening terminator is hotter by $304^{+62}_{-91}$ K, consistent with morning-limb condensates partially evaporating during transport toward the evening limb. This mechanism is independently verified with 3D general circulation models. Stellar contamination or aerosols dominated by photochemical haze do not readily explain the asymmetry. From a limb-resolved analysis, we infer a stellar-to-superstellar atmospheric metallicity, with $\\rm[M/H]=0.11^{+0.40}_{-0.46}$ from the equilibrium retrieval and [O/H]$=1.38^{+0.44}_{-0.79}$ from the free retrieval. We also detect an escaping metastable-helium tail extending to $3.08^{+0.50}_{-0.45}\\,R_p$. WASP-69 b anchors the cooler edge of the emerging population of planets with asymmetric aerosol distributions and suggests that substantial aerosol opacity may persist on both limbs across this transition.",
+      "authors": [
+        "Le-Chris Wang",
+        "Sagnick Mukherjee",
+        "Stephen P. Schmidt",
+        "Kevin B. Stevenson",
+        "Mei Ting Mak",
+        "Patrick McCreery",
+        "Harry Baskett",
+        "Carlos Gascón",
+        "David K. Sing",
+        "Katharine A. Bennett",
+        "Duncan A. Christie",
+        "Guangwei Fu",
+        "Mercedes López-Morales",
+        "Joshua D. Lothringer",
+        "Nathan J. Mayne",
+        "Lakeisha M. Ramos Rosado",
+        "Zafar Rustamkulov",
+        "Kevin C. Schlaufman",
+        "Kristin S. Sotzen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19756",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19756",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "A charge selection rule fixes what a squeezed-light reservoir computer can compute and afford",
+      "abstract_url": "https://arxiv.org/abs/2608.19668",
+      "abstract": "Reading an optical quantum reservoir costs repetitions growing super-exponentially with feature order: what it can afford is set by its detector, not its optics. For reservoirs encoding data in a parametric pump's phase, one conservation law fixes what is readable and what it costs. Pairwise photon exchange conserves an integer phase charge: across an ensemble of input masks, order-D readout reaches exactly the assemblies of at most D unit-charge kernels; degree-one homodyne readout is universal for fading-memory functionals along weak-squeezing families, at shot cost polynomial in accuracy; and at fixed squeezing no finite degree reaches every sector, at a computable distance. Nonlinearity sits in the optics, not the detector, whose per-shot variance is fixed at every order. In a hardware-faithful digital twin-no device was built-the rule is visible: on an open RF corpus a displacement-encoded control at identical photon number loses 17.7 accuracy points, as the charge algebra predicts.",
+      "authors": [
+        "Daniel Soh"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19668",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19668",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Symmetry-guided modal control in elliptical femtosecond-laser-written photonic waveguides",
+      "abstract_url": "https://arxiv.org/abs/2608.20124",
+      "abstract": "Few-mode photonic circuits can increase functionality without multiplying waveguide paths, but bends and fabrication errors can mix their transverse modes. We investigate a strategy in which waveguide confinement and perturbation parity are engineered together in vertically elliptical, femtosecond-laser-written glass waveguides. The intended modal basis comprises the even $1S$ mode and the vertically odd $2P_y$ mode. No window-converged $2P_x$ state is resolved for a lower-confinement (LC) design, whereas a higher-confinement (HC) design guides $2P_x$, which must therefore be isolated by symmetry. In scalar beam-propagation calculations, the $1S$-$2P_y$ propagation-constant splitting predicts the optimized periods of a vertically modulated coherent modal splitter to within $1.0\\%$. Horizontal S-bends remain parity-mismatched for $1S \\leftrightarrow 2P_y$ coupling, while the symmetry-allowed HC $1S \\rightarrow 2P_x$ transfer reaches only $0.6\\%$ at the largest displacement. At a displacement of $150~\\mu\\mathrm{m}$, the HC design retains approximately the same $2P_y$ power as the LC design retains at $40~\\mu\\mathrm{m}$. Thermal and stochastic writing-error calculations reveal the resulting trade-off: stronger confinement improves modal-power retention, but writing jitter that breaks $x$-parity can populate the guided $2P_x$ mode. These results demonstrate how modal-basis engineering can shift part of the crosstalk-control burden from the trajectory to waveguide symmetry, supporting joint path--mode degrees of freedom in quantum photonic applications.",
+      "authors": [
+        "Tadas Paulauskas",
+        "Ubaid Ur Rehman",
+        "Eimantas Dermauskas",
+        "Valdemar Stankevic"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20124",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20124",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Unwarping the Lens: A Physics-Grounded Approach to Video Glasses Removal",
+      "abstract_url": "https://arxiv.org/abs/2608.20212",
+      "abstract": "High-fidelity removal of eyeglasses from video is a major challenge in facial attribute editing, as the underlying facial geometry is often obscured by complex refractive distortions and view-dependent specular reflections. While large-scale generative priors have shown promise in eye-glasses removal via static image inpainting, they often lack the structural constraints necessary to maintain identity, expression, and pose, leading to visible \"identity drift\" in both static images and dynamic sequences. In this paper, we propose a novel transfer framework that addresses the stochastic nature of generative priors. Our pipeline first extracts high-fidelity synthetic face images from a commercial-grade generative model (Nano Banana, Gemini 3 Pro Image), regularizes them via a three-stage structural filtering process to preserve identity, expression, and pose, and finally applies physically-based simulation of lens optics during training to provide diverse, paired data. This process transfers Nano Banana's photo-realistic, multi-view knowledge into a specialized restoration architecture, JFSnet (Joint Feature-Spatial network). JFSnet integrates DINOv2-based semantic features with a convolutional decoder for spatial reconstruction, leveraging translation equivariance constraints to improve temporal consistency and high-frequency detail preservation. Evaluations on the curated Flickr-Faces-HQ (FFHQ) subset (12,163 images) show that our approach achieves high fidelity and structural accuracy, while maintaining inference speed of 27.68 FPS. In perceptual studies on CelebV-Text video sequences, our results are consistently preferred over diffusion and GAN-based baselines for ocular consistency, temporal stability, and overall restoration quality.",
+      "authors": [
+        "Radim Spetlik",
+        "David Futschik",
+        "Radek Danecek",
+        "Feitong Tan",
+        "Ziqian Bai",
+        "Rohit Pandey",
+        "Yinda Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20212",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20212",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "SPT-3G+: A Cosmic Microwave Background Experiment for the South Pole Telescope",
+      "abstract_url": "https://arxiv.org/abs/2608.20236",
+      "abstract": "SPT-3G+ is the next survey receiver planned to be installed in early 2029 on the 10-meter South Pole Telescope (SPT). This new receiver will feature 6,020 polarization-sensitive dichroic pixels with transition-edge sensors observing in frequency bands centered at 90 GHz and 150 GHz. The 24,080 detectors in the SPT-3G+ receiver will be cooled to 100 mK by a dilution refrigerator and read out using microwave SQUID multiplexing. The optical design of the receiver enables a 4 degree diameter field of view, which is broken up into 14 individual optics tubes each containing cryogenic alumina, silicon, and nylon lenses. These technology choices will allow the SPT-3G+ receiver to improve on the mapping speed of the currently operating SPT-3G receiver by nearly an order of magnitude. Once deployed, the SPT-3G+ receiver will observe for 6-years an area overlapping with the BICEP survey to achieve a combined (90 GHz and 150 GHz) CMB map depth of 0.5 uK-arcmin. Data from these observations will be used to create unprecedentedly deep CMB lensing maps, discover new galaxy clusters, and detect astrophysical transients. The lensing map produced by SPT-3G+ will be used to remove or \"delens\" foreground B modes, where large-scale structure gravitationally lenses the CMB and converts E modes into B-mode polarization, with the goal of revealing inflationary B modes. Together with data from the BICEP Array as part of the South Pole Observatory, SPT-3G+ data will be used to constrain the tensor-to-scalar ratio $r$ with a goal of achieving a measurement of $\\sigma(r) = 0.001$",
+      "authors": [
+        "T. Natoli",
+        "Z. Ahmed",
+        "H. Athreya",
+        "J. E. Austermann",
+        "K. Bae",
+        "A. Bapat",
+        "D. R. Barron",
+        "P. S. Barry",
+        "A. N. Bender",
+        "B. A. Benson",
+        "L. E. Bleem",
+        "J. E. Carlstrom",
+        "T. W. Cecil",
+        "C. L. Chang",
+        "S. Cisneros",
+        "A. Coerver",
+        "J. Cornelison",
+        "T. M. Crawford",
+        "R. Datta",
+        "K. R. Dibert",
+        "W. Dominguez",
+        "S. M. Duff",
+        "K. Fichman",
+        "J. P. Filippini",
+        "L. Gades",
+        "P. A. Gallardo",
+        "S. Galli",
+        "N. W. Halverson",
+        "Q. Hao",
+        "S. Henderson",
+        "R. Herbst",
+        "W. L. Holzapfel",
+        "A. Hryciuk",
+        "J. Hubmayr",
+        "D. Jones",
+        "V. Kabra",
+        "K. S. Karkare",
+        "C. King",
+        "M. A. Koc",
+        "A. M. Kofman",
+        "R. A. Lew",
+        "M. J. Link",
+        "T. J. Lucas",
+        "A. Mangu",
+        "E. S. Martsen",
+        "J. J. McMahon",
+        "J. Montgomery",
+        "J. M. Nagy",
+        "H. Nguyen",
+        "V. Novosad",
+        "S. Padin",
+        "T. Pinsonneault-Marotte",
+        "S. Raghunathan",
+        "A. S. Rahlin",
+        "C. L. Reichardt",
+        "L. Ruckman",
+        "J. E. Ruhl",
+        "M. S. Sarwar",
+        "S. Simon",
+        "R. Singh",
+        "J. A. Sobrin",
+        "A. A. Stark",
+        "Q. Taylor",
+        "C. Tucker",
+        "J. Ullom",
+        "J. Van Lanen",
+        "J. D. Vieira",
+        "A. G. Vieregg",
+        "M. R. Vissers",
+        "G. Wang",
+        "W. L. K. Wu",
+        "V. Yefremenko",
+        "E. Yilmaz",
+        "C. Yu",
+        "J. Zivick"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20236",
+      "primary_subject": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20236",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Wide-field mid- to long-wave infrared imaging with undetected photons",
+      "abstract_url": "https://arxiv.org/abs/2608.20015",
+      "abstract": "Quantum imaging with undetected photons (QIUP) allows an object to be probed at mid-infrared frequencies by only measuring interference in the visible range, thus leveraging silicon camera technology. We show that non-collinear phase-matching in a silver thiogallate (AgGaS$_2$) crystal enables wide-field QIUP in the wavelength range of 6-10 $\\mu$m (1670-1000 cm$^{-1}$). A combination of coherent detection and infrared photons being ``undetected'' enables imaging at ${\\sim}$100 times better than the background-limited infrared photodetection (BLIP) limit. At 8 $\\mu$m, our images have over 8000 $\\pm$ 100 resolvable elements with a 297 $\\pm$ 5 $\\mu$m resolution, and 10 s acquisition time. Our results pave the way to fast, background-noise-free, room-temperature, spectrally-selective mid-infrared imaging.",
+      "authors": [
+        "Vladimir Kornienko",
+        "Nathan Gemmell",
+        "Caiyi Liu",
+        "Asteria Chen",
+        "Chris Phillips",
+        "Rupert Oulton"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20015",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20015",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Intensity-based scattering correction enables in vivo two-photon imaging beyond 1 mm",
+      "abstract_url": "https://arxiv.org/abs/2608.20224",
+      "abstract": "Optical imaging of the deep brain with subcellular resolution is essential for neuroscience, but noninvasive imaging beyond the cortex, through scattering white matter and into the hippocampus, has generally required three-photon microscopy at longer excitation wavelengths. Here, we introduce deep-learning-enhanced Fourier-domain intensity coupling for scattering correction (DeepFOCUS), an intensity-based two-photon approach that uses deep learning to compute intensity-modulation masks for real-time modulation of excitation light during image acquisition. Unlike deep-learning-based image restoration, this method directly improves image formation by computing intensity-modulation masks that shape the excitation light in real time, with each mask experimentally validated by the acquired fluorescence signal to avoid hallucination artifacts. Using 1035 nm excitation, we achieved in vivo two-photon imaging beyond 1 mm depth in the intact mouse brain, resolving YFP-labeled neurons and FITC-labeled blood vessels through the entire cortex and white matter down to the CA1 region of the hippocampus. DeepFOCUS extends two-photon imaging to depths previously accessible mainly with three-photon microscopy and could enable broader adoption of hippocampal imaging by upgrading existing two-photon systems.",
+      "authors": [
+        "Yucheng Li",
+        "Renzhi He",
+        "Yi Xue"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20224",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20224",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "A Protocol for Shielding-Enhanced Loading of Single Polar Molecules into Optical Tweezers",
+      "abstract_url": "https://arxiv.org/abs/2608.20332",
+      "abstract": "We propose the high-fidelity preparation of single bosonic molecules in optical tweezers starting from small tweezer-trapped molecular ensembles. Our scheme combines a static electric field and a microwave field to generate strong, tunable, anisotropic interactions that shield the molecules against two-body collisional loss. We show that this shielding eliminates all long-range bound states, preventing three-body recombination. This elimination persists for all microwave ellipticities, including the experimentally practical limit of linear polarization. Application of an additional electric field gradient can be used to induce controlled spilling of strongly interacting molecules out of the trap until one remains. With realistic experimental parameters, we estimate that single tweezer-trapped NaCs molecules can be isolated from a pair with fidelities exceeding 99\\%, and $> 95\\%$ per site across an array. These results establish collisional shielding with electric fields as an effective tool for preparing highly-filled tweezer arrays of polar molecules.",
+      "authors": [
+        "Reuben R. W. Wang",
+        "Christian H. Nunez",
+        "Conner Williams",
+        "Amanda Younes",
+        "Li Du",
+        "Hossein R. Sadeghpour",
+        "Kang-Kuen Ni"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20332",
+      "primary_subject": "Atomic Physics (physics.atom-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20332",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Entangling two qudits of arbitrary dimension through light-atomic Faraday interaction",
+      "abstract_url": "https://arxiv.org/abs/2608.19945",
+      "abstract": "The paper investigates entangling operations acting on two qudits of arbitrary dimension, with one encoded in the states of a spatially multimode optical field, the other in those of atomic collective spin coherence, both carrying orbital angular momentum (OAM). We demonstrate the generation of a wide range of entangling operations within a protocol consisting of two Faraday interactions and a rotation of atomic and light quadratures between them. All generated gates can be represented as rational powers of the d-dimensional gate $SWAP^{\\alpha}_d$. The probabilities of two-qudit transformations are calculated for various dimensions of the logical space and for different entangling powers of the logical gates.",
+      "authors": [
+        "R. Surmay",
+        "V.A. Leonov",
+        "E.A. Vashukevich"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19945",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19945",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Floquet Theory for Light-Driven Rotation of Dipolar and Multipolar Particles",
+      "abstract_url": "https://arxiv.org/abs/2608.20197",
+      "abstract": "Nano- or micro-particle rotation driven by light has been well known in the fields of optical manipulation and optical physics since the end of the last century. It is viewed as a sort of angular-momentum transfer from light to material, but its microscopic analysis based on the Hamiltonian or the equation of motion has been less developed. We model this rotation with a simple setup of an electrically dipolar or multipolar particle irradiated by circularly polarized laser and comprehensively analyze the Langevin-type equation of motion by using the Floquet theory for dissipative classical systems and the mode separation method. Furthermore, we numerically compute the time evolution of the particle. As a result, we accurately estimate the dependence of the laser-frequency, laser-intensity, particle mass, temperature, and friction (dissipation) on the laser-driven rotation. We determine the ``nonequilibrium phase diagram'' of the laser-driven rotation in a broad parameter regime, which consists of three regimes: the rotation frequency $\\Omega\\propto\\omega^{-1}$, $\\Omega\\propto\\omega^{-3}$, or $\\Omega=\\omega$ ($\\omega$ is the laser frequency). Comparing our theoretical result with some experiments, we show that the result of the overdamped Langevin equation is qualitatively consistent with the experiments.",
+      "authors": [
+        "Amane Takano",
+        "Minoru Kanega",
+        "Masahiro Sato"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20197",
+      "primary_subject": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20197",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Galactic microlensing by Lobo-Parsaei-Riazi phantom wormhole: Paczyński light curves and probabilistic features",
+      "abstract_url": "https://arxiv.org/abs/2608.19757",
+      "abstract": "Gravitational microlensing can provide a possible observational method for distinguishing between the signatures of massive and massless phantom wormholes. In this work, we consider Galactic microlensing by the bounded Lobo-Parsaei-Riazi phantom wormhole (LPR), assuming source stars located in the Galactic Bulge and in the Large Magellanic Cloud (LMC). We derive the weak-field deflection angle up to fourth post-Newtonian order and compute the Einstein radius, Einstein-radius crossing time, and idealized point-source Paczyński-type light curves. We also estimate the optical depth and event rate in a simplified model in which the wormhole lenses are assumed to be gravitationally bound to the Galaxy. The LPR parameter $\\gamma$, which is related to the radial equation-of-state parameter by $\\omega = 1/ \\gamma$, affects the ADM mass, the Einstein radius, and the microlensing timescale. In the massive phantom branch $-1 < \\gamma < 0$, the leading deflection term is proportional to $1/r$, and the resulting point-source light curves are Paczyński-like. The massless comparison case $\\gamma = 1$ is qualitatively different because the leading $1/r$ term vanishes and gutters may appear. The idealized observational predictions are compared with those for a Schwarzschild black hole.",
+      "authors": [
+        "G.F. Akhtaryanova",
+        "R.Kh. Karimov",
+        "R.N. Izmailov",
+        "U.K. Khidirov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19757",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19757",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Mutually phase-stable tunable attosecond soft X-ray attosecond pulses from a free-electron laser",
+      "abstract_url": "https://arxiv.org/abs/2608.20022",
+      "abstract": "We demonstrate the production of mutually phase-stable attosecond X-ray pulse pairs with tunable relative time delays and phases in a cascaded X-ray free-electron laser. We showcase the method in an experiment at the LCLS-II, in which a shaped electron beam is used in a split undulator configuration to generate the two attosecond pulses. We achieve mutual phase stability by reusing microbunching generated in the first undulator in order to seed the FEL process in the second at a detuned frequency. We measure controllable temporal delays between the two pulses directly in the time domain using angular streaking of photoelectrons, with a step size of 250 attoseconds. We then show that the behavior of the X-ray spectrum is consistent with phase stability between the two pulses, with a relative phase that can be easily tuned using inter-undulator phase shifters. This method is particularly well-suited to few to ten eV energy separations and sub to few femtosecond time delays, which are ideal for experiments in the soft X-ray regime for pushing the limits of our models for molecular dynamics and exerting direct coherent control over quantum systems.",
+      "authors": [
+        "River Robles",
+        "David Cesar",
+        "Taran Driver",
+        "Paris Franz",
+        "Veronica Guo",
+        "Gabriel Just",
+        "Kirk A. Larsen",
+        "Randy Lemons",
+        "Ming-Fu Lin",
+        "Razib Obaid",
+        "Nicholas Sudar",
+        "Jun Wang",
+        "Zhen Zhang",
+        "James Cryan",
+        "Agostino Marinelli"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20022",
+      "primary_subject": "Accelerator Physics (physics.acc-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20022",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Group-theoretic treatment of strong light-matter coupling with an arbitrary number of excitations",
+      "abstract_url": "https://arxiv.org/abs/2608.20340",
+      "abstract": "Strong light-matter interactions in optical microcavities give rise to hybrid light-matter states known as polaritons. While actively used in modern technologies, theoretical descriptions of such systems are often restricted to the single-excitation case, limiting their ability to capture many-excitation physics and hindering further technological advancements. Here, by exploiting the combinatorial structure of quantum emitters, we investigate the Tavis-Cummings model with arbitrary number of excitations. We derive the structure and properties of its eigensystem and identify allowed radiative transitions in systems of realistic size scales. Our work reveals new behavior inaccessible to the few-excitation regime, while also providing a framework to reduce the computational complexity of similar systems with exponentially growing Hilbert spaces.",
+      "authors": [
+        "Antti Peltola",
+        "Olli Siltanen",
+        "Kimmo Luoma",
+        "Konstantinos S. Daskalakis"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20340",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20340",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Diversity of Ionized Gas Structures in Nearby Metal-poor Dwarf Galaxies",
+      "abstract_url": "https://arxiv.org/abs/2608.19667",
+      "abstract": "We investigate whether optical and far-infrared [O III] emission from nearby metal-poor dwarf galaxies can be represented by a homogeneous one-zone ionized-gas model with a single electron temperature and density. Our sample comprises five galaxies from the Herschel Dwarf Galaxy Survey: HS1222+3741, SBS0335-052E, POX186, Haro11, and IZw18. We combine galaxy-integrated or nearly galaxy-integrated [O III] 4363 and 5007 measurements from Seimei/KOOLS-IFU observations and published or archival spectroscopy with Herschel/PACS [O III] 88um measurements. Because [O III] 4363 is not detected in HS1222+3741, the analysis is based on the remaining four galaxies. SBS0335-052E and Haro11 lie near or slightly beyond the low-density boundary of the one-zone diagnostic. Their nominal line ratios favor effective densities of ne<1cm-3, while conservative treatment of the uncertainties allows values up to 40 and 10cm-3, respectively. These remain substantially below densities inferred from independent diagnostics. By contrast, POX186 and IZw18 show no significant discrepancy between the optical--far-infrared [O III] and low-ionization optical diagnostics. Additional optical and ultraviolet diagnostics show that inferred densities can span several orders of magnitude within a galaxy. Representative two-zone models reproduce the [O III] 4363, 5007, and 88um emission in SBS0335-052E and Haro11 by combining relatively dense gas with cooler, low-density gas. The low-density component contributes approximately 61% and 72% of the 88um luminosity, but only 14% and 23% of the 5007 luminosity, respectively. These solutions are not unique and may represent a broader unresolved distribution of gas conditions. Our results show that temperatures and densities inferred from integrated one-zone analyses are effective quantities and that similar diagnostic discrepancies can arise in nearby metal-poor galaxies.",
+      "authors": [
+        "Yuki Takagishi",
+        "Takuya Hashimoto",
+        "Kazuya Matsubayashi",
+        "Matthew Hayes",
+        "Aida Wofford",
+        "Masato Hagimoto",
+        "Akio K. Inoue",
+        "Ken Mawatari",
+        "Yurina Nakazato",
+        "Wataru Osone",
+        "Yuma Sugahara",
+        "Yoshiki Toba",
+        "Hidenobu Yajima",
+        "Shunsuke Honda",
+        "Hiroshi Matsuo",
+        "Naoki Yoshida"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19667",
+      "primary_subject": "Astrophysics of Galaxies (astro-ph.GA)",
+      "product_page_url": "https://arxiv.org/abs/2608.19667",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Attaining Fundamental Limits of Multiparameter Incoherent Optical Imaging Using Joint-Detection Quantum Measurements",
+      "abstract_url": "https://arxiv.org/abs/2608.19524",
+      "abstract": "Resolving extended incoherent objects below the diffraction limit poses an application-rich imaging challenge whose solution may enable a new generation of observational instruments and capabilities. In this work, we invoke a practical model for general imaging by approximating an arbitrary extended incoherent object as a finite grid of thermal point emitters parameterized by their brightnesses. We derive the quantum Fisher information matrix (QFIM) for simultaneous brightness estimation and show that the symmetric logarithmic derivatives weakly commute, indicating that the Helstrom bound furnishes the ultimate quantum limit on the estimation error for incoherent imaging. Furthermore, for deeply sub-diffraction scenes, we find numerical evidence of a gap between the Nagaoka-Hayashi (NH) bound and the Helstrom bound. This gap reveals that separable measurements, though more experimentally accessible, are insufficient to reach the quantum limit, and points to the prospective advantage of joint measurements acting on multiple state copies. Additionally, we show that spatial mode-demultiplexing (SPADE) often saturates the NH bound solidifying its status as a near-optimal separable measurement strategy that significantly outperforms direct imaging. Finally, we articulate two joint detection receivers implemented with bona fide quantum resources that asymptotically achieve the Helstrom bound.",
+      "authors": [
+        "Nico Deshler",
+        "Aakash Warke",
+        "Michael R. Grace",
+        "Amit Ashok",
+        "Saikat Guha"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19524",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19524",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "Mid-infrared distributed-feedback lasing from black phosphorus under nanosecond excitation",
+      "abstract_url": "https://arxiv.org/abs/2608.20096",
+      "abstract": "Mid-infrared (MIR) light sources compatible with silicon photonics are highly desirable for environmental sensing and free-space optical communications. Conventional GaSb-based quantum-well and interband-cascade lasers, however, rely on complex epitaxial heterostructures, complicating their integration with silicon photonic platforms. Here, we demonstrate a room-temperature MIR surface-emitting distributed-feedback (DFB) laser using black phosphorus (b-P) as the active gain medium. By deterministically integrating exfoliated b-P flakes onto lithographically patterned SiO$_2$ gratings, we obtain narrowband emission with a full width at half maximum below 3 nm under 1064 nm optical excitation. The lasing wavelength is tunable from 3.79 to 4.05$~\\mu\\text{m}$ through the b-P flake thickness, covering a technologically important region of the mid-infrared. Room-temperature thresholds as low as $(0.25 \\pm 0.07)\\ \\text{mJ/cm}^2$ are achieved under nanosecond excitation. Upon cooling to 110 K, the threshold decreases tenfold to $(0.015 \\pm 0.005)\\ \\text{mJ/cm}^2$. These results establish planar b-P DFB cavities as a promising platform for heterogeneously integrated MIR lasers based on van der Waals semiconductors.",
+      "authors": [
+        "Julien Brodeur",
+        "Laure Sène",
+        "Stéphane Kéna-Cohen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20096",
+      "primary_subject": "Applied Physics (physics.app-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20096",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    },
+    {
+      "title": "An Optical Illusion: High Electron Densities Create Extremely Metal-Poor Galaxy Impostors",
+      "abstract_url": "https://arxiv.org/abs/2608.20339",
+      "abstract": "JWST has enabled the discovery of dozens of extremely metal-poor galaxies (EMPGs) with metallicities below $5\\%\\,Z_{\\odot}$, representing a significant leap toward detecting the first galaxies without metals. However, accurate metallicity measurements require careful determination of physical conditions in the ionized gas. In this paper, we study four galaxies that appear to be EMPGs when analyzed using the direct $T_e$ method with the common low-density assumption ($n_e=10^3\\,{\\rm cm}^{-3}$). To test whether their metal-poor status holds when accurately measuring the density, we apply the direct method with a self-consistent determination of electron temperature ($T_e$) and density ($n_e$) in the high-ionization zone using the [OIII]$\\lambda$5008, [OIII]$\\lambda$4364, and [OIII]$\\lambda$1666 lines, using JWST/NIRSpec data from the SPURS program in the Abell 2744 lensed field. We find that three out of four galaxies in our sample have extremely high electron densities ($n_e \\sim 10^{5}-10^{6}\\,{\\rm cm^{-3}}$), which suppress the [OIII]$\\lambda$5008 line and lead to underestimates of metallicity by up to $\\sim1.1\\,$dex when this density is not accounted for, and have true metallicities of 12+log(O/H) $\\sim7.3-8.2$. Failure to account for high densities can therefore lead to systematic misclassification of metal-poor galaxies and biased conclusions about early chemical enrichment.",
+      "authors": [
+        "Tiger Yu-Yang Hsiao",
+        "Danielle A. Berg",
+        "Steven L. Finkelstein",
+        "Ansh R. Gupta",
+        "Zorayda Martinez",
+        "Anthony J. Taylor",
+        "Hollis B. Akins",
+        "Oscar A. Chavez Ortiz",
+        "John Chisholm",
+        "Lukas J. Furtak",
+        "Vasily Kokorev"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20339",
+      "primary_subject": "Astrophysics of Galaxies (astro-ph.GA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20339",
+      "input": {
+        "url": "https://arxiv.org/search/?query=optics&searchtype=all"
+      }
+    }
+  ]
+}

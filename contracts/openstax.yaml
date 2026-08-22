@@ -1,0 +1,48 @@
+# Extraction contract for the OpenStax collector.
+#
+# Written against the collector's first real run (33 rows, 2026-08-22), which
+# failed about as completely as a run can: it returned 33 rows carrying only a
+# product page URL, with no title, no licence and no description on any of
+# them. OpenStax is a client-rendered React application, and the generated
+# collector located the result cards without ever reading their contents.
+#
+# The contract below therefore describes the healthy run that does not exist
+# yet, which is the correct thing for a contract to do. It is what the heal
+# loop aims at, and until a heal reaches it the reliability console shows this
+# source as failing rather than quietly dropping it from the ladder.
+
+source: openstax
+minRows: 5
+
+fields:
+  title:
+    type: string
+    minFillRate: 0.95
+    minLength: 3
+    maxUniformity: 0.3
+
+  url:
+    type: url
+    minFillRate: 1.0
+    sameHostAs: openstax.org
+
+  summary:
+    type: string
+    minFillRate: 0.7
+    minLength: 20
+    maxUniformity: 0.3
+
+  licence:
+    type: string
+    minFillRate: 0.9
+    # Raised from 0.9 after the heal, because 0.9 was wrong here.
+    #
+    # OpenStax standardises on CC BY-NC-SA for most of its catalogue: the
+    # healed run returns 30 of 33 rows on that licence, which is 91% and would
+    # have tripped a 0.9 ceiling. But it also returns two other distinct
+    # licences, and that is precisely what proves the field is being read per
+    # book rather than lifted from a page-level badge.
+    #
+    # 0.95 still catches the failure that matters — one identical value across
+    # every single row, which is what this collector did before it was healed.
+    maxUniformity: 0.95

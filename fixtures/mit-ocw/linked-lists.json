@@ -1,0 +1,409 @@
+{
+  "runId": "run_20260821214500_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "linked lists",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=linked%20lists",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T21:45:00.844Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.1,
+        "licence": 1,
+        "summary": 0.1,
+        "authors": 0.1,
+        "year": 0.2
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Designing and Sustaining Technology Innovation for Global Health Practice",
+      "course_url": "https://ocw.mit.edu/courses/hst-939-designing-and-sustaining-technology-innovation-for-global-health-practice-spring-2008/",
+      "course_number": "HST.939",
+      "description": "Innovation in global health practice requires leaders who are trained to think and act like entrepreneurs. Whether at a hospital bedside or in a remote village, global healthcare leaders must understand both the business of running a social venture as well as how to plan for and provide access to life saving medicines and essential health services.\n\nEach week, the course features a lecture and skills-based tutorial session led by industry, non-profit foundation, technology, and academic leaders to think outside the box in tackling and solving problems in innovation for global health practice through the rationale design of technology and service solutions. The lectures provide the foundation for faculty-mentored pilot project from MOH, students, or non-profit sponsors that may involve creation of a market or business plan, product development, or a research study design.",
+      "summary": "Innovation in global health practice requires leaders who are trained to think and act like entrepreneurs.",
+      "instructors": [
+        "Prof. Jeffrey Blander",
+        "Prof. Utkan Demirci",
+        "Prof. Jeffrey Blander",
+        "Prof. Utkan Demirci"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/hst-939-designing-and-sustaining-technology-innovation-for-global-health-practice-spring-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Communication Systems Engineering",
+      "course_url": "https://ocw.mit.edu/courses/16-36-communication-systems-engineering-spring-2009/",
+      "course_number": "16.36",
+      "description": "This course will cover fundamentals of digital communications and networking. We will study the basics of information theory, sampling and quantization, coding, modulation, signal detection and system performance in the presence of noise. The study of data networking will include multiple access, reliable packet transmission, routing and protocols of the internet. The concepts taught in class will be discussed in the context of aerospace communication systems: aircraft communications, satellite communications, and deep space communications.",
+      "summary": "This course will cover fundamentals of digital communications and networking.",
+      "instructors": [
+        "Prof. Eytan Modiano",
+        "Prof. Eytan Modiano"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/16-36-communication-systems-engineering-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Seminar in Operations Management",
+      "course_url": "https://ocw.mit.edu/courses/15-795-seminar-in-operations-management-fall-2002/",
+      "course_number": "15.795",
+      "description": "This seminar will explore the purposes and development of Technology Roadmaps for systematically mapping out possible development paths for various technological domains and the industries that build on them. Data of importance for such roadmaps include rates of innovation, key bottlenecks, physical limitations, improvement trendlines, corporate intent, and value chain and industry evolutionary paths. The course will build on ongoing work on the MIT Communications Technology Roadmap project, but will explore other domains selected from Nanotechnology, Bio-informatics, Geno/Proteino/Celleomics, Neurotechnology, Imaging & Diagnostics, etc. Thesis and Special Project opportunities will be offered.",
+      "summary": "This seminar will explore the purposes and development of Technology Roadmaps for systematically mapping out possible development paths for various te...",
+      "instructors": [
+        "Prof. Charles H. Fine",
+        "Prof. Charles H. Fine"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2002",
+      "product_page_url": "https://ocw.mit.edu/courses/15-795-seminar-in-operations-management-fall-2002/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "D-Lab: Energy",
+      "course_url": "https://ocw.mit.edu/courses/ec-711-d-lab-energy-spring-2011/",
+      "course_number": "EC.711",
+      "description": "D-Lab: Energy offers a hands-on, project-based approach that engages students in understanding and addressing the applications of small-scale, sustainable energy technology in developing countries where compact, robust, low-cost systems for generating power are required. Projects may include micro-hydro, solar, or wind turbine generators along with theoretical analysis, design, prototype construction, evaluation and implementation. Students will have the opportunity both to travel to Nicaragua during spring break to identify and implement projects.\n\nD-Lab: Energy is part of MIT's {{% resource_link \"ba8c6a3d-0fac-4ad0-bf64-a576b4027c92\" \"D-Lab program\" %}}, which fosters the development of appropriate technologies and sustainable solutions within the framework of international development.\n\nThis course is an elective subject in MIT’s undergraduate {{% resource_link \"a3294e11-0dbd-4513-83e5-fe02daad3764\" \"Energy Studies Minor\" %}}. This Institute-wide program complements the deep expertise obtained in any major with a broad understanding of the interlinked realms of science, technology, and social sciences as they relate to energy and associated environmental challenges.",
+      "summary": "D-Lab: Energy offers a hands-on, project-based approach that engages students in understanding and addressing the applications of small-scale, sustain...",
+      "instructors": [
+        "Amy Banzaert",
+        "Amit Gandhi",
+        "Amy Banzaert",
+        "Amit Gandhi"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2011",
+      "product_page_url": "https://ocw.mit.edu/courses/ec-711-d-lab-energy-spring-2011/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Designing Your Life",
+      "course_url": "https://ocw.mit.edu/courses/pe-550-designing-your-life-january-iap-2007/",
+      "course_number": "PE.550",
+      "description": "This course provides an exciting, eye-opening, and thoroughly useful inquiry into what it takes to live an extraordinary life, on your own terms. The instructors address what it takes to succeed, to be proud of your life, and to be happy in it. Participants tackle career satisfaction, money, body, vices, and relationship to themselves and others. They learn how to address issues in their lives, how to live life, and how to learn from it.\n\nThis course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. This not-for-credit course is sponsored by the Department of Science, Technology, and Society. A similar, semester-long version of this course is taught in the Sloan Fellows Program. A semester-long extension of the IAP course is also taught to the population at large of MIT (please see PE.550, Spring).\n\n##### Acknowledgment\n\nThe instructors would like to thank Prof. David Mindell for his sponsorship of this course, his intention for its continued expansion, and his commitment to the well-being of MIT students.",
+      "summary": "This course provides an exciting, eye-opening, and thoroughly useful inquiry into what it takes to live an extraordinary life, on your own terms.",
+      "instructors": [
+        "Gabriella Jordan",
+        "Lauren Zander",
+        "Gabriella Jordan",
+        "Lauren Zander"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/pe-550-designing-your-life-january-iap-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Seminar in Historical Methods",
+      "course_url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/",
+      "course_number": "21H.931",
+      "description": "This subject is designed to give 21H majors and minors an introduction to the methods that historians use to interpret the past. We will focus on two areas: archives and interpretation. In our work on archives, we will ask what constitutes an archive. We will visit one or two local archives, speak with archivists, and assemble our own archive related to life at MIT in 2003. Once we have a better understanding of the possibilities and limitations of historical archives, we will turn to the task of interpreting archival findings. We will discuss a series of readings organized around the theme of history and national identity in various parts of the world since the end of the eighteenth century.",
+      "summary": "This subject is designed to give 21H majors and minors an introduction to the methods that historians use to interpret the past.",
+      "instructors": [
+        "Prof. Jeffrey S. Ravel",
+        "Prof. Jeffrey S. Ravel"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Regional Socioeconomic Impact Analyses and Modeling",
+      "course_url": "https://ocw.mit.edu/courses/11-482j-regional-socioeconomic-impact-analyses-and-modeling-fall-2008/",
+      "course_number": "11.482J",
+      "description": "The seminar is designed to provide advanced graduate students with a thorough understanding of selected regional economic theories and techniques and with experience in using alternative socioeconomic impact assessment models and related regional techniques on microcomputers. Discussions will be held on particular theoretical modeling and economic issues; linkages among theories, accounts, and policies; relationships between national and regional economic structures; and methods of adjusting and estimating regional input-output accounts and tables. Examples from the Boston area and other U.S. cities/regions will be used to illustrate points throughout the seminar. We will also examine how such models are used in other countries. New material on analyzing regional development issues will be covered.",
+      "summary": "The seminar is designed to provide advanced graduate students with a thorough understanding of selected regional economic theories and techniques and...",
+      "instructors": [
+        "Prof. Karen R. Polenske",
+        "Prof. Karen R. Polenske"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/11-482j-regional-socioeconomic-impact-analyses-and-modeling-fall-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Graduate Topology Seminar: Kan Seminar",
+      "course_url": "https://ocw.mit.edu/courses/18-915-graduate-topology-seminar-kan-seminar-fall-2014/",
+      "course_number": "18.915",
+      "description": "This is a literature seminar with a focus on classic papers in Algebraic Topology. It is named after the late MIT professor {{% resource_link \"bc9f6697-1592-452d-81a3-3e25aa362de6\" \"Daniel Kan\" %}}. Each student gives one or two talks on each of three papers, chosen in consultation with the instructor, reads all the papers presented by other students, and writes reactions to the papers. This course is useful not only to students pursuing algebraic topology as a field of study, but also to those interested in symplectic geometry, representation theory, and combinatorics.",
+      "summary": "This is a literature seminar with a focus on classic papers in Algebraic Topology.",
+      "instructors": [
+        "Prof. Haynes Miller",
+        "Prof. Haynes Miller"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/18-915-graduate-topology-seminar-kan-seminar-fall-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Microelectronic Devices and Circuits",
+      "course_url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/",
+      "course_number": "6.012",
+      "description": "6.012 is the header course for the department's \"Devices, Circuits and Systems\" concentration. The topics covered include modeling of microelectronic devices, basic microelectronic circuit analysis and design, physical electronics of semiconductor junction and MOS devices, relation of electrical behavior to internal physical processes, development of circuit models, and understanding the uses and limitations of various models. The course uses incremental and large-signal techniques to analyze and design bipolar and field effect transistor circuits, with examples chosen from digital circuits, single-ended and differential linear amplifiers, and other integrated circuits.",
+      "summary": "6.012 is the header course for the department's \"Devices, Circuits and Systems\" concentration.",
+      "instructors": [
+        "Prof. Clifton Fonstad",
+        "Prof. Clifton Fonstad"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Biomolecular Feedback Systems",
+      "course_url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/",
+      "course_number": "2.18",
+      "description": "This course focuses on feedback control mechanisms that living organisms implement at the molecular level to execute their functions, with emphasis on techniques to design novel systems with prescribed behaviors. Students will learn how biological functions can be understood and designed using notions from feedback control.",
+      "summary": "This course focuses on feedback control mechanisms that living organisms implement at the molecular level to execute their functions, with emphasis on...",
+      "instructors": [
+        "Domitilla Del Vecchio",
+        "Domitilla Del Vecchio"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Prohibition and Permission",
+      "course_url": "https://ocw.mit.edu/courses/cc-s10-prohibition-and-permission-spring-2007/",
+      "course_number": "CC.S10",
+      "description": "Explore where the prohibitions and permissions that occur in every day life come from, why they exist, and what gives them force. For example: food—you are only willing and able to eat a subset of the world's edible substances. Marriage—some marriages are prohibited by law or by custom. This course addresses questions of prohibition and permission using psychological sources and literary works from ancient to modern. Texts include works by Shakespeare, Melville, Mary Rowlandson, and Anita Desai. Students give group and individual oral presentations.",
+      "summary": "Explore where the prohibitions and permissions that occur in every day life come from, why they exist, and what gives them force.",
+      "instructors": [
+        "Prof. Jeremy Wolfe",
+        "Dr. Wyn Kelley",
+        "Prof. Jeremy Wolfe",
+        "Dr. Wyn Kelley"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/cc-s10-prohibition-and-permission-spring-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Writing in Tonal Forms I",
+      "course_url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/",
+      "course_number": "21M.303",
+      "description": "Written and analytic exercises based on 18th- and 19th-century small forms and harmonic practice found in music such as the chorale preludes of Bach; minuets and trios of Haydn, Mozart, and Beethoven; and the songs and character pieces of Schubert and Schumann. Musicianship laboratory is required.",
+      "summary": "Written and analytic exercises based on 18th- and 19th-century small forms and harmonic practice found in music such as the chorale preludes of Bach;...",
+      "instructors": [
+        "Prof. Peter Child",
+        "Prof. Peter Child"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Vocal Repertoire and Performance: Women Composers",
+      "course_url": "https://ocw.mit.edu/courses/21m-410-vocal-repertoire-and-performance-women-composers-spring-2007/",
+      "course_number": "21M.410",
+      "description": "This course is for the singer and/or pianist interested in collaborative study of solo vocal performance. This term we will focus upon the works of Women Composers. Students will gather biographical data and explore art songs, operatic arias, choral masterpieces, and arrangements employing sacred and secular texts. Additionally, students will conduct inquiry into works indicative of their own heritage.",
+      "summary": "This course is for the singer and/or pianist interested in collaborative study of solo vocal performance.",
+      "instructors": [
+        "Ms. Pamela Wood",
+        "Ms. Pamela Wood"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/21m-410-vocal-repertoire-and-performance-women-composers-spring-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Introduction to Art History",
+      "course_url": "https://ocw.mit.edu/courses/4-601-introduction-to-art-history-fall-2018/",
+      "course_number": "4.601",
+      "description": "This course investigates the power of art in historical perspective, focusing on Euro-American traditions of art from the fourteenth to the twenty-first century. It examines changing conceptions of the artist, the work of art, and the discipline of art history, exploring the roles images and objects have played over time, how they functioned in various social, economic, and cultural contexts, and whose interests they served or sought to disrupt.",
+      "summary": "This course investigates the power of art in historical perspective, focusing on Euro-American traditions of art from the fourteenth to the twenty-first century.",
+      "instructors": [
+        "Prof. Kristel R Smentek",
+        "Prof. Kristel R Smentek"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2018",
+      "product_page_url": "https://ocw.mit.edu/courses/4-601-introduction-to-art-history-fall-2018/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Vocal Repertoire and Performance: African American Composers",
+      "course_url": "https://ocw.mit.edu/courses/21m-410-vocal-repertoire-and-performance-african-american-composers-spring-2005/",
+      "course_number": "21M.410",
+      "description": "The primary focus of this Vocal Repertoire and Performance course is placed upon the works of African American composers and concert artists. Students gather biographical data and explore art songs, operatic arias, ensembles, choral masterpieces, and arrangements employing sacred and secular texts. Additionally, students conduct inquiry into works representative of their own heritage. This course is required for vocalists in the MIT Emerson Music Performance program; others may be admitted by audition.",
+      "summary": "The primary focus of this Vocal Repertoire and Performance course is placed upon the works of African American composers and concert artists.",
+      "instructors": [
+        "Ms. Pamela Wood",
+        "Ms. Pamela Wood"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/21m-410-vocal-repertoire-and-performance-african-american-composers-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Geometry and Topology in the Plane",
+      "course_url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/",
+      "course_number": "18.900",
+      "description": "This course introduces students to selected aspects of geometry and topology, using concepts that can be visualized easily. We mix geometric topics (such as hyperbolic geometry or billiards) and more topological ones (such as loops in the plane). The course is suitable for students with no prior exposure to differential geometry or topology. Think of it as a moderate hike, overlooking various parts of the geometry and topology landscape. Bits are flat, bits are uphill, there are occasional rocky parts (may be different for everyone), but none that are designed to be cliff faces. The class moves from one topic to the next quickly, so it’s important to learn continuously.",
+      "summary": "This course introduces students to selected aspects of geometry and topology, using concepts that can be visualized easily.",
+      "instructors": [
+        "Prof. Paul Seidel",
+        "Prof. Paul Seidel"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2023",
+      "product_page_url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "The Emergence of Europe: 500-1300",
+      "course_url": "https://ocw.mit.edu/courses/21h-306-the-emergence-of-europe-500-1300-fall-2003/",
+      "course_number": "21H.306",
+      "description": "This course surveys the social, cultural, and political development of western Europe between 500 and 1350. A number of topics are incorporated into the broad chronological sweep of the course, including: the Germanic conquest of the ancient Mediterranean world; the rise of a distinct northern culture and the Carolingian Renaissance; the emergence of feudalism and the breakdown of political order; contact with the Byzantine and Islamic East and the Crusading movement; the quality of religious life; the vitality of the high medieval economy and culture; and the catastrophes of the fourteenth century.",
+      "summary": "This course surveys the social, cultural, and political development of western Europe between 500 and 1350.",
+      "instructors": [
+        "Prof. Anne McCants",
+        "Prof. Anne McCants"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/21h-306-the-emergence-of-europe-500-1300-fall-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Systems and Controls",
+      "course_url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/",
+      "course_number": "2.04A",
+      "description": "This course provides an introduction to linear systems, transfer functions, and Laplace transforms. It covers stability and feedback, and provides basic design tools for specifications of transient response. It also briefly covers frequency-domain techniques.",
+      "summary": "This course provides an introduction to linear systems, transfer functions, and Laplace transforms.",
+      "instructors": [
+        "Prof. George Barbastathis",
+        "Prof. George Barbastathis"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Designing Your Life",
+      "course_url": "https://ocw.mit.edu/courses/pe-550-designing-your-life-january-iap-2007/",
+      "course_number": "PE.550",
+      "description": "This course provides an exciting, eye-opening, and thoroughly useful inquiry into what it takes to live an extraordinary life, on your own terms. The instructors address what it takes to succeed, to be proud of your life, and to be happy in it. Participants tackle career satisfaction, money, body, vices, and relationship to themselves and others. They learn how to address issues in their lives, how to live life, and how to learn from it.\n\nThis course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. This not-for-credit course is sponsored by the Department of Science, Technology, and Society. A similar, semester-long version of this course is taught in the Sloan Fellows Program. A semester-long extension of the IAP course is also taught to the population at large of MIT (please see PE.550, Spring).\n\n##### Acknowledgment\n\nThe instructors would like to thank Prof. David Mindell for his sponsorship of this course, his intention for its continued expansion, and his commitment to the well-being of MIT students.",
+      "summary": "This course provides an exciting, eye-opening, and thoroughly useful inquiry into what it takes to live an extraordinary life, on your own terms.",
+      "instructors": [
+        "Gabriella Jordan",
+        "Lauren Zander",
+        "Gabriella Jordan",
+        "Lauren Zander"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/pe-550-designing-your-life-january-iap-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    },
+    {
+      "course_title": "Cell Biology: Structure and Functions of the Nucleus",
+      "course_url": "https://ocw.mit.edu/courses/7-60-cell-biology-structure-and-functions-of-the-nucleus-spring-2010/",
+      "course_number": "7.60",
+      "description": "The goal of this course is to teach both the fundamentals of nuclear cell biology as well as the methodological and experimental approaches upon which they are based. Lectures and class discussions will cover the background and fundamental findings in a particular area of nuclear cell biology. The assigned readings will provide concrete examples of the experimental approaches and logic used to establish these findings. Some examples of topics include genome and systems biology, transcription, and gene expression.",
+      "summary": "The goal of this course is to teach both the fundamentals of nuclear cell biology as well as the methodological and experimental approaches upon which they are based.",
+      "instructors": [
+        "Prof. Phillip Sharp",
+        "Prof. Richard Young",
+        "Prof. Phillip Sharp",
+        "Prof. Richard Young"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/7-60-cell-biology-structure-and-functions-of-the-nucleus-spring-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=linked%20lists"
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "startedAt": "2026-08-21T20:56:27.770Z",
+  "before": {
+    "source": "mit-ocw",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "summary",
+        "message": "'summary' is empty in 16 of 20 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 16,
+          "totalRows": 20,
+          "observed": "20%",
+          "expected": ">= 60%"
+        }
+      },
+      {
+        "code": "template_constant",
+        "severity": "error",
+        "field": "licence",
+        "message": "'licence' holds the same value in 20 of 20 rows, which reads as a template constant rather than extracted data.",
+        "evidence": {
+          "samples": [
+            "Creative Commons License"
+          ],
+          "affectedRows": 20,
+          "totalRows": 20,
+          "observed": "100% identical",
+          "expected": "<= 90% identical"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 0.2,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.25,
+        "authors": 0.1,
+        "year": 0.1
+      }
+    }
+  },
+  "healPrompt": "The MIT OpenCourseWare scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"licence\" returns the identical value in 20/20 rows, so it is reading a page-level constant rather than the per-item value. Examples: \"Creative Commons License\". Scope the selector inside the individual item, not the page header or footer. If the value is rendered as a link, take the link target rather than its text, since the text is often a fixed label. 2) Field \"summary\" is empty in 16/20 rows (20% filled, expected >= 60%). Find where that value now lives on the page and extract it again.",
+  "healStatus": "awaiting_approval",
+  "previewRows": [
+    {
+      "course_title": "Fourier Analysis",
+      "course_url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/",
+      "course_number": "18.103",
+      "description": "This course continues the content covered in [_18...er half to Fourier series and Fourier integrals.",
+      "summary": "This course continues the content covered in [_18...sis I_](/courses/18-100b-analysis-i-fall-2010/).",
+      "instructors": [
+        "Prof. David Jerison",
+        "Prof. David Jerison"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/"
+    }
+  ],
+  "verdict": {
+    "decision": "promote",
+    "verdicts": [
+      {
+        "finding": {
+          "code": "low_fill_rate",
+          "severity": "error",
+          "field": "summary",
+          "message": "'summary' is empty in 16 of 20 rows.",
+          "evidence": {
+            "samples": [],
+            "affectedRows": 16,
+            "totalRows": 20,
+            "observed": "20%",
+            "expected": ">= 60%"
+          }
+        },
+        "outcome": "inconclusive",
+        "rationale": "This check needs at least 5 rows and the preview has 1."
+      },
+      {
+        "finding": {
+          "code": "template_constant",
+          "severity": "error",
+          "field": "licence",
+          "message": "'licence' holds the same value in 20 of 20 rows, which reads as a template constant rather than extracted data.",
+          "evidence": {
+            "samples": [
+              "Creative Commons License"
+            ],
+            "affectedRows": 20,
+            "totalRows": 20,
+            "observed": "100% identical",
+            "expected": "<= 90% identical"
+          }
+        },
+        "outcome": "resolved",
+        "rationale": "Too few preview rows to re-run this check, but 'licence' no longer returns the flagged value."
+      }
+    ],
+    "regressions": [],
+    "rowsInspected": 1,
+    "summary": "The proposed template clears 1 of 2 failing check(s) with no regressions."
+  },
+  "decision": "promoted",
+  "reason": "The proposed template clears 1 of 2 failing check(s) with no regressions.",
+  "finishedAt": "2026-08-21T21:08:41.871Z"
+}

@@ -1,0 +1,24 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Secrets — never commit. Bright Data tokens live here only.
+.env
+.env.local
+*.pem
+*.key
+
+# Local run artefacts. Committed fixtures live in fixtures/, not here.
+data/
+.runs/
+*.log
+
+# Run logs contain full CLI transcripts. The heal journals and the two logs
+# referenced by the README are committed deliberately as evidence; the rest is
+# local noise.
+artifacts/*.log
+!artifacts/heal-loop-arxiv.log
+!artifacts/heal-loop-mit-ocw.log
+
+CLAUDE.md
+docs/

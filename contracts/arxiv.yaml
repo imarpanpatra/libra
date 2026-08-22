@@ -1,0 +1,61 @@
+# Extraction contract for the arXiv collector.
+#
+# Written against the collector's first real run (50 rows, 2026-08-22). That
+# run returned every field 100% filled and was wrong in two different ways,
+# which is why two of the clauses below exist:
+#
+#   licence  - all 50 rows returned "view license". That is the anchor text of
+#              the link to the licence, not the licence. Fully populated,
+#              perfectly plausible, and useless. maxUniformity catches it.
+#
+#   url      - all 50 rows returned URLs like
+#              https://arxiv.org/abs/arXiv:2608.16361
+#              The identifier prefix was concatenated into the path. Every one
+#              of those is a valid URL, on the correct host, and a 404. No type
+#              check can see it, so the contract states the shape an arXiv
+#              abstract URL actually has.
+
+source: arxiv
+minRows: 10
+
+fields:
+  title:
+    type: string
+    minFillRate: 1.0
+    minLength: 5
+    maxUniformity: 0.2
+
+  url:
+    type: url
+    minFillRate: 1.0
+    sameHostAs: arxiv.org
+    # /abs/ followed by the modern YYMM.NNNNN identifier, optionally versioned,
+    # or a pre-2007 archive identifier such as math/0211159.
+    matches: '^https://arxiv\.org/abs/(\d{4}\.\d{4,5}(v\d+)?|[a-z-]+(\.[A-Z]{2})?/\d{7})$'
+
+  summary:
+    type: string
+    minFillRate: 0.95
+    minLength: 40
+    maxUniformity: 0.2
+
+  licence:
+    type: string
+    minFillRate: 0.8
+    # Licences vary across arXiv submissions, so one value covering the whole
+    # result set means the scraper found a link label rather than a licence.
+    maxUniformity: 0.8
+
+  authors:
+    type: string[]
+    minFillRate: 0.95
+    maxUniformity: 0.2
+
+  year:
+    type: integer
+    min: 1991
+    max: 2100
+    minFillRate: 0.9
+    # A topical search skews heavily recent; uniformity here is expected.
+    maxUniformity: 1.0
+    critical: false

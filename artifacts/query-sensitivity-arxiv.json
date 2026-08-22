@@ -1,0 +1,14 @@
+{
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topics": [
+    "fourier transform",
+    "photosynthesis"
+  ],
+  "verdict": "sensitive",
+  "overlap": 0,
+  "firstRowCount": 50,
+  "secondRowCount": 50,
+  "sharedExamples": [],
+  "summary": "0% overlap across two unrelated topics; the collector responds to its query."
+}

@@ -1,0 +1,72 @@
+{
+  "_comment": "Raw output from Bright Data collector c_mt3dzcrp2i2guowbyl AFTER the evidence-gated heal. Before the heal, licence was \"view license\" on all 50 rows and every url carried a duplicated arXiv: prefix. First three rows shown; the full 50 are in fixtures/arxiv/fourier-transform.json.",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "fourier transform",
+  "collectedAt": "2026-08-21T20:39:29.641Z",
+  "rowCount": 50,
+  "rows": [
+    {
+      "title": "Statistical Characterization and Block-EM Estimation of Frequency-Domain NSI for OFDM Systems in Bursty Impulsive Noise",
+      "abstract_url": "https://arxiv.org/abs/2608.17683",
+      "abstract": "Impulsive noise (IN), characterized by its high power and non-Gaussian distribution, poses a critical challenge in modern orthogonal frequency-division multiplexing (OFDM) systems, driven by the proliferation of electronic devices. Current IN mitigation techniques rely heavily on time-domain processing. These methods apply before the discrete Fourier transform (DFT), introducing additional complexity, failing to align with OFDM's inherent frequency-domain processing flow, and risking the destruction of subcarrier orthogonality due to imperfect IN subtraction. To address these limitations, we propose a frequency-domain, block-based framework for mitigating IN. The statistical representation of IN in the frequency domain is first derived using a transformed Gaussian mixture model. Based on this model, we develop an optimal receiver that leverages perfect noise state information (NSI), thereby identifying scenarios in which NSI is critical. We then propose an unsupervised block-based expectation-maximization (EM) framework for NSI estimation and develop three variants for evaluation. These include a simple symbol-by-symbol variance-updated EM, a sequence-based transition-updated EM, and a MAP-based EM that exploits a sparsity-promoting prior to automatically prune the number of states. Our frequency-domain design operates after the DFT, seamlessly integrates with the OFDM processing chain, preserves subcarrier orthogonality, and leverages the known IN block structure to achieve substantial performance gains without the immense complexity of time-domain impulse reconstruction.",
+      "authors": [
+        "Chin-Hung Chen",
+        "Wim van Houtum",
+        "Yan Wu",
+        "Alex Alvarado"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17683",
+      "primary_subject": "Signal Processing (eess.SP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17683",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "A Multiplicative Fourier Proof of the Length-Four Index Conjecture",
+      "abstract_url": "https://arxiv.org/abs/2608.12310",
+      "abstract": "Let $C_n$ be a cyclic group of order $n$. The index conjecture in zero-sum theory asserts that if $(n,6)=1$, then every minimal zero-sum sequence of length four over $C_n$ has index one. Ge proved the conjecture for all sufficiently large $n$, and Pendleton reduced the known explicit threshold to $4.6\\cdot 10^{13}$. We give a different argument based on multiplicative Fourier analysis on $(\\mathbb{Z}/n\\mathbb{Z})^\\times$. Starting from the exact index-two residue identity, we take its multiplicative Fourier transform and express the odd Fourier coefficients through first moments of Dirichlet characters. The imprimitive characters for which this moment vanishes form an exceptional spectrum of cardinality at most $157\\varphi(n)/1440$, hence strictly less than $\\varphi(n)/9$. A finite-group support uncertainty inequality then forces the four-term multiset to be invariant under negation, contradicting minimality. We also give a minimal-modulus reduction, using the theorem of Shen-Xia-Li, from the general conjecture to the unit case. This proves the length-four index conjecture for every $n$ coprime to $6$.",
+      "authors": [
+        "Hongjian Li",
+        "Pingzhi Yuan",
+        "Shijie Yuan",
+        "Weilin Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12310",
+      "primary_subject": "Number Theory (math.NT)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12310",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Exponential quantum advantage for learning signals with a single qubit",
+      "abstract_url": "https://arxiv.org/abs/2608.13521",
+      "abstract": "Quantum technology has the potential to transform scientific discovery, but quantum advantages often require processing capabilities well beyond the reach of experimental platforms. We show that coupling a single controllable qubit to an otherwise conventional sensor can exponentially reduce the number of measurements required to learn classical signals. These rigorous quantum advantages apply to fundamental sensing tasks, including learning Fourier coefficients, extracting temporal correlations from time-varying signals, and estimating transformations of physical observables. Using a superconducting cavity--qubit architecture, we experimentally demonstrate $10^7$-fold reductions in the number of measurements required for Fourier-amplitude and time-varying signal learning. Our $\\textit{quantum feature sensing}$ algorithms further enable orders-of-magnitude improvements in simulations of weak-signal dark matter detection and wireless communication applications. These quantum advantages are derived from Quantum Phase-Space Inference (Q$\\Psi$), a unifying theory of quantum-enhanced experiments that simultaneously converts a set of experimental objectives and constraints into tight lower bounds and optimal quantum-enhanced learning algorithms while producing a certificate of quantum advantage. Q$\\Psi$ extends beyond the regimes captured by quantum Fisher information and provides a framework for systematically identifying rigorous quantum advantages in practical experimental tasks. Together, our results establish that near-term quantum technology can exponentially enhance our ability to learn from classical signals.",
+      "authors": [
+        "Ishaan Kannan",
+        "Sridhar Prabhu",
+        "Saeed A. Khan",
+        "Mandar M. Sohoni",
+        "Xingrui Song",
+        "Saswata Roy",
+        "Alen Senanian",
+        "Valla Fatemi",
+        "Peter L. McMahon",
+        "Jordan Cotler"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13521",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13521",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    }
+  ]
+}

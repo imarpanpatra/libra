@@ -1,0 +1,267 @@
+# ---------------------------------------------------------------------------
+# Libra source registry
+#
+# Every source Libra collects from is declared here, and every source must
+# carry a complete `eligibility` block. `npm run lint:sources` fails the build
+# if any source is missing a justification -- the hackathon rules are encoded
+# here rather than remembered.
+#
+# Hard rules enforced by scripts/check-source-eligibility.ts:
+#   government      MUST be false   (rules: government sites are out of scope)
+#   requires_login  MUST be false   (rules: no login-walled targets)
+#   paywalled       MUST be false   (rules: no paywalled content)
+#   personal_data   MUST be false   (rules: no personal data)
+#   public          MUST be true
+#   justification   MUST be >= 40 characters
+#
+# `operator` records WHO runs the site, because "is this a government site?"
+# is a question about the operator, not the domain suffix. Public/state-run
+# universities are treated as government-adjacent and excluded on purpose,
+# even where their material is openly licensed.
+# ---------------------------------------------------------------------------
+
+version: 1
+
+rungs:
+  - id: school
+    label: School
+    blurb: Plain-language explainers that assume no prior background.
+  - id: undergraduate
+    label: Undergraduate
+    blurb: Textbook chapters that build the concept formally.
+  - id: university
+    label: University
+    blurb: Lecture notes, problem sets and full course material.
+  - id: survey
+    label: Survey
+    blurb: Review papers that map the whole research landscape.
+  - id: seminal
+    label: Seminal
+    blurb: The primary sources the whole field is built on.
+
+sources:
+  - id: khan-academy
+    name: Khan Academy
+    homepage: https://www.khanacademy.org
+    operator: Khan Academy, Inc. -- US 501(c)(3) non-profit
+    rungs: [school]
+    search_url: https://www.khanacademy.org/search?page_search_query={query}
+    primary_rung: school
+    default_format: video
+    licence_item_level: false
+    scraper:
+      type: discovery
+      collector_id: null
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Independent US non-profit, not a government body. Lesson and article
+        listings render publicly without an account; only progress tracking
+        requires sign-in and Libra never touches it.
+
+  - id: wikibooks
+    name: Wikibooks
+    homepage: https://en.wikibooks.org
+    operator: Wikimedia Foundation -- US 501(c)(3) non-profit
+    rungs: [school, undergraduate]
+    # Known limitation, recorded rather than papered over: MediaWiki treats a
+    # query that exactly matches an article title as a jump-to-page, so
+    # searching "optics" redirects to /wiki/Optics and this collector lands on
+    # an article instead of a results list. It then correctly returns zero rows
+    # and the oracle reports empty_result — the scraper is right and the URL is
+    # wrong for that class of query.
+    #
+    # `&fulltext=1` forces the results page and is the correct fix, but it
+    # renders a different layout that this collector was not built against: it
+    # matched 35 containers and populated 1. Adopting it needs a heal, so the
+    # working URL stays and the gap is documented. Multi-word queries, which is
+    # most of them, are unaffected.
+    search_url: https://en.wikibooks.org/w/index.php?search={query}&ns0=1
+    primary_rung: school
+    default_format: article
+    licence_item_level: false
+    scraper:
+      type: discovery
+      collector_id: c_mt3dzggmdeu29ijkh
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Wikimedia project, openly licensed under CC BY-SA by default. Fully
+        readable anonymously and explicitly intended for reuse.
+
+  - id: openstax
+    name: OpenStax
+    homepage: https://openstax.org
+    operator: Rice University -- private non-profit university
+    rungs: [undergraduate]
+    search_url: https://openstax.org/search?q={query}
+    primary_rung: undergraduate
+    default_format: textbook
+    licence_item_level: true
+    scraper:
+      type: discovery
+      collector_id: c_mt3dz4rr179tawowyz
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Run by Rice University, a private institution, not a state or federal
+        body. Textbooks are free to read online under CC licences with no
+        account required.
+
+  - id: project-gutenberg
+    name: Project Gutenberg
+    homepage: https://www.gutenberg.org
+    operator: Project Gutenberg Literary Archive Foundation -- US non-profit
+    rungs: [undergraduate, seminal]
+    search_url: https://www.gutenberg.org/ebooks/search/?query={query}
+    primary_rung: seminal
+    default_format: book
+    licence_item_level: false
+    scraper:
+      type: discovery
+      collector_id: c_mt3h8jokbpg3nuyi8
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Non-profit public-domain archive. Every catalogued work is out of
+        copyright or explicitly licensed for redistribution, which is the
+        strongest possible licence position for Libra.
+
+  - id: mit-ocw
+    name: MIT OpenCourseWare
+    homepage: https://ocw.mit.edu
+    operator: Massachusetts Institute of Technology -- private university
+    rungs: [university]
+    search_url: https://ocw.mit.edu/search/?q={query}
+    primary_rung: university
+    default_format: course
+    licence_item_level: true
+    scraper:
+      type: discovery
+      collector_id: c_mt3dz8zmbpycb37k9
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        MIT is a private university, not a public/state institution. OCW exists
+        specifically to publish course material openly under CC BY-NC-SA with
+        no enrolment or login.
+
+  - id: oer-commons
+    name: OER Commons
+    homepage: https://oercommons.org
+    operator: ISKME -- US 501(c)(3) non-profit
+    rungs: [university, undergraduate]
+    search_url: https://oercommons.org/search?f.search={query}
+    primary_rung: university
+    default_format: lecture-notes
+    licence_item_level: true
+    scraper:
+      type: discovery
+      collector_id: null
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Independent non-profit library of open educational resources. Browsing
+        and resource metadata are public; accounts only exist for contributors.
+
+  - id: arxiv
+    name: arXiv
+    homepage: https://arxiv.org
+    operator: Cornell University -- private university
+    rungs: [survey, seminal]
+    search_url: https://arxiv.org/search/?query={query}&searchtype=all
+    primary_rung: seminal
+    default_format: paper
+    licence_item_level: true
+    scraper:
+      type: discovery
+      collector_id: c_mt3dzcrp2i2guowbyl
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Operated by Cornell, a private university. Open-access preprint server
+        with no paywall or login. Author names are bibliographic credit on
+        published scholarship, not personal data in the privacy sense.
+
+  - id: open-library
+    name: Open Library
+    homepage: https://openlibrary.org
+    operator: Internet Archive -- US 501(c)(3) non-profit
+    rungs: [undergraduate, seminal]
+    search_url: https://openlibrary.org/search?q={query}
+    primary_rung: undergraduate
+    default_format: book
+    licence_item_level: false
+    scraper:
+      type: discovery
+      collector_id: null
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Internet Archive project. Catalogue metadata is public and openly
+        licensed. Libra records only bibliographic metadata and never touches
+        the lending system, which is the part that requires an account.
+
+# ---------------------------------------------------------------------------
+# Explicitly excluded, and why. Kept in the registry so the reasoning is
+# reviewable rather than invisible.
+# ---------------------------------------------------------------------------
+excluded:
+  - id: ncert
+    reason: Government of India body. Government sites are out of scope.
+  - id: nptel-swayam
+    reason: Government of India education initiatives. Out of scope.
+  - id: pubmed-pmc
+    reason: US National Institutes of Health. Government operator.
+  - id: libretexts
+    reason: >-
+      Hosted by the University of California, a state institution. Treated as
+      government-adjacent and excluded, despite openly licensed content.
+  - id: open-textbook-library
+    reason: >-
+      University of Minnesota, a public state university. Excluded under the
+      same government-adjacent rule as LibreTexts.
+  - id: core-ac-uk
+    reason: The Open University (UK), a public university. Government-adjacent.
+  - id: chegg-coursehero-scribd
+    reason: Paywalled and login-walled. Also hosts unlicensed material.

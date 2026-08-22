@@ -1,0 +1,355 @@
+{
+  "_comment": "GET /api/ladder?topic=fourier transform — the product's primary response. Note the licence object on each resource and the provenance block carrying the Collector ID.",
+  "topic": "fourier transform",
+  "rungs": [
+    {
+      "rung": "school",
+      "label": "School",
+      "blurb": "Plain-language explainers that assume no prior background.",
+      "resources": [
+        {
+          "id": "wikibooks:1irls09",
+          "sourceId": "wikibooks",
+          "rung": "school",
+          "title": "Digital Signal Processing/Continuous-Time Fourier Transform",
+          "url": "https://en.wikibooks.org/w/index.php?title=Digital_Signal_Processing/Continuous-Time_Fourier_Transform&oldid=3231734",
+          "format": "article",
+          "summary": "The Continuous-Time Fourier Transform (CTFT) is the version of the fourier transform that is most common, and is the only fourier transform so far discussed in EE wikibooks such as Signals and Systems , or Communication Systems . This transform is mentioned here as a stepping stone for further discussions of the Discrete-Time Fourier Transform (DTFT), and the Discrete Fourier Transform (DFT). The CTFT itself is not useful in digital signal processing applications, so it will not appear much in the rest of this book",
+          "authors": [],
+          "year": null,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "spdx",
+            "spdx": "CC-BY-SA-4.0",
+            "raw": "Text is available under the Creative Commons Attribution-ShareAlike License ; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy.",
+            "label": "Creative Commons Attribution-ShareAlike 4.0",
+            "redistributable": true,
+            "commercialUse": true,
+            "itemLevel": false
+          },
+          "provenance": {
+            "collectorId": "c_mt3dzggmdeu29ijkh",
+            "snapshotId": null,
+            "sourceUrl": "https://en.wikibooks.org/w/index.php?title=Digital_Signal_Processing/Continuous-Time_Fourier_Transform&oldid=3231734",
+            "collectedAt": "2026-08-21T20:39:24.342Z",
+            "templateVersion": "production"
+          }
+        },
+        {
+          "id": "wikibooks:ccoyqb",
+          "sourceId": "wikibooks",
+          "rung": "school",
+          "title": "Digital Signal Processing/Discrete-Time Fourier Transform",
+          "url": "https://en.wikibooks.org/w/index.php?title=Digital_Signal_Processing/Discrete-Time_Fourier_Transform&oldid=3421397",
+          "format": "article",
+          "summary": "The Discrete-Time Fourier Transform (DTFT) is the cornerstone of all DSP, because it tells us that from a discrete set of samples of a continuous function, we can create a periodic summation of that function's Fourier transform . At the very least, we can recreate an approximation of the actual transform and its inverse, the original continuous function. And under certain idealized conditions, we can recreate the original function with no distortion at all. That famous theorem is called the Nyquist-Shannon sampling theorem .",
+          "authors": [],
+          "year": null,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "spdx",
+            "spdx": "CC-BY-SA-4.0",
+            "raw": "Text is available under the Creative Commons Attribution-ShareAlike License ; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy.",
+            "label": "Creative Commons Attribution-ShareAlike 4.0",
+            "redistributable": true,
+            "commercialUse": true,
+            "itemLevel": false
+          },
+          "provenance": {
+            "collectorId": "c_mt3dzggmdeu29ijkh",
+            "snapshotId": null,
+            "sourceUrl": "https://en.wikibooks.org/w/index.php?title=Digital_Signal_Processing/Discrete-Time_Fourier_Transform&oldid=3421397",
+            "collectedAt": "2026-08-21T20:39:24.342Z",
+            "templateVersion": "production"
+          }
+        },
+        {
+          "id": "wikibooks:j137pp",
+          "sourceId": "wikibooks",
+          "rung": "school",
+          "title": "Digital Signal Processing/Fast Fourier Transform (FFT) Algorithm",
+          "url": "https://en.wikibooks.org/w/index.php?title=Digital_Signal_Processing/Fast_Fourier_Transform_(FFT)_Algorithm&oldid=4608358",
+          "format": "article",
+          "summary": "The Fast Fourier Transform (FFT) is an algorithm used to calculate a Discrete Fourier Transform (DFT) using a smaller number of multiplications.",
+          "authors": [],
+          "year": null,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "spdx",
+            "spdx": "CC-BY-SA-4.0",
+            "raw": "Text is available under the Creative Commons Attribution-ShareAlike License ; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy.",
+            "label": "Creative Commons Attribution-ShareAlike 4.0",
+            "redistributable": true,
+            "commercialUse": true,
+            "itemLevel": false
+          },
+          "provenance": {
+            "collectorId": "c_mt3dzggmdeu29ijkh",
+            "snapshotId": null,
+            "sourceUrl": "https://en.wikibooks.org/w/index.php?title=Digital_Signal_Processing/Fast_Fourier_Transform_(FFT)_Algorithm&oldid=4608358",
+            "collectedAt": "2026-08-21T20:39:24.342Z",
+            "templateVersion": "production"
+          }
+        }
+      ],
+      "empty": false
+    },
+    {
+      "rung": "undergraduate",
+      "label": "Undergraduate",
+      "blurb": "Textbook chapters that build the concept formally.",
+      "resources": [],
+      "empty": true
+    },
+    {
+      "rung": "university",
+      "label": "University",
+      "blurb": "Lecture notes, problem sets and full course material.",
+      "resources": [
+        {
+          "id": "mit-ocw:1tziglj",
+          "sourceId": "mit-ocw",
+          "rung": "university",
+          "title": "Fourier Analysis",
+          "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/",
+          "format": "course",
+          "summary": "This course continues the content covered in 18.100 Analysis I . Roughly half of the subject is devoted to the theory of the Lebesgue integral with applications to probability, and the other half to Fourier series and Fourier integrals.",
+          "authors": [
+            "Prof. David Jerison",
+            "Prof. David Jerison"
+          ],
+          "year": 2013,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "unknown",
+            "spdx": null,
+            "raw": "Creative Commons License",
+            "label": "Licence not recognised",
+            "redistributable": false,
+            "commercialUse": false,
+            "itemLevel": true
+          },
+          "provenance": {
+            "collectorId": "c_mt3dz8zmbpycb37k9",
+            "snapshotId": null,
+            "sourceUrl": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/",
+            "collectedAt": "2026-08-21T20:19:48.791Z",
+            "templateVersion": "production"
+          }
+        },
+        {
+          "id": "mit-ocw:1o1ijax",
+          "sourceId": "mit-ocw",
+          "rung": "university",
+          "title": "Topics in Fourier Analysis",
+          "url": "https://ocw.mit.edu/courses/res-18-015-topics-in-fourier-analysis-spring-2024/",
+          "format": "course",
+          "summary": "",
+          "authors": [
+            "Prof. Daniel Stroock",
+            "Prof. Daniel Stroock"
+          ],
+          "year": 2024,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "unknown",
+            "spdx": null,
+            "raw": "Creative Commons License",
+            "label": "Licence not recognised",
+            "redistributable": false,
+            "commercialUse": false,
+            "itemLevel": true
+          },
+          "provenance": {
+            "collectorId": "c_mt3dz8zmbpycb37k9",
+            "snapshotId": null,
+            "sourceUrl": "https://ocw.mit.edu/courses/res-18-015-topics-in-fourier-analysis-spring-2024/",
+            "collectedAt": "2026-08-21T20:19:48.791Z",
+            "templateVersion": "production"
+          }
+        },
+        {
+          "id": "mit-ocw:1pim1db",
+          "sourceId": "mit-ocw",
+          "rung": "university",
+          "title": "System Functions and the Laplace Transform",
+          "url": "https://ocw.mit.edu/courses/18-031-system-functions-and-the-laplace-transform-spring-2019/",
+          "format": "course",
+          "summary": "",
+          "authors": [
+            "Dr. Philip Pearce",
+            "Dr. Philip Pearce"
+          ],
+          "year": 2019,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "unknown",
+            "spdx": null,
+            "raw": "Creative Commons License",
+            "label": "Licence not recognised",
+            "redistributable": false,
+            "commercialUse": false,
+            "itemLevel": true
+          },
+          "provenance": {
+            "collectorId": "c_mt3dz8zmbpycb37k9",
+            "snapshotId": null,
+            "sourceUrl": "https://ocw.mit.edu/courses/18-031-system-functions-and-the-laplace-transform-spring-2019/",
+            "collectedAt": "2026-08-21T20:19:48.791Z",
+            "templateVersion": "production"
+          }
+        }
+      ],
+      "empty": false
+    },
+    {
+      "rung": "survey",
+      "label": "Survey",
+      "blurb": "Review papers that map the whole research landscape.",
+      "resources": [
+        {
+          "id": "arxiv:9vpup4",
+          "sourceId": "arxiv",
+          "rung": "survey",
+          "title": "ChatGPT Solves All Tested Qiskit Homework Assignments",
+          "url": "https://arxiv.org/abs/2608.19707",
+          "format": "paper",
+          "summary": "Generative AI creates an assessment challenge in quantum software education: a student can provide a homework notebook to ChatGPT and request a completed submission. This study examined whether introductory Qiskit homework could remain autogradable while requiring students to run, review, and discuss results rather than banning AI. Three packages were tested: seeded basis-state circuits with bit flips and customized measurement mappings; Quantum Fourier Transform followed by inverse-transform recovery; and seeded Deutsch-Jozsa with customized oracle masks. The designs used personalization, simulator execution, JSON submissions, hidden references, circuit metrics, reflections, and optional IBM Quantum execution. For each package, one student-visible instance was tested in 50 separate ChatGPT sessions, yielding 150 sessions overall. Every final artifact was executed and passed its grader. Nine sessions were fully archived; none required operator code changes or correction of quantum logic. Under the study's operational definition, each tested instance had zero observed ChatGPT-resiliency. Seeds changed parameters rather than task structure, expected results remained derivable from visible assignment logic, scaffolding exposed key solution steps, and hidden grading verified output consistency without establishing independent authorship or understanding. Because one instance was repeated for each package, the results do not establish solvability for every seed or possible Qiskit assessment. The tested personalized, execution-oriented take-home designs therefore did not prevent successful completion under a minimally engaged-student workflow. Correct artifacts should be complemented by direct assessment through supervised modification, oral defense, prediction, and transfer tasks.",
+          "authors": [
+            "Alexei Kaltchenko",
+            "Gurnivaj Tiwana"
+          ],
+          "year": 2026,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "unknown",
+            "spdx": null,
+            "raw": "nonexclusive-distrib/1.0",
+            "label": "arXiv non-exclusive licence",
+            "redistributable": false,
+            "commercialUse": false,
+            "itemLevel": true
+          },
+          "provenance": {
+            "collectorId": "c_mt3dzcrp2i2guowbyl",
+            "snapshotId": null,
+            "sourceUrl": "https://arxiv.org/abs/2608.19707",
+            "collectedAt": "2026-08-21T20:39:29.641Z",
+            "templateVersion": "production"
+          }
+        }
+      ],
+      "empty": false
+    },
+    {
+      "rung": "seminal",
+      "label": "Seminal",
+      "blurb": "The primary sources the whole field is built on.",
+      "resources": [
+        {
+          "id": "arxiv:k5joly",
+          "sourceId": "arxiv",
+          "rung": "seminal",
+          "title": "Combinatorics of the Fourier transform: Stokes data, Gale duality and frieze patterns",
+          "url": "https://arxiv.org/abs/2608.17992",
+          "format": "paper",
+          "summary": "We study the action of the Fourier transform on the Stokes data of irregular connections on the complex affine line with symmetric irregular classes at infinity, both from the point of view of Stokes filtered local systems and of Stokes local systems, and we show that it is governed by a rich combinatorial structure: (1) Observing that, in this setup, a Stokes filtration is fully determined by the data of either its recessive or subdominant solution spaces, and making the link with results of T. Mochizuki, we show that the Fourier transform amounts to exchanging recessive and subdominant solutions via the Gale transform of configurations of points in projective spaces. (2) We show that the equivalence between recessive solutions and Stokes local systems is deeply connected with the triality relating point configurations, superperiodic linear difference equations and frieze patterns obtained by Morier-Genoud-Ovsienko-Schwartz-Tabachnikov: Up to signs, the coefficients of the difference equations and friezes coincide with the nontrivial Stokes matrix entries. It follows from this Stokes-frieze correspondence that the Fourier transform of Stokes representations is given by their combinatorial Gale transform, leading to explicit closed formulas.",
+          "authors": [
+            "Jean Douçot",
+            "Andreas Hohl"
+          ],
+          "year": 2026,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "spdx",
+            "spdx": "CC-BY-4.0",
+            "raw": "by/4.0",
+            "label": "Creative Commons Attribution 4.0",
+            "redistributable": true,
+            "commercialUse": true,
+            "itemLevel": true
+          },
+          "provenance": {
+            "collectorId": "c_mt3dzcrp2i2guowbyl",
+            "snapshotId": null,
+            "sourceUrl": "https://arxiv.org/abs/2608.17992",
+            "collectedAt": "2026-08-21T20:39:29.641Z",
+            "templateVersion": "production"
+          }
+        },
+        {
+          "id": "arxiv:12om1md",
+          "sourceId": "arxiv",
+          "rung": "seminal",
+          "title": "Fourier Transforms of Color Glass Condensate Multi-Wilson-Line Correlators via Filon Quadrature",
+          "url": "https://arxiv.org/abs/2608.18589",
+          "format": "paper",
+          "summary": "Calculating cross sections in the Color Glass Condensate effective theory requires Fourier transforms of multi-Wilson-line correlators from transverse coordinate space to transverse momentum space. Under the common assumption of impact-parameter independence, each transform reduces to a set of Hankel transforms whose Bessel-function kernels oscillate rapidly at phenomenologically relevant momenta, making direct quadrature prohibitively expensive. We present a Filon-type quadrature, applicable to any integrand, that integrates these oscillatory factors in closed form on the stored coordinate grid, reducing each Hankel transform to a precomputed weight vector and the full nested transform chain to a sequence of matrix products. We develop and validate the method on the deep inelastic scattering dijet cross section beyond the correlation-limit approximation, where an exprel-based reformulation of the quadrupole Wilson-line correlator removes a numerical $0/0$ instability inherent to its standard parametrization. Porting the calculation to the Graphics Processing Unit (GPU), with custom CUDA kernels that fuse the momentum-space contraction directly into the correlator evaluation, brings the runtime for one dipole input down to about two minutes on a single NVIDIA A800, from several hours on a multi-core Central Processing Unit (CPU). We further generalize the algorithm to three sequential Hankel transforms and validate the resulting six-dimensional transform against an analytic Gaussian integrand family with closed-form results at every stage. This general, process-independent algorithm is directly applicable to next-to-leading-order proton-nucleus and electron-ion scattering cross-section calculations performed without the correlation-limit approximation. The code is publicly available at this https URL .",
+          "authors": [
+            "Haowu Duan",
+            "Si-Wei Dai",
+            "Cong Yi",
+            "Wenbin Zhao"
+          ],
+          "year": 2026,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "spdx",
+            "spdx": "CC-BY-4.0",
+            "raw": "by/4.0",
+            "label": "Creative Commons Attribution 4.0",
+            "redistributable": true,
+            "commercialUse": true,
+            "itemLevel": true
+          },
+          "provenance": {
+            "collectorId": "c_mt3dzcrp2i2guowbyl",
+            "snapshotId": null,
+            "sourceUrl": "https://arxiv.org/abs/2608.18589",
+            "collectedAt": "2026-08-21T20:39:29.641Z",
+            "templateVersion": "production"
+          }
+        },
+        {
+          "id": "arxiv:26uh6b",
+          "sourceId": "arxiv",
+          "rung": "seminal",
+          "title": "Fractal Uncertainty and Quantitative Uniqueness for the Fourier Bessel Transform",
+          "url": "https://arxiv.org/abs/2608.15126",
+          "format": "paper",
+          "summary": "We establish quantitative uniqueness and a fractal uncertainty principle for the Fourier Bessel transform. In arbitrary dimension, we prove a quantitative uniqueness estimate on relatively dense sets for functions whose Fourier Bessel transforms decay according to a quasi-analytic weight. In dimension one, if $X\\subset[0,1]$ and $Y\\subset[a,a+h^{-1}]$ are$\\delta$-regular on the relevant scales, then, for $a\\geq a_0h^{-1}$, \\[ \\operatorname{supp}\\mathcal H_\\nu f\\subset Y \\quad\\Longrightarrow\\quad \\|\\mathbf 1_Xf\\|_{L^2_\\nu} \\leq Ch^\\beta\\|f\\|_{L^2_\\nu}. \\] The lack of translation invariance prevents a direct application of the classical Fourier argument. We overcome this by constructing damping functions adapted to translated regular sets and combining Beurling Malliavin multipliers with large-argument Bessel asymptotics and a Bourgain Dyatlov multiscale iteration.",
+          "authors": [
+            "Xingyu Zhao",
+            "Longben Wei",
+            "Zhiwen Duan"
+          ],
+          "year": 2026,
+          "estimatedMinutes": null,
+          "licence": {
+            "kind": "unknown",
+            "spdx": null,
+            "raw": "nonexclusive-distrib/1.0",
+            "label": "arXiv non-exclusive licence",
+            "redistributable": false,
+            "commercialUse": false,
+            "itemLevel": true
+          },
+          "provenance": {
+            "collectorId": "c_mt3dzcrp2i2guowbyl",
+            "snapshotId": null,
+            "sourceUrl": "https://arxiv.org/abs/2608.15126",
+            "collectedAt": "2026-08-21T20:39:29.641Z",
+            "templateVersion": "production"
+          }
+        }
+      ],
+      "empty": false
+    }
+  ],
+  "coverage": 0.8,
+  "contributingSources": [
+    "arxiv",
+    "mit-ocw",
+    "wikibooks"
+  ]
+}

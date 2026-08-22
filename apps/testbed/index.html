@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Openshelf — a reading list, school to research</title>
+    <meta
+      name="description"
+      content="A small catalogue of openly licensed books, arranged from school reading up to primary sources."
+    />
+    <style>
+      :root {
+        --paper: #fbfaf7;
+        --ink: #1c1b18;
+        --soft: #55534d;
+        --faint: #8a8781;
+        --line: #e4e1da;
+        --accent: #7a5a2e;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 16px/1.55 Georgia, 'Times New Roman', serif;
+      }
+      .wrap { max-width: 54rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+      .notice {
+        background: #fff4d6;
+        border: 1px solid #e8d5a0;
+        border-radius: 8px;
+        padding: 0.75rem 1rem;
+        font: 500 13px/1.5 system-ui, sans-serif;
+        color: #6b5518;
+        margin-bottom: 2rem;
+      }
+      h1 { font-size: 2.1rem; letter-spacing: -0.02em; margin: 0 0 0.35rem; }
+      .tagline { color: var(--soft); margin: 0 0 2.25rem; }
+      .shelf { display: grid; gap: 1rem; }
+      .book {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: #fff;
+        padding: 1rem 1.15rem;
+      }
+      .book-title { font-size: 1.05rem; margin: 0 0 0.2rem; }
+      .book-title a { color: var(--ink); text-decoration: none; }
+      .book-title a:hover { text-decoration: underline; }
+      .book-author { margin: 0 0 0.6rem; color: var(--soft); font-size: 0.9rem; }
+      .book-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+      .book-level,
+      .book-licence {
+        font: 600 11px/1 system-ui, sans-serif;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        padding: 0.35rem 0.55rem;
+        border-radius: 999px;
+      }
+      .book-level { background: #eef1f6; color: #3d4a63; }
+      .book-licence { background: #eaf3ec; color: #2f5d3c; }
+      .book-year { font-size: 0.85rem; color: var(--faint); }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--line);
+        font-size: 0.85rem;
+        color: var(--faint);
+      }
+      .site-licence { font-style: italic; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <!--
+        This banner is not decoration. The page exists so Libra's collectors can
+        be broken on purpose and caught, and anyone who lands on it — including a
+        judge following a link from the reliability console — should be told that
+        in the first thing they read, not left to infer it.
+      -->
+      <p class="notice">
+        Test fixture. This page exists so a scraper can be deliberately broken and the failure
+        caught. It is not a library, and nothing here is a recommendation.
+      </p>
+
+      <h1>Openshelf</h1>
+      <p class="tagline">Openly licensed reading, arranged from school shelf to primary source.</p>
+
+      <!--
+        One page, no detail pages. That is the whole cost model: a Discovery-only
+        collector reads every field below in a single page load — one credit —
+        because nothing here requires opening a second URL to find it.
+
+        The per-book licence sits on `.book-licence`. Renaming that class and
+        redeploying is the intended break: the collector keeps matching cards and
+        keeps returning rows, but `licence` comes back empty on every one, which
+        is a low_fill_rate finding rather than a crash. Repointing the selector at
+        `.site-licence` in the footer is the other useful break — every row then
+        carries the same string, which is the template_constant failure arXiv gave
+        us for real.
+      -->
+      <main class="shelf">
+        <article class="book">
+          <h2 class="book-title"><a href="https://www.gutenberg.org/ebooks/11">Alice's Adventures in Wonderland</a></h2>
+          <p class="book-author">Lewis Carroll</p>
+          <div class="book-meta">
+            <span class="book-level">school</span>
+            <span class="book-licence">Public Domain</span>
+            <span class="book-year">1865</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://www.gutenberg.org/ebooks/16328">Beowulf</a></h2>
+          <p class="book-author">Anonymous, trans. Lesslie Hall</p>
+          <div class="book-meta">
+            <span class="book-level">school</span>
+            <span class="book-licence">Public Domain</span>
+            <span class="book-year">1892</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://www.gutenberg.org/ebooks/74">The Adventures of Tom Sawyer</a></h2>
+          <p class="book-author">Mark Twain</p>
+          <div class="book-meta">
+            <span class="book-level">school</span>
+            <span class="book-licence">Public Domain</span>
+            <span class="book-year">1876</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://openstax.org/details/books/college-physics-2e">College Physics 2e</a></h2>
+          <p class="book-author">Paul Peter Urone, Roger Hinrichs</p>
+          <div class="book-meta">
+            <span class="book-level">undergraduate</span>
+            <span class="book-licence">CC BY 4.0</span>
+            <span class="book-year">2022</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://openstax.org/details/books/calculus-volume-1">Calculus, Volume 1</a></h2>
+          <p class="book-author">Gilbert Strang, Edwin Herman</p>
+          <div class="book-meta">
+            <span class="book-level">undergraduate</span>
+            <span class="book-licence">CC BY-NC-SA 4.0</span>
+            <span class="book-year">2016</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://openstax.org/details/books/chemistry-2e">Chemistry 2e</a></h2>
+          <p class="book-author">Paul Flowers, Klaus Theopold</p>
+          <div class="book-meta">
+            <span class="book-level">undergraduate</span>
+            <span class="book-licence">CC BY 4.0</span>
+            <span class="book-year">2019</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://en.wikibooks.org/wiki/Linear_Algebra">Linear Algebra</a></h2>
+          <p class="book-author">Wikibooks contributors</p>
+          <div class="book-meta">
+            <span class="book-level">university</span>
+            <span class="book-licence">CC BY-SA 4.0</span>
+            <span class="book-year">2024</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://en.wikibooks.org/wiki/Algorithms">Algorithms</a></h2>
+          <p class="book-author">Wikibooks contributors</p>
+          <div class="book-meta">
+            <span class="book-level">university</span>
+            <span class="book-licence">CC BY-SA 4.0</span>
+            <span class="book-year">2023</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://en.wikibooks.org/wiki/Digital_Signal_Processing">Digital Signal Processing</a></h2>
+          <p class="book-author">Wikibooks contributors</p>
+          <div class="book-meta">
+            <span class="book-level">university</span>
+            <span class="book-licence">CC BY-SA 4.0</span>
+            <span class="book-year">2024</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a></h2>
+          <p class="book-author">Ashish Vaswani and others</p>
+          <div class="book-meta">
+            <span class="book-level">survey</span>
+            <span class="book-licence">arXiv non-exclusive</span>
+            <span class="book-year">2017</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://arxiv.org/abs/1512.03385">Deep Residual Learning for Image Recognition</a></h2>
+          <p class="book-author">Kaiming He and others</p>
+          <div class="book-meta">
+            <span class="book-level">survey</span>
+            <span class="book-licence">arXiv non-exclusive</span>
+            <span class="book-year">2015</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://www.gutenberg.org/ebooks/2009">On the Origin of Species</a></h2>
+          <p class="book-author">Charles Darwin</p>
+          <div class="book-meta">
+            <span class="book-level">seminal</span>
+            <span class="book-licence">Public Domain</span>
+            <span class="book-year">1859</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://www.gutenberg.org/ebooks/28233">Philosophiae Naturalis Principia Mathematica</a></h2>
+          <p class="book-author">Isaac Newton</p>
+          <div class="book-meta">
+            <span class="book-level">seminal</span>
+            <span class="book-licence">Public Domain</span>
+            <span class="book-year">1687</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://www.gutenberg.org/ebooks/33283">A Mathematical Theory of Communication</a></h2>
+          <p class="book-author">Claude E. Shannon</p>
+          <div class="book-meta">
+            <span class="book-level">seminal</span>
+            <span class="book-licence">Public Domain</span>
+            <span class="book-year">1948</span>
+          </div>
+        </article>
+
+        <article class="book">
+          <h2 class="book-title"><a href="https://www.gutenberg.org/ebooks/37729">Euclid's Elements, Book I</a></h2>
+          <p class="book-author">Euclid, trans. Thomas Heath</p>
+          <div class="book-meta">
+            <span class="book-level">seminal</span>
+            <span class="book-licence">Public Domain</span>
+            <span class="book-year">1908</span>
+          </div>
+        </article>
+      </main>
+
+      <footer>
+        <p class="site-licence">
+          Every entry on this page links to a work published under an open licence by its original
+          host. Openshelf itself claims nothing.
+        </p>
+        <p>A test fixture for the Libra reliability pipeline.</p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,419 @@
+{
+  "runId": "run_20260821215204_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "optics",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=optics",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T21:52:04.578Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.1,
+        "authors": 0.1,
+        "year": 0.15
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Ultrafast Optics",
+      "course_url": "https://ocw.mit.edu/courses/6-977-ultrafast-optics-spring-2005/",
+      "course_number": "6.977",
+      "description": "This course is offered to graduate students and addresses issues regarding ultrafast optics. Topics covered include: Generation, propagation and applications of ultrashort pulses (nano-, pico-, femto-, attosecond pulses); Linear and nonlinear pulse shaping processes: Optical solitons, Pulse compression; Laser principles: Single- and multi-mode laser dynamics, Q-switching, Active and passive mode-locking; Pulse characterization: Autocorrelation, FROG, SPIDER; Noise in mode-locked lasers and its limitations in measurements; Laser amplifiers, optical parametric amplifiers, and oscillators; Applications in research and industry: Pump-probe techniques, Optical imaging, Frequency metrology, Laser ablation, High harmonic generation.",
+      "summary": "This course is offered to graduate students and addresses issues regarding ultrafast optics.",
+      "instructors": [
+        "Prof. Franz Kärtner",
+        "Prof. Franz Kärtner"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/6-977-ultrafast-optics-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Photonic Materials and Devices",
+      "course_url": "https://ocw.mit.edu/courses/3-46-photonic-materials-and-devices-spring-2006/",
+      "course_number": "3.46",
+      "description": "This course covers the theory, design, fabrication and applications of photonic materials and devices. After a survey of optical materials design for semiconductors, dielectrics and polymers, the course examines ray optics, electromagnetic optics and guided wave optics; physics of light-matter interactions; and device design principles of LEDs, lasers, photodetectors, modulators, fiber and waveguide interconnects, optical filters, and photonic crystals. Device processing topics include crystal growth, substrate engineering, thin film deposition, etching and process integration for dielectric, silicon and compound semiconductor materials. The course also covers microphotonic integrated circuits and applications in telecom/datacom systems. Course assignments include four design projects that emphasize materials, devices and systems applications.",
+      "summary": "This course covers the theory, design, fabrication and applications of photonic materials and devices.",
+      "instructors": [
+        "Prof. Lionel C. Kimerling",
+        "Dr. Sajan Saini",
+        "Prof. Lionel C. Kimerling",
+        "Dr. Sajan Saini"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/3-46-photonic-materials-and-devices-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Video Demonstrations in Lasers and Optics",
+      "course_url": "https://ocw.mit.edu/courses/res-6-006-video-demonstrations-in-lasers-and-optics-spring-2008/",
+      "course_number": "RES.6-006",
+      "description": "This resource contains demonstrations used to illustrate the theory and applications of lasers and optics. A detailed listing of the topics can be found below.\n\nLasers today are being used in an ever-increasing number of applications. In fact, there is hardly a field that has not been touched by the laser. Lasers are playing key roles in the home, office, hospital, factory, outdoors, and theater, as well as in the laboratory.\n\nTo learn about lasers and related optics, one usually takes a course or two, or acquires the necessary information from books and journal articles. To make this learning more vivid and more exciting, and, one hopes, more understandable, one needs to see some of the basic phenomena involved. To fill this need, Professor Ezekiel has videotaped 48 demonstrations that illustrate most of the fundamental phenomena relating to lasers and physical optics.\n\nBy using split-screen inserts and a wide range of video-recording capabilities, it is possible to show real-time effects in lasers and optics with the simultaneous manipulation of the components that cause these effects. In this way, one can see effects in close up that would be difficult, if not impossible, to display in front of an audience or in the classroom.\n\nThese video demonstrations are designed for:\n\n*   The individual student of lasers and optics who wants to observe the various phenomena covered in theoretical treatments in courses, books, and technical papers.\n*   The Instructor in lasers and optics in a company, university, college, or high school who wants to illustrate, in class, many of the fundamental phenomena in optics and lasers.\n\nThese videos were produced by the MIT Center for Advanced Engineering Study.",
+      "summary": "This resource contains demonstrations used to illustrate the theory and applications of lasers and optics.",
+      "instructors": [
+        "Prof. Shaoul Ezekiel",
+        "Prof. Shaoul Ezekiel"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/res-6-006-video-demonstrations-in-lasers-and-optics-spring-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Optics",
+      "course_url": "https://ocw.mit.edu/courses/2-71-optics-spring-2009/",
+      "course_number": "2.71",
+      "description": "This course provides an introduction to optical science with elementary engineering applications. Topics covered in geometrical optics include: ray-tracing, aberrations, lens design, apertures and stops, radiometry and photometry. Topics covered in wave optics include: basic electrodynamics, polarization, interference, wave-guiding, Fresnel and Fraunhofer diffraction, image formation, resolution, space-bandwidth product. Analytical and numerical tools used in optical design are emphasized. Graduate students are required to complete assignments with stronger analytical content, and an advanced design project.",
+      "summary": "This course provides an introduction to optical science with elementary engineering applications.",
+      "instructors": [
+        "Prof. George Barbastathis",
+        "Prof. Colin Sheppard",
+        "Dr. Se Baek Oh",
+        "Prof. George Barbastathis",
+        "Prof. Colin Sheppard",
+        "Dr. Se Baek Oh"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate Graduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/2-71-optics-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Atomic and Optical Physics I",
+      "course_url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/",
+      "course_number": "8.421",
+      "description": "This is the first of a two-semester subject sequence that provides the foundations for contemporary research in selected areas of atomic and optical physics. Topics covered include the interaction of radiation with atoms: resonance; absorption, stimulated and spontaneous emission; methods of resonance, dressed atom formalism, masers and lasers, cavity quantum electrodynamics; structure of simple atoms, behavior in very strong fields; fundamental tests: time reversal, parity violations, Bell's inequalities; and experimental methods.",
+      "summary": "This is the first of a two-semester subject sequence that provides the foundations for contemporary research in selected areas of atomic and optical physics.",
+      "instructors": [
+        "Prof. Wolfgang Ketterle",
+        "Prof. Wolfgang Ketterle"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Visualizing Materials Science",
+      "course_url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/",
+      "course_number": "RES.3-004",
+      "description": "This resource is a collection of student tutorial videos that explore various materials science and engineering topics using visualizations in the Wolfram Mathematica programming system.",
+      "summary": "This resource is a collection of student tutorial videos that explore various materials science and engineering topics using visualizations in the Wolfram Mathematica programming system..",
+      "instructors": [
+        "Prof. W. Craig Carter",
+        "Prof. W. Craig Carter"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2017",
+      "product_page_url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Electrical, Optical, and Magnetic Properties of Materials",
+      "course_url": "https://ocw.mit.edu/courses/3-23-electrical-optical-and-magnetic-properties-of-materials-fall-2007/",
+      "course_number": "3.23",
+      "description": "This class discusses the origin of electrical, magnetic and optical properties of materials, with a focus on the acquisition of quantum mechanical tools. It begins with an analysis of the properties of materials, presentation of the postulates of quantum mechanics, and close examination of the hydrogen atom, simple molecules and bonds, and the behavior of electrons in solids and energy bands. Introducing the variation principle as a method for the calculation of wavefunctions, the course continues with investigation of how and why materials respond to different electrical, magnetic and electromagnetic fields and probes and study of the conductivity, dielectric function, and magnetic permeability in metals, semiconductors, and insulators. A survey of common devices such as transistors, magnetic storage media, optical fibers concludes the semester.\n\nNote: The Magnetics unit was taught by co-instructor David Paul; that material is not available at this time.",
+      "summary": "This class discusses the origin of electrical, magnetic and optical properties of materials, with a focus on the acquisition of quantum mechanical tools.",
+      "instructors": [
+        "Prof. David Paul",
+        "Prof. Nicola Marzari",
+        "Prof. David Paul",
+        "Prof. Nicola Marzari"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/3-23-electrical-optical-and-magnetic-properties-of-materials-fall-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Receivers, Antennas, and Signals",
+      "course_url": "https://ocw.mit.edu/courses/6-661-receivers-antennas-and-signals-spring-2003/",
+      "course_number": "6.661",
+      "description": "This course explores the detection and measurement of radio and optical signals encountered in communications, astronomy, remote sensing, instrumentation, and radar. Topics covered include: statistical analysis of signal processing systems, including radiometers, spectrometers, interferometers, and digital correlation systems; matched filters and ambiguity functions; communications channel performance; measurement of random electromagnetic fields, angular filtering properties of antennas, interferometers, and aperture synthesis systems; and radiative transfer and parameter estimation.",
+      "summary": "This course explores the detection and measurement of radio and optical signals encountered in communications, astronomy, remote sensing, instrumentation, and radar.",
+      "instructors": [
+        "Prof. David Staelin",
+        "Prof. David Staelin"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/6-661-receivers-antennas-and-signals-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Optics",
+      "course_url": "https://ocw.mit.edu/courses/2-71-optics-spring-2014/",
+      "course_number": "2.71",
+      "description": "This course provides an introduction to optical science with elementary engineering applications. Topics covered in geometrical optics include: ray-tracing, aberrations, lens design, apertures and stops, radiometry and photometry. Topics covered in wave optics include: basic electrodynamics, polarization, interference, wave-guiding, Fresnel and Fraunhofer diffraction, image formation, resolution, space-bandwidth product. Analytical and numerical tools used in optical design are emphasized. Graduate students are required to complete assignments with stronger analytical content, and an advanced design project.",
+      "summary": "This course provides an introduction to optical science with elementary engineering applications.",
+      "instructors": [
+        "Nicholas X. Fang",
+        "Nicholas X. Fang"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/2-71-optics-spring-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Electronic and Mechanical Properties of Materials",
+      "course_url": "https://ocw.mit.edu/courses/3-225-electronic-and-mechanical-properties-of-materials-fall-2007/",
+      "course_number": "3.225",
+      "description": "This course covers the fundamental concepts that determine the electrical, optical, magnetic and mechanical properties of metals, semiconductors, ceramics and polymers. The roles of bonding, structure (crystalline, defect, energy band and microstructure) and composition in influencing and controlling physical properties are discussed. Also included are case studies drawn from a variety of applications: semiconductor diodes and optical detectors, sensors, thin films, biomaterials, composites and cellular materials, and others.",
+      "summary": "This course covers the fundamental concepts that determine the electrical, optical, magnetic and mechanical properties of metals, semiconductors, ceramics and polymers.",
+      "instructors": [
+        "Prof. Eugene Fitzgerald",
+        "Lorna Gibson",
+        "Prof. Eugene Fitzgerald",
+        "Lorna Gibson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/3-225-electronic-and-mechanical-properties-of-materials-fall-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Optical Signals, Devices, and Systems",
+      "course_url": "https://ocw.mit.edu/courses/6-637-optical-signals-devices-and-systems-spring-2003/",
+      "course_number": "6.637",
+      "description": "6.637 covers the fundamentals of optical signals and modern optical devices and systems from a practical point of view. Its goal is to help students develop a thorough understanding of the underlying physical principles such that device and system design and performance can be predicted, analyzed, and understood.\n\nMost optical systems involve the use of one or more of the following: sources (e.g., lasers and light-emitting diodes), light modulation components (e.g., liquid-crystal light modulators), transmission media (e.g., free space or fibers), photodetectors (e.g., photodiodes, photomultiplier tubes), information storage devices (e.g., optical disk), processing systems (e.g., imaging and spatial filtering systems) and displays (LCOS microdisplays). These are the topics covered by this course.",
+      "summary": "6.637 covers the fundamentals of optical signals and modern optical devices and systems from a practical point of view.",
+      "instructors": [
+        "Prof. Cardinal Warde",
+        "Prof. Cardinal Warde"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/6-637-optical-signals-devices-and-systems-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Quantum Optical Communication",
+      "course_url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/",
+      "course_number": "6.453",
+      "description": "_6.453 Quantum Optical Communication_ is one of a collection of MIT classes that deals with aspects of an emerging field known as quantum information science. This course covers Quantum Optics, Single-Mode and Two-Mode Quantum Systems, Multi-Mode Quantum Systems, Nonlinear Optics, and Quantum System Theory.",
+      "summary": "_6.453 Quantum Optical Communication_ is one of a collection of MIT classes that deals with aspects of an emerging field known as quantum information science.",
+      "instructors": [
+        "Prof. Jeffrey Shapiro",
+        "Prof. Jeffrey Shapiro"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2016",
+      "product_page_url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Amorphous Materials",
+      "course_url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/",
+      "course_number": "3.071",
+      "description": "This course discusses the fundamental material science behind amorphous solids, or non-crystalline materials. It covers formation of amorphous solids; amorphous structures and their electrical and optical properties; and characterization methods and technical applications.",
+      "summary": "This course discusses the fundamental material science behind amorphous solids, or non-crystalline materials.",
+      "instructors": [
+        "Juejun Hu",
+        "Juejun Hu"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Optical Engineering",
+      "course_url": "https://ocw.mit.edu/courses/2-717j-optical-engineering-spring-2002/",
+      "course_number": "2.717J",
+      "description": "This course concerns the theory and practice of optical methods in engineering and system design, with an emphasis on diffraction, statistical optics, holography, and imaging. It provides the engineering methodology skills necessary to incorporate optical components in systems serving diverse areas such as precision engineering and metrology, bio-imaging, and computing (sensors, data storage, communication in multi-processor systems). Experimental demonstrations and a design project are included.",
+      "summary": "This course concerns the theory and practice of optical methods in engineering and system design, with an emphasis on diffraction, statistical optics, holography, and imaging.",
+      "instructors": [
+        "Prof. George Barbastathis",
+        "Prof. George Barbastathis"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2002",
+      "product_page_url": "https://ocw.mit.edu/courses/2-717j-optical-engineering-spring-2002/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Modern Optics Project Laboratory",
+      "course_url": "https://ocw.mit.edu/courses/6-161-modern-optics-project-laboratory-fall-2005/",
+      "course_number": "6.161",
+      "description": "6.161 offers an introduction to laboratory optics, optical principles, and optical devices and systems. This course covers a wide range of topics, including: polarization properties of light, reflection and refraction, coherence and interference, Fraunhofer and Fresnel diffraction, holography, imaging and transforming properties of lenses, spatial filtering, two-lens coherent optical processor, optical properties of materials, lasers, electro-optic, acousto-optic and liquid-crystal light modulators, optical detectors, optical waveguides and fiber-optic communication systems. Students engage in extensive oral and written communication exercises. There are 12 engineering design points associated with this subject.",
+      "summary": "6.161 offers an introduction to laboratory optics, optical principles, and optical devices and systems.",
+      "instructors": [
+        "Prof. Cardinal Warde",
+        "David Dunmeyer",
+        "Prof. Cardinal Warde",
+        "David Dunmeyer"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/6-161-modern-optics-project-laboratory-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Electrical, Optical & Magnetic Materials and Devices",
+      "course_url": "https://ocw.mit.edu/courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/",
+      "course_number": "3.15",
+      "description": "This course explores the relationships which exist between the performance of electrical, optical, and magnetic devices and the microstructural characteristics of the materials from which they are constructed. The class uses a device-motivated approach which emphasizes emerging technologies. Device applications of physical phenomena are considered, including electrical conductivity and doping, transistors, photodetectors and photovoltaics, luminescence, light emitting diodes, lasers, optical phenomena, photonics, ferromagnetism, and magnetoresistance.",
+      "summary": "This course explores the relationships which exist between the performance of electrical, optical, and magnetic devices and the microstructural charac...",
+      "instructors": [
+        "Prof. Caroline Ross",
+        "Prof. Caroline Ross"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Atomic and Optical Physics II",
+      "course_url": "https://ocw.mit.edu/courses/8-422-atomic-and-optical-physics-ii-spring-2013/",
+      "course_number": "8.422",
+      "description": "This is the second of a two-semester subject sequence beginning with Atomic and Optical Physics I (8.421) that provides the foundations for contemporary research in selected areas of atomic and optical physics. Topics covered include non-classical states of light–squeezed states; multi-photon processes, Raman scattering; coherence–level crossings, quantum beats, double resonance, superradiance; trapping and cooling-light forces, laser cooling, atom optics, spectroscopy of trapped atoms and ions; atomic interactions–classical collisions, quantum scattering theory, ultracold collisions; and experimental methods.",
+      "summary": "This is the second of a two-semester subject sequence beginning with Atomic and Optical Physics I (8.421) that provides the foundations for contempora...",
+      "instructors": [
+        "Prof. Wolfgang Ketterle",
+        "Prof. Wolfgang Ketterle"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/8-422-atomic-and-optical-physics-ii-spring-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Electronic, Optical and Magnetic Properties of Materials",
+      "course_url": "https://ocw.mit.edu/courses/3-024-electronic-optical-and-magnetic-properties-of-materials-spring-2013/",
+      "course_number": "3.024",
+      "description": "This course describes how electronic, optical and magnetic properties of materials originate from their electronic and molecular structure and how these properties can be designed for particular applications. It offers experimental exploration of the electronic, optical and magnetic properties of materials through hands-on experimentation and practical materials examples.",
+      "summary": "This course describes how electronic, optical and magnetic properties of materials originate from their electronic and molecular structure and how the...",
+      "instructors": [
+        "Prof. Polina Anikeeva",
+        "Prof. Geoffrey Beach",
+        "Niels Holten-Andersen",
+        "Prof. Polina Anikeeva",
+        "Prof. Geoffrey Beach",
+        "Niels Holten-Andersen"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/3-024-electronic-optical-and-magnetic-properties-of-materials-spring-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Experimental Microbial Genetics",
+      "course_url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/",
+      "course_number": "7.13",
+      "description": "In this class, students engage in independent research projects to probe various aspects of the physiology of the bacterium _Pseudomonas aeruginosa_ PA14, an opportunistic pathogen isolated from the lungs of cystic fibrosis patients. Students use molecular genetics to examine survival in stationary phase, antibiotic resistance, phase variation, toxin production, and secondary metabolite production.\n\nProjects aim to discover the molecular basis for these processes using both classical and cutting-edge techniques. These include plasmid manipulation, genetic complementation, mutagenesis, PCR, DNA sequencing, enzyme assays, and gene expression studies. Instruction and practice in written and oral communication are also emphasized.\n\n**WARNING NOTICE**\n\nThe experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented.  \n  \n[Legal Notice](/terms/)",
+      "summary": "In this class, students engage in independent research projects to probe various aspects of the physiology of the bacterium _Pseudomonas aeruginosa_ P...",
+      "instructors": [
+        "Prof. Dianne Newman",
+        "Dr. Janis Melvold",
+        "Dr. Laura Croal",
+        "Prof. Michael Laub",
+        "Prof. Dianne Newman",
+        "Dr. Janis Melvold",
+        "Dr. Laura Croal",
+        "Prof. Michael Laub"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    },
+    {
+      "course_title": "Fundamentals of Photonics: Quantum Electronics",
+      "course_url": "https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/",
+      "course_number": "6.974",
+      "description": "This course explores the fundamentals of optical and optoelectronic phenomena and devices based on classical and quantum properties of radiation and matter culminating in lasers and applications. Fundamentals include: Maxwell's electromagnetic waves, resonators and beams, classical ray optics and optical systems, quantum theory of light, matter and its interaction, classical and quantum noise, lasers and laser dynamics, continuous wave and short pulse generation, light modulation; examples from integrated optics and semiconductor optoelectronics and nonlinear optics.",
+      "summary": "This course explores the fundamentals of optical and optoelectronic phenomena and devices based on classical and quantum properties of radiation and matter culminating in lasers and applications.",
+      "instructors": [
+        "Prof. Franz Kärtner",
+        "Prof. Franz Kärtner"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=optics"
+      }
+    }
+  ]
+}

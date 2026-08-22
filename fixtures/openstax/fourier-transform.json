@@ -1,0 +1,429 @@
+{
+  "runId": "run_20260821210747_openstax",
+  "sourceId": "openstax",
+  "collectorId": "c_mt3dz4rr179tawowyz",
+  "topic": "fourier transform",
+  "sourceUrl": "https://openstax.org/search?q=fourier%20transform",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T21:07:47.849Z",
+  "rowCount": 33,
+  "report": {
+    "source": "openstax",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 33,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 1
+      },
+      "uniformity": {
+        "title": 0.030303030303030304,
+        "url": 0.030303030303030304,
+        "summary": 0.18181818181818182,
+        "licence": 0.9090909090909091
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Additive Manufacturing Essentials",
+      "absolute_url": "https://openstax.org/details/books/additive-manufacturing-essentials",
+      "description": "Our free online additive manufacturing textbook prepares students for careers in engineering, science, and business through real-world examples, intricate illustrations, and challenging case and review questions. Get started below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Additive Manufacturing Essentials",
+      "authors": ", The Barnes Global AdvisorsJohn E. Barnes; , Pennsylvania State University and The Barnes Global AdvisorsTimothy E. Simpson, Ph.D.; , The Barnes Global AdvisorsKirk Rogers, Ph.D.; , The Barnes Global AdvisorsLaura Ely; , The Barnes Global AdvisorsKevin Slattery, D.Sc.; , The Barnes Global AdvisorsJennifer Coyne; , The Barnes Global AdvisorsChelsea Cummings; , Michigan State University and The Barnes Global AdvisorsMichael Hickner, Ph.D.; , PADT, inc.David Dietrich",
+      "product_page_url": "https://openstax.org/details/books/additive-manufacturing-essentials",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Anatomy and Physiology 2e",
+      "absolute_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "description": "Like our other OpenStax textbooks, our free anatomy and physiology textbook can be viewed online and downloaded as a PDF. Explore our anatomy and physiology textbook and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Anatomy and Physiology",
+      "authors": ", Tyler Junior CollegeJ. Gordon Betts; , California State University, Long BeachKelly A. Young; , Hampton UniversityJames A. Wise; , Central Oregon Community CollegeEddie Johnson; , Springfield Technical Community CollegeBrandon Poe; , Portland Community CollegeDean H. Kruse; , Aims Community CollegeOksana Korol; , Arapahoe Community CollegeJody E. Johnson; , Youngstown State UniversityMark Womble; , University of North Carolina at Chapel HillPeter DeSaix; , Furman UniversityWilliam Blaker; , East Tennessee State UniversityJulie Bowers; , Eastern New Mexico UniversityMatthew Barlow; , University of MichiganMichael Hortsch; , Florida Southern CollegeEmily Bradshaw; , Azusa Pacific UniversityKathleen Tallman; , Southwest College of Naturopathic Medicine and Health SciencesBoyd Campbell; , University of PennsylvaniaRohinton Tarapore; , College of Lake CountyBranko Jablanovic; , Shelton State Community CollegePamela Dobbins; , Lone Star College SystemBrian Shmaefsky; , Cornell CollegeBarbara Christie-Pope; , Bevill State Community CollegeDouglas Sizemore; , Florida State College at JacksonvilleMaurice Culver; , University of Maryland University CollegeDebra McLaughlin; , Daytona State CollegeBruce Maring; , Three Rivers Community CollegePeter Dukehart; , Washtenaw Community CollegeSusan Dentel; , Western Nevada CollegeElizabeth Tattersall; , St. Louis College of PharmacyMargaret Weck; , Williston State CollegeNeil Westergaard; , University of Alaska, SitkaMarnie Chapman; , Middlesex County CollegeWilliam Kleinelp; , University of ToledoBrenda Leady; , Skagit Valley CollegeSusanna Heinze; , William Carey UniversityJulie May; , Walsh UniversityAnn Caplea; , Aquarius Institute; Triton CollegeKim Aaronson; , Augusta Technical CollegeLopamudra Agarwal; , Dalhousie UniversityGary Allen; , University of North Carolina, CharlotteNishi Bryska; , Illinois Valley Community CollegeSusan Caley Opsal; , University of Massachusetts AmherstNorman Johnson; , University of Maryland, Baltimore CountySarah Leupen; , University of North Texas Health Science CenterRobert Mallet; , Texarkana CollegeKenneth Crane; , Tacoma Community CollegeHeather Cushman; , St. Louis College of PharmacyChaya Gopalan; , Prince George's Community CollegeMark Hubley; , Tidewater Community CollegeDale Horeth; , George Fox UniversityKathleen Weiss; , Queensborough Community CollegeSharon Ellerton; , Lorain County Community CollegeJanis Thompson; , Pensacola State CollegeRita Thrasher; , St. Bonaventure UniversityNicholas Mitchell; , St. Olaf CollegeDavid Van Wylen; , College of Lake CountyElisabeth Martin; , John Wood Community CollegeIvan Paul; , Johns Hopkins UniversityLihua Liang; , West Georgia Technical CollegeDavid Wortham; , Alcon Laboratories, Inc.Shobhana Natarajan; , Tyler Junior CollegeBetsy Ott; , McLennan Community CollegeSondra Dubowsky; , University of San FranciscoMary Jane Niles; , University of Northern ColoradoMark Thomas; , Olivet Nazarene UniversityMike Pyle; , University of Texas Medical BranchUmesh Yadav; , Wartburg CollegeAnn Henninger; , Warner Pacific CollegeElizabeth DuPriest; , University of North Carolina WilmingtonTimothy Ballard; , St. Petersburg CollegePhillip Nicotera; , Oakland Community CollegeMichael Giangrande; , Carl Albert State College, SallisawNatalie Maxwell; , South Georgia CollegeCameron Perkins; , Gannon UniversityRobert Rawding; , Tarant County CollegeLynn Gargan; , College of Saint MaryJeff Keyte; , Chattahoochee Technical CollegeVictor Greco; , McLennan Community CollegeRobert Allison; , Southern Union State Community CollegeHeather Armbruster; , Mott Community CollegeLynn Wandrey; , University of Alaska, AnchorageDavid Pfeiffer; , North Arkansas CollegeMark Jonasson; , Mount Hood Community CollegeSusan Spencer; , Grand Rapids Community CollegeLeigh Kleinert; , State University of New York at PotsdamJason Schreer; , Illinois Central CollegeThomas Pilat; , Parkland College; Lake Land CollegeIkemefuna Nwosu; , Pacific Lutheran UniversityPatty Dolan; , Central CollegeEllen DuPré; , University of North Carolina, GreensboroJohn Lepri; , Utah State University - College of Eastern Utah: San Juan CampusCarla Endres; , Tarrant County CollegeEileen Preston; , Middle Georgia State CollegeEric Sun; , Ithaca CollegeTom Swenson; , Oklahoma Baptist UniversityTony Yates; , Glendale Community CollegeJustin York; , North Idaho CollegeCheri Zao; , Bridgewater State University; Massasoit Community CollegeElena Zoubina; , Molloy CollegeNoelle Cutter; , Rock Valley CollegeLynnette Danzl-Tauer; , Lake Washington Institute of Technology; Cascadia Community CollegeMyriam Feldman; , Aurora UniversityJane Davis; , Marymount UniversityRosemary Hubbard; , College of Southern NevadaAaron Payette; , Avila UniversityGreg Fitch; , Marist CollegeRobert Sullivan; , Dominican CollegeAnnMarie DelliPizzi; , University of ArizonaCynthia Standley; , Brookhaven CollegeShobhana Natarajan; , Kentucky Wesleyan CollegeScott Payne; , Mt. Hood Community CollegeLaird Sheldahl; , University of MinnesotaPam Elf",
+      "product_page_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Astronomy 2e",
+      "absolute_url": "https://openstax.org/details/books/astronomy-2e",
+      "description": "Like our other science textbooks, our astronomy textbook is free, flexible, and can be viewed online and downloaded as a PDF. Check out our free astronomy textbook and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Astronomy",
+      "authors": ", Fromm Institute, University of San FranciscoAndrew Fraknoi; , NASA (Emeritus) and SETI InstituteDavid Morrison; , NOIRLab (Emerita)Sidney Wolff",
+      "product_page_url": "https://openstax.org/details/books/astronomy-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Biology 2e",
+      "absolute_url": "https://openstax.org/details/books/biology-2e",
+      "description": "Our high school and college biology textbooks are free, suitable for majors and non-majors alike, and can be customized to meet your individual course requirements. Take a look at our free biology textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Biology",
+      "authors": ", Texas Wesleyan UniversityMary Ann Clark; , Grand Rapids Community CollegeMatthew Douglas; , Georgia Institute of TechnologyJung Choi",
+      "product_page_url": "https://openstax.org/details/books/biology-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Biology for AP® Courses",
+      "absolute_url": "https://openstax.org/details/books/biology-ap-courses",
+      "description": "Our high school and college biology textbooks are free, suitable for majors and non-majors alike, and can be customized to meet your individual course requirements. Take a look at our free biology textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Biology",
+      "authors": ", The Bishop's School in La Jolla, CAJulianne Zedalis; , Cornell UniversityJohn Eggebrecht; , Rhode Island CollegeYael Avissar; , Georgia Institute of TechnologyJung Choi; , University of North Carolina at Chapel HillJean DeSaix; , Suffolk County Community CollegeVladimir Jurukovski; , East Mississippi Community CollegeConnie Rye; , University of Wisconsin, OshkoshRobert Wise",
+      "product_page_url": "https://openstax.org/details/books/biology-ap-courses",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Concepts of Biology",
+      "absolute_url": "https://openstax.org/details/books/concepts-biology",
+      "description": "Our high school and college biology textbooks are free, suitable for majors and non-majors alike, and can be customized to meet your individual course requirements. Take a look at our free biology textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Biology",
+      "authors": ", Clayton State UniversitySamantha Fowler; , Sandhills Community CollegeRebecca Roush; , Hampton UniversityJames Wise; , Mt. San Jacinto CollegeNick Reeves; , University of North Carolina at Chapel HillJean DeSaix; , Hawaii Community CollegeBarbara Kuehner; , University of ToledoBrenda Leady; , Southwestern Oklahoma State UniversityLisa Boggs; , Duke UniversitySherryl Broverman; , Florida State College at JacksonvilleDavid Byres; , Genesee Community CollegeBernie Marcus; , Lipscomb UniversityFlora Mhlanga; , Dominican CollegeMadeline Mignone; , Long Beach City CollegeElizabeth Nash; , San Jose City CollegeMark Newton; , University of Colorado BoulderDiana Oliveras; , Millersville UniversityJoel Piperberg; , San Jose State UniversityAnn Reisenauer; , Gordon CollegeLynn Rumfelt; , Brigham Young UniversityMark Belk; , The University of Texas at San AntonioAaron Cassill; , College of Central FloridaKaren Champ; , University of St. ThomasSue Chaplin; , Clayton State UniversityDiane Day; , Middle Tennessee State UniversityMichael Rutledge; , Williams Baptist CollegeAnn Paterson; , SUNY PlattsburghDonald Slish; , St. Norbert CollegeDavid Hunnicutt; , Ramapo College of New JerseyEdward Saiff; , Kingwood CollegeBrian Shmaefsky; , Marshall UniversityGary Shultz; , Georgia Southwestern State UniversityAnh-Hue Tu; , Bridgewater State UniversityElena Zoubina",
+      "product_page_url": "https://openstax.org/details/books/concepts-biology",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Introduction to Behavioral Neuroscience",
+      "absolute_url": "https://openstax.org/details/books/introduction-behavioral-neuroscience",
+      "description": "Our high school and college biology textbooks are free, suitable for majors and non-majors alike, and can be customized to meet your individual course requirements. Take a look at our free biology textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Biology",
+      "authors": ", The Ohio State UniversityElizabeth D. Kirby; , Colby CollegeMelissa J. Glenn; , Williams CollegeNoah J. Sandstrom; , Duke UniversityChristina L. Williams; , Duke UniversityS. D. Bilbo; , Dominican UniversityIrina Calin-Jageman; , Dominican UniversityRobert J. Calin-Jageman; , Williams CollegeMatt Carter; , University of Texas El PasoVictoria L. Castro; , Auburn UniversityChristine J. Charvet; , North Carolina State UniversityNatalia Duque-Wilckens; , University of DelawareAmy L. Griffin; , University of California BerkeleyYanabah Jaques; , University of California BerkeleyDaniela Kaufer; , University of California BerkeleyMeeJung Ko; , University of Illinois Urbana-ChampaignMegan M. Mahoney; , University of VirginiaC. Daniel Meliza; , Kent State UniversityEric M. Mintz; , University of California BerkeleySandra E. Muroy; , Smith CollegeRichard Olivo; , University of Texas ArlingtonYuan B. Peng; , University of Texas El PasoBriana E. Pinales; , University of Texas El PasoAnita M. Quintana; , Williams CollegeShivon A. Robinson; , Central Michigan UniversityMichael Sandstrom; , Kean UniversityCecil J. Saunders; , The Ohio State UniversityGary L. Wenk; , University of VirginiaCedric L. Williams; , Gettysburg CollegeKevin D. Wilson; , University of Illinois ChicagoJoseph D. Zak",
+      "product_page_url": "https://openstax.org/details/books/introduction-behavioral-neuroscience",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Microbiology",
+      "absolute_url": "https://openstax.org/details/books/microbiology",
+      "description": "Our high school and college biology textbooks are free, suitable for majors and non-majors alike, and can be customized to meet your individual course requirements. Take a look at our free biology textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Biology",
+      "authors": ", Shenandoah UniversityNina Parker; , Wichita State UniversityMark Schneegurt; , Georgia Southwestern State UniversityAnh-Hue Thi Tu; , Central New Mexico Community CollegePhilip Lister; , Saint Joseph’s UniversityBrian M. Forster; , Brown UniversitySummer Allen; , Pacific Lutheran UniversityAnn Auman; , Universidad Nacional de la PlataGraciela Brelles-Mariño; , Lake Washington Institute of TechnologyMyriam Alhadeff Feldman; , University of North Carolina–PembrokePaul Flowers; , Mississippi University for WomenGeorge Pinchuk; , University of Central ArkansasBen Rowley; , Hendrix CollegeMark Sutherland; , Ferris State UniversityClifton Franklund; , Williams Baptist UniversityAnn Paterson",
+      "product_page_url": "https://openstax.org/details/books/microbiology",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Chemistry 2e",
+      "absolute_url": "https://openstax.org/details/books/chemistry-2e",
+      "description": "Through worked examples, practice problems and end-of-chapter assessments, and links to interactive exercises and animations, our free chemistry textbooks provide a thorough understanding of core chemistry topics. Explore below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Chemistry",
+      "authors": ", University of North Carolina at PembrokePaul Flowers; , University of DelawareKlaus Theopold; , Stephen F. Austin State UniversityRichard Langley; , Purdue UniversityWilliam R. Robinson, PhD; , Wilfrid Laurier UniversityDon Frantz; , Westminster CollegePaul Hooker; , Worcester Polytechnic InstituteGeorge Kaminski; , Mercer UniversityJennifer Look; , Central New Mexico Community CollegeCarol Martinez; , Alfred UniversityAndrew Eklund; , Shasta CollegeMark Blaser; , University of Wisconsin-MilwaukeeTom Sorensen; , University of KentuckyAllison Soult; , Jackson State UniversityTroy Milliken; , Trine UniversityVicki Moravec; , Ferrum CollegeJason Powell; , University of Louisiana at MonroeEmad El-Giar; , University of HoustonSimon Bott; , Craven Community CollegeDon Carpenetti",
+      "product_page_url": "https://openstax.org/details/books/chemistry-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Chemistry: Atoms First 2e",
+      "absolute_url": "https://openstax.org/details/books/chemistry-atoms-first-2e",
+      "description": "Through worked examples, practice problems and end-of-chapter assessments, and links to interactive exercises and animations, our free chemistry textbooks provide a thorough understanding of core chemistry topics. Explore below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Chemistry",
+      "authors": ", University of North Carolina at PembrokePaul Flowers; , University of ConnecticutEdward J. Neth; , Purdue UniversityWilliam R. Robinson, PhD; , University of DelawareKlaus Theopold; , Stephen F. Austin State UniversityRichard Langley; , Mercer UniversityJennifer Look; , University of KentuckyAllison Soult; , University of HoustonSimon Bott; , Craven Community CollegeDonald Carpenetti; , Alfred UniversityAndrew Eklund; , University of Louisiana at MonroeEmad El-Giar; , Wilfrid Laurier UniversityDon Frantz; , Westminster CollegePaul Hooker; , Central New Mexico Community CollegeCarol Martinez; , Jackson State UniversityTroy Milliken; , Trine UniversityVicki Moravec; , Worcester Polytechnic InstituteGeorge Kaminski; , Shasta CollegeMark Blaser; , Ferrum CollegeJason Powell; , University of Wisconsin–MilwaukeeThomas Sorensen",
+      "product_page_url": "https://openstax.org/details/books/chemistry-atoms-first-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Organic Chemistry: A Tenth Edition",
+      "absolute_url": "https://openstax.org/details/books/organic-chemistry",
+      "description": "Through worked examples, practice problems and end-of-chapter assessments, and links to interactive exercises and animations, our free chemistry textbooks provide a thorough understanding of core chemistry topics. Explore below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Chemistry",
+      "authors": ", Cornell UniversityJohn McMurry, Professor Emeritus",
+      "product_page_url": "https://openstax.org/details/books/organic-chemistry",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "College Physics 2e",
+      "absolute_url": "https://openstax.org/details/books/college-physics-2e",
+      "description": "Our college and high school physics textbooks are 100% free, customizable, and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Physics",
+      "authors": ", California State University, SacramentoPaul Peter Urone; , State University of New York, College at OswegoRoger Hinrichs; , University of AucklandKim Dirks; , University of SydneyManjula Sharma; , State University of New York, PlattsburghKenneth Podolak; , River Parishes Community CollegeHenry Smith",
+      "product_page_url": "https://openstax.org/details/books/college-physics-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "College Physics For AP® Courses 2e",
+      "absolute_url": "https://openstax.org/details/books/college-physics-ap-courses-2e",
+      "description": "Our college and high school physics textbooks are 100% free, customizable, and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Physics",
+      "authors": ", Avonworth High SchoolGregg Wolfe; , Science Writer, MA, University of California, Santa CruzErika Gasper; , Science Writer, MS, University of ChicagoJohn Stoke; , Science Writer, BS, University of TorontoJulie Kretchman; , Science Writer, PhD, College of William and MaryDavid Anderson; , Sabio AcademyNathan Czuba; , Raman Research InstituteSudhi Oberoi; , Manukau Institute of TechnologyLiza Pujji; , CUNY College of Staten IslandIrina Lyublinskaya; , Texas Christian UniversityDouglas Ingram; , State University of New York, PlattsburghKenneth Podolak; , River Parishes Community CollegeHenry Smith",
+      "product_page_url": "https://openstax.org/details/books/college-physics-ap-courses-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Physics",
+      "absolute_url": "https://openstax.org/details/books/physics",
+      "description": "Our college and high school physics textbooks are 100% free, customizable, and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution License v4",
+      "subject": "Physics",
+      "authors": ", California State University, SacramentoPaul Peter Urone; , State University of New York, College at OswegoRoger Hinrichs; , Pennsylvania Department of EducationFatih Gozuacik; , East Chambers ISDDenise Pattison; , Northwest Early High SchoolCatherine Tabor",
+      "product_page_url": "https://openstax.org/details/books/physics",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "University Physics Volume 1",
+      "absolute_url": "https://openstax.org/details/books/university-physics-volume-1",
+      "description": "Our college and high school physics textbooks are 100% free, customizable, and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Physics",
+      "authors": ", Formerly of Loyola Marymount UniversityWilliam Moebs; , Truman State UniversitySamuel J. Ling; , Loyola Marymount UniversityJeff Sanny; , Northwestern UniversityStephen D. Druger; , Albion CollegeDavid Anderson; , Ferrum CollegeDaniel Bowman; , Santa Fe Community CollegeGerald Friedman; , University of MassachusettsEdw. S. Ginsberg; , Plattsburgh State UniversityKenneth Podolak; , Kwantlen Polytechnic UniversityTakashi Sato; , University of the Virgin IslandsDavid Smith; , Richard Stockton CollegeJoseph Trout; , Bellevue CollegeKevin Wheelock; , Georgetown UniversityDedra Demaree; , Daniel Webster CollegeRichard Ludlow; , Indiana University KokomoPatrick Motl; , University of North FloridaLev Gasparov; , Paris Junior CollegeLee LaRue; , University of WisconsinMark Lattery; , University of Nevada, Las VegasTao Pang; , University of MemphisAlice Kolakowska",
+      "product_page_url": "https://openstax.org/details/books/university-physics-volume-1",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "University Physics Volume 2",
+      "absolute_url": "https://openstax.org/details/books/university-physics-volume-2",
+      "description": "Our college and high school physics textbooks are 100% free, customizable, and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Physics",
+      "authors": ", Truman State UniversitySamuel J. Ling; , Formerly of Loyola Marymount UniversityWilliam Moebs; , Loyola Marymount UniversityJeff Sanny; , Santa Fe Community CollegeGerald Friedman; , Northwestern UniversityStephen D. Druger; , University of MemphisAlice Kolakowska; , Albion CollegeDavid Anderson; , Ferrum CollegeDaniel Bowman; , University of North FloridaLev Gasparov; , Paris Junior CollegeLee LaRue; , University of WisconsinMark Lattery; , Daniel Webster CollegeRichard Ludlow; , Indiana University KokomoPatrick Motl; , Georgetown UniversityDedra Demaree; , University of MassachusettsEdw. S. Ginsberg; , University of the Virgin IslandsDavid Smith; , Richard Stockton CollegeJoseph Trout; , Bellevue CollegeKevin Wheelock; , University of Nevada, Las VegasTao Pang; , Plattsburgh State UniversityKenneth Podolak; , Kwantlen Polytechnic UniversityTakashi Sato",
+      "product_page_url": "https://openstax.org/details/books/university-physics-volume-2",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "University Physics Volume 3",
+      "absolute_url": "https://openstax.org/details/books/university-physics-volume-3",
+      "description": "Our college and high school physics textbooks are 100% free, customizable, and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Physics",
+      "authors": ", Truman State UniversitySamuel J. Ling; , Loyola Marymount UniversityJeff Sanny; , Formerly of Loyola Marymount UniversityWilliam Moebs; , Northwestern UniversityStephen D. Druger; , University of MemphisAlice Kolakowska; , Albion CollegeDavid Anderson; , Ferrum CollegeDaniel Bowman; , Georgetown UniversityDedra Demaree; , University of MassachusettsEdw. S. Ginsberg; , Richard Stockton CollegeJoseph Trout; , Santa Fe Community CollegeGerald Friedman; , University of North FloridaLev Gasparov; , Paris Junior CollegeLee LaRue; , University of WisconsinMark Lattery; , Daniel Webster CollegeRichard Ludlow; , Indiana University KokomoPatrick Motl; , University of Nevada, Las VegasTao Pang; , Plattsburgh State UniversityKenneth Podolak; , Bellevue CollegeKevin Wheelock; , University of the Virgin IslandsDavid Smith; , Kwantlen Polytechnic UniversityTakashi Sato",
+      "product_page_url": "https://openstax.org/details/books/university-physics-volume-3",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Algebra and Trigonometry 2e",
+      "absolute_url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
+      "description": "Our free algebra and trigonometry textbook can be customized to meet your teaching needs and comes with online educational resources, like LMS course cartridges, PowerPoint slides, and an instructor solutions manual. Try out our resources for yourself below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Algebra and Trigonometry",
+      "authors": ", Arizona State UniversityJay Abramson; , Palm Beach State CollegeValeree Falduto; , Towson UniversityRachael Gross; , Pierce CollegeDavid Lippman; , Pierce CollegeMelonie Rasmussen; , East Tennessee State UniversityRick Norwood; , Florida State College at JacksonvilleNicholas Belloit; , Formerly of Columbia CollegeHarold Whipple; , Springfield Technical Community CollegeJean-Marie Magnier; Christina Fernandez",
+      "product_page_url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Calculus Volume 1",
+      "absolute_url": "https://openstax.org/details/books/calculus-volume-1",
+      "description": "We have so much exciting calculus material to share, it all couldn’t fit in one textbook! Our three-volume calculus textbook is 100% free, customizable, and can be accessed anytime, anywhere. Check it out below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Calculus",
+      "authors": ", Massachusetts Institute of TechnologyGilbert Strang; , University of Wisconsin-Stevens PointEdwin “Jed” Herman; , New Mexico State UniversityJoseph Lakey; , Saint Joseph’s UniversityElaine A. Terry; , Florida State College at JacksonvilleAlfred K. Mulzet; , Rollins CollegeSheri J. Boyd; , Winona State UniversityJoyati Debnath; , Bronxville High SchoolMichelle Merriweather; , University of the Virgin IslandsDavid Smith; , Fayetteville State UniversityNicoleta Virginia Bila; , Palm Beach State CollegeValeree Falduto; , Colorado State University-PuebloKirsten R. Messer; , Formerly at Florida State College at JacksonvilleWilliam Radulovich; , Arizona State UniversityErica M. Rutter; , Hampton UniversityDavid Torain; , Keuka CollegeCatherine Abbott; , Framingham State UniversityJulie Levandosky; , William Jewell CollegeDavid McCune",
+      "product_page_url": "https://openstax.org/details/books/calculus-volume-1",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Calculus Volume 2",
+      "absolute_url": "https://openstax.org/details/books/calculus-volume-2",
+      "description": "We have so much exciting calculus material to share, it all couldn’t fit in one textbook! Our three-volume calculus textbook is 100% free, customizable, and can be accessed anytime, anywhere. Check it out below!",
+      "license": "Creative Commons Attribution-NonCommerical-ShareAlike 4",
+      "subject": "Calculus",
+      "authors": ", Massachusetts Institute of TechnologyGilbert Strang; , University of Wisconsin-Stevens PointEdwin “Jed” Herman; , Formerly at Florida State College at JacksonvilleWilliam Radulovich; , Arizona State UniversityErica M. Rutter; , University of the Virgin IslandsDavid Smith; , Colorado State University-PuebloKirsten R. Messer; , Florida State College at JacksonvilleAlfred K. Mulzet; , Fayetteville State UniversityNicoleta Virginia Bila; , Rollins CollegeSheri J. Boyd; , Winona State UniversityJoyati Debnath; , Palm Beach State CollegeValeree Falduto; , Saint Joseph’s UniversityElaine A. Terry; , Hampton UniversityDavid Torain; , Bronxville High SchoolMichelle Merriweather; , Keuka CollegeCatherine Abbott; , New Mexico State UniversityJoseph Lakey; , Framingham State UniversityJulie Levandosky; , William Jewell CollegeDavid McCune",
+      "product_page_url": "https://openstax.org/details/books/calculus-volume-2",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Calculus Volume 3",
+      "absolute_url": "https://openstax.org/details/books/calculus-volume-3",
+      "description": "We have so much exciting calculus material to share, it all couldn’t fit in one textbook! Our three-volume calculus textbook is 100% free, customizable, and can be accessed anytime, anywhere. Check it out below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Calculus",
+      "authors": ", Massachusetts Institute of TechnologyGilbert Strang; , University of Wisconsin-Stevens PointEdwin “Jed” Herman; , Fayetteville State UniversityNicoleta Virginia Bila; , Rollins CollegeSheri J. Boyd; , University of the Virgin IslandsDavid Smith; , Saint Joseph’s UniversityElaine A. Terry; , Hampton UniversityDavid Torain; , Colorado State University-PuebloKirsten R. Messer; , Florida State College at JacksonvilleAlfred K. Mulzet; , Formerly at Florida State College at JacksonvilleWilliam Radulovich; , Arizona State UniversityErica M. Rutter; , William Jewell CollegeDavid McCune; , Bronxville High SchoolMichelle Merriweather; , New Mexico State UniversityJoseph Lakey; , Framingham State UniversityJulie Levandosky; , Palm Beach State CollegeValeree Falduto; , Keuka CollegeCatherine Abbott; , Winona State UniversityJoyati Debnath",
+      "product_page_url": "https://openstax.org/details/books/calculus-volume-3",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "College Algebra 2e",
+      "absolute_url": "https://openstax.org/details/books/college-algebra-2e",
+      "description": "Like our other math textbooks, our college algebra textbooks are free, flexible, and can be viewed online and downloaded as a PDF. Take a look at our free college algebra textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "College Algebra",
+      "authors": ", Arizona State UniversityJay Abramson; , Palm Beach State CollegeValeree Falduto; , Towson UniversityRachael Gross; , Pierce CollegeDavid Lippman; , Pierce CollegeMelonie Rasmussen; , East Tennessee State UniversityRick Norwood; , Florida State College at JacksonvilleNicholas Belloit; , Formerly of Columbia CollegeHarold Whipple; , Springfield Technical Community CollegeJean-Marie Magnier; Christina Fernandez",
+      "product_page_url": "https://openstax.org/details/books/college-algebra-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "College Algebra 2e with Corequisite Support",
+      "absolute_url": "https://openstax.org/details/books/college-algebra-corequisite-support-2e",
+      "description": "Like our other math textbooks, our college algebra textbooks are free, flexible, and can be viewed online and downloaded as a PDF. Take a look at our free college algebra textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "College Algebra",
+      "authors": ", Arizona State UniversityJay Abramson; , St. Louis Community CollegeSharon North",
+      "product_page_url": "https://openstax.org/details/books/college-algebra-corequisite-support-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Contemporary Mathematics",
+      "absolute_url": "https://openstax.org/details/books/contemporary-mathematics",
+      "description": "Like all OpenStax textbooks, our free contemporary math textbook comes with online educational resources like LMS course cartridges and a solutions manual. The text also integrates into a number of widely used homework systems. Get started below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Contemporary Math",
+      "authors": ", University of Wisconsin at SuperiorDonna Kirk; , Northern Arizona UniversityBarbara Boschmans; , Northern Arizona UniversityBrian Beaudrie; , Wofford CollegeMatthew Cathey; , Palm Beach State CollegeValeree Falduto; , Texas State UniversityMaureen Gerlofs; , Broward CollegeQuin Hearn; , D’Youville CollegeIan Walters",
+      "product_page_url": "https://openstax.org/details/books/contemporary-mathematics",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Elementary Algebra 2e",
+      "absolute_url": "https://openstax.org/details/books/elementary-algebra-2e",
+      "description": "Our free algebra and prealgebra textbooks are customizable and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Developmental Math",
+      "authors": ", Santa Ana CollegeLynn Marecek; , Formerly of Santa Ana CollegeMaryAnne Anthony-Smith; , Northeast Mississippi Community CollegeAndrea Honeycutt Mathis",
+      "product_page_url": "https://openstax.org/details/books/elementary-algebra-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Intermediate Algebra 2e",
+      "absolute_url": "https://openstax.org/details/books/intermediate-algebra-2e",
+      "description": "Our free algebra and prealgebra textbooks are customizable and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Developmental Math",
+      "authors": ", Santa Ana CollegeLynn Marecek; , Northeast Mississippi Community CollegeAndrea Honeycutt Mathis",
+      "product_page_url": "https://openstax.org/details/books/intermediate-algebra-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Prealgebra 2e",
+      "absolute_url": "https://openstax.org/details/books/prealgebra-2e",
+      "description": "Our free algebra and prealgebra textbooks are customizable and can be accessed anytime, anywhere. Did we also mention that they come with additional resources for educators and students? Check them out below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Developmental Math",
+      "authors": ", Santa Ana CollegeLynn Marecek; , Formerly of Santa Ana CollegeMaryAnne Anthony-Smith; , Northeast Mississippi Community CollegeAndrea Honeycutt Mathis",
+      "product_page_url": "https://openstax.org/details/books/prealgebra-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Precalculus 2e",
+      "absolute_url": "https://openstax.org/details/books/precalculus-2e",
+      "description": "Like our other OpenStax textbooks, our free precalculus textbook can be viewed online and downloaded as a PDF. Explore our precalculus textbook and educational resources — like LMS course cartridges, PowerPoint slides, and an instructor solutions manual — below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Precalculus",
+      "authors": ", Arizona State UniversityJay Abramson; , Palm Beach State CollegeValeree Falduto; , Towson UniversityRachael Gross; , Pierce CollegeDavid Lippman; , Pierce CollegeMelonie Rasmussen; , East Tennessee State UniversityRick Norwood; , Florida State College at JacksonvilleNicholas Belloit; , Formerly of Columbia CollegeHarold Whipple; , Springfield Technical Community CollegeJean-Marie Magnier; Christina Fernandez",
+      "product_page_url": "https://openstax.org/details/books/precalculus-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Principles of Data Science",
+      "absolute_url": "https://openstax.org/details/books/principles-data-science",
+      "description": "Our free Principles of Data Science textbook fits one- or two-semester courses across fields like business, healthcare, finance, and more. It blends real and fictional scenarios, in-depth coverage of data ethics and AI, and hands-on Python examples to make data science both accessible and impactful. Direct download links in the text for datasets, code snippets, and rich practice exercises help you apply core concepts in real-world contexts. Explore the text below!",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Principles of Data Science",
+      "authors": ", Valdosta State UniversityDr. Shaun V. Ault; , University of California San DiegoDr. Soohyun Nam Liao; , Pennsylvania State UniversityLarry Musolino; , Lawrence Technological UniversityWisam Bukaita; , Coastline Community CollegeAeron Zentner",
+      "product_page_url": "https://openstax.org/details/books/principles-data-science",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Algebra 1",
+      "absolute_url": "https://openstax.org/details/books/algebra-1",
+      "description": "Our secondary math textbooks are free, customizable, and can be viewed online and downloaded as a PDF. Explore our free secondary math textbooks and supporting resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Secondary Math",
+      "authors": ", Santa Ana CollegeLynn Marecek; , Formerly of Santa Ana CollegeMaryAnne Anthony-Smith; , Northeast Mississippi Community CollegeAndrea Honeycutt Mathis; , Arizona State UniversityJay Abramson; , St. Louis Community CollegeSharon North; , University of Central ArkansasAmy Baldwin; , OpenStax, Rice UniversityAlyssa Howell",
+      "product_page_url": "https://openstax.org/details/books/algebra-1",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Statistics",
+      "absolute_url": "https://openstax.org/details/books/statistics",
+      "description": "Our secondary math textbooks are free, customizable, and can be viewed online and downloaded as a PDF. Explore our free secondary math textbooks and supporting resources below.",
+      "license": "Creative Commons Attribution License v4",
+      "subject": "Secondary Math",
+      "authors": ", De Anza CollegeBarbara Illowsky; , De Anza CollegeSusan Dean; , Nazareth CollegeDaniel Birmajer; , Kentucky Wesleyan CollegeBryan Blount; , Rollins CollegeSheri Boyd; , Prescott CollegeMatthew Einsohn; , Marist CollegeJames Helmreich; , Collin County Community CollegeLynette Kenyon; , Viterbo UniversitySheldon Lee; , Maine Maritime AcademyJeff Taub",
+      "product_page_url": "https://openstax.org/details/books/statistics",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Introductory Business Statistics 2e",
+      "absolute_url": "https://openstax.org/details/books/introductory-business-statistics-2e",
+      "description": "Our college and high school statistics textbooks are free, customizable, and can be viewed online and downloaded as a PDF. Explore our free statistics textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Statistics",
+      "authors": ", The University of OklahomaAlexander Holmes; , De Anza CollegeBarbara Illowsky; , De Anza CollegeSusan Dean; , West Los Angeles CollegeNancy Foreman; , Federal Reserve Bank of Kansas CityKevin Hadley",
+      "product_page_url": "https://openstax.org/details/books/introductory-business-statistics-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    },
+    {
+      "title": "Introductory Statistics 2e",
+      "absolute_url": "https://openstax.org/details/books/introductory-statistics-2e",
+      "description": "Our college and high school statistics textbooks are free, customizable, and can be viewed online and downloaded as a PDF. Explore our free statistics textbooks and educational resources below.",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike License v4",
+      "subject": "Statistics",
+      "authors": ", De Anza CollegeBarbara Illowsky; , De Anza CollegeSusan Dean; , Nazareth CollegeDaniel Birmajer; , Kentucky Wesleyan CollegeBryan Blount; , Rollins CollegeSheri Boyd; , Prescott CollegeMatthew Einsohn; , West Los Angeles CollegeNancy Foreman; , Marist CollegeJames Helmreich; , Collin County Community CollegeLynette Kenyon; , Viterbo UniversitySheldon Lee; , Maine Maritime AcademyJeff Taub",
+      "product_page_url": "https://openstax.org/details/books/introductory-statistics-2e",
+      "input": {
+        "url": "https://openstax.org/search?q=fourier%20transform"
+      }
+    }
+  ]
+}

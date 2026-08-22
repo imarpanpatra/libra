@@ -1,0 +1,18 @@
+{
+  "sourceId": "openstax",
+  "collectorId": "c_mt3dz4rr179tawowyz",
+  "topics": [
+    "fourier transform",
+    "photosynthesis"
+  ],
+  "verdict": "ignoring-query",
+  "overlap": 1,
+  "firstRowCount": 33,
+  "secondRowCount": 33,
+  "sharedExamples": [
+    "https://openstax.org/details/books/additive-manufacturing-essentials",
+    "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "https://openstax.org/details/books/astronomy-2e"
+  ],
+  "summary": "100% of results are identical across two unrelated topics. The collector is returning the same set regardless of what was searched for, so its output is well-formed and does not answer the query."
+}

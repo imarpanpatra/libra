@@ -1,0 +1,446 @@
+{
+  "runId": "run_20260821215848_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "photosynthesis",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=photosynthesis",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T21:58:48.889Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "title",
+        "message": "'title' is empty in 1 of 20 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 1,
+          "totalRows": 20,
+          "observed": "95%",
+          "expected": ">= 100%"
+        }
+      },
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "url",
+        "message": "'url' is empty in 1 of 20 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 1,
+          "totalRows": 20,
+          "observed": "95%",
+          "expected": ">= 100%"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 0.95,
+        "url": 0.95,
+        "licence": 0.95,
+        "summary": 0.95,
+        "authors": 0.95,
+        "year": 0.95
+      },
+      "uniformity": {
+        "title": 0.10526315789473684,
+        "url": 0.10526315789473684,
+        "licence": 1,
+        "summary": 0.10526315789473684,
+        "authors": 0.15789473684210525,
+        "year": 0.21052631578947367
+      }
+    }
+  },
+  "healPrompt": "The MIT OpenCourseWare scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"title\" is empty in 1/20 rows (95% filled, expected >= 100%). Find where that value now lives on the page and extract it again. 2) Field \"url\" is empty in 1/20 rows (95% filled, expected >= 100%). Find where that value now lives on the page and extract it again.",
+  "rows": [
+    {
+      "course_title": "Water Quality Control",
+      "course_url": "https://ocw.mit.edu/courses/1-77-water-quality-control-spring-2006/",
+      "course_number": "1.77",
+      "description": "The course material emphasizes mathematical models for predicting distribution and fate of effluents discharged into lakes, reservoirs, rivers, estuaries, and oceans. It also focuses on formulation and structure of models as well as analytical and simple numerical solution techniques. Also discussed are the role of element cycles, such as oxygen, nitrogen, and phosphorus, as water quality indicators; offshore outfalls and diffusion; salinity intrusion in estuaries; and thermal stratification, eutrophication, and sedimentation processes in lakes and reservoirs. This course is a core requirement for the Environmental MEng program.",
+      "summary": "The course material emphasizes mathematical models for predicting distribution and fate of effluents discharged into lakes, reservoirs, rivers, estuaries, and oceans.",
+      "instructors": [
+        "Dr. Eric Adams",
+        "Dr. Eric Adams"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/1-77-water-quality-control-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Organic Optoelectronics",
+      "course_url": "https://ocw.mit.edu/courses/6-973-organic-optoelectronics-spring-2003/",
+      "course_number": "6.973",
+      "description": "The course examines optical and electronic processes in organic molecules and polymers that govern the behavior of practical organic optoelectronic devices. Electronic structure of a single organic molecule is used as a guide to the electronic behavior of organic aggregate structures. Emphasis is placed on the use of organic thin films in active organic devices including organic LEDs, solar cells, photodetectors, transistors, chemical sensors, memory cells, electrochromic devices, as well as xerography and organic non-linear optics. How to reach the ultimate miniaturization limit of molecular electronics and related nanoscale patterning techniques of organic materials will also be discussed. The class encompasses three laboratory sessions during which the students will practice the use of select vacuum and non-vacuum organic deposition techniques by making their own active organic devices.",
+      "summary": "The course examines optical and electronic processes in organic molecules and polymers that govern the behavior of practical organic optoelectronic devices.",
+      "instructors": [
+        "Prof. Vladimir Bulovic",
+        "Prof. Vladimir Bulovic"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/6-973-organic-optoelectronics-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Fundamentals of Biology",
+      "course_url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/",
+      "course_number": "7.01SC",
+      "description": "_Fundamentals of Biology_ focuses on the basic principles of biochemistry, molecular biology, genetics, and recombinant DNA. These principles are necessary to understanding the basic mechanisms of life and anchor the biological knowledge that is required to understand many of the challenges in everyday life, from human health and disease to loss of biodiversity and environmental quality.\n##### Course Format\n\n* * *\n\n[![Click to get started.](/images/button_start.png)](pages/syllabus) This course has been designed for independent study. It consists of four units, one for each topic. The units can be used individually or in combination. The materials for each unit include:\n\n*   **Lecture Videos** by MIT faculty.\n*   Learning activities, including **Interactive Concept Quizzes**, designed to reinforce main concepts from lectures.\n*   **Problem Sets** you do on your own and check your answers against the **Solutions** when you're done.\n*   **Problem Solving Video** help sessions taught by experienced MIT Teaching Assistants.\n*   Lists of important **Terms and Definitions.**\n*   **Suggested Topics and Links** for further study.\n*   **Exams** with **Solution Keys.**\n\n##### Content Development\n\n* * *\n\nEric Lander  \nRobert Weinberg  \nTyler Jacks  \nHazel Sive\n\nGraham Walker  \nSallie Chisholm  \nDr. Michelle Mischke",
+      "summary": "_Fundamentals of Biology_ focuses on the basic principles of biochemistry, molecular biology, genetics, and recombinant DNA.",
+      "instructors": [
+        "Prof. Eric Lander",
+        "Prof. Robert Weinberg",
+        "Prof. Tyler Jacks",
+        "Prof. Hazel Sive",
+        "Prof. Graham Walker",
+        "Prof. Sallie Chisholm",
+        "Dr. Michelle Mischke",
+        "Prof. Eric Lander",
+        "Prof. Robert Weinberg",
+        "Prof. Tyler Jacks",
+        "Prof. Hazel Sive",
+        "Prof. Graham Walker",
+        "Prof. Sallie Chisholm",
+        "Dr. Michelle Mischke"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2011",
+      "product_page_url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Architecture Design Fundamentals I: Nano-Machines",
+      "course_url": "https://ocw.mit.edu/courses/4-112-architecture-design-fundamentals-i-nano-machines-fall-2012/",
+      "course_number": "4.112",
+      "description": "This is the second undergraduate architecture design studio, which introduces design logic and skills that enable design thinking, representation, and development. Through the lens of nano-scale machines, technologies, and phenomena, students are asked to explore techniques for describing form, space, and architecture. Exercises encourage various connotations of the \"machine\" and challenge students to translate conceptual strategies into more integrated design propositions through both digital and analog means.",
+      "summary": "This is the second undergraduate architecture design studio, which introduces design logic and skills that enable design thinking, representation, and development.",
+      "instructors": [
+        "Skylar Tibbits",
+        "Skylar Tibbits"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/4-112-architecture-design-fundamentals-i-nano-machines-fall-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Modeling Environmental Complexity",
+      "course_url": "https://ocw.mit.edu/courses/12-086-modeling-environmental-complexity-fall-2014/",
+      "course_number": "12.086",
+      "description": "This course provides an introduction to the study of environmental phenomena that exhibit both organized structure and wide variability—i.e., complexity. Through focused study of a variety of physical, biological, and chemical problems in conjunction with theoretical models, we learn a series of lessons with wide applicability to understanding the structure and organization of the natural world. Students also learn how to construct minimal mathematical, physical, and computational models that provide informative answers to precise questions.\n\nThis course is appropriate for advanced undergraduates. Beginning graduate students are encouraged to register for 12.586 (graduate version of 12.086). Students taking the graduate version complete different assignments.",
+      "summary": "This course provides an introduction to the study of environmental phenomena that exhibit both organized structure and wide variability—i.e., complexity.",
+      "instructors": [
+        "Prof. Daniel Rothman",
+        "Prof. Daniel Rothman"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/12-086-modeling-environmental-complexity-fall-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Quantum Theory of Radiation Interactions",
+      "course_url": "https://ocw.mit.edu/courses/22-51-quantum-theory-of-radiation-interactions-fall-2012/",
+      "course_number": "22.51",
+      "description": "This subject introduces the key concepts and formalism of quantum mechanics and their relevance to topics in current research and to practical applications. Starting from the foundation of quantum mechanics and its applications in simple discrete systems, it develops the basic principles of interaction of electromagnetic radiation with matter.\n\nTopics covered are composite systems and entanglement, open system dynamics and decoherence, quantum theory of radiation, time-dependent perturbation theory, scattering and cross sections. Examples are drawn from active research topics and applications, such as quantum information processing, coherent control of radiation-matter interactions, neutron interferometry and magnetic resonance.",
+      "summary": "This subject introduces the key concepts and formalism of quantum mechanics and their relevance to topics in current research and to practical applications.",
+      "instructors": [
+        "Prof. Paola Cappellaro",
+        "Prof. Paola Cappellaro"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/22-51-quantum-theory-of-radiation-interactions-fall-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Modeling Environmental Complexity",
+      "course_url": "https://ocw.mit.edu/courses/12-086-modeling-environmental-complexity-fall-2014/",
+      "course_number": "12.086",
+      "description": "This course provides an introduction to the study of environmental phenomena that exhibit both organized structure and wide variability—i.e., complexity. Through focused study of a variety of physical, biological, and chemical problems in conjunction with theoretical models, we learn a series of lessons with wide applicability to understanding the structure and organization of the natural world. Students also learn how to construct minimal mathematical, physical, and computational models that provide informative answers to precise questions.\n\nThis course is appropriate for advanced undergraduates. Beginning graduate students are encouraged to register for 12.586 (graduate version of 12.086). Students taking the graduate version complete different assignments.",
+      "summary": "This course provides an introduction to the study of environmental phenomena that exhibit both organized structure and wide variability—i.e., complexity.",
+      "instructors": [
+        "Prof. Daniel Rothman",
+        "Prof. Daniel Rothman"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/12-086-modeling-environmental-complexity-fall-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      },
+      "error": "Crawler error: Navigation failed for https://ocw.mit.edu/courses/12-097-chemical-investigations-of-boston-harbor-january-iap-2006/: too many requests"
+    },
+    {
+      "course_title": "Ecology I: The Earth System",
+      "course_url": "https://ocw.mit.edu/courses/1-018j-ecology-i-the-earth-system-fall-2009/",
+      "course_number": "1.018J",
+      "description": "We will cover fundamentals of ecology, considering Earth as an integrated dynamic system. Topics include coevolution of the biosphere, geosphere, atmosphere and oceans; photosynthesis and respiration; the hydrologic, carbon and nitrogen cycles. We will examine the flow of energy and materials through ecosystems; regulation of the distribution and abundance of organisms; structure and function of ecosystems, including evolution and natural selection; metabolic diversity; productivity; trophic dynamics; models of population growth, competition, mutualism and predation. This course is designated as Communication-Intensive; instruction and practice in oral and written communication provided. Biology is a recommended prerequisite.",
+      "summary": "We will cover fundamentals of ecology, considering Earth as an integrated dynamic system.",
+      "instructors": [
+        "Prof. Edward DeLong",
+        "Prof. Penny Chisholm",
+        "Prof. Edward DeLong",
+        "Prof. Penny Chisholm"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/1-018j-ecology-i-the-earth-system-fall-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Genomics, Computing, Economics, and Society",
+      "course_url": "https://ocw.mit.edu/courses/hst-510-genomics-computing-economics-and-society-fall-2005/",
+      "course_number": "HST.510",
+      "description": "This course will focus on understanding aspects of modern technology displaying exponential growth curves and the impact on global quality of life through a weekly updated class project integrating knowledge and providing practical tools for political and business decision-making concerning new aspects of bioengineering, personalized medicine, genetically modified organisms, and stem cells. Interplays of economic, ethical, ecological, and biophysical modeling will be explored through multi-disciplinary teams of students, and individual brief reports.",
+      "summary": "This course will focus on understanding aspects of modern technology displaying exponential growth curves and the impact on global quality of life thr...",
+      "instructors": [
+        "Dr. George Church",
+        "Jeremy Zucker",
+        "Shawn Douglas",
+        "Alexander Wait",
+        "Dr. George Church",
+        "Jeremy Zucker",
+        "Shawn Douglas",
+        "Alexander Wait"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/hst-510-genomics-computing-economics-and-society-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Theoretical Environmental Analysis",
+      "course_url": "https://ocw.mit.edu/courses/12-009j-theoretical-environmental-analysis-spring-2015/",
+      "course_number": "12.009J",
+      "description": "This course analyzes cooperative processes that shape the natural environment, now and in the geologic past. It emphasizes the development of theoretical models that relate the physical and biological worlds, the comparison of theory to observational data, and associated mathematical methods.",
+      "summary": "This course analyzes cooperative processes that shape the natural environment, now and in the geologic past.",
+      "instructors": [
+        "Prof. Daniel Rothman",
+        "Prof. Daniel Rothman"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/12-009j-theoretical-environmental-analysis-spring-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Environmental Microbiology",
+      "course_url": "https://ocw.mit.edu/courses/1-89-environmental-microbiology-fall-2004/",
+      "course_number": "1.89",
+      "description": "This class provides a general introduction to the diverse roles of microorganisms in natural and artificial environments. It will cover topics including: cellular architecture, energetics, and growth; evolution and gene flow; population and community dynamics; water and soil microbiology; biogeochemical cycling; and microorganisms in biodeterioration and bioremediation.",
+      "summary": "This class provides a general introduction to the diverse roles of microorganisms in natural and artificial environments.",
+      "instructors": [
+        "Prof. Martin Polz",
+        "Prof. Martin Polz"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/1-89-environmental-microbiology-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Principles of Chemical Science",
+      "course_url": "https://ocw.mit.edu/courses/5-112-principles-of-chemical-science-fall-2005/",
+      "course_number": "5.112",
+      "description": "5.112 is an introductory chemistry course for students with an unusually strong background in chemistry. Knowledge of calculus equivalent to MIT course 18.01 is recommended. Emphasis is on basic principles of atomic and molecular electronic structure, thermodynamics, acid-base and redox equilibria, chemical kinetics, and catalysis. The course also covers applications of basic principles to problems in metal coordination chemistry, organic chemistry, and biological chemistry.",
+      "summary": "5.112 is an introductory chemistry course for students with an unusually strong background in chemistry.",
+      "instructors": [
+        "Prof. Christopher Cummins",
+        "Prof. Sylvia Ceyer",
+        "Prof. Christopher Cummins",
+        "Prof. Sylvia Ceyer"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/5-112-principles-of-chemical-science-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Aquatic Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/1-76-aquatic-chemistry-fall-2005/",
+      "course_number": "1.76",
+      "description": "This course details the quantitative treatment of chemical processes in aquatic systems such as lakes, oceans, rivers, estuaries, groundwaters, and wastewaters. It includes a brief review of chemical thermodynamics that is followed by discussion of acid-base, precipitation-dissolution, coordination, and reduction-oxidation reactions. Emphasis is on equilibrium calculations as a tool for understanding the variables that govern the chemical composition of aquatic systems and the fate of inorganic pollutants.\n\nThis course is offered through The {{% resource_link \"6e02d951-9098-4e53-aade-502d0839ffa9\" \"MIT/WHOI Joint Program\" %}}. The MIT/WHOI Joint Program is one of the premier marine science graduate programs in the world. It draws on the complementary strengths and approaches of two great institutions: the Massachusetts Institute of Technology (MIT) and the Woods Hole Oceanographic Institution (WHOI).",
+      "summary": "This course details the quantitative treatment of chemical processes in aquatic systems such as lakes, oceans, rivers, estuaries, groundwaters, and wastewaters.",
+      "instructors": [
+        "Dr. Jeff Seewald",
+        "Dr. Jim Moffett",
+        "Dr. Meg Tivey",
+        "Dr. Jeff Seewald",
+        "Dr. Jim Moffett",
+        "Dr. Meg Tivey"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/1-76-aquatic-chemistry-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Cellular Solids: Structure, Properties and Applications",
+      "course_url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/",
+      "course_number": "3.054",
+      "description": "This course reviews the processing and structure of cellular materials as they are created from polymers, metals, ceramics, glasses, and composites, develops models for the mechanical behavior of cellular solids, and shows how the unique properties of honeycombs and foams are exploited in applications such as lightweight structural panels, energy absorption devices and thermal insulation. The applications of cellular solids in medicine include increased fracture risk due to trabecular bone loss in patients with osteoporosis, the development of metal foam coatings for orthopaedic implants, and designing porous scaffolds for tissue engineering that mimic the extracellular matrix. Modelling of cellular materials applied to natural materials and biomimicking is explored. Students taking the graduate version of the class are required to complete additional assignments.",
+      "summary": "This course reviews the processing and structure of cellular materials as they are created from polymers, metals, ceramics, glasses, and composites, d...",
+      "instructors": [
+        "Lorna Gibson",
+        "Lorna Gibson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate Graduate",
+      "term": "Spring 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Advanced Seminar in Geology and Geochemistry: Organic Geochemistry",
+      "course_url": "https://ocw.mit.edu/courses/12-491-advanced-seminar-in-geology-and-geochemistry-organic-geochemistry-fall-2005/",
+      "course_number": "12.491",
+      "description": "12.491 is a seminar focusing on problems of current interest in geology and geochemistry. For Fall 2005, the topic is organic geochemistry. Lectures and readings cover recent research in the development and properties of organic matter.",
+      "summary": "12.491 is a seminar focusing on problems of current interest in geology and geochemistry.",
+      "instructors": [
+        "Prof. Roger Summons",
+        "Prof. Roger Summons"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/12-491-advanced-seminar-in-geology-and-geochemistry-organic-geochemistry-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Marine Isotope Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/",
+      "course_number": "12.744",
+      "description": "The objective of this course is to develop an understanding of principles of marine isotope geochemistry, its systematics, and its application to the study of the behavior and history of the oceans within the earth system. The emphasis is on developing the underlying concepts and theory as well as proficiency in working with practical isotope systems. The course is divided into four sections: nuclear systematics, Earth formation and evolution, stable isotopes, and applications to the ocean system.",
+      "summary": "The objective of this course is to develop an understanding of principles of marine isotope geochemistry, its systematics, and its application to the...",
+      "instructors": [
+        "Dr. Bernhard Peucker-Ehrenbrink",
+        "Dr. Bill Jenkins",
+        "Kyrstin Fornace",
+        "Dr. Bernhard Peucker-Ehrenbrink",
+        "Dr. Bill Jenkins",
+        "Kyrstin Fornace"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Fundamentals of Advanced Energy Conversion",
+      "course_url": "https://ocw.mit.edu/courses/2-60j-fundamentals-of-advanced-energy-conversion-spring-2020/",
+      "course_number": "2.60J",
+      "description": "This course covers fundamentals of thermodynamics, chemistry, and transport applied to energy systems. Topics include analysis of energy conversion and storage in thermal, mechanical, chemical, and electrochemical processes in power and transportation systems, with emphasis on efficiency, performance, and environmental impact. Applications include fuel reforming and alternative fuels, hydrogen, fuel cells and batteries, combustion, catalysis, combined and hybrid power cycles using fossil, nuclear and renewable resources.",
+      "summary": "This course covers fundamentals of thermodynamics, chemistry, and transport applied to energy systems.",
+      "instructors": [
+        "Prof. Ahmed F. Ghoniem",
+        "Prof. Ahmed F. Ghoniem"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2020",
+      "product_page_url": "https://ocw.mit.edu/courses/2-60j-fundamentals-of-advanced-energy-conversion-spring-2020/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Introduction to Biological Engineering Design",
+      "course_url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/",
+      "course_number": "20.020",
+      "description": "This class is a project-based introduction to the engineering of synthetic biological systems. Throughout the term, students develop projects that are responsive to real-world problems of their choosing, and whose solutions depend on biological technologies. Lectures, discussions, and studio exercises will introduce (1) components and control of prokaryotic and eukaryotic behavior, (2) DNA synthesis, standards, and abstraction in biological engineering, and (3) issues of human practice, including biological safety; security; ownership, sharing, and innovation; and ethics. Enrollment preference is given to freshmen.\n\nThis subject was originally developed and first taught in Spring 2008 by Drew Endy and Natalie Kuldell. Many of Drew's materials are used in this Spring 2009 version, and are included with his permission.\n\nThis OCW Web site is based on the OpenWetWare class Wiki, found at {{% resource_link \"51d3dbcb-2e4b-44ee-a6d9-cb81c657430c\" \"OpenWetWare: 20.020 (S09)\" %}}",
+      "summary": "This class is a project-based introduction to the engineering of synthetic biological systems.",
+      "instructors": [
+        "Dr. Natalie Kuldell",
+        "Prof. Andrew Endy",
+        "Dr. Natalie Kuldell",
+        "Prof. Andrew Endy"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    },
+    {
+      "course_title": "Systems Microbiology",
+      "course_url": "https://ocw.mit.edu/courses/20-106j-systems-microbiology-fall-2006/",
+      "course_number": "20.106J",
+      "description": "This course covers introductory microbiology from a systems perspective, considering microbial diversity, population dynamics, and genomics. Emphasis is placed on the delicate balance between microbes and humans, and the changes that result in the emergence of infectious diseases and antimicrobial resistance. The case study approach covers such topics as vaccines, toxins, biodefense, and infections including Legionnaire’s disease, tuberculosis, Helicobacter pylori, and plague.",
+      "summary": "This course covers introductory microbiology from a systems perspective, considering microbial diversity, population dynamics, and genomics.",
+      "instructors": [
+        "Prof. David Schauer",
+        "Prof. Edward DeLong",
+        "Prof. David Schauer",
+        "Prof. Edward DeLong"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/20-106j-systems-microbiology-fall-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=photosynthesis"
+      }
+    }
+  ]
+}

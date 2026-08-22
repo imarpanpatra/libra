@@ -1,0 +1,306 @@
+# Libra
+
+**Every topic, from school desk to research desk.**
+
+Type one concept and get a *climb*, not a search results page: a school-level
+explainer, then an undergraduate chapter, then university course material, then
+a survey paper, then the primary source the field is built on. Every rung shows
+the licence, and every value links back to the page it was scraped from.
+
+Built for the [Into the Scrape-Verse](https://www.wemakedevs.org/hackathons/scrape-verse)
+hackathon on Bright Data Scraper Studio.
+
+```
+🏫  School        Digital Signal Processing/Continuous-Time Fourier Transform   CC BY-SA 4.0
+📗  Undergraduate  —
+🎓  University     Fourier Analysis · MIT OpenCourseWare
+📄  Survey         …
+🔬  Seminal        Combinatorics of the Fourier transform · arXiv               CC BY 4.0
+```
+
+---
+
+## Run it in thirty seconds, with no account
+
+```bash
+npm install
+npm run dev
+```
+
+Open <http://localhost:5173>.
+
+**No Bright Data credentials are required and no sign-up exists anywhere in the
+product.** Libra boots from real collector output committed under `fixtures/`,
+so you are looking at genuine scraped data, checked by the same code that runs
+in live mode. Add a token later if you want to drive the collectors yourself.
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | API on :8787 and web client on :5173 |
+| `npm test` | 70 unit tests, no network |
+| `npm run check` | Source-eligibility gate, typecheck, tests |
+| `npm run lint:sources` | Fails the build if any source breaks the hackathon rules |
+| `npm run collect -- --source arxiv --topic "fourier transform"` | Run a collector and check its output |
+| `npm run heal -- --source arxiv` | The evidence-gated heal loop |
+| `npm run check:query -- --source openstax` | Ask a collector two unrelated questions and see whether it notices |
+
+---
+
+## The problem this is actually about
+
+Every submission in a scraping hackathon can tell you when a scraper *breaks*.
+A field comes back `null`, an alert fires, someone fixes it.
+
+The failures that destroy data pipelines are the ones that **don't** come back
+null. The scraper still returns a beautifully shaped row, every field populated,
+row count normal — and the values are wrong. Nothing alerts, because by every
+conventional measure the run is healthy.
+
+Libra was built around catching that, and the sources proved the point on the
+very first run. These are all real, none staged:
+
+| Source | What it returned | Why nothing would have caught it |
+| --- | --- | --- |
+| **arXiv** | `license` = `"view license"` on **50 of 50** rows | 100% fill rate. That string is the anchor text of the licence *link*. |
+| **arXiv** | `https://arxiv.org/abs/arXiv:2608.16361` | A valid URL, on the right host, and a 404 on every row. |
+| **MIT OCW** | `license` = `"Creative Commons License"` on **20 of 20** | Populated, plausible, and names no clauses or version — useless for deciding reuse. |
+| **OpenStax** | 33 rows containing only a URL | A client-rendered React app; the collector found the cards and read nothing inside them. |
+
+Three of those four have a 100% fill rate. A null check sees nothing wrong with
+any of them.
+
+### Why licence is the field that matters
+
+Libra tells a student or a teacher whether they may legally reuse something. So
+the dangerous failure is not a missing licence — it is a **confidently wrong**
+one. A site-wide notice from the page footer gets captured as if it were the
+resource's own licence, every row looks healthy, and Libra tells a teacher they
+may redistribute something they may not.
+
+That is the failure this project is built to prevent, which is why licence
+handling refuses to guess:
+
+- An unmappable licence string resolves to `unknown` with no reuse claim, never
+  to a permissive guess.
+- A licence read from a site-wide statement rather than the resource itself is
+  marked **"check first"** and never earns a reuse badge, even when the licence
+  is permissive. Wikibooks is genuinely all CC BY-SA, and it still does not get
+  the badge, because that value was never shown to apply to the individual page.
+- `nonexclusive-distrib` — arXiv's own licence — grants *arXiv* distribution
+  rights and the reader none, so it makes no reuse claim.
+
+---
+
+## How it works
+
+```
+sources.yaml ──► Scraper Studio collector ──► canonical field names
+                                                     │
+                                                     ▼
+                                        contracts/<source>.yaml
+                                                     │
+                                                the oracle
+                                                     │
+                                    pass ────────────┴──────────── fail
+                                     │                              │
+                                     ▼                              ▼
+                              fixtures/ + ladder            heal prompt built
+                                                            from the evidence
+                                                                    │
+                                                                    ▼
+                                                       heal → approval gate
+                                                                    │
+                                                       verify the PREVIEW
+                                                                    │
+                                                    promote ────────┴──── reject
+```
+
+### The oracle
+
+Eight checks in `packages/core/src/oracle/`, run against every collector's
+output. The interesting ones are not the null checks:
+
+- **`template_constant`** — one value dominates a column, so it is page
+  furniture rather than extracted data. This is what caught `"view license"`
+  ×50 and `"Creative Commons License"` ×20.
+- **`pattern_mismatch`** — the value is well formed and still wrong. This is
+  what caught `arxiv.org/abs/arXiv:2608.16361`: valid URL, correct host, 404.
+- **`extraction_collapse`** — rows came back and *every* contracted field is
+  empty in all of them. Reported as one systemic failure rather than one
+  finding per column, because that changes the repair: four findings each
+  saying "find this field again" send the healer hunting four selectors, while
+  one saying "you are matching containers and reading nothing out of them"
+  points at the actual defect. This is what OpenStax does.
+- **`boilerplate_value`** — `Loading…`, `404`, a cookie banner captured as
+  content.
+- **`foreign_host`** — a listing that started yielding advertiser links.
+- Plus row-count, schema/bounds, fill-rate and drift-against-last-healthy-run.
+
+Contracts declare tolerances, and both directions matter. `maxUniformity: 1.0`
+opts a field out where uniformity is *correct* — every Project Gutenberg work
+really is public domain. `maxViolationRate` keeps five odd rows in three hundred
+from failing a healthy run, because a needless heal costs real money and fifteen
+minutes.
+
+### The heal loop
+
+`scripts/heal-loop.ts`. The design rests on one refusal: **it never passes
+`--auto-approve`.**
+
+1. Run production, check against the contract.
+2. On failure, build a heal prompt **from the findings** — field names, measured
+   rates and up to three real offending values, inside the CLI's 1000-character
+   budget, errors first and worst-affected first. Never "the scraper is broken".
+3. `bdata scraper heal` stops at the approval gate.
+4. Check the **proposed template's own preview** against the same contract.
+5. Approve and save only if the previously-failing checks clear. Otherwise
+   reject, and production is untouched.
+
+Step 4 is the one usually missing. A heal that "succeeded" has demonstrated that
+the AI produced a diff, not that the diff is correct.
+
+**This ran for real.** Full transcript in
+[`artifacts/heal-loop-arxiv.log`](artifacts/heal-loop-arxiv.log):
+
+```
+production: FAIL — licence identical in 50/50, url off-pattern in 50/50
+  ↓ heal prompt, 716/1000 chars, written from the evidence
+  ↓ heal → awaiting_approval
+  ↓ preview: [FIXED] template_constant  [FIXED] pattern_mismatch
+Decision: APPROVE and save to production → Bright Data reports: done
+```
+
+Re-running the collector afterwards: URLs clean, and `licence` now spreads
+across `by/4.0` ×18, `nonexclusive-distrib/1.0` ×23, `by-nc-sa/4.0` ×3,
+`by-nc-nd/4.0` ×3. The oracle passes it with **no findings**.
+
+---
+
+## Three things we learned the hard way
+
+All three cost real time, and all three are worth reporting upstream.
+
+**1. `--version dev` is silently swallowed.** The CLI registers a program-level
+`-v, --version`, and in the space-separated form it wins over the `scraper run`
+subcommand's identically-named option: the process prints `0.3.5`, exits 0, and
+runs nothing. `--version=dev` binds correctly. Verified against
+`@brightdata/cli` 0.3.5, and documented at the call site in
+`packages/brightdata/src/cli.ts`.
+
+**2. A healed template cannot be run before it is approved.** Our first design
+verified fixes by running `--version=dev` before the approval gate. That returns
+the *current production* output, because a heal is written to draft only once
+accepted. The loop compared a good fix against unfixed output, saw the original
+failures unchanged, and rejected it. The preview returned with the approval gate
+is the only pre-decision evidence there is, so that is what the loop now judges.
+
+**3. One refactor job per collector, and an abandoned heal blocks the next
+one.** A heal sitting at the approval gate keeps holding the collector's
+refactor slot, and a later heal gets `409 Another refactor job is still in
+progress` rather than being queued. `bdata scraper approve <id> --reject`
+releases it. Encoded as `BrightDataConflictError`, whose message says exactly
+that.
+
+This one also exposed a bug of our own worth admitting: the first version of
+`classifyCliFailure` matched a bare `401` anywhere in stderr and reported "not
+authenticated" for what was actually a 409 — then discarded the original text,
+so the real cause was unrecoverable. Every branch now keeps the raw stderr.
+Classification is a guess about cause; throwing away the evidence turns a wrong
+guess into a dead end.
+
+---
+
+## Searching never spends credits
+
+Worth stating plainly, because it is an architectural decision rather than an
+accident: **no request to the API can cost money.**
+
+Serving a ladder reads collector output committed under `fixtures/`. It never
+calls Bright Data. Collection is an operator action — the CLI scripts or the
+nightly CI job — and the web client has no way to ask for one.
+
+That is what makes the no-auth decision defensible. Running a collector costs
+one page load per result, so an unauthenticated endpoint that collected on
+demand would be a stranger's billing form. A judge can search this site all day
+and the balance will not move.
+
+The visible consequence is that a topic nobody has collected shows a distinct
+state saying so, rather than five empty rungs. Those two emptinesses mean
+opposite things — "the open web has no accessible material on this" versus
+"Libra never looked" — and asserting the first when the truth is the second
+would be the same confident wrongness the oracle exists to catch, committed by
+the product itself.
+
+## Rules compliance
+
+Every source is declared in [`sources.yaml`](sources.yaml) with a complete
+eligibility record, and **`npm run lint:sources` fails the build** if any source
+lacks one. The rules are enforced by CI rather than remembered.
+
+- **Public data only.** Catalogue metadata and links. Libra never stores the
+  works themselves.
+- **No government sites.** Checked on the *operator*, not the domain suffix,
+  because `.org` tells you nothing. Public and state-run universities are
+  treated as government-adjacent and excluded on purpose — LibreTexts, the Open
+  Textbook Library and CORE are all openly licensed and all left out for this
+  reason. NCERT, SWAYAM, NPTEL and PubMed are excluded outright.
+- **No login walls, no paywalls, no personal data.** Author names on published
+  scholarship are bibliographic credit, not personal data.
+- Sources kept: Khan Academy, Wikibooks, OpenStax (Rice), Project Gutenberg,
+  MIT OpenCourseWare, OER Commons, arXiv (Cornell), Open Library — every
+  operator an independent non-profit or a private university.
+
+The exclusions are served at `/api/sources` and shown in the UI, because "we
+only use eligible sources" is a claim and a list of what was rejected is
+evidence.
+
+## AI usage disclosure
+
+This project was built with AI assistance (Claude Code) over the hackathon week,
+as the rules permit and require to be disclosed. Architecture, the oracle's
+check design, contract tolerances and every judgement call about licence
+semantics were reviewed and decided by the author; the two CLI findings above
+were discovered by debugging real failures, not generated. All 70 tests were
+written to fail first against real collector output.
+
+## Data ethics
+
+Libra stores metadata and links, never content. It collects only openly licensed
+or public-domain material, refuses to make a reuse claim it cannot support, and
+respects that a licence stated for a site is not a licence stated for a page.
+
+---
+
+## Layout
+
+```
+packages/core/        domain model, contracts, oracle, ladder — pure, 70 tests
+packages/brightdata/  typed Scraper Studio client: CLI wrapper + /dca REST
+apps/api/             HTTP API. No auth, by design
+apps/web/             React client: the ladder, the reliability console
+contracts/            one extraction contract per source
+fixtures/             real collector output — what makes the no-credentials boot work
+samples/              example structured output
+scripts/              collect, heal, source-eligibility gate
+artifacts/            run logs and heal journals from the real runs above
+```
+
+## Collectors
+
+| Source | Collector ID | State |
+| --- | --- | --- |
+| MIT OpenCourseWare | `c_mt3dz8zmbpycb37k9` | licence + summary healing |
+| arXiv | `c_mt3dzcrp2i2guowbyl` | **healed and promoted**, oracle passes |
+| Wikibooks | `c_mt3dzggmdeu29ijkh` | oracle passes |
+| OpenStax | `c_mt3dz4rr179tawowyz` | failing — extracts no fields |
+
+Going live:
+
+```bash
+npx -p @brightdata/cli bdata login --device
+cp .env.example .env      # set BRIGHTDATA_API_KEY, LIBRA_MODE=LIVE
+npm run collect -- --source arxiv --topic "quantum entanglement"
+```
+
+Scraper generation takes 5–25 minutes and Bright Data caps concurrent AI jobs at
+three; the CLI backs off and retries on the 429.

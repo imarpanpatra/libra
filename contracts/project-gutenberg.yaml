@@ -1,0 +1,60 @@
+# Extraction contract for the Project Gutenberg collector.
+#
+# Written against the collector's first real run (25 rows for "optics",
+# 2026-08-23).
+#
+# Two things about this source shape the contract:
+#
+#   minFillRate 0.7 - Gutenberg's search returns catalogue entries whose detail
+#     pages do not resolve; 7 of 25 rows came back carrying an `error_code`
+#     rather than a book. That is the source's own catalogue drift, not a
+#     selector problem, and healing cannot fix it. Rows without a title are
+#     dropped before they reach a ladder, so the floor here exists to catch a
+#     REAL regression rather than to punish a known and stable 28%.
+#
+#   licence maxUniformity 1.0 - every work in this archive is public domain, so
+#     an identical licence on every row is correct data. This is the same
+#     exemption Wikibooks gets, for the same reason, and the opposite of the
+#     arXiv case where one value across every row meant a link label had been
+#     captured instead of a licence.
+
+source: project-gutenberg
+minRows: 5
+
+fields:
+  title:
+    type: string
+    minFillRate: 0.7
+    minLength: 3
+    maxUniformity: 0.2
+
+  url:
+    type: url
+    minFillRate: 0.7
+    sameHostAs: gutenberg.org
+
+  authors:
+    type: string[]
+    minFillRate: 0.6
+    # Gutenberg's search returns several works by the same author for a subject
+    # query, so repeats here are the catalogue rather than a leaked constant.
+    maxUniformity: 1.0
+    critical: false
+
+  licence:
+    type: string
+    minFillRate: 0.6
+    # Public domain across the whole archive. Correct uniformity, not a leak.
+    maxUniformity: 1.0
+
+  year:
+    type: integer
+    min: 1400
+    max: 2100
+    # Gutenberg publishes a DIGITISATION date, not a publication year, so this
+    # field is recorded but carries no weight. The rung classifier reads the
+    # author's lifespan instead, which is the only signal in this catalogue
+    # that says when a work is actually from.
+    minFillRate: 0.0
+    maxUniformity: 1.0
+    critical: false

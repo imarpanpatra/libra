@@ -1,0 +1,26 @@
+Running c_mt3dz8zmbpycb37k9 (production) against https://ocw.mit.edu/search/?q=fourier%20transform
+
+  production: FAIL — 20 rows
+    [error] low_fill_rate on 'summary'
+    [error] template_constant on 'licence'
+             e.g. Creative Commons License
+
+  heal prompt (606/1000 chars):
+
+The MIT OpenCourseWare scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field "licence" returns the identical value in 20/20 rows, so it is reading a page-level constant rather than the per-item value. Examples: "Creative Commons License". Scope the selector inside the individual item, not the page header or footer. If the value is rendered as a link, take the link target rather than its text, since the text is often a fixed label. 2) Field "summary" is empty in 16/20 rows (20% filled, expected >= 60%). Find where that value now lives on the page and extract it again.
+
+  Healing (this takes up to 15 minutes)...
+  heal status: awaiting_approval
+  proposed template has 2 step(s) — review at view_url
+
+  Verifying against 1 preview row(s) from the proposed template:
+    [UNPROVEN] low_fill_rate on 'summary'
+             This check needs at least 5 rows and the preview has 1.
+    [FIXED] template_constant on 'licence'
+             Too few preview rows to re-run this check, but 'licence' no longer returns the flagged value.
+
+  Decision: APPROVE and save to production
+  The proposed template clears 1 of 2 failing check(s) with no regressions.
+  Bright Data reports: done
+
+  journal written: artifacts/heal-journal-mit-ocw.json

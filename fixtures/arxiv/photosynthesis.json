@@ -1,0 +1,1110 @@
+{
+  "runId": "run_20260821215750_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "photosynthesis",
+  "sourceUrl": "https://arxiv.org/search/?query=photosynthesis&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T21:57:50.325Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 0.96,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.5208333333333334,
+        "authors": 0.02,
+        "year": 0.66
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "An Agnostic Machine Learning Model of Photosynthetic Habitability",
+      "abstract_url": "https://arxiv.org/abs/2606.24458",
+      "abstract": "The search for exoplanet biosignatures is guided by whether planetary environments can sustain photosynthesis. As such, the Photosynthetic Habitable Zone (PHZ) was recently proposed, as the overlap between the canonical habitable zone and the orbital range where stellar irradiance is sufficient to drive photosynthesis. Existing PHZ estimates rely on empirical light-response curves from Earth phytoplankton, and thus include implicit Earth-centric biases. We introduce an agnostic PHZ derived from a generalized model of photosynthesis grounded in thermodynamics and redox chemistry, without reference to model organisms. The model is built on a generic photochemical reaction in which photon capture couples oxidation of a donor molecule to the reduction of CO2. The optical properties and CO2 reduction rate are optimized against irradiance spectra for exoplanets orbiting main-sequence stars, using a genetic algorithm that mimics evolution by natural selection. Our simulations predict that photosynthetic organisms compensate for reduced flux by evolving larger light-harvesting structures. As a result, photosynthetic viability declines only linearly with orbital distance, despite stellar flux falling off quadratically. As such, the agnostic PHZ expands well beyond previous Earth-based estimates. Earth-like (visible light) oxygenic photosynthesis is flux-limited at the outer habitable zone for cool M-dwarf stars; however, both anoxygenic photosynthesis and a hypothetical, NIR-driven oxygenic photosynthesis are viable across the entire habitable zone for M, K, and G stars. This implies that M-dwarf exoplanets could sustain robust oxygenic photosynthesis, though it would be different to that found on Earth, presenting reflectance biosignatures in the NIR band rather than the visible.",
+      "authors": [
+        "Callum Gray",
+        "Cassandra Hall",
+        "Stefano Santabarbara",
+        "Klaus Schmidt-Rohr",
+        "Andrew Ringham",
+        "Edward Gillen",
+        "Thomas J. Haworth",
+        "Christopher D. P. Duffy"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.24458",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "by-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2606.24458",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Reassessing carotenoid photophysics: shedding light on dark states",
+      "abstract_url": "https://arxiv.org/abs/2601.00316",
+      "abstract": "Carotenoid molecules are critical in photosynthesis, performing functions at the heart of both light-harvesting and photoprotection. As both these processes involve excitation energy transfer, fully understanding them requires a precise description of the electronic states involved. The excited state manifold of carotenoids is not yet fully characterized, and includes several dark electronic states that remain elusive. Using femtosecond stimulated resonance Raman spectroscopy, where the vibrational contributions of each excited state can be observed selectively as a function of the Raman excitation, we resolve vibrational signatures consistent with three additional dark-state contributions and propose assignments for them. These results address long-standing controversies in carotenoid research and provide a spectroscopic framework relevant to the multiple roles of these molecules.",
+      "authors": [
+        "Roxanne Bercy",
+        "Viola Dmello",
+        "Andrew Gall",
+        "Cristian Ilioaia",
+        "Andrew A. Pascal",
+        "Juan Jose Romero",
+        "Bruno Robert",
+        "Manuel J. Llansola-Portoles"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2601.00316",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2601.00316",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Towards a Frugal Photosynthesis Sensing Toolkit for Data-Driven Plant Science Education and Exploration",
+      "abstract_url": "https://arxiv.org/abs/2604.26305",
+      "abstract": "Rapid environmental change and advances in data-driven analysis highlight the need not only to use computational tools, but also to foster understanding of the natural world and inspire creativity. Photosynthesis, the process that fuels nearly all life on Earth, provides a compelling context for such learning, particularly in understanding how plants alter their photosynthetic strategies in response to environmental changes. However, existing tools for studying photosynthesis are often inaccessible or limited to demonstrating its presence, rather than capturing its temporal dynamics. We present PhytoBits, a frugal in situ gas-exchange sensing toolkit for distinguishing and teaching photosynthetic strategies. PhytoBits combines leaf enclosure with accessible materials, an off-the-shelf CO2 sensor, and a low-cost microcontroller, to support multi-day monitoring of plant gas-exchange in educational and research contexts. We validated PhytoBits against research-grade gas-exchange systems, confirming that it identifies C3 and CAM (Crassulacean Acid Metabolism) photosynthetic pathways. In addition to obligate CAM, PhytoBits also resolves facultative CAM and developmental CAM dynamics in plants. This work presents an early-stage hardware validation; user deployment studies, open-source code dissemination, and automated pathway classification are planned as future work.",
+      "authors": [
+        "Qitong Li",
+        "Raj Nileshbhai Dave",
+        "Rhema Amanda Phiri",
+        "Leo Zhang",
+        "Xiaoyu Zheng",
+        "Ariana Blake",
+        "Livia Ford",
+        "Sarah Jones",
+        "Susan R. Strickler",
+        "Nivedita Arora"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2604.26305",
+      "primary_subject": "Human-Computer Interaction (cs.HC)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2604.26305",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Sustainable photocatalytic CO2 conversion using microalgae as a carbon-negative scavenger",
+      "abstract_url": "https://arxiv.org/abs/2606.25282",
+      "abstract": "Photocatalytic CO2 conversion driven by solar energy is a highly promising approach in addressing rising atmospheric CO2 levels; however, its practical application remains limited by low conversion efficiency. In this study, a new strategy to enhance CO2 reduction toward CO and CH4 is proposed through the employment of microalgae as a sacrificial agent, and the efficiency is compared with conventional CO2 conversion without and with the use of microplastics as sacrificial agents. To realize this strategy, an AB2O6-type high-entropy oxide (HEO), (Cs1/7Ba4/7Bi2/7)(Nb1/2Ta1/2)2O6, with bi-polymorphy of layered perovskite and pyrochlore, is rationally designed. The HEO incorporates alkali metal cesium and alkaline earth metal barium to increase surface basicity for CO2 chemisorption, bismuth with its stereochemically active lone pairs for localized polarization and charge separation, and tantalum and niobium to form octahedral crystalline frameworks for charge transport. The utilization of microalgae during photocatalytic reactions leads to a remarkable enhancement in CO2 conversion compared to catalysis with or without using microplastics, with CO and CH4 production increasing by 10- and 4-fold, respectively, compared to the system using only HEO. These findings not only demonstrate a new family of polymorphic AB2-type HEOs for photocatalysis but also show the potential of microalgae as a sustainable sacrificial agent, offering an environmentally friendly pathway for efficient CO2 capture (through photosynthesis by microalgae) and CO2 conversion (through photocatalysis by HEOs).",
+      "authors": [
+        "Ho Truong Nam Hai",
+        "Augusto Ducati Luchessi",
+        "Makoto Arita",
+        "Qixin Guo",
+        "Kaveh Edalati"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.25282",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "product_page_url": "https://arxiv.org/abs/2606.25282",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Habitable Worlds Observatory Living Worlds Working Group: Surface Biosignatures on Potentially Habitable Exoplanets",
+      "abstract_url": "https://arxiv.org/abs/2601.08883",
+      "abstract": "The Habitable Worlds Observatory (HWO) is the first NASA Astrophysics flagship mission with a key science goal of searching for signs of life on rocky habitable exoplanets beyond our solar system. The Living Worlds Community Working Group was charged with investigating how HWO could characterize planets orbiting stars in the solar neighborhood, search for signs of life, and interpret potential biosignatures within a false positive and false negative framework. The Surface Biosignatures Task assessed the measurement requirements and instrument needs to detect these biosignatures under an 'Earth through time' scenario. Surface biosignatures are planetary-scale spectral features resulting from absorption and/or scattering of radiation by organisms containing photosynthetic and non-photosynthetic pigments. This secondary class of biosignature can be used to corroborate atmospheric biosignatures by providing multiple lines of evidence to aid in assessing their biogenicity. Furthermore, surface biopigments are the only way to detect more primitive forms of anoxygenic photosynthesis if oxygenic photosynthesis never evolved. Key Findings: To detect biopigments on the surface of planets under Archean, Proterozoic, and Modern atmospheric compositions (15 percent coverage, 50 percent cloud cover), an SNR of 20-40 would be needed over 500-1100 nm. However, there may be some cases in which lower SNR is required; studies are ongoing. Coronagraph requirements: (1) The detection of surface biosignatures would be greatly enhanced by having as many parallel coronagraph channels as possible across the entire wavelength range with no or minimal gaps between channels. (2) Retrieval studies revealed that restricted wavelength ranges (e.g., 0.4 - 0.7 microns), such as may be used during initial survey strategies, are not sufficient to deconvolve the biopigment features from the abiotic background.",
+      "authors": [
+        "Niki Parenteau",
+        "Anna Grace Ulses",
+        "Connor Metz",
+        "Nancy Y. Kiang",
+        "Ligia F. Coelho",
+        "Edward Schwieterman",
+        "Jonathan Grone",
+        "Giulia Roccetti",
+        "Svetlana Berdyugina",
+        "Eleonora Alei",
+        "Lucas Patty",
+        "Emilie Lafleche",
+        "Taro Matsuo",
+        "Dawn Cardace",
+        "Schuyler Borges",
+        "Avi Mandel",
+        "Kenneth Gordon",
+        "Joshua Krissansen-Totton",
+        "Giada Arney"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2601.08883",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2601.08883",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Instantaneous velocity during quantum tunnelling",
+      "abstract_url": "https://arxiv.org/abs/2512.16385",
+      "abstract": "Quantum tunnelling, a hallmark phenomenon of quantum mechanics, allows particles to pass through the classically forbidden region. It underpins fundamental processes ranging from nuclear fusion and photosynthesis to the operation of superconducting qubits. Yet the underlying dynamics of particle motion during tunnelling remain subtle and are still the subject of active debate. Here, by analyzing the temporal evolution of the tunnelling process, we show that the particle velocity inside the barrier continuously relaxes from a large initial value toward a smaller one, and may even approach zero in the evanescent regime. Meanwhile, the probability density within the barrier gradually builds up before reaching its stationary profile, in contrast to existing inherently. In addition, starting from the steady-state equations, we derive an explicit relation between the particle velocity and the barrier width, and show that the velocity in evanescent states approaches zero when the barrier is sufficiently wide. These findings resolve the apparent paradox of a vanishing steady-state velocity coexisting with a finite particle density. We point out that defining an effective speed from the probability density, rather than from the probability current, can lead to spuriously nonzero \"stationary speed,\" as appears to be the case in Ref. [Nature 643, 67 (2025)]. Our work establishes a clear dynamical picture for the formation of tunnelling flow and provides a theoretical foundation for testing time-resolved tunnelling phenomena.",
+      "authors": [
+        "Xiao-Wen Shang",
+        "Jian-Peng Dou",
+        "Feng Lu",
+        "Sen Lin",
+        "Hao Tang",
+        "Xian-Min Jin"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2512.16385",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2512.16385",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "WAFER: A new method to retrieve sun-induced fluorescence based on spectral wavelet decompositions",
+      "abstract_url": "https://arxiv.org/abs/2509.11829",
+      "abstract": "Sun-induced fluorescence (SIF) as a close remote sensing based proxy for photosynthesis is accepted as a useful measure to remotely monitor vegetation health and gross primary productivity. In this work we present the new retrieval method WAFER (WAvelet decomposition FluorEscence Retrieval) based on wavelet decompositions of the measured spectra of reflected radiance as well as a reference radiance not containing fluorescence. By comparing absolute absorption line depths by means of the corresponding wavelet coefficients, a relative reflectance is retrieved independently of the fluorescence, i.e. without introducing a coupling between reflectance and fluorescence. The fluorescence can then be derived as the remaining offset. This method can be applied to arbitrary chosen wavelength windows in the whole spectral range, such that all the spectral data available is exploited, including the separation into several frequency (i.e. width of absorption lines) levels and without the need of extensive training datasets. At the same time, the assumptions about the reflectance shape are minimal and no spectral shape assumptions are imposed on the fluorescence, which not only avoids biases arising from wrong or differing fluorescence models across different spatial scales and retrieval methods but also allows for the exploration of this spectral shape for different measurement setups. WAFER is tested on a synthetic dataset as well as several diurnal datasets acquired with a field spectrometer (FloX) over an agricultural site. We compare the WAFER method to two established retrieval methods, namely the improved Fraunhofer line discrimination (iFLD) method and spectral fitting method (SFM) and find a good agreement with the added possibility of exploring the true spectral shape of the offset signal and free choice of the retrieval window. (abbreviated)",
+      "authors": [
+        "Veronika Oehl",
+        "Alexander Damm"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2509.11829",
+      "primary_subject": "Geophysics (physics.geo-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2509.11829",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "The Viability of Life in Helium-Dominated Exoplanet Atmospheres",
+      "abstract_url": "https://arxiv.org/abs/2608.15679",
+      "abstract": "Helium is the second most abundant element in the Universe, yet helium-dominated atmospheres are rarely considered as environments for life. Two assumptions have contributed to this neglect: helium is expected to escape from rocky planets together with hydrogen, and Earth itself lacks a substantial helium envelope. Recent observations and atmospheric evolution models, indicate that rocky exoplanets can retain helium-dominated atmospheres. Here we make the case for life in such environments by synthesizing a largely overlooked body of laboratory research on life in helium-dominated atmospheres. Every organism studied, including bacteria, fungi, protozoa, microalgae, plants, and animals tolerates helium-dominated atmospheres when supplied with essential metabolic requirements. Across a range of pressures, helium has shown no demonstrated toxicity and no fundamental barrier to metabolism, cell division, photosynthesis, nitrogen fixation, or coordinated multicellular activity, including in humans. Helium-dominated atmospheres therefore constitute a viable and underrecognized planetary environment for life. Helium is chemically inert and spectroscopically unobtrusive, so the bulk atmosphere would neither contribute to the chemical destruction of biosignature gases nor strongly obscure their spectral features. Helium-dominated atmospheres also have low mean molecular weights and large scale heights, strengthening spectral features in transmission and improving remote detectability.",
+      "authors": [
+        "Sara Seager",
+        "Janusz J. Petkowski"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15679",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15679",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "A Unified Semiclassical Framework for Ultrafast Competitive Electron Transfer in Multiredox Molecular Systems",
+      "abstract_url": "https://arxiv.org/abs/2507.20026",
+      "abstract": "Ultrafast multistage electron transfer (ET) in molecular systems with multiple redox centers is fundamental to photochemical energy conversion, including processes in natural photosynthesis, molecular optoelectronics, and organic photovoltaics. These systems often operate under nonequilibrium conditions, where solvent relaxation, intramolecular vibrations, and competing ET pathways jointly determine reaction kinetics and product yields. In this chapter, we present a unified semiclassical framework for modeling ultrafast, competitive ET in multiredox compounds embedded in polar environments with complex relaxation dynamics. The approach constructs diabatic free energy surfaces (FESs) in a multidimensional coordinate space that integrates both polarization and relaxation components of the environment within a unified representation. Electron dynamics are described using a stochastic point-transition method that captures the coupling between nonadiabatic quantum transitions and classical nuclear motion. The formalism generalizes and unifies several established semiclassical models - including the Najbar-Tachiya, Zusman-Beratan, and Sumi-Marcus approaches - and supports efficient simulation of multistage ET cascades. As an application, we investigate ultrafast charge separation in donor-acceptor-acceptor (D-A1-A2) triads, showing how hot charge shift to a secondary acceptor can suppress nonequilibrium charge recombination. Numerical simulations reveal how reorganization energies, vibrational coupling, molecular geometry, and bending angle collectively influence ET efficiency. The proposed framework offers a general and scalable tool for the rational design of photofunctional molecular systems.",
+      "authors": [
+        "Serguei Feskov",
+        "Anatoly Ivanov"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2507.20026",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2507.20026",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Synonymous Codon Usage Bias Overrides Phylogeny to Reflect Convergent Frond Architecture in a Rapidly Radiating Fern Family Thelypteridaceae",
+      "abstract_url": "https://arxiv.org/abs/2604.03028",
+      "abstract": "Convergent evolution provides powerful evidence for natural selection, yet its molecular basis is typically sought in protein-coding amino acid substitutions. Whether adaptive pressures can drive the convergent evolution of synonymous codon usage bias (CUB) to override phylogenetic history remains a fundamental question. Here, we investigate this within the rapidly radiating fern family Thelypteridaceae by establishing a comparative framework that integrates chloroplast phylogenomics with dimensionality reduction of codon usage, morphological data, and divergence time estimation. Our results reveal that chloroplast CUB patterns are strikingly incongruent with the phylogeny of this family. Instead, they partition species into distinct clusters that strongly correlate with a convergently evolved morphological trait, lamina base architecture, a key adaptation whose radiation we date to the early Neogene. This convergent molecular signal is driven by a specific subset of photosynthesis-related genes (ndhJ, psaA, and psbD), which exhibit a high density of type-specific, third-position codon substitutions. These findings demonstrate that CUB can serve as a powerful, quantifiable indicator of adaptive history, revealing a cryptic layer of molecular convergence linked to the regulation of protein synthesis. Our work providing a new framework for uncovering adaptive histories obscured by complex evolutionary processes.",
+      "authors": [
+        "Kerui Huang",
+        "Wenyan Zhao",
+        "Huan Li",
+        "Ningyun Zhang",
+        "Lixuan Xiang",
+        "Xuan Tang",
+        "Yulong Xiao",
+        "Yi Liu",
+        "Zui Yao",
+        "Jun Yan",
+        "Hanbin Yin",
+        "Rongjie Huang",
+        "Yulong Xiao",
+        "Peng Xie",
+        "Haoliang Hu",
+        "Jiangping Shu",
+        "Hui Shang",
+        "Yun Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2604.03028",
+      "primary_subject": "Populations and Evolution (q-bio.PE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2604.03028",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Why a chloroplast needs its own genome tethered to the thylakoid membrane -- Co-location for Redox Regulation",
+      "abstract_url": "https://arxiv.org/abs/2512.10588",
+      "abstract": "A chloroplast is a subcellular organelle of photosynthesis in plant and algal cells. A chloroplast genome encodes proteins of the photosynthetic electron transport chain and ribosomal proteins required to express them. Chloroplast-encoded photosynthetic proteins are mostly intrinsic to the chloroplast thylakoid membrane where they drive vectorial electron and proton transport. There they function in close contact with proteins whose precursors are encoded in the cell nucleus for cytosolic synthesis, subsequent processing, and import into the chloroplast. The protein complexes of photosynthetic electron transport thus contain subunits with one of two quite different sites of synthesis. If most chloroplast proteins result from expression of nuclear genes then why not all? What selective pressure accounts for the persistence of the chloroplast genome? One proposal is that photosynthetic electron transport itself governs expression of genes for its own components: co-location of chloroplast genes with their gene products allows redox regulation of gene expression, thereby resulting in self-adjustment of protein stoichiometry in response to environmental change. This hypothesis posits Co-Location for Redox Regulation, termed CoRR, as the primary reason for the retention of genomes in both photosynthetic chloroplasts and respiring mitochondria. I propose that redox regulation affects all stages of chloroplast gene expression and that this integrated control is mediated by a chloroplast mesosome or nucleoid - a structure that tethers chloroplast DNA to the thylakoid.",
+      "authors": [
+        "John F. Allen"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2512.10588",
+      "primary_subject": "Molecular Networks (q-bio.MN)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2512.10588",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Mineral False Positives in the Search for Exoplanet Surface Biosignatures",
+      "abstract_url": "https://arxiv.org/abs/2605.10646",
+      "abstract": "In the search for life in the cosmos, biopigments on exoplanet surfaces are a critical target. Such pigments have been detected in Earth's spectrum (by the Galileo spacecraft and in Earthshine) via the \"vegetation\" or \"photosynthesis red edge\" (VRE or PRE), a sharp, step-like increase in reflectance with increasing wavelength at ~700 nm. Future space telescopes like the Habitable Worlds Observatory (HWO) are designed to obtain disk-integrated spectra of Earth-like exoplanets in the visible-to-near-infrared to identify such features. However, there has been no systematic analysis of the occurrence of similar reflectance edges among minerals of non-biological origin. Here, we use existing databases of mineral reflectance spectra to explore the risk that minerals may present false positives in the search for biopigments on exoplanets. We find that several sulfide and tectosilicate minerals, as well as the prebiotically important cyanide salt, potassium ferrocyanide, have PRE-like features. We characterize these features in order to assess how they may be distinguished from biopigments. We conclude that the future evaluation of the biogenicity of PRE-like features in exoplanet reflectance spectra can be informed by the atmospheric context, but may require an assessment of the prior probability of non-biological and biological hypotheses about the surface materials of exoplanets.",
+      "authors": [
+        "Mia Belle Parkinson",
+        "Lisa Kaltenegger",
+        "Beth Biller",
+        "Grant Lach",
+        "Sean McMahon"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.10646",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2605.10646",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Electromagnetically-Induced Transparency Bridges Disconnected Light-Harvesting Networks",
+      "abstract_url": "https://arxiv.org/abs/2512.23272",
+      "abstract": "The energy-transfer efficiency of the natural photosynthesis system seems to be perfectly optimized during the evolution for millions of years. However, how to enhance the efficiency in the artificial light-harvesting systems is still unclear. In this paper, we investigate the energy-transfer process in the photosystem I (PSI). When there is no effective coupling between the outer antenna (OA) and the reaction center (RC), the two light-harvesting networks are disconnected and thus the energy transfer is inefficient. In order to repair these disconnected networks, we introduce a bridge with three sites between them. We find that by modulating the level structure of the 3-site bridge to be resonant, the energy transfer via the dark state will be enhanced and even outperform the original PSI. Our discoveries may shed light on the designing mechanism of artificial light-harvesting systems.",
+      "authors": [
+        "Jun Wang",
+        "Rui Li",
+        "Yi Li",
+        "Kai-Ya Zhang",
+        "Qing Ai"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2512.23272",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2512.23272",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Data-Driven Modeling of Photosynthesis Regulation Under Oscillating Light Condition - Part I: In-Silico Exploration",
+      "abstract_url": "https://arxiv.org/abs/2511.04330",
+      "abstract": "This paper explores the application of data-driven system identification techniques in the frequency domain to obtain simplified, control-oriented models of photosynthesis regulation under oscillating light conditions. In-silico datasets are generated using simulations of the physics-based Basic DREAM Model (BDM) Funete et al.[2024], with light intensity signals -- comprising DC (static) and AC (modulated) components as input and chlorophyll fluorescence (ChlF) as output. Using these data, the Best Linear Approximation (BLA) method is employed to estimate second-order linear time-invariant (LTI) transfer function models across different operating conditions defined by DC levels and modulation frequencies of light intensity. Building on these local models, a Linear Parameter-Varying (LPV) representation is constructed, in which the scheduling parameter is defined by the DC values of the light intensity, providing a compact state-space representation of the system dynamics.",
+      "authors": [
+        "Christian Portilla",
+        "Arviandy G Aribowo",
+        "Ramachandran Anantharaman",
+        "César A Gómez-Pérez",
+        "Leyla Özkan"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2511.04330",
+      "primary_subject": "Systems and Control (eess.SY)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2511.04330",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "A sustainable photocatalytic pathway for concurrent hydrogen and value-added chemical production utilizing microalgae as bio-scavenger in water",
+      "abstract_url": "https://arxiv.org/abs/2603.24924",
+      "abstract": "Microalgae are an abundant bioorganic material source and play a significant role in life on Earth by conducting photosynthesis for carbon dioxide (CO2) capture and its conversion to oxygen (O2). In this study, a combination of microalgae as a negative-CO2-emitting sacrificial agent with the traditional photocatalytic water-splitting process using brookite TiO2, as a model photocatalyst, is introduced as a new strategy to maximize green hydrogen (H2) production while converting microalgae to valuable products, like methane (CH4) and carbon monoxide (CO). The process, under optimal conditions, produces up to 0.990 mmol/g.h of H2 without cocatalyst addition and 3.200 mmol/g.h with platinum (Pt) cocatalyst, which is 13 times higher than the production rate without microalgae. The strategy of using microalgae in photocatalysis has high potential in green H2 production, as it not only eliminates valuable hole sacrificial agents, like alcohol, but also produces other useful compounds, like CH4 and CO. Moreover, this sustainable process contributes to CO2 capture and conversion during microalgae cultivation.",
+      "authors": [
+        "Ho Truong Nam Hai",
+        "Augusto Ducati Luchessi",
+        "Kaveh Edalati"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2603.24924",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "product_page_url": "https://arxiv.org/abs/2603.24924",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Tracking Electron, Proton, and Solvent Motion in Proton-Coupled Electron Transfer with Ultrafast X-rays",
+      "abstract_url": "https://arxiv.org/abs/2510.03693",
+      "abstract": "Proton-coupled electron transfer (PCET) is foundational to catalysis, bioenergetics, and energy conversion, yet capturing and disentangling the coupled motions of electrons, protons, and solvent has remained a major experimental challenge. We combine femtosecond optical spectroscopy, site-specific ultrafast soft X-ray absorption spectroscopy, and time-resolved X-ray scattering with advanced calculations to disentangle the elementary steps of PCET in solution. Using a ruthenium polypyridyl model complex, we directly resolve photoinduced electron redistribution, ligand-site protonation within 100 ps, and the accompanying solvent reorganization. This unified multi-modal approach provides an orbital-level, atomistic picture of PCET, showing how electronic, nuclear, and solvation degrees of freedom can be separated experimentally. Our results establish a general X-ray framework for understanding and ultimately controlling PCET in catalysis, artificial photosynthesis, and biological energy flow.",
+      "authors": [
+        "Abdullah Kahraman",
+        "Michael Sachs",
+        "Soumen Ghosh",
+        "Benjamin I. Poulter",
+        "Estefanía Sucre-Rosales",
+        "Elizabeth S. Ryland",
+        "Douglas Garratt",
+        "Sumana L. Raj",
+        "Natalia Powers-Riggs",
+        "Subhradip Kundu",
+        "Christina Y. Hampton",
+        "David J. Hoffman",
+        "Giacomo Coslovich",
+        "Georgi L. Dakovski",
+        "Patrick L. Kramer",
+        "Matthieu Chollet",
+        "Roberto A. Mori",
+        "Tim B. van Driel",
+        "Sang-Jun Lee",
+        "Kristjan Kunnus",
+        "Amy A. Cordones",
+        "Robert W. Schoenlein",
+        "Eric Vauthey",
+        "Amity Andersen",
+        "Niranjan Govind",
+        "Christopher Larsen",
+        "Elisa Biasin"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2510.03693",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2510.03693",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Global Abiotic Sulfur Cycling on Earth-like Terrestrial Planets",
+      "abstract_url": "https://arxiv.org/abs/2603.06124",
+      "abstract": "Sulfur is a redox active element that may have helped mediate an electron flow that kickstarted life and which presently is an essential element for all life on Earth. Despite current uncertainties in global sulfur fluxes, modeling sulfur's abiotic cycling through Earth's deep history is important for understanding the impact of a planet wide biosphere on sulfur geochemical cycling and availability and vice versa. We present here an open-source, dynamical box model for estimating global sulfur fluxes and concentrations among surface and deep Earth reservoirs over Earth history, allowing tracking and estimation of the sulfur distribution in planetary reservoirs over deep time in the absence of life. While the main model presented here does not take into account the abrupt evolution of redox-shunting biosynthetic pathways such as oxygenic photosynthesis, we also modeled the abiotic sulfur cycle before and after a Great Oxidation Event-like transition on Earth-like planets. Our results suggest a considerably distinct chemical makeup of sulfur content in marine sediments in the absence of life on an Earth-like planet, leading to a marine sediment sulfate content two orders of magnitude larger than on present-day Earth and a marine sediment sulfide content 4 orders of magnitude lower than on present day Earth, attributable to the lack of microbial sulfur metabolism. This model could be useful for understanding sulfur cycling on potentially habitable exoplanets.",
+      "authors": [
+        "Rafael Rianço-Silva",
+        "Javed Akhter Mondal",
+        "Matthew A. Pasek",
+        "Henry Jurney",
+        "Marcos Jusino-Maldonado",
+        "Henderson James Cleaves"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2603.06124",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2603.06124",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Fault-tolerant quantum simulation of the Pauli-Breit Hamiltonian for ab initio hybrid quantum-classical molecular design with applications to photodynamic therapy",
+      "abstract_url": "https://arxiv.org/abs/2601.18898",
+      "abstract": "Relativistic spin effects drive subtle molecular phenomena ranging from intersystem crossing in photodynamic therapy to spin-mediated catalysis and high-resolution spectroscopy. These effects are described by the Pauli-Breit Hamiltonian, which extends the nonrelativistic electronic Hamiltonian by including one- and two-electron spin-orbit and spin-spin interactions. First-principles simulations of the full Pauli-Breit Hamiltonian rapidly become intractable on classical computers due to the exponential growth of the Hilbert space and the complexity of two-body spin-dependent terms. We propose a fault-tolerant quantum algorithm for computing molecular energy levels and properties governed by the Pauli-Breit Hamiltonian. Our approach block-encodes the relativistic Hamiltonian in a second-quantized, doubly factorized representation. By reformulating the Hamiltonian in a symmetry-adapted Majorana basis, we construct efficient linear-combination-of-unitaries circuits that encode spin-orbit interactions without effective or mean-field approximations. We introduce spin-controlled Pauli-SWAP networks that decouple spin and orbital control logic, enabling a unified treatment of relativistic spin mixing with only modest overhead relative to spin-free simulations. We analyze quantum resources in terms of logical qubits and T-gate complexity, showing that explicit spin degrees of freedom do not worsen the asymptotic scaling. The prefactor is reduced by a factor of two compared to direct linear-combination-of-unitaries approaches. Finally, we outline a hybrid quantum-classical workflow for designing photodynamic therapy photosensitizers, artificial photosynthesis catalysts, and other systems where accurate relativistic spin effects are essential.",
+      "authors": [
+        "Emil Zak"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2601.18898",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2601.18898",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Environment-Enhanced Single-Photon Absorption in a Nano-Ring of Dipole-Coupled Quantum Emitters",
+      "abstract_url": "https://arxiv.org/abs/2605.28085",
+      "abstract": "Decoherence is mostly detrimental in quantum information and quantum optics applications. However, the interplay between environment-induced incoherent dynamics and unitary evolution can give rise to novel quantum many-body phenomena that can be harnessed as a useful resource. As is well known, in dense subwavelength atomic arrays only a single collective eigenmode in the single-excitation manifold couples strongly to free-space radiation, exhibiting superradiant spontaneous emission. Most of the remaining eigenstates form a manifold of weakly radiative modes, giving rise to long-lived subradiant excitations. Here we demonstrate that populating these subradiant modes via additional decoherence mechanisms, such as dephasing or coupling to phonons, can significantly enhance single-photon absorption in a nanoring of quantum emitters. Such nanoring geometry is particularly appealing due to its unique optical properties and its resemblance to natural light-harvesting complexes, which serve as efficient antennas in photosynthesis. Our findings may shed light on fundamental aspects of energy absorption in nature; despite the much greater complexity of biological systems, they may nonetheless operate according to similar underlying optical principles.",
+      "authors": [
+        "Eric Sánchez-Llorente",
+        "Helmut Ritsch",
+        "Maria Moreno-Cardoner"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.28085",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.28085",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Possible favored Great Oxidation Event scenario on exoplanets around M-Stars with the example of TRAPPIST-1e",
+      "abstract_url": "https://arxiv.org/abs/2601.18324",
+      "abstract": "The Great Oxidation Event (GOE), which marked the transition from an anoxic to an oxygenated atmosphere, occurred 2.4 billion years ago on Earth, several hundreds of millions of years after the emergence of oxygenic photosynthesis. This long delay implies that specific conditions in terms of biomass productivity and burial were necessary to trigger the GOE. It could be a limiting factor for the development of oxygenated atmospheres on inhabited exoplanets. In this study, we explore the specificities of a terrestrial planet in the habitable zone of an M dwarf for a GOE. Using a 1D coupled photochemical-climate model, we simulate the atmospheric evolution of TRAPPIST-1 e, an Earth-like exoplanet, exploring the effect of oxygen sources (biotic or abiotic). Our results show that the stellar energy distribution promotes O3 production at lower O2 concentrations compared to Earth, and the ozone layer on TRAPPIST-1 e forms more efficiently. This lowers the threshold for atmospheric oxidation, suggesting that the GOE on TRAPPIST-1 e would occur quickly after the rise of oxygenic photosynthesis, up to 1Gyrs earlier than on Earth, and would reach O2 enabling oxygenic respiration and thus the development of animals. We may question whether this is a general behavior around several M-stars. Furthermore, we discuss how the overproduction of ozone could make O3 detection possible using the James Webb Space Telescope, providing a potential method to observe oxygenation signatures on exoplanets in the near future. Previous studies predicted that for an Earth-like atmosphere O3 would require over 150 transits for detection, but our results show that significantly fewer transits could be needed.",
+      "authors": [
+        "Adam Y. Jaziri",
+        "Nathalie Carrasco",
+        "Benjamin Charnay"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2601.18324",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2601.18324",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Ultraviolet-Driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: An Archean-Analog TRAPPIST-1 e Case Study",
+      "abstract_url": "https://arxiv.org/abs/2606.05451",
+      "abstract": "The ultraviolet (UV) spectrum of a host star strongly shapes the atmospheric composition and potential biosignatures of its planets. This relationship may be especially important for the planets orbiting TRAPPIST-1, an M8V star with substantially different published UV spectral energy distributions (SEDs). Using a one-dimensional photochemical model, we quantify how these SED uncertainties affect Archean Earth-like atmospheric analogs on TRAPPIST-1 e with and without biospheres. We emphasize Earth's Archean epoch because it represents a planet in transition from primarily abiotic to biotic controls on atmospheric composition. Different stellar spectra produce order-of-magnitude variations in the predicted abundances of CH4, CO, O2, and O3, thereby generating photochemical degeneracies that complicate the interpretation of potential biosignatures. For one TRAPPIST-1 UV reconstruction, a modeled atmosphere with abiotic deposition velocities and volcanic CH4 input can sustain simultaneous spectrally discernible CH4 and O3, yielding a potential false-positive disequilibrium biosignature. For all SEDs tested, surface deposition consistent with microbially-mediated CO consumption allows substantial O2 and O3 accumulation even without oxygenic photosynthesis, implying that oxygen-rich atmospheres around ultracool M dwarfs may not uniquely trace oxygenic ecosystems. Across our models, CO remains a powerful discriminator between abiotic and biotic surface boundary assumptions. Overall, we show that the abundances of co-occurring CH4, CO, and O3 can vary by orders of magnitude, depending on the assumed UV SED, creating ambiguities in interpreting atmospheric biosignatures, though observability may be challenging with current capabilities. Reducing UV spectral uncertainties is therefore essential for assessing surface-to-atmosphere interactions of temperate exoplanets around ultracool M dwarfs.",
+      "authors": [
+        "Evan L. Sneed",
+        "Edward W. Schwieterman",
+        "Sarah R. Peacock",
+        "Nicholas F. Wogan",
+        "Timothy W. Lyons"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.05451",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2606.05451",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "OxyPOM: a biogeochemical model for Oxygen and Particulate Organic Matter dynamics with detailed temperature sensitivity",
+      "abstract_url": "https://arxiv.org/abs/2604.24157",
+      "abstract": "Periods of low dissolved oxygen concentration -- hypoxia and anoxia -- threaten the health of aquatic ecosystems and the services they this http URL is strongly influenced by temperature, but the different sensitivities and response functions of oxygen removal and production processes to temperature are not regarded in most models. Here we present OxyPOM -- Oxygen and Particulate Organic Matter, a nuanced temperature-aware process-based biogeochemical model. OxyPOM incorporates nuanced temperature sensitivities for the key oxygen-related processes photosynthesis, re-aeration, respiration, mineralization, and nitrification. Further sensitive variables like optimal light intensity, winter grazing inhibition, and pathogenesis are also represented. Our model was tested in an idealized water column experiment, representing a typical estuarine seasonal low-oxygen environment. Differences between nuanced and uniform temperature sensitivities affect seasonal patterns of oxygen-related processes, resulting in under- or overestimation during different times of the year, particularly with higher differences in summer. While these changes may balance in the overall annual oxygen budget, uniform sensitivities underestimate particulate organic carbon production by up to a factor of four along the year and overestimate nutrient concentrations. This nuanced approach to temperature sensitivity allows us to explore and test new hypotheses related to climate warming and heatwaves, addressing the ecosystem changes demanded by climate change models.",
+      "authors": [
+        "Ovidio García-Oliva",
+        "Carsten Lemmen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2604.24157",
+      "primary_subject": "Other Quantitative Biology (q-bio.OT)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2604.24157",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Fluorescence-detected Wavepacket Interferometry reveals time-varying Exciton Relaxation Pathways in single Light-Harvesting Complexes",
+      "abstract_url": "https://arxiv.org/abs/2509.14916",
+      "abstract": "Photosynthesis relies on efficient energy relaxation within the excited-state manifold of pigment-protein complexes. Since the protein scaffold is rather flexible, the resulting energetic and structural disorder gives rise to a complex excited-state energy level structure that fluctuates on all time scales. Although the impact of such fluctuations on relaxation processes is known, the precise exciton states involved in relaxation as well as the nature of the vibrational modes driving relaxation are under debate. Here single pigment-protein complexes from a photosynthetic purple bacterium are excited with two identical ultrashort phase-locked pulses producing two exciton wave packets that can interfere. This leads to a modulation of the emission intensity as a function of the delay time between the pulses that fades out within about 100 fs due to fluctuating environments on those time scales. For several single complexes we find variations of the interference patterns on time scale of several 10 s that reveal fluctuations in the energy relaxation pathways towards the lowest-energy exciton states. This relaxation is driven by temporal variations in the coupling between electronic excitations and low-frequency vibrational modes.",
+      "authors": [
+        "Stephan Wiesneth",
+        "Paul Recknagel",
+        "Alastair T. Gardiner",
+        "Richard Cogdell",
+        "Richard Hildner",
+        "Jürgen Köhler"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2509.14916",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2509.14916",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Disentangling peri-urban river hypoxia",
+      "abstract_url": "https://arxiv.org/abs/2510.05775",
+      "abstract": "Episodes of low dissolved oxygen concentration--hypoxia--threaten the functioning of and the services provided by aquatic ecosystems, particularly those of urban rivers. Here, we disentangle oxygen-related processes in the highly modified Elbe River flowing through the major German city of Hamburg, where low oxygen levels are frequently observed. We use a process-based biochemical model that describes particulate and dissolved organic matter, micro-algae, their pathogens, and the key reactions that produce or consume oxygen: photosynthesis, re-aeration, respiration, mineralization, and nitrification. The model analysis reveals pronounced spatial variability in the relative importance of these processes. Photosynthesis and respiration are more prominent upstream of the city, while mineralization, nitrification, and re-aeration prevail downstream. The city, characterized by rapid changes in bathymetry, marks a transitional area: pathogen-related micro-algal lysis may increase organic material, explaining the shift towards heterotrophic processes downstream. As the primary driver of seasonal changes, the model analysis reveals a differential temperature sensitivity of biochemical rates. These results may be extrapolated to other urban rivers, and also provide valuable information for estuarine water quality management.",
+      "authors": [
+        "Ovidio García-Oliva",
+        "Carsten Lemmen",
+        "Xiangyu Li",
+        "Kai Wirtz"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2510.05775",
+      "primary_subject": "Other Quantitative Biology (q-bio.OT)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2510.05775",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "LightFARM: Model Predictive Lighting Control with Battery-Free IoT for Energy-Efficient Indoor Farming",
+      "abstract_url": "https://arxiv.org/abs/2606.27649",
+      "abstract": "Lighting is the dominant energy load in indoor farming, yet most deployed systems still rely on fixed rule-based or schedule-based control. We present LightFARM, a predictive lighting control framework that couples crop illumination with battery-free sensing for more energy-efficient indoor farming. LightFARM combines finite-horizon predictive control with compact models of photosynthesis, thermal dynamics, and sensor energy state. The controller adjusts lighting intensity to balance photosynthetic benefit, electrical power consumption, thermal safety, and sensing-energy feasibility. A key design feature is that the same light-emitting diode (LED) fixtures serve both as the photosynthetic light source for crops and as a controllable energy source for self-powered sensor nodes. We implement LightFARM in a real indoor basil cultivation system and evaluate it through two independent 12-day cultivation trials. Compared with a conventional rule-based baseline, LightFARM reduces lighting energy consumption by approximately 41% and improves energy productivity from 36.1 to 52.9 $\\mathrm{g\\,kWh^{-1}}$ and from 41.1 to 60.2 $\\mathrm{g\\,kWh^{-1}}$ ($\\approx 46.5\\%$ on average). These results suggest that energy-cooperative predictive lighting control is a promising approach to improving indoor farming efficiency under practical resource constraints, while explicitly accounting for the trade-off between energy savings and crop yield.",
+      "authors": [
+        "Hao Yu",
+        "Yanxiang Wang",
+        "Mark Cardamis",
+        "Tianlang Zhang",
+        "Yihe Yan",
+        "Hari Ganesan",
+        "Feiyue Ma",
+        "Liao Wu",
+        "Wen Hu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.27649",
+      "primary_subject": "Signal Processing (eess.SP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2606.27649",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Automated Gating for Flow Cytometry Data Using a Kernel-Smoothed EM Algorithm",
+      "abstract_url": "https://arxiv.org/abs/2510.06051",
+      "abstract": "Phytoplankton are microscopic algae responsible for roughly half of the world's photosynthesis that play a critical role in global carbon cycles and oxygen production, and measuring the abundance of their subtypes across a wide range of spatiotemporal scales is of great relevance to oceanography. High-frequency flow cytometry is a powerful technique in which oceanographers at sea can rapidly record the optical properties of tens of thousands of individual phytoplankton cells every few minutes. Identifying distinct subpopulations within these vast datasets (a process known as \"gating\") remains a major challenge and has largely been performed manually so far. In this paper, we introduce a fast, automated gating method, which accurately identifies phytoplankton populations by fitting a time-evolving mixture of Gaussians model using an expectation-maximization-like algorithm with kernel smoothing. We use simulated data to demonstrate the validity and robustness of this approach, and use oceanographic cruise data to highlight the method's ability to not only replicate but surpass expert manual gating. Finally, we provide the flowkernel R package, written in literate programming, that implements the algorithm efficiently.",
+      "authors": [
+        "Farhad de Sousa",
+        "François Ribalet",
+        "Jacob Bien"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2510.06051",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2510.06051",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Chiral-Induced Spin Selectivity Regulates Triplet formation in Heliobacterial Photosynthesis",
+      "abstract_url": "https://arxiv.org/abs/2605.08307",
+      "abstract": "Triplet formation and its regulation have always been of central interest in understanding the photophysical behavior of living systems. In organic systems, excessive triplet formation poses significant challenges, as it can promote photochemical damage and reduce the efficiency of charge separation processes, making its regulation critically this http URL , we present a theoretical investigation of the intrinsic quantum spin dynamics governing triplet formation in the heliobacterial reaction center, a system that operates without any internal magnetic field. Using an open quantum systems approach based on the Lindblad formalism, we simulate the spin-correlated radical pair dynamics occurring during charge separation in the heliobacterial reaction center. The study systematically examines how triplet formation is regulated by variations in two key parameters, hyperfine coupling strengths and recombination rates, and how this regulation is further influenced by the inclusion of chirality-induced spin selectivity (CISS) in conjunction with the radical pair mechanism (RPM). Our results demonstrate that the CISS effect significantly suppresses triplet formation across the parameter space relevant to the heliobacterial molecular environment, revealing an intrinsic quantum protective mechanism operating through spin control in heliobacterial photosynthesis.",
+      "authors": [
+        "Parul Raghuvanshi",
+        "Vishvendra Singh Poonia"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.08307",
+      "primary_subject": "Biological Physics (physics.bio-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.08307",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Tuning single-molecule fluorescence by atomic-scale control of the local environment",
+      "abstract_url": "https://arxiv.org/abs/2608.16826",
+      "abstract": "Molecules that absorb and emit light play a central role in microscopy, light-emitting devices and photosynthesis. Their fluorescence arises from well-defined radiative transitions that are governed by the electronic states and their coupling to the nuclear motion that are influenced by the local environment. Yet the effect of controlled atomic-scale variations in the emitter surroundings remains unexplored. Here, we use scanning tunneling microscopy combined with optical spectroscopy to investigate the optical response of a single phthalocyanine to the change in the position of a nearby molecule, controlled with precision better than 100 pm. Upon decreasing the intermolecular distance, the molecular emission energy redshifts and its line profile evolves. Supported by theoretical calculations, we disentangle the electronic and nuclear contributions to the changes in fluorescence. We find that the redshift originates from the interaction between the excitations of the two molecules, while the lineshape changes reflect modifications of the molecular rotational degree of freedom and non-equilibrium dynamics. We extend this control to larger assemblies, where one molecule tunes the energies of two chromophores, mimicking the environmental tuning in photosynthetic systems. Our study provides atomic-scale insight into how the local environment affects the optical properties of molecular systems.",
+      "authors": [
+        "Thiago G. L. Brito",
+        "Daniel Arribas",
+        "Sofia Canola",
+        "Klaus Kuhnke",
+        "Tomáš Neuman",
+        "Anna Rosławska"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.16826",
+      "primary_subject": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.16826",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Maximum Lifetime of the Vegetative Biosphere",
+      "abstract_url": "https://arxiv.org/abs/2605.22404",
+      "abstract": "We use a three-dimensional model to calculate steady-state climates at various intervals in Earth's future, across a parameter space of increasing insolation and decreasing CO$_2$ mixing ratio. Comparison with prior results shows an overestimation of warming by one-dimensional models when solar constant is increased and CO$_2$ mixing ratio is fixed. We consider two future trajectories as limiting cases: strong weathering, in which surface temperature remains constant but CO$_2$ is drawn down; and weak weathering, in which CO$_2$ remains constant and surface temperature increases. Under strong weathering, we find the conventional 10 ppm CO$_2$ starvation limit for C4 photosynthesis that occurs at 1.35 Gyr; however, we suggest that crassulacean acid metabolism (CAM) photosynthesis could persist below this limit and note that aquatic macrophytes can utilize dissolved bicarbonate if atmospheric CO$_2$ is low. If we take the CO$_2$ starvation limit at 1 ppm instead, then the vegetative biosphere could continue until 1.84 Gyr. Thermal limits apply instead under weak weathering, in which Earth would be too hot for most land plants at 1.68 Gyr (>323 K) and too hot for all land plants (>338 K) at 1.87 Gyr. These lifetimes approach the moist and runaway greenhouse limits for Earth. We discuss other possible mechanisms for extending the lifetime of Earth's biosphere, noting that both technological intervention and evolutionary processes could enable life to adapt to a brightening sun.",
+      "authors": [
+        "Jacob Haqq-Misra",
+        "Eric Wolf"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.22404",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.22404",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Change Point Detection for Cell Populations Measured via Flow Cytometry",
+      "abstract_url": "https://arxiv.org/abs/2603.05700",
+      "abstract": "The ocean is filled with phytoplankton that contribute as much photosynthesis as all land plants combined, making them vital to the carbon cycle and climate system. Recent advances in flow cytometry allow oceanographers to measure the optical traits of individual cells along research cruise tracks, generating single-cell resolution microbial data. In marine microbial ecology, detecting locations of abrupt changes in the environmental response of cytometric plankton distributions is an important task. This manuscript proposes a latent space Gaussian mixture-of-experts model, facilitating change point detection in replicated and clustered phytoplankton observations. Change points are identified through shifts in prior means of low-dimensional representations, with piecewise-constant structure enforced by a group-fused LASSO penalty. The optimization problem is then solved via Alternating Direction Method of Multipliers. Applied to flow cytometry data, the proposed method identifies a scientifically important change point that aligns with a transition zone between two marine provinces.",
+      "authors": [
+        "Yik Lun Kei",
+        "Qi Wang",
+        "Paul Parker",
+        "Francois Ribalet",
+        "Sangwon Hyun"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2603.05700",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2603.05700",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Controlling microalgae populations by phototactic memory",
+      "abstract_url": "https://arxiv.org/abs/2601.07741",
+      "abstract": "Understanding how microorganisms navigate in complex environments is a central question in active matter and biological physics. Phototaxis - the ability to use light as a navigation cue - is a widespread strategy in motile microalgae to optimise photosynthesis and avoid light-induced stress. The microalga Chlamydomonas reinhardtii is a model system for studying this behaviour, where navigation is classically attributed to a photosensitive organelle named eyespot. While this mechanism enables cells to sense the direction of incoming light, their response to light intensity gradients remains less understood. Here we show that structured light landscapes can guide microalgae populations and localise them in defined spatial regions. By analysing single-cell trajectories, we find that cells actively steer relative to the local light gradient, and a comparison with a minimal theoretical model shows that a short-time memory of light exposure acting on the transition between positive and negative phototaxis is necessary to reproduce the observed accumulation. At longer times, we observe a gradual decrease in cell number density within the trapping region, consistent with phototactic adaptation. Beyond controlling population dynamics, our results reveal new aspects of phototactic behaviour, highlighting gradient-aligned steering together with temporal integration as central mechanisms for navigation in structured environments.",
+      "authors": [
+        "Gianni Jacucci",
+        "Davide Breoni",
+        "Pierre Illien",
+        "Luca Tubiana",
+        "Jean-François Allemand",
+        "Sylvain Gigan",
+        "Raphaël Jeanneret"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2601.07741",
+      "primary_subject": "Soft Condensed Matter (cond-mat.soft)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2601.07741",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Active diffusion enhances plankton carbon capture and phycosphere radius",
+      "abstract_url": "https://arxiv.org/abs/2606.28075",
+      "abstract": "Plankton fix about 40 gigatons of carbon annually, using photosynthesis to convert $\\text{CO}_2$ into $\\text{O}_2$ and carbohydrates. These solutes are exchanged with the ocean in a diffusive boundary layer around the organism called the phycosphere. Here, we study how organisms can increase their carbon influx and outflux by actively mixing the surrounding fluid. By developing exact analytical expressions validated by stochastic simulations, we determine the enhanced diffusivity of phycosphere particles as a function of mixing activity, and their resulting fluxes and concentration fields. Hence, we find that plankton can significantly increase their uptake and photosynthetic turnover. Moreover, we find that the phycosphere radius is enlarged both by increased metabolism and by increased diffusive transport further from the organism. These results provide new biophysical insights into marine microbial ecology, with important implications for global carbon capture and climate change.",
+      "authors": [
+        "Maggie Liu",
+        "Arnold J. T. M. Mathijssen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.28075",
+      "primary_subject": "Biological Physics (physics.bio-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2606.28075",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Dearth of Photosynthetically Active Radiation Suggests No Complex Life on Late M-Star Exoplanets",
+      "abstract_url": "https://arxiv.org/abs/2601.02548",
+      "abstract": "The rise of oxygen in the Earth's atmosphere during the Great Oxidation Event (GOE) occurred about 2.3 billion years ago. There is considerably greater uncertainty for the origin of oxygenic photosynthesis, but it likely occurred significantly earlier, perhaps by 700 million years. Assuming this time lag is proportional to the rate of oxygen generation, we can estimate how long it would take for a GOE-like event to occur on a hypothetical Earth-analog planet orbiting the star TRAPPIST-1 (a late M star with Teff 2560 K). Although in the habitable zone, an Earth-analog planet located in TRAPPIST-1e's orbit would receive only 0.9% of the Photosynthetically Active Radiation (PAR) that the Earth gets from the Sun. This is because most of the star's light is emitted at wavelengths longer than the 400-700 nm PAR range. Thus it would take 63 Gyrs for a GOE to occur. But the linear assumption is problematic; as light levels increase, photosynthesis saturates then declines, an effect known as photoinhibition. Photoinhibition varies from species to species and depends on a host of environmental factors. There is also sensitivity to the upper wavelength limit of the PAR: extending just 50 nm increases the number of photons by a factor of 2.5. Including these and other factors greatly reduces the timescale to roughly 1-5 Gyrs for a GOE. However, non-oxygenic photosynthetic bacteria can thrive in low-light environments and can use near-IR light out to 1100 nm, providing 22 times as many photons. With this huge light advantage, and because they evolved earlier, anoxygenic photosynthesizers would likely dominate the ecosystem. On a late M-star Earth-analog planet, oxygen may never reach significant levels in the atmosphere and a GOE may never occur, let alone a Cambrian Explosion. Thus complex animal life is unlikely.",
+      "authors": [
+        "Joseph J. Soliz",
+        "William F. Welsh"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2601.02548",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2601.02548",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "White Paper on Phototrophic Biosignatures: Research Priorities for the Search for Life on Other Worlds",
+      "abstract_url": "https://arxiv.org/abs/2607.03106",
+      "abstract": "Photosynthesis is of prime interest in the telescopic search for life beyond the Solar System, because, on Earth, oxygenic photosynthesis produces two strong \"biosignatures,\" global scale signs of life that can be seen from space: atmospheric oxygen and the Vegetation Red Edge (VRE). The VRE is the spectral reflectance signature of plant leaves, characterized by a step-like increase in reflectance from the red to the near-infrared. The absorption in the red is due to chlorophyll $\\textit{a}$ (Chl $\\textit{a}$). While Chl $\\textit{a}$ dominates our planet, the Earth harbors diverse phototrophic organisms in niche environments possessing other pigments that produce edge-like spectral features across the UV-VIS-NIR, naturally suggesting diverse signatures that could be found on other planets where phototrophic life is adapted to other stars. However, the astrobiology community is very much at an early stage in its ability to constrain the probability that an observation of another planet has detected a sign of photosynthetic life. This white paper identifies critical research questions to advance to a predictive capability the search for phototrophic biosignatures. These questions pertain to the origins, key features, diversity, and potential for alternative adaptations in fundamental aspects of light harvesting; the electron transfer pathway in photosynthesis; rhodopsin-based proton-pumping; and carbon fixation. We discuss the need to constrain how evolution and ecology affect the scaling up of these molecular mechanisms to be potentially detectable by a direct imaging mission. The research questions and recommendations presented here are cross-linked to those posed by the NASA Astrobiology Strategy 2015, and to the Focus Areas of the upcoming NASA Decadal Astrobiology Exploration Strategy (DARES).",
+      "authors": [
+        "Nancy Y. Kiang",
+        "Christopher Gisriel",
+        "Robert E. Blankenship",
+        "Mary N. Parenteau",
+        "Hazel A. Barton",
+        "Oded Béjà",
+        "Anthony J. Burnetti",
+        "Ligia F. Coelho",
+        "Saleheh Ebadirad",
+        "Nathan M. Ennist",
+        "Yuka Fujii",
+        "Colin Gates",
+        "R.J. Graham",
+        "Keiichi Inoue",
+        "Betül Kaçar",
+        "Yu Komatsu",
+        "Émilie A. Laflèche",
+        "Nicoletta La Rocca",
+        "Elisabetta Liistro",
+        "Jonathan Lindsey",
+        "Timothy Lyons",
+        "Carolina A. Martinez-Gutierrez",
+        "Taro Matsuo",
+        "Victoria Meadows",
+        "Gary F. Moore",
+        "Massimo Olivucci",
+        "Kevin E. Redding",
+        "Edward W. Schwieterman",
+        "Tejinder Singh",
+        "Kenji Takizawa",
+        "Anna Grace Ulses",
+        "Junko Yano",
+        "Felisa Wolfe-Simon",
+        "Michael L. Wong",
+        "Anastasia G. Yanchilina"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.03106",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.03106",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Efficient Quantum Simulation of Non-Adiabatic Molecular Dynamics with Precise Electronic Structure",
+      "abstract_url": "https://arxiv.org/abs/2512.02376",
+      "abstract": "In the study of non-adiabatic chemical processes such as photocatalysis and photosynthesis, non-adiabatic molecular dynamics (NAMD) is an indispensable theoretical tool, which requires precise potential energy surfaces (PESs) of ground and excited states. Quantum computing offers promising potential for calculating PESs that are intractable for classical computers. However, its realistic application poses significant challenges to the development of quantum algorithms that are sufficiently general to enable efficient and precise PES calculations across chemical systems with diverse properties, as well as to seamlessly adapt existing NAMD theories to quantum computing. In this work, we introduce a quantum-adapted extension to the Landau-Zener-Surface-Hopping (LZSH) NAMD. This extension incorporates curvature-driven hopping corrections that protect the population evolution while maintaining the efficiency gained from avoiding the computation of non-adiabatic couplings (NACs), as well as preserving the trajectory independence that enables parallelization. Furthermore, to ensure the high-precision PESs required for surface hopping dynamics, we develop a sub-microhartree-accurate PES calculation protocol. This protocol supports active space selection, enables parallel acceleration either on quantum or classical clusters, and demonstrates adaptability to diverse chemical systems - including the charged H3+ ion and the C2H4 molecule, a prototypical multi-reference benchmark. This work paves the way for practical application of quantum computing in NAMD, showcasing the potential of parallel simulation on quantum-classical heterogeneous clusters for ab-initio computational chemistry.",
+      "authors": [
+        "Tianyi Li",
+        "Yumeng Zeng",
+        "Qiming Ding",
+        "Zixuan Huo",
+        "Xiaosi Xu",
+        "Jiajun Ren",
+        "Diandong Tang",
+        "Xiaoxia Cai",
+        "Xiao Yuan"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2512.02376",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2512.02376",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Resolving satellite-in situ mismatches in Net Primary Production using high-frequency in situ bio-optical observations in the subpolar Northwest Atlantic",
+      "abstract_url": "https://arxiv.org/abs/2604.08634",
+      "abstract": "Net primary productivity (NPP) forms the basis of biological carbon pump, but its estimates in high-latitude regions remain highly uncertain despite its disproportional importance for the global carbon sink. Optical satellites are limited by cloud cover, low irradiance, and shallow light penetration, with uncertainties further exacerbated by the lack of in situ validations and regional model tuning for NPP measurements. This study compared two satellite-based models, a global (VGPM) and a regionally tuned (BIO) NPP model, with a time series of in situ NPP. Using a high-frequency, depth-resolved moored profiler in the subpolar Northwest Atlantic (56°N) in 2016, in situ NPP was estimated by daily bio-optical profiles and prior measurement of photosynthesis-irradiance (P-I) parameters. Our findings indicated that satellite-derived estimates of depth-integrated NPP were overestimated by a factor of 2.5 to 4. However, the reasons for the discrepancies varied between the VGPM and BIO model. VGPM used global photosynthetic parameters with a simplified depth assumption, leading to an unrealistic vertical structure for depth-integrated NPP, despite its surface values were lower than in situ estimates. A major phytoplankton bloom in June-July was missed by VGPM, likely due to the use of non-regionally calibrated OCI Chl-a, which led to an underestimation of biomass. In contrast, the BIO model used regionally tuned POLY4 Chl-a products, and the differences in the assignment of P-I parameters accounted for the remaining discrepancies. This study showed the possibility to reach good agreement between satellite and in situ NPPs if the challenge of P-I assignment can be overcome. We recommend further studies to investigate discrepancies of NPP estimates in high-latitude regions, focusing on data sources and model choices, as well as improving regional model calibration to enhance NPP accuracy.",
+      "authors": [
+        "Kitty Kam",
+        "Emmanuel Devred",
+        "Stephanie Clay",
+        "Mohammad M. Amirian",
+        "Andrew Irwin",
+        "Dariia Atamanchuk",
+        "Uta Send",
+        "Douglas W.R. Wallace"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2604.08634",
+      "primary_subject": "Quantitative Methods (q-bio.QM)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2604.08634",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "StomataSeg: Semi-Supervised Instance Segmentation for Sorghum Stomatal Components",
+      "abstract_url": "https://arxiv.org/abs/2602.00703",
+      "abstract": "Sorghum is a globally important cereal grown widely in water-limited and stress-prone regions. Its strong drought tolerance makes it a priority crop for climate-resilient agriculture. Improving water-use efficiency in sorghum requires precise characterisation of stomatal traits, as stomata control of gas exchange, transpiration and photosynthesis have a major influence on crop performance. Automated analysis of sorghum stomata is difficult because the stomata are small (often less than 40 $\\mu$m in length in grasses such as sorghum) and vary in shape across genotypes and leaf surfaces. Automated segmentation contributes to high-throughput stomatal phenotyping, yet current methods still face challenges related to nested small structures and annotation bottlenecks. In this paper, we propose a semi-supervised instance segmentation framework tailored for analysis of sorghum stomatal components. We collect and annotate a sorghum leaf imagery dataset containing 11,060 human-annotated patches, covering the three stomatal components (pore, guard cell and complex area) across multiple genotypes and leaf surfaces. To improve the detection of tiny structures, we split high-resolution microscopy images into overlapping small patches. We then apply a pseudo-labelling strategy to unannotated images, producing an additional 56,428 pseudo-labelled patches. Benchmarking across semantic and instance segmentation models shows substantial performance gains: for semantic models the top mIoU increases from 65.93% to 70.35%, whereas for instance models the top AP rises from 28.30% to 46.10%. These results demonstrate that combining patch-based preprocessing with semi-supervised learning significantly improves the segmentation of fine stomatal structures. The proposed framework supports scalable extraction of stomatal traits and facilitates broader adoption of AI-driven phenotyping in crop science.",
+      "authors": [
+        "Zhongtian Huang",
+        "Zhi Chen",
+        "Zi Huang",
+        "Xin Yu",
+        "Daniel Smith",
+        "Chaitanya Purushothama",
+        "Erik Van Oosterom",
+        "Alex Wu",
+        "William Salter",
+        "Yan Li",
+        "Scott Chapman"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2602.00703",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2602.00703",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Transferable machine learning of excited-state dynamics with extremal pooling",
+      "abstract_url": "https://arxiv.org/abs/2606.16859",
+      "abstract": "Photochemical processes govern phenomena ranging from solar energy conversion and atmospheric chemistry to vision and photosynthesis. Accurate simulation of these processes requires modeling excited-state potential energy surfaces, often involving chemical reactions, tasks that remain computationally prohibitive for extended systems and long timescales using traditional \\textit{ab initio} methods. Machine learning interatomic potentials have revolutionized ground-state simulations, but their extension to excited states faces fundamental challenges: standard architectures assume energy extensivity, an assumption that fails for excited states. Here, we present a size-intensive machine-learning framework for excited-state dynamics based on \\textit{extremal pooling} of predicted atomic HOMO and LUMO contributions. Trained exclusively on excitations energies and forces, the architecture learns interpretable atomic-level contributions that encode physical information on the extent of electron localization. We demonstrate this framework on the photoexcited solvated electron in liquid water, a paradigmatic problem in radiation chemistry leading to competing pathways involving both hydrogen-atom dissociation and proton-coupled electron transfer. The model not only reproduces the relevant chain of reactions and product species that form during excitation, but also allows one to explicitly study the dynamics of the solvated electron in quantitative agreement with previously reported Restricted Open-Shell Kohn-Sham calculations, while enabling excited-state simulations of periodic systems at length and time scales inaccessible to the reference electronic-structure method. This work establishes a general strategy for machine learning-driven excited-state dynamics applicable to diverse photochemical systems, from molecular chromophores in solution to extended condensed-phase systems.",
+      "authors": [
+        "Cesare Malosso",
+        "Wei Bin How",
+        "Gonzalo Díaz Mirón",
+        "Ali Hassanali",
+        "Michele Ceriotti"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.16859",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2606.16859",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "A Comprehensive Database of Leaf Temperature, Water, and CO 2 Fluxes in Young Oil Palm Plants Across Diverse Climate Scenarios",
+      "abstract_url": "https://arxiv.org/abs/2601.03308",
+      "abstract": "Functional-structural plant models (FSPM) replicate plants' responses to their environment and are useful for predicting behavior in a changing climate. However, they rely on detailed measurements of traits, which are difficult to collect consistently across scales, often limiting model parameterization and thorough evaluation, and thereby reducing confidence in model predictions. Here, we provided a comprehensive dataset of structural and biophysical measurements from four oil palm plants (Elaeis guinnensis) grown under multiple controlled environmental scenarios, including varying CO2 concentrations, light, temperature and humidity conditions. The dataset included detailed reconstructions of the three-dimensional plant structures derived from terrestrial LiDAR point clouds, and enabled the parametrization of biophysical processes at the leaf scale such as photosynthesis and stomatal conductance, as well as the collection of plant-scale measurements (gas exchange measurements of CO2 and H20), which can be compared with FSPM simulations. The tree-dimensional reconstructions effectively represented the architecture of the plants and showed strong correlation with the measured total leaf area. Hence, future comparisons between simulated and observed physiological traits could be used to evaluate the quality of the physiological formalisms independently. By bridging the scales from individual leaves to the entire plant, this database allows modellers to both calibrate their biophysical models at a fine spatial resolution and evaluate their predictive accuracy at the plant scale. The provided data will facilitate benchmarking of biophysical models, help identify sources of model uncertainty, and ultimately enhance model predictions, which can be applied in various fields, from cognitive studies to decision support applications.",
+      "authors": [
+        "Raphael Perez",
+        "Valentin Torrelli",
+        "Sandrine Roques",
+        "Sébastien Devidal",
+        "Clément Piel",
+        "Damien Landais",
+        "Merlin Ramel",
+        "Thomas Arsouze",
+        "Julien Lamour",
+        "Jean-Pierre Caliman",
+        "Rémi Vezy"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2601.03308",
+      "primary_subject": "Quantitative Methods (q-bio.QM)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2601.03308",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "piCurve: an R package for modeling photosynthesis-irradiance curves",
+      "abstract_url": "https://arxiv.org/abs/2508.14321",
+      "abstract": "Photosynthesis-irradiance (PI) curves are foundational for quantifying primary production, parameterizing ecosystem and biogeochemical models, and interpreting physiological acclimation to light. Despite their broad use, researchers lack a unified, reproducible toolkit to fit, compare, and diagnose the many PI formulations that have accumulated over the last century. We introduce piCurve, an R package that standardizes the modeling of PI relationships, with a library of widely used light-limited, light-saturated, and photoinhibited formulations and a consistent statistical framework for estimation and comparison. With the total of 24 PI models, piCurve supports mean squared error (MSE) and maximum likelihood estimation (MLE), provides uncertainty quantification via information matrix (Hessian), and includes automated, data-informed initialization to improve convergence. Utilities classify PI data into light-limited, light-saturated, and photoinhibited regions, while plotting and 'tidy' helpers streamline workflow and reporting. Together, these features enable reproducible analyses and fair model comparisons, including for curves exhibiting a plateau followed by photoinhibition.",
+      "authors": [
+        "Mohammad M. Amirian",
+        "Andrew J. Irwin"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2508.14321",
+      "primary_subject": "Applications (stat.AP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2508.14321",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "State Localization and Selective Charge Filtering Near a Null Point",
+      "abstract_url": "https://arxiv.org/abs/2605.10838",
+      "abstract": "Null points in synthetically tunable molecular aggregates are predicted to generate flat energy bands analogous to those known in strongly correlated condensed-matter physics. For chemistry, null points provide a powerful design principle for photovoltaic materials with selective charge filtering similar to photosynthesis. However, null points have never been experimentally verified because their defining prediction - state localization with selective electron or hole transfer - has remained unobserved. Here, using a donor-acceptor dyad as a minimal model, we provide the first experimental observation of a null point. Impulsive pump-probe measurements reveal charge separation through a near-instantaneously generated locally excited-charge transfer (LE-CT) intermediate that emerges upon solvent stabilization of CT states. Polarization anisotropy directly reveals state localization and selective charge-filtering, spanning balanced electron-hole transfer to selective hole filtering consistent with synthetic design. A generalized vibronic theory of null points explains these observations and identifies the ideal synthetic parameters for achieving null points which are protected from the vibrational bath.",
+      "authors": [
+        "Sanjoy Patra",
+        "Jibin Sivanarayan",
+        "Vivek N. Bhat",
+        "Philip D. Maret",
+        "Atandrita Bhattacharyya",
+        "Sayan Ghosh",
+        "Mahesh Hariharan",
+        "Vivek Tiwari"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.10838",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.10838",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Causal Attribution of Coastal Water Clarity Degradation to Nickel Processing Expansion at the Indonesia Morowali Industrial Park, Sulawesi",
+      "abstract_url": "https://arxiv.org/abs/2603.07331",
+      "abstract": "Indonesia's nickel ore export ban has driven rapid expansion of smelting and hydrometallurgical processing capacity at the Indonesia Morowali Industrial Park (IMIP), now the world's largest integrated nickel processing complex, on the coast of Central Sulawesi. Whether this industrialization has degraded the adjacent marine environment remains unquantified. We apply Bayesian structural time-series (BSTS) causal inference to a multi-decadal, multi-sensor satellite ocean color record of the diffuse attenuation coefficient at 490 nm, $K_d(490)$, to test for a causal link between IMIP expansion and nearshore turbidity change. A consensus structural breakpoint, a significant posterior causal effect estimated against a Banda Sea counterfactual, and a distribution-free placebo rank test collectively establish that coastal water clarity deteriorated after the transition from initial nickel pig iron production to hyper-expansion of high-pressure acid leaching facilities for battery-grade nickel. Satellite-derived land cover analysis independently corroborates this timing, showing substantial built-area growth and concurrent tree cover loss within the IMIP footprint. The resulting euphotic zone shoaling occurs in oligotrophic waters supporting high marine biodiversity, where even moderate optical degradation may impair coral photosynthesis and compress depth-dependent reef habitat. These findings quantify a marine environmental cost absent from Indonesia's mineral downstreaming policy discourse and demonstrate a transferable, satellite-based quasi-experimental framework for causal impact assessment at coastal industrial sites in data-limited tropical settings.",
+      "authors": [
+        "Sandy Hardian Susanto Herho",
+        "Alfita Puspa Handayani",
+        "Iwan Pramesti Anwar",
+        "Faruq Khadami",
+        "Karina Aprilia Sujatmiko",
+        "Doandy Yonathan Wibisono",
+        "Rusmawan Suwarman",
+        "Dasapta Erwin Irawan"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2603.07331",
+      "primary_subject": "Atmospheric and Oceanic Physics (physics.ao-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2603.07331",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "An accurate theoretical framework for the optical and electronic properties of paracyclophanes",
+      "abstract_url": "https://arxiv.org/abs/2602.14114",
+      "abstract": "Aromatic $\\pi$-stacking interactions play an important role in both natural and artificial systems, influencing processes such as charge separation in photosynthesis and charge transport in organic semiconductors. Controlling the geometry and distance between aromatic units is therefore crucial for tuning intermolecular interactions and charge-transfer efficiency. Due to their well-defined stacking geometry, paracyclophanes (PCPs) composed of two or more aromatic units connected by rigid linkers, provide an ideal platform for a systematic study of such effects. Despite extensive experimental studies of PCPs, a comprehensive and quantitatively validated theoretical description linking the structure with the electronic and optical properties is still missing. Here, we present an extensive computational and experimental investigation of the electronic and optical properties of homo-PCPs containing naphthalene diimide (NDI) or pyrene chromophores linked by bridges of varying length and rigidity. We introduce a robust methodology for an accurate simulation of the absorption and fluorescence spectra of PCPs based on a combined TD-DFT and CC2 approach, achieving excellent quantitative agreement with experiment. We also present and validate a fragment-based description of PCPs using the Frenkel exciton model. Such approach is valuable not only for interpretation of the electronic and optical properties of PCPs, but it can also significantly reduce the cost of the calculation while maintaining the accuracy of the supermolecular approach. This work establishes a quantitatively reliable framework linking structure, excitonic coupling, and charge-transfer interactions in PCPs with optical properties, providing design principles for next-generation optoelectronic materials.",
+      "authors": [
+        "Vladislav Slama",
+        "Camila Negrete-Vergara",
+        "Elnaz Zyaee",
+        "Silvio Decurtins",
+        "Pascal Manuel Hanzi",
+        "Thomas Feurer",
+        "Shi-Xia Liu",
+        "Ursula Rothlisberger"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2602.14114",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2602.14114",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Biotic Control of Earth's Climate: An Ecohydrological Perspective on the Phanerozoic Temperature Record",
+      "abstract_url": "https://arxiv.org/abs/2510.22511",
+      "abstract": "We propose a unified framework linking silicate weathering feedbacks, ecohydrological optimality and vegetation-climate interactions to explain Earth's Global Average Temperature evolution over the Phanerozoic. The framework integrates two complementary processes: (i) solute-transport-limited weathering, which governs long-term carbon sequestration, and (ii) ecohydrological optimality, which constrains vegetation productivity through the balance between water availability and carbon uptake. Together, these processes establish two emergent climatic thresholds, around 15 °C and 33 °C, that define a stable corridor for the Earth system. Below 15 °C, declining evapotranspiration and rising albedo accelerate cooling; above 33 °C, heat and water stress suppress vegetation and limit further warming. Analysis of ten independent studies (2019-2024) confirms the recurrent appearance of these thresholds in both modern ecosystems and Phanerozoic temperature reconstructions. Major biological innovations, such as the colonization of land by plants, the rise of forests, and the emergence of $C_4$ photosynthesis, have reorganized these feedbacks, repeatedly shifting the planet between quasi-stable climate states. The resulting picture is one in which the biosphere acts as an active regulator of climate, modulating and at times overriding geochemical feedbacks. This framework unifies climate, tectonics, and life into a single ecohydrological system, offering a coherent explanation for the bounded variability of Earth's temperature across 500 million years and insight into its future resilience. This perspective challenges the view of life as a passive climate responder, positioning the biosphere as an active regulator. Understanding these self-stabilizing mechanisms offers critical insight into how Earth might respond, or fail to respond, to ongoing human-driven climate perturbations.",
+      "authors": [
+        "Allen Hunt",
+        "Didier Sornette"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2510.22511",
+      "primary_subject": "Geophysics (physics.geo-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2510.22511",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Photosynthetic exergy I. Thermodynamic limits for habitable-zone planets",
+      "abstract_url": "https://arxiv.org/abs/2602.20789",
+      "abstract": "Photosynthesis is central to Earth's biosphere and a prime candidate for sustaining complex life on habitable exoplanets, yet a thermodynamically consistent treatment of the work potential of stellar radiation at planetary surfaces is still lacking. We develop a radiative-thermodynamic framework that quantifies the maximum useful work extractable for a given star-planet configuration and yields exergy-based bounds on photosynthetic power and long-wavelength absorption cutoffs. From these we derive kinetically constrained red limits for high-$\\Delta G$ photochemistry and apply them to Earth-like planets receiving the same bolometric flux from FGK and M blackbody hosts, computing thresholded photon supplies and truncated exergy fluxes below a photosystem II red limit. For such planets the constraints confine single-photon oxygenic photosynthesis to near-infrared bands around Solar-type stars and to somewhat bluer wavelengths around late M dwarfs. Integrated over the stellar spectrum, the thresholded photon supply and truncated exergy available to drive a photosystem water-oxidation step are larger by factors $\\sim 5$ around FGK hosts than around $T_\\star\\approx 3000$~K M dwarfs. For the Solar-Earth system, the exergy-based upper bound on O$_2$ production exceeds the observed O$_2$ throughput by several orders of magnitude, consistent with Earth's photosynthetic efficiencies. Cool M dwarfs suffer a double penalty: fewer photons above threshold and a lower shortwave exergy fraction, yielding systematically tighter ceilings on high-$\\Delta G$ photosynthesis than around FGK stars. Our framework provides upper limits on photosynthetically harvestable power on habitable-zone planets and enables comparisons of photosynthetic potential across exoplanetary systems, and can be extended to multi-band photosystems.",
+      "authors": [
+        "Giovanni Covone",
+        "Amedeo Balbi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2602.20789",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2602.20789",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Vibronic Landscape of Excitons in Photosynthetic Antenna",
+      "abstract_url": "https://arxiv.org/abs/2602.18908",
+      "abstract": "Light-harvesting and excitation energy transfer in photosynthesis generally involve chlorophyll-molecules, maintained by their host proteins at short distances from each other, this resulting in excitonic coupling. The transfer of excitation energy to the reaction centers consists of exciton migration and relaxation within and between photosynthetic proteins. The dynamics of this process depends on the vibrational modes resonant with the energy gaps between the participating excited states. The precise structure and vibrational landscape of excitons is thus essential knowledge to understand the amazing efficiency of photosynthesis. In this work, we characterize the vibrational properties of excitons in light-harvesting proteins from purple photosynthetic bacteria, which remarkably unveil on how many bacteriochlorophylls they reside and in which proportions. Vibrational spectra obtained from bacteriochlorophylls in proteins generally contain additional vibronic contributions when compared to isolated pigments, opening additional pathways for vibrationally-assisted excitation energy transfer. In contrast, the absence of new vibronic contributions in the spectra of chlorophyll -containing photosynthetic proteins above 100 cm-1 suggests that in oxygenic photosynthesis, vibrationally-assisted excitation energy transfers occurs through vibrational modes of chlorophyll molecules in equilibrium configuration.",
+      "authors": [
+        "Manuel J. Llansola-Portoles",
+        "James Sturgis",
+        "Andrew Gall",
+        "Andrew Pascal",
+        "Leonas Valkunas",
+        "Bruno Robert"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2602.18908",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2602.18908",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Plant-Centric Metaverse: A Biocentric-Creation Framework for Ecological Art and Digital Symbiosis",
+      "abstract_url": "https://arxiv.org/abs/2508.04391",
+      "abstract": "Digital ecological art represents an emergent frontier where biological media converge with virtual environments. This study examines the paradigm shift from anthropocentric to plant-centered artistic narratives within the metaverse, contextualizing how digital platforms transform ecological expression. However, current frameworks fail to systematically guide artists in leveraging plant agency for digital symbiosis that transcends human-centered creation. We propose the Biocentric-Creation Transformation Ideology (BCTI) framework and validate it through multimodal case studies spanning bio-art, NFTs, and VR ecosystems (2013-2023). Our analysis reveals: (1) Metaverse ecosystems enable unprecedented plant-algorithm co-creation, with biological artworks increasing by 133% in premier archives (2020 vs 2013); (2) Digital symbiosis manifests through blockchain DAOs where plants govern human-plant collaborations; (3) Algorithmic photosynthesis in VR environments reshapes ecological aesthetics through real-time biodata translation. The BCTI framework advances ecological art theory by systematizing the transition from representation to plant-centered agency, offering artists a blueprint for post-anthropocene creation. This redefines environmental consciousness in virtual realms while establishing new protocols for cross-species digital collaboration.",
+      "authors": [
+        "Ze Gao",
+        "Mengyao Guo",
+        "Zheng Wang",
+        "Xiaolin Zhang",
+        "Sihuang Man"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2508.04391",
+      "primary_subject": "Human-Computer Interaction (cs.HC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2508.04391",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "The Great Oxidation Event (GOE): Biogeochemical Feedback and Tipping Points",
+      "abstract_url": "https://arxiv.org/abs/2512.05305",
+      "abstract": "Approximately 1.4 Ga after life first appeared, atmospheric oxygen suddenly jumped by more than an order of magnitude over a 20-50 Ma period. The contrast between these two timescales does not seem to be due to any sudden, large amplitude change in external forcing. However, it could be due to processes intrinsic to the geobiological system itself, namely, positive feedback between atmospheric oxygen and photosynthetic bacteria: More oxygen leads to more photosynthesis, which leads to more oxygen, and so on. Already-published feedbacks include buildup of an ozone shield and nutrient production by oxidative weathering. The feedback proposed here is the 15-fold greater efficiency of aerobic vs anaerobic respiration and the tight coupling of respiration and photosynthesis inside the cell. As in the climate system, feedback leads to tipping points, where a rapid, large amplitude change in the state of the system occurs. For the geobiological system, the GOE is the tipping point, and the long buildup before the GOE is the gradual oxidation of the crust and ocean, due either to burial of organic matter, oxidation of volcanic gases, or escape of hydrogen to space. The feedback hypothesis is a framework for interpreting observations leading to the GOE.",
+      "authors": [
+        "Andrew P. Ingersoll"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2512.05305",
+      "primary_subject": "Atmospheric and Oceanic Physics (physics.ao-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2512.05305",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Disordered Photosynthetic Aggregates Can Host Functional Vibronic Couplings At Room Temperature",
+      "abstract_url": "https://arxiv.org/abs/2507.11007",
+      "abstract": "Photosynthesis relies on a network of chlorophyll-like molecules which together lead to efficient long-range energy funneling. Evidence at cryogenic temperatures suggests that mechanistic details of energy/charge transfer must invoke delocalized vibronic states. Whether these survive at physiological temperature in large photosynthetic aggregates is an open question. Parallel research on artificial templates has relied on cyanines which are unlike chlorophylls. We report two-dimensional electronic spectra of porphyrin nanotubes where we selectively probe mixed Qx-Qy states through polarization control. Early time cross-peaks, their rapid broadening and survival of anisotropic Qx-Qy quantum beats conclusively demonstrate that overlapping vibrational-electronic bands of photosynthetic aggregates indeed host functional vibronic couplings at room temperature. Calculations reveal that disorder is the vital ingredient that dramatically enhances Qx-Qy vibronic mixing across the entire Q band. The parameter regime where energetic disorder is of the order of dense Raman-active vibrations with weak reorganization energies may be the key design principle.",
+      "authors": [
+        "Asha S. Thomas",
+        "Camelia Roy",
+        "Vivek N. Bhat",
+        "Indranil Roy",
+        "Vivek Tiwari"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2507.11007",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2507.11007",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    },
+    {
+      "title": "Quantum Biology, Quantum Simulation and Quantum Coherent Devices",
+      "abstract_url": "https://arxiv.org/abs/2511.14363",
+      "abstract": "Many living organisms can exploit quantum mechanical effects to gain distinct biological advantages. In plants, photosynthesis uses quantum coherence to achieve near 100% efficiency in energy transfer. With advances in experimental techniques, two-dimensional electronic spectroscopy can reveal dynamic processes such as coherence and coupling within a system, and it plays an important role in studying energy transfer in photosynthesis. On the theory side, methods such as the generalized Bloch-Redfield theory and the hierarchical equations of motion are used to model photosynthetic systems. Quantum simulation, as a high-efficiency and low-complexity approach, has also made progress across various platforms in the study of photosynthesis. In recent years, a series of studies has introduced quantum coherence into artificial systems to enhance energy transfer efficiency, laying the groundwork for the design of coherent devices with efficient energy transport. Birds can use the weak geomagnetic field and spin-dependent chemical reactions to detect direction. Theoretical frameworks for animal navigation include magnetite-based mechanisms, magnetoreceptor genes, and the radical-pair mechanism. Quantum simulations of navigation have also advanced on multiple platforms. Inspired by animal navigation, diverse quantum effects have been applied to improve sensing and to support navigation tasks. This paper presents a comprehensive review of progress on quantum coherence in photosynthesis and avian navigation, along with related theoretical methods, quantum simulation approaches, and research on quantum coherent devices.",
+      "authors": [
+        "Rong-Hang Chen",
+        "Jing Dong",
+        "Wen Yang",
+        "Qing Ai",
+        "Gui-Lu Long"
+      ],
+      "submission_year": 2025,
+      "arxiv_id": "2511.14363",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2511.14363",
+      "input": {
+        "url": "https://arxiv.org/search/?query=photosynthesis&searchtype=all"
+      }
+    }
+  ]
+}

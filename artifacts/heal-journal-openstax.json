@@ -1,0 +1,86 @@
+{
+  "sourceId": "openstax",
+  "collectorId": "c_mt3dz4rr179tawowyz",
+  "startedAt": "2026-08-21T20:54:37.489Z",
+  "before": {
+    "source": "openstax",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "extraction_collapse",
+        "severity": "error",
+        "field": null,
+        "message": "All 4 contracted fields are empty across all 33 rows: the collector is matching items but extracting nothing from them.",
+        "evidence": {
+          "samples": [
+            "product_page_url",
+            "input"
+          ],
+          "affectedRows": 33,
+          "totalRows": 33,
+          "observed": "0% filled on every field (title, url, summary, licence)",
+          "expected": "each field populated per the contract"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 33,
+      "fillRates": {
+        "title": 0,
+        "url": 0,
+        "summary": 0,
+        "licence": 0
+      },
+      "uniformity": {
+        "title": 0,
+        "url": 0,
+        "summary": 0,
+        "licence": 0
+      }
+    }
+  },
+  "healPrompt": "The OpenStax scraper is producing bad output. Fix the extraction so the checks below pass. 1) The scraper returns 33 rows in which every requested field is empty. The only keys it returns are product_page_url, input. It is matching the repeating result containers but reading nothing out of them. The listing is client-rendered, so wait for the result cards to render, then extract each field from within an individual card rather than from the page.",
+  "healStatus": "awaiting_approval",
+  "previewRows": [
+    {
+      "title": "Additive Manufacturing Essentials",
+      "absolute_url": "https://openstax.org/books/additive-manufacturing-essentials/pages/1-introduction",
+      "description": "Additive Manufacturing Essentials is an introduct...pplications of this critically important domain.",
+      "license": "by OpenStax is licensed under Creative Commons Attribution-NonCommercial-ShareAlike License v4.0",
+      "subject": "Additive Manufacturing Essentials",
+      "authors": "John E. Barnes, The Barnes Global Advisors; Timot...rnes Global Advisors; David Dietrich, PADT, inc.",
+      "product_page_url": "https://openstax.org/details/books/additive-manufacturing-essentials"
+    }
+  ],
+  "verdict": {
+    "decision": "promote",
+    "verdicts": [
+      {
+        "finding": {
+          "code": "extraction_collapse",
+          "severity": "error",
+          "field": null,
+          "message": "All 4 contracted fields are empty across all 33 rows: the collector is matching items but extracting nothing from them.",
+          "evidence": {
+            "samples": [
+              "product_page_url",
+              "input"
+            ],
+            "affectedRows": 33,
+            "totalRows": 33,
+            "observed": "0% filled on every field (title, url, summary, licence)",
+            "expected": "each field populated per the contract"
+          }
+        },
+        "outcome": "resolved",
+        "rationale": "The preview passes this check."
+      }
+    ],
+    "regressions": [],
+    "rowsInspected": 1,
+    "summary": "The proposed template clears 1 of 1 failing check(s) with no regressions."
+  },
+  "decision": "promoted",
+  "reason": "The proposed template clears 1 of 1 failing check(s) with no regressions.",
+  "finishedAt": "2026-08-21T21:05:54.167Z"
+}

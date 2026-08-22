@@ -1,0 +1,997 @@
+{
+  "runId": "run_20260821214446_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "linked lists",
+  "sourceUrl": "https://arxiv.org/search/?query=linked%20lists&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T21:44:46.839Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 0.98,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.5510204081632653,
+        "authors": 0.04,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Grid Programs: A Two-Dimensional, Variable-Free Model of Computation",
+      "abstract_url": "https://arxiv.org/abs/2606.00692",
+      "abstract": "We introduce Grid Programs, a novel model of computation in which programs are finite two-dimensional arrangements of instructions on an integer grid rather than linear sequences of statements. Three properties distinguish this model fundamentally from classical frameworks: (i) programs are planar structures through which an instruction pointer moves in the four cardinal directions; (ii) there are no syntax constraints, so any assignment of instructions to grid cells constitutes a valid program; and (iii) the model uses no named variables or explicit memory addresses. Program state is maintained through a data stack, an address stack, and a circularly doubly linked list accessed via three named pointers. Control flow is achieved spatially, with branching encoded as perpendicular turns of the instruction pointer. The address stack stores triplets (cell row, cell column, direction), enabling precise restoration of both position and heading after branches, loops, and function calls. We give a formal operational semantics, present a representative instruction set covering arithmetic, control flow, and linked-list manipulation, and work through several detailed examples, including an absolute-value function, a factorial computation, a linear-search algorithm, a string-reversal program, and a while-loop summation. We establish that Grid Programs are Turing-complete by simulating an arbitrary register machine, and we discuss their relationship to prior two-dimensional languages such as Befunge and Funge-98, to stack-based languages such as Forth and PostScript, and to dataflow and spatial computation models. Grid Programs offer a fresh vantage point for exploring the design space of computation, with potential applications in visual programming environments, cellular-automaton-inspired hardware, and obfuscation-resistant code.",
+      "authors": [
+        "Ezequiel López-Rubio"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.00692",
+      "primary_subject": "Programming Languages (cs.PL)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2606.00692",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "A Faster Closest-Point Algorithm for the $A_n^*$ Lattices",
+      "abstract_url": "https://arxiv.org/abs/2607.10479",
+      "abstract": "The dual root lattice $A_n^*$ is an important lattice in quantization, coding, and estimation. It can be represented as the projection of the integer lattice $\\mathbb{Z}^{n+1}$ onto the $n$-dimensional hyperplane whose coordinates sum to zero. This representation makes $A_n^*$ particularly natural for quantizing simplex-constrained data, such as histograms and probability distributions. This paper studies the closest-point problem for $A_n^*$: given a query vector $y$, find the lattice point $x\\in A_n^*$ minimizing $\\|y-x\\|^2$. The fastest previously known method is the linear-time algorithm of McKilliam, Clarkson, Smith, and Quinn (MCSQ), which employs bucket sort as a core operation. We present a faster linear-time algorithm. The key observation is that the closest-point objective depends on the rounding residuals only through two prefix aggregates: a count and a residual sum. Hence the elements inside each bucket never need to be sorted, stored, or traversed. This replaces the linked-list traversal and pointer chasing of MCSQ with a single bucketing pass over two flat arrays with counting-sort-style accumulates. A scaled objective further makes most of the computation exact integer arithmetic, and when the input coordinates are rationals with a common denominator, for example, histograms or empirical distibutions, the entire algorithm becomes exact and integer-only. Experiments on an Intel Core i9-13900H show speedups of about $1.8\\times$ to $3.0\\times$ over MCSQ for $n=2,\\dots,100$, with larger gains at higher dimensions. The proposed algorithm is also noticeably faster than Conway and Sloan methods for other root lattices, including $A_n$, $D_n^*$, and $E_8$. An open-source implementation is available in the \"fanstar\" project.",
+      "authors": [
+        "Yuriy A. Reznik"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.10479",
+      "primary_subject": "Information Theory (cs.IT)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.10479",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "S3C2 Summit 2025-07: Government Secure Supply Chain Summit",
+      "abstract_url": "https://arxiv.org/abs/2605.29140",
+      "abstract": "Software supply chains, while providing immense economic and software development value, are only as strong as their weakest link. Over the past several years, there has been an exponential increase in cyberattacks specifically targeting vulnerable links in critical software supply chains. The attacks disrupt day-to-day functioning and threaten the security of nearly everyone on the internet, from billion-dollar companies and government agencies to hobbyist open-source developers. The evolving threat of software supply chain attacks has garnered interest from both the software industry and governments worldwide in improving software supply chain security. On Thursday, July 9th, 2025, 3 researchers from the NSF-backed Secure Software Supply Chain Center (S3C2) conducted a Secure Software Supply Chain Summit with a diverse set of 12 participants from 6 US government agencies. The goals of the Summit were: (1) to enable sharing between participants from different industries regarding practical experiences and challenges with software supply chain security; (2) to help form new collaborations; and (3) to learn about the challenges facing participants to inform our future research directions. The summit consisted of discussions of six topics relevant to the government agencies represented, including software bill of materials (SBOMs); compliance; malicious commits; build infrastructure; culture; and large language models (LLMs) and security. For each topic of discussion, we presented participants with a list of questions to spark conversation and an overview of the discussions of two industry summit held in the past year. In this report, we provide a summary of the summit. The initial discussion questions for each topic are provided in the appendi",
+      "authors": [
+        "Sivana Hamer",
+        "Pat Morrison",
+        "William Enck",
+        "Yasemin Acar",
+        "Michel Cukier",
+        "Alexandros Kapravelos",
+        "Christian Kästner",
+        "Dominik Wermke",
+        "Laurie Williams"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.29140",
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2605.29140",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "The World's Fastest Matching Engine Algorithm",
+      "abstract_url": "https://arxiv.org/abs/2606.01183",
+      "abstract": "We drove 247 matching engines through one C ABI harness on one identical workload: every open-source FIFO implementation we could find, deduplicated, and our own, on the same gate. The workload doubles as a byte-identical correctness oracle, 1,000,000,000+ order messages per engine, replayed against an independent-engine consensus. Only 47 are correct as shipped; we filed 181 GitHub issues upstream, 25 already fixed by their maintainers, none declined. Our engine leads the 160 that reproduce the consensus by ~25 M/s (4x the second best) on worst-case throughput. One core sustains 33.2 million order messages per second (41.08 M/s, on AMD EPYC processors) worst-case, and holds a sub-microsecond P99 host-path latency even at a 13 M msgs/s load; a 96-core server (~$1,630/month) sustains ~640 million/s across 10,000 symbols, for scale over 20x the U.S. consolidated quote feed's provisioned capacity. The lead is structural: the 73 engines written inside the trading industry sit under the same 8.19 M/s ceiling as the rest of the field, and it is one of them, an IMC engineer's, that sets it. Every classical book, linked lists in a balanced tree, pays a pointer chase on every operation and an O(log n) root-to-leaf search to open each new price level. We eliminate both: the Priority-Indicated Node (PIN) gives contiguous slots that resolve insertion in O(1) from priority indicators; a neighbor-aware balanced tree turns the root-to-leaf search into an O(1) splice or graft from the in-order neighbors electronic trading already supplies, then one rebalancing walk.",
+      "authors": [
+        "Jake Yoon"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.01183",
+      "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2606.01183",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Ariel stellar characterisation IV. Fundamental parameters of 18 hot stars in the Ariel mission candidate sample",
+      "abstract_url": "https://arxiv.org/abs/2605.12644",
+      "abstract": "The characterisation of exoplanetary systems depends on the accurate determination of host star parameters. The Ariel mission will probe the atmospheres of a statistically significant sample of exoplanets, and so requires a precise characterisation of the stellar properties well before its launch in 2029. The homogeneous determination of stellar parameters for Ariel will enable both the optimisation of the final target list and set roots for a reliable interpretation of the formation and evolution of planetary systems. Such a homogeneous characterisation has thus far only been carried out for the cool (\\teff\\ $\\lesssim 7000\\,$K) host stars among the Ariel target candidates. We present a uniform determination of fundamental stellar parameters for 18 hot stars in the Tier 1 candidate list of the Ariel mission candidate sample. We adopted an iterative spectro-trigonometric approach optimised for high-temperature stars. High-resolution spectra were analysed using the \\textsc{zeeman} code with $\\chi^2$ minimisation, combining model fits to metal and Balmer lines. Surface gravity was refined using photometry-based radii and masses from stellar evolutionary tracks. We derived effective temperatures, surface gravities, projected rotational velocities, microturbulent velocities, overall metallicities, iron abundances, stellar masses, and radii for our sample of $18$ hot stars. Our results were validated against a set of benchmark stars previously presented in the literature. The derived parameters provide an internally consistent basis for studying the link between stellar properties and planetary characteristics in intermediate-mass stars. Building on our previous work on FGK host stars, we show that correlations between stellar mass, metallicity, and planetary radii also extend to early-type stars, and stellar properties influence the architecture of multi-planet systems.",
+      "authors": [
+        "H. Ramler",
+        "S. P. D. Borthakur",
+        "C. P. Folsom",
+        "D. Bossini",
+        "A. Lehtmets",
+        "C. Danielski",
+        "D. Turrini",
+        "M. Benito",
+        "M. Tsantaki",
+        "L. Magrini",
+        "N. Moedas",
+        "K. Biazzo",
+        "R. da Silva",
+        "M. Kama",
+        "E. Siimon",
+        "V. Mitrokhina",
+        "K. G. Hełminiak",
+        "S. Benatti",
+        "M. Rainer"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.12644",
+      "primary_subject": "Solar and Stellar Astrophysics (astro-ph.SR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.12644",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "JW-FD: A Long Horizon Multimodal Solar Flare Forecasting Dataset",
+      "abstract_url": "https://arxiv.org/abs/2608.19195",
+      "abstract": "Solar flares drive severe space weather hazards, and forecasting their occurrence remains a central challenge for both heliophysics and operational space weather services. Data driven methods require long horizon datasets in which images, magnetic features, and flare labels are coregistered in space and time. We present JW-FD (JW-Flare Dataset), a 15 year multimodal release spanning 1 January 2011 through 31 December 2025, constructed from SDO/HMI line of sight magnetograms, NOAA Solar Region Summary reports, and NOAA X-ray flare event lists. The dataset comprises 3,064 independent active regions and 1,991,247 coregistered magnetogram crops, together with FITS, PNG, CSV, and MP4 modalities. Each sample provides 29 magnetic features linked to configurable flare labels under a strict pre-eruption window spanning seven forecast horizons and four GOES intensity thresholds. An 8:1:1 split at the active region level is adopted to prevent temporal leakage between partitions. PNG branches are released at six magnetic saturation thresholds, and internal Transformer experiments on >=C1.0 forecasting suggest Bth=1000 G as a preliminary default, although the optimal saturation is model and task dependent. The open source construction pipeline is available at this https URL .",
+      "authors": [
+        "Shao Mingfu",
+        "Lin Jiaben",
+        "Wang Hui",
+        "Tong Liyue",
+        "Yang Chen",
+        "Zhang Yin",
+        "Li Yuyang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19195",
+      "primary_subject": "Solar and Stellar Astrophysics (astro-ph.SR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19195",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Hidden Ciphers and Where to Find Them: Static Discovery and Assessment of Cryptographic Assets in Software",
+      "abstract_url": "https://arxiv.org/abs/2608.04857",
+      "abstract": "Modern software systems rely on cryptography for data protection, authentication, and trust establishment, yet organizations often lack a structured view of the cryptography deployed across source code, configuration, dependencies, and cryptographic files. This lack of visibility complicates security governance and post-quantum migration planning. This paper presents a static approach for discovering and assessing cryptographic assets in software systems. We introduce a classification of Crypto-Material, Crypto-Artifacts, and Crypto-Invocations, derive an extensible scanner-independent rule repository from it, and implement a static scanner that applies these rules to produce CBOM-oriented output. We evaluate the approach on a synthetic benchmark with known ground truth and on a real-world infrastructure of ten deployed services. The scanner achieves an F1 score of 0.75 for asset discovery and correctly annotates 91% of expected weaknesses and vulnerabilities. In the realworld setting, it processes 57 610 files in under six minutes and discovers 370 cryptographic assets, including six CVE-linked vulnerabilities and 52 post-quantum migration candidates. Real-world coverage is assessed against a manually compiled reference list rather than an exhaustive one. These results show that classification-driven static discovery can provide practical cryptographic transparency for governance and post-quantum migration planning.",
+      "authors": [
+        "Christian Näther",
+        "Eduard Hirsch"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.04857",
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.04857",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Recovering Candidate Circadian Regulators of Arrhythmic Pituitary Hormone Genes Using Reliability-Weighted Magnetic Laplacian with rwMagLap",
+      "abstract_url": "https://arxiv.org/abs/2607.06579",
+      "abstract": "We study how to recover candidate circadian-clock regulators of pituitary hormone genes that are important for women's health but do not show a clear 24-hour rhythm in bulk tissue, aiming to nominate clock-linked regulatory targets that could inform future chronopharmacologic and chronotherapeutic strategies. We propose \\textbf{rwMagLap}, which builds a graph on rhythmic backbone genes. For each edge, we combine 24-hour fit quality with peak-time phase, represented as a complex unit-circle value, yielding a Hermitian adjacency matrix and a magnetic Laplacian. We insert arrhythmic hormone genes, treated as anchors, by a reliability-weighted nearest-neighbor projection. The projected anchor-neighbor weights are pooled into a soft teleport distribution, and complex personalized PageRank then ranks rhythmic backbone genes by the magnitude of their PageRank scores. In pituitary data, we find that all 11 women's-health anchors are arrhythmic. Even so, we find that the top-50 list is $7.95\\times$ enriched for the 13-gene KEGG circadian set (7 of the 8 set genes in the 454-gene backbone; corrected Benjamini-Hochberg (BH) $p_{\\mathrm{BH}}=4\\times10^{-6}$) and $4.54\\times$ enriched for the 111-gene Reactome set (8 of 16 genes; $p_{\\mathrm{BH}}=1.6\\times10^{-4}$), while a phase-blind real-valued baseline recovers none. We recover candidates through reliability weighting and phase-aware seeding rather than through magnetic propagation. The magnetic phase adds a different capability: it represents temporal order. On pituitary backbone, the magnetic embedding recovers measured peak-time order of connected pituitary genes with accuracy $0.971$, while $q{=}0$, i.e., no magnetic charge, is at chance.",
+      "authors": [
+        "Shabnam Sodagari",
+        "Nick Jasperson"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.06579",
+      "primary_subject": "Quantitative Methods (q-bio.QM)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.06579",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "MeshGuard: MUD-Based Network Access Control for Large-Scale Thread-Powered IoT Networks",
+      "abstract_url": "https://arxiv.org/abs/2605.31326",
+      "abstract": "The IETF standard Manufacturer Usage Description (MUD) enables manufacturers to equip IoT devices with certified URLs that provide traffic profiles for those devices, helping administrators enforce network access control. However, MUD assumes devices operate on full IP stacks and therefore does not account for constrained IoT devices running Thread--the dominant low-power mesh networking standard--which lacks complete TCP/IP functionality. While prior work proposes extensions to support MUD in Thread environments, these approaches are limited to simple topologies with a single border router and do not scale to realistic deployments with multiple, heterogeneous border routers. We introduce MeshGuard, a framework enabling MUD-based access control in complex Thread networks, with any number of border routers. MeshGuard extends the Mesh Link Establishment (MLE) protocol to deliver MUD information from constrained devices to border routers regardless of network topology. Moreover, MeshGuard leverages Software-Defined Networking (SDN) to synchronize access control lists across all routers. Experiments on our proof-of-concept with real devices (nRF5340, nRF52833, Raspberry-Pi 3) demonstrate enhanced security, minimal overhead, and linear scalability compared to state-of-the-art approaches.",
+      "authors": [
+        "Dominik Roy George",
+        "Wouter van Hoof",
+        "Habib Mostafaei",
+        "Savio Sciancalepore"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.31326",
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.31326",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Integrated Framework for Long-term Elective Surgery Management under Uncertainty: From Strategic to Tactical Planning",
+      "abstract_url": "https://arxiv.org/abs/2607.25482",
+      "abstract": "In public healthcare systems, elective surgery waiting lists are a persistent management challenge, as hospitals must balance limited operating theatre capacity with uncertain and evolving demand. Long-term planning for these lists requires more than assigning operating theatre (OT) time to medical specialities, as isolated allocation decisions may fail to stabilise waiting lists over time. Such planning must account for uncertainty in patient arrivals in the queue and surgery durations, which are often neglected in OT scheduling models. In this context, we propose a novel integrated framework for elective surgery management under uncertainty, linking strategic queue-control decisions with tactical OT scheduling. The framework combines three components: (i) a closed-loop control policy that determines the number of patients to schedule in each planning cycle; (ii) a model to account for overtime-related cancellation risks; and (iii) a mixed-integer linear programming formulation, informed by the previous components, to solve an OT Scheduling Problem. The resulting tactical schedules are therefore guided by the long-term evolution of speciality-specific queues and by cancellation-risk considerations. We evaluate the proposed framework through a case study at University Hospital Unicamp, a large Brazilian public referral hospital. The results show that integrating strategic and tactical decisions stabilises waiting lists, controls cancellation risks, and supports more transparent theatre-allocation decisions, while remaining computationally efficient for practical implementation.",
+      "authors": [
+        "Joao P.F. da Silva",
+        "Lucas Bortoletto",
+        "Rafael C. S. Schouery",
+        "Edilson F. Arruda",
+        "Fabricio F. Santos",
+        "Ana Paula C.I. Alves"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.25482",
+      "primary_subject": "Systems and Control (eess.SY)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.25482",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Five Ways to Build a Concurrent Linked From Coarse-Grain Locking to Lock-Free Algorithms",
+      "abstract_url": "https://arxiv.org/abs/2606.28972",
+      "abstract": "Linked lists are one of the most basic data structures in computer science. But when many threads try to use the same linked list at the same time, things get complicated. In this paper, we look at five different ways to make a linked list work correctly and efficiently with multiple threads running at once. We start with the simplest approach -- one big lock for the whole list -- and step by step improve it, ending with a lock-free design that uses no locks at all. We implemented all five versions in C++ and measured how fast each one is across different workloads (read-heavy, balanced, and write-heavy) and different list sizes. Our results show that the right choice of algorithm depends heavily on how the list is used: the coarse-grain and lazy lists win under read-heavy workloads with small key ranges, while the lock-free list becomes competitive when key ranges are large and more threads are running. Fine-grain locking, despite its theoretical appeal, pays a heavy cost from per-node lock overhead and consistently performs the worst in our tests.",
+      "authors": [
+        "Zeeshan Mohammed Rangrej"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.28972",
+      "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+      "product_page_url": "https://arxiv.org/abs/2606.28972",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Instruction Set and Language for Hypergraphs",
+      "abstract_url": "https://arxiv.org/abs/2607.10194",
+      "abstract": "We present IsalHG, a method for representing the structure of any finite, connected hypergraph of bounded hyperedge arity as a string over a compact instruction alphabet $\\Sigma_{\\mathrm{HG}}$. The encoding is executed by a small virtual machine comprising a sparse hypergraph, a circular doubly-linked list (CDLL) of node references, and $k$ traversal pointers, where $k$ bounds the hyperedge arity. Instructions either move a pointer through the CDLL or insert a hyperedge, optionally together with new nodes, into the hypergraph. Every string over $\\Sigma_{\\mathrm{HG}}$ decodes to a valid hypergraph; the alphabet is closed. A greedy \\emph{HypergraphToString} (h2s) algorithm encodes any connected hypergraph into a string; a backtracking variant seeded at nodes of lexicographically maximal structural tuple produces a \\emph{canonical string} $w^{*}$, which we conjecture to be a complete isomorphism invariant. Canonical-string equality then decides hypergraph isomorphism natively, without the standard reduction to the Levi incidence graph followed by a graph-isomorphism engine. We verify the round-trip property $s2h(h2s(H)) \\cong H$ on 150 connected random uniform hypergraphs and on named combinatorial designs, and we benchmark the canonical algorithm against the three practically available exact baselines -- nauty, Traces, and bliss operating on the 2-coloured Levi graph -- across a $(n, c)$ grid with ten seeds per cell. All four methods agree on every one of 600 isomorphism verdicts, consistent with the completeness conjecture. On wall-clock time the Levi baselines dominate every tested cell by three to five orders of magnitude (geometric-mean ratio $311\\times$ to $117{,}672\\times$), which we report as measured. We contribute the representation framework, a conjecture of canonical completeness, and the first native-versus-Levi benchmark for hypergraph isomorphism.",
+      "authors": [
+        "Mario Pascual-Gonzalez",
+        "Ezequiel Lopez-Rubio"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.10194",
+      "primary_subject": "Computation and Language (cs.CL)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.10194",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Prominence-Stratified Failure Modes in Retrieval-Augmented Commercial Recommendation: A 37,000-Run Audit",
+      "abstract_url": "https://arxiv.org/abs/2605.27439",
+      "abstract": "AI assistants like ChatGPT and Claude are recommendation engines, not search engines: they answer commercial queries by directly nominating brands rather than returning a list of links. Marketing to AI is therefore a broader problem than \"show up in search\" -- positioning, content, and product fit matter as much as discoverability. We audit ~37,000 production runs across four model configurations and 215 commercially-framed prompts spanning 19 sectors, evaluated against a 533-brand reference catalog stratified into five prominence tiers (L1 category leaders to L5 regional players) sourced from external authority lists. The ladder proxies a brand's awareness footprint within its sector, not revenue or market share. The failure mode differs sharply by tier. L1 brands appear in nearly every relevant retrieval but win only 25-41% of the recommendation slots they reach -- the leverage is differentiation, not visibility. L2 challengers carry the highest conversion rates of any tier (37-52%) but lose to persona-mediated substitution on the Anthropic models. L3 mid-market brands are the inflection level: aggregate coverage drops to 88%, conversion to 34-40%, and persona effects peak. L4 specialists and L5 regional players face catastrophic invisibility -- 48-52% never surface in any of the 37,000 runs. No uniform optimization recipe wins; the right marketing investment depends on where the brand sits on the prominence ladder.",
+      "authors": [
+        "Will Jack",
+        "Noah Lehman",
+        "Keller Maloney",
+        "Sarah Xu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.27439",
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.27439",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "ZK-Flex: A Flexible and Scalable Framework for Accelerating Zero-Knowledge Proofs",
+      "abstract_url": "https://arxiv.org/abs/2606.03046",
+      "abstract": "Zero-knowledge proofs (ZKP) allows a prover to convince a verifier of computational correctness without revealing private data, ensuring both privacy and verifiability. However, proof generation is highly compute-intensive, dominated by polynomial (POLY) and elliptic-curve (EC) operations. These workloads pose two key challenges for hardware acceleration: (1) efficiently supporting diverse large-precision modular multiplications, and (2) maintaining high utilization across workloads that dynamically shift between POLY and EC stages. Existing reconfigurable accelerators address these issues only partially, remaining limited in precision scalability, algorithmic flexibility, and resource efficiency. To overcome these limitations, we propose ZK-Flex, a flexible and scalable software-hardware co-designed framework for accelerating ZKP proof generation. The software layer incorporates POLY and EC optimizers that reduce computation through hardware- and workload-aware algorithmic choices, while the hardware integrates TCore, a Toom-Cook-based multi-precision core with a flexible NoC and a linked-list memory mechanism that improves parallelism under limited memory capacity. Across representative ZKP benchmarks, ZK-Flex achieves 5 to 11 times speedup and up to 3.8 times higher area efficiency over the state of the art, establishing a new foundation for high-performance, reconfigurable ZKP acceleration.",
+      "authors": [
+        "Adiwena Putra",
+        "Cuong Manh Duong",
+        "Anh Quang Pham",
+        "Joo-Young Kim"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.03046",
+      "primary_subject": "Hardware Architecture (cs.AR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2606.03046",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Which is the best day of the week to submit to arXiv:astro-ph?",
+      "abstract_url": "https://arxiv.org/abs/2608.11268",
+      "abstract": "We examine whether the citations received by refereed astronomy papers vary systematically with the day of the week of their arXiv preprint release. We use NASA ADS citation data for all refereed articles published in 2020--2023 in six journals (MNRAS, ApJ, ApJL, ApJS, A\\&A and JCAP; 37,173 papers with astro-ph primary preprints), combined with version-1 submission timestamps from the arXiv API. We group papers both by submission weekday and by the day their announcement batch appears on arXiv, accounting for arXiv's weekday deadline and lack of weekend announcements. Given the heavy skew of citation distributions, our primary statistic is the median citations per group, with bootstrap confidence intervals. Papers submitted on weekends, all of which appear in the Monday listing, have median citations significantly lower than weekday submissions in five of the six journals, by 12--26 \\%; the sixth (JCAP) shows the same direction, but not significantly, consistent with its small weekend sample. Median citations are indistinguishable across the five weekdays. These results extend the recently reported weekend citation disadvantage in particle and nuclear physics to astronomy. The link is correlational, consistent with either compositional variations in weekend submissions or reduced visibility in the enlarged Monday listings.",
+      "authors": [
+        "Chirag Sharma",
+        "Shantanu Desai"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11268",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11268",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "AskChem: Claim-Centered Infrastructure for Chemistry Literature Synthesis",
+      "abstract_url": "https://arxiv.org/abs/2607.28618",
+      "abstract": "Chemistry literature synthesis often requires assembling specific findings scattered across many publications, yet existing literature-search systems primarily return ranked document lists. As a result, scientists and AI agents need to locate relevant information, verify their provenance, and assemble cross-paper answers manually. We present AskChem, a claim-centered infrastructure for cross-paper chemistry search. AskChem changes the unit of retrieval from the paper to the provenance-carrying claim: each paper is converted into atomic, typed claims, each grounded by a source DOI and a verbatim quote or an explicit evidence locator. Over this shared claim store, AskChem exposes complementary structures for search and synthesis: a stabilized faceted taxonomy for hierarchical retrieval and browsing, an evidence graph linking claims through relations, and an exploratory living taxonomy that situates indexed papers under scientific principles. AskChem currently indexes 2.4M claims from 147K papers and provides a web interface, as well as REST, SDK, and MCP access for AI agents. On AskChem-Bench, grounding a GPT-5.5 reader in AskChem yields 100% resolvable DOIs, compared with 88.3% without retrieval, and the highest citation density among five tested systems. AskChem is live at this https URL .",
+      "authors": [
+        "Bing Yan",
+        "Gregory Wolfe",
+        "Stefano Martiniani",
+        "Kyunghyun Cho"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.28618",
+      "primary_subject": "Computation and Language (cs.CL)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.28618",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Transformer-Based Language Models Across Domain Verticals: Architectures, Applications and Critical Assessment",
+      "abstract_url": "https://arxiv.org/abs/2606.24331",
+      "abstract": "Transformer-based language models have become the default substrate for natural language processing and the pace of new releases has made it hard for practitioners to separate durable ideas from the noise of incremental announcements. This review works at two levels. At the level of mechanism, we organise the main transformer families into a working taxonomy, covering encoder-only, decoder-only, encoder-decoder, long-context, permutation-based, and generator-discriminator variants. We then extend the discussion to post-2023 developments that changed the picture in practice: instruction tuning, reinforcement learning from human feedback, direct preference optimisation, mixture-of-experts scaling, retrieval augmentation and the current flagship model families from OpenAI, Anthropic, Google, Meta, Mistral and DeepSeek. At the level of use, we survey deployments across healthcare, finance, legal, education, customer service, creative writing and scientific work. Based on this we link each to the specific capabilities that make a transformer the appropriate tool. The contribution of this paper is a critical assessment that is based on the survey. We compare architectures on four axes that matter to deployment decisions, we quantify the trade-off between parameter count and energy cost. We also discuss how alignment methods, data provenance and benchmark saturation change what it means to call a model \"state of the art\". The final section lists the research questions that we think deserve more attention.",
+      "authors": [
+        "Guruprakash J",
+        "Krithika L.B"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.24331",
+      "primary_subject": "Computation and Language (cs.CL)",
+      "license": "by-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2606.24331",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "GIScholarBench: Benchmarking LLM Overconfidence in GIS Research",
+      "abstract_url": "https://arxiv.org/abs/2606.08036",
+      "abstract": "Large language models (LLMs) are increasingly used in academic research workflows, but scholarly tasks require high factual precision and therefore expose a key weakness: overconfidence. Here, overconfidence is defined behaviorally as the tendency to produce confident, assertive, and well-formatted outputs even when the underlying knowledge is incomplete or unverifiable, rather than as a calibration gap between stated confidence and accuracy. To examine this issue, we introduce GIScholarBench, a benchmark built from 10,865 papers published in 25 core GIScience journals between 2020 and 2025. The benchmark covers three tasks with increasing cognitive complexity: metadata retrieval, literature linking, and research direction generation. We evaluate Claude Sonnet 4.5, Gemini 3, and ChatGPT 5.3 through their native web interfaces under real-world user-facing conditions. Results show consistent overconfidence across all tasks. In metadata retrieval, ChatGPT 5.3 achieves the highest accuracy, but all models still generate definitive titles and DOIs when predictions are wrong. In literature linking, Claude Sonnet 4.5 recovers the most references, but all models show a clear gap between top-ranked retrieval and longer citation lists, suggesting that references are extended beyond reliable retrieval capacity. In research direction generation, AI-generated directions show lower topic coverage, higher novel miss rates, and lower semantic diversity than real future-citing papers. These findings suggest that LLM overconfidence is task-invariant but takes different forms: factual overgeneration in retrieval, unreliable citation expansion in literature linking, and overconfidence in output completeness during research ideation.",
+      "authors": [
+        "Zongrng Li",
+        "Mingzheng Yang",
+        "Lei Zou",
+        "Hongxu Ma",
+        "Hao Tian",
+        "Siqi Zhou",
+        "Wenjing Gong",
+        "Kaili Zhang",
+        "Bingqian Chen",
+        "Mitch Zhang",
+        "Yifan Yang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.08036",
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2606.08036",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "MemCog: From Memory-as-Tool to Memory-as-Cognition in Conversational Agents",
+      "abstract_url": "https://arxiv.org/abs/2605.28046",
+      "abstract": "Existing agent memory systems universally follow what we term a Memory-as-Tool paradigm where a single query triggers one-shot retrieval of flat passage lists, suffering from passive invocation, reasoning-retrieval decoupling, and structural mismatch between retrieved fragments and the agent's navigational needs. We propose MemCog, a Memory-as-Cognition system that makes memory access an integral part of the reasoning process. MemCog organizes user knowledge as Navigable Memory Store with associative link graphs, exposes Cross-Dimensional Navigation Interface for multi-step reasoning-driven traversal, and employs Proactive Reasoning Protocol that drives agents to spontaneously initiate memory exploration from conversational context. We additionally construct ProactiveMemBench, the first benchmark for evaluating proactive memory triggering. Experiments show that MemCog achieves state-of-the-art on passive QA benchmarks (92.98 on LoCoMo, 95.8 on LongMemEval) while substantially outperforming baselines on ProactiveMemBench, demonstrating the advantage of Memory-as-Cognition.",
+      "authors": [
+        "Zihan Li",
+        "Xingyu Fan",
+        "Feifei Li",
+        "Wenhui Que"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.28046",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.28046",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "What Memory Do GUI Agents Really Need? From Passive Records to Active Task-Driving States",
+      "abstract_url": "https://arxiv.org/abs/2606.31612",
+      "abstract": "Mobile GUI agents increasingly face long-horizon tasks that require reading, updating, and reusing task-relevant data across pages and applications. Existing methods treat memory largely as passive storage, where past observations are accumulated and retrieved when needed. Yet retrieving a value does not reveal its current role in the workflow. The agent must still infer from accumulated records whether the value should be used now, has already been used, or must wait for a later dependency. This implicit reconstruction becomes unreliable in long trajectories with repeated values, distractors, and outdated states, causing repeated or missed operations. To address this, we propose Active Task Driving Memory (ATMem), which shifts GUI-agent memory from passive storage to an actively maintained execution state. ATMem maintains task-relevant information as a continually updated execution state that links each value to its role and current status, enabling action selection based on the current workflow state. While supervised fine-tuning enables the agent to construct ATMem, it does not teach when ATMem is beneficial. We therefore introduce STR-GRPO, an online reinforcement learning method that encourages selective use of ATMem based on its contribution to task completion. STR-GRPO contrasts memory-on and memory-off rollouts to estimate when memory use improves execution, while memory-cost-aware reward discourages costly memory usage that does not improve execution. To evaluate whether agents can complete all in-scope work while avoiding out-of-scope actions, we build a challenging mobile benchmark. From a list of near identical entries, agents must act on every entry that satisfies the instruction and reject entries that violate its constraints. We further introduce App-Level Progress and Scope-Aware F1 to measure these two dimensions separately.",
+      "authors": [
+        "Chen Liu",
+        "Ling Chen",
+        "Hanzhang Zhou",
+        "Xu Zhang",
+        "Quyu Kong",
+        "Panrong Tong",
+        "Wenhao Wang",
+        "Xin Yu",
+        "Steven Hoi",
+        "Yue Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.31612",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2606.31612",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Universal Boosts, Specific Suppressors: Sparse Autoencoder Steering of Medical Vision-Language Models",
+      "abstract_url": "https://arxiv.org/abs/2605.24977",
+      "abstract": "Medical vision-language models (VLMs) often hallucinate findings when generating chest X-ray reports: they fabricate findings that are not present in the image, miss important ones, or locate them incorrectly. We mitigate this without weight updates by decoding-time residual steering on a per-token sparse autoencoder (SAE) basis: Top-$K$ SAEs on late layers, causal steering against clinical errors, then combined suppress/boost intervention at inference time. On the MIMIC-CXR test split, our inference-only method improves the quality of generated reports for three radiology VLMs (RadVLM, LLaVA-Rad, and CheXOne), with relative improvements of +5.4%, +7.2%, and +17.0% in the clinical composite metric, and statistically significant GREEN gains on all backbones. A cross-model feature alignment shows that the quality-promoting (boost) directions overlap strongly across architectures, whereas hallucination-linked (suppress) directions are model-specific. Therefore, transferable steering must treat suppression per-backbone, rather than sharing a universal suppress list. The same recipe transfers zero-shot to IU-Xray (Green $+7.7\\%$ rel.) without retraining, confirming that the identified features are properties of the model, not of the training corpus. We release causal feature sets and an interactive feature dashboard: this https URL .",
+      "authors": [
+        "Farhad Nooralahzadeh",
+        "Benjamin Gundersen",
+        "Nicolas Deperrois",
+        "Hidetoshi Matsuom",
+        "Mizuho Nishio",
+        "Thomas Frauenfelder",
+        "Ahmed Allam",
+        "Christian Blüthgen",
+        "Michael Moor",
+        "Michael Krauthammer"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.24977",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.24977",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "The Fault in Our Drafts: Vulnerabilities in RPKI Specification and Software",
+      "abstract_url": "https://arxiv.org/abs/2605.26986",
+      "abstract": "The Resource Public Key Infrastructure (RPKI) secures the Internet's routing system by defining a complex trust and validation framework for certificates, Route Origin Authorizations (ROAs), manifests, and Certificate Revocation Lists (CRLs). These mechanisms are specified across dozens of RFCs. This paper presents the first comprehensive analysis of the causal link between flaws in RPKI Requests for Comments (RFCs) and vulnerabilities in implementations and real-world deployments. We reveal how vague, conflicting, or underspecified requirements in 50 RPKI RFCs propagate into inconsistent implementation behavior and operational failures. We conduct the first large-scale, impact-driven evaluation of RPKI specifications. Our methodology combines differential fuzzing of major RPKI implementations with Internet-wide crawling and validation log analysis, enabling us to trace practical vulnerabilities back to flawed RFC requirements. We uncover 61 previously undocumented inconsistencies in validation behavior, trace 23 directly to RFC flaws, and identify two novel vulnerabilities that were assigned CVEs. Our findings reveal that these are not isolated coding errors but rather systemic issues inherent in how RPKI standards are written, interpreted, and implemented. To mitigate these threats, we propose concrete recommendations and introduce a novel alerting service that monitors and reports live inconsistencies in RPKI deployments. Our open-source datasets, code, and tools support reproducibility and further research.",
+      "authors": [
+        "Oliver Jacobsen",
+        "Tobias Kirsch",
+        "Haya Schulmann",
+        "Niklas Vogel",
+        "Michael Waidner"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.26986",
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2605.26986",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Ranking Opinions with Few States in Population Protocols",
+      "abstract_url": "https://arxiv.org/abs/2605.18707",
+      "abstract": "Population protocols are a model of distributed computing where $n$ agents, each a simple finite-state machine, interact in pairs to solve a common task against a (adversarial) interaction scheduler. This model was intensively studied in recent years; in particular, the problem of relative majority received much attention: Each agent starts with an input opinion (or color) out of $k$ possibilities, and the goal is for each agent to eventually output the color with the largest support in the population. Before our work, the state complexity (the minimum number of states required per agent) was only known to be between $\\Omega(k^2)$ and $O(k^{7})$. Our main contribution is a population protocol that solves the relative majority problem with $k^3$ states. We achieve this result with a new protocol called CIRCLES. While prior approaches in the literature relied on duels of agents to find the majority color -- an approach that proved effective for the case with two colors -- CIRCLES partitions the agents into circular linked lists of decreasing sizes, with the property that no two agents with the same initial color lie in the same circle. We show that CIRCLES always correctly computes the desired structure against the most adversarial of schedulers (weakly fair). We then show that a trivial extension of CIRCLES solves the relative majority problem. We extend our protocol to handle various tie-breaking mechanisms or to support the case where the agents do not share a prior ordering of the colors. Finally, we show that a modification of CIRCLES solves the ranking problem with $2 \\cdot k^4$ states, where each agent must output the rank of its initial color in the population.",
+      "authors": [
+        "Tom-Lukas Breitkopf",
+        "Julien Dallot",
+        "Antoine El-Hayek",
+        "Stefan Schmid"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.18707",
+      "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.18707",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Local Smith Profiles of Twisted Calabi--Yau Algebras",
+      "abstract_url": "https://arxiv.org/abs/2608.14057",
+      "abstract": "The matrix Hilbert series of a locally finite elementary twisted Calabi--Yau algebra is the inverse of a matrix polynomial. The Smith normal form of this polynomial over the power series ring at $x=1$ produces a finite list of local exponents refining the Gelfand--Kirillov dimension, which records only the largest of them. We show that the Calabi--Yau symmetry makes this local data rigid: the algebra decomposes into ring factors according to the average Artin--Schelter index along Nakayama cycles, and after a local normalization the symmetry induces a nonsingular linking form on the Smith cokernel together with a finite-order Nakayama action on its layers, forcing reciprocal-eigenvalue and parity constraints on the multiplicities of the exponents. We compute the complete local data for cyclic skew-group algebras, derive a parity sieve for quiver classifications in dimension three, and realize, as an iterated smash product of a graded down-up algebra, a four-vertex type that a recent classification had left open.",
+      "authors": [
+        "Atabey Kaygun"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14057",
+      "primary_subject": "Rings and Algebras (math.RA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14057",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Detecting Causality with the Links--Gould Polynomial",
+      "abstract_url": "https://arxiv.org/abs/2605.15515",
+      "abstract": "The conjectures of Low and Natario--Tod, and Penrose's question on Arnold's Problem list ask if causality in spacetimes can be formulated in terms of linking of spheres of light rays in the manifold of all light rays. For $(2+1)$-dimensional spacetimes, this link happens in the manifold coverable by a solid torus $S^1\\times \\mathbb R^2$. This was solved positively by Chernov and Nemirovski, which raises the question of which link invariants can be used to study causality. Chernov, Martin and Petkova proved that Heegaard--Floer and Khovanov homology completely capture causality. Allen--Swenberg conjectured that the Jones polynomial, which is obtained as an alternating Euler characteristic from Khovanov homology, is also sufficient. But they constructed complicated examples of links $\\mathrm{AS}(n)_{n=1}^{\\infty}$ that suggest that the Alexander--Conway polynomial -- which is the Euler characteristic of Heegaard--Floer homology -- is not enough. The Links--Gould polynomial is a quantum invariant that specializes to the classical Alexander--Conway polynomial in two different ways and somewhat surprisingly inherits some of its characteristic classical features. We show that it distinguishes all the Allen-Swenberg links from the link of causally unrelated events and hence detects causality in all known examples where the Alexander--Conway polynomial is not sufficient. This suggests that it may completely capture causality. The work on the categorification of the Links--Gould Polynomial is an ongoing and hard problem, and it is not a subject of this paper. As a corollary, we also compute the Seifert genus of all Allen--Swenberg links.",
+      "authors": [
+        "Vladimir Chernov",
+        "Matthew Harper",
+        "Ben-Michael Kohli"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.15515",
+      "primary_subject": "Geometric Topology (math.GT)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.15515",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution",
+      "abstract_url": "https://arxiv.org/abs/2607.22684",
+      "abstract": "Artificial intelligence systems increasingly mediate how science is found and credited. We asked whether missing metadata prevents AI systems from crediting work. As a boundary test, an AI system citing without access to task-relevant paper lists often produced out-of-list identifiers, some fabricated. We then tested the mechanism in real scholarly infrastructure by using OpenAlex records to hide or restore author, institution, funder, reference, and text-access links while holding works and tasks fixed. Restoring the relevant link made the corresponding attribution possible; restoring the wrong kind did not, with 0 correct answers across 469 completed mismatched tests. Thus, in these tasks, one metadata facet did not substitute for another. Missing links led to invented answers, refusals, or tool-budget exhaustion, and web search did not recover hidden author links. In sum, AI systems credited work only when record connections were visible or recoverable. This motivates Nexus-Score, a record-level check for metadata gaps, to guide repair and help prepare the scholarly record for AI-mediated use.",
+      "authors": [
+        "Aadi Narayana Varma Dantuluri",
+        "Sushrut Thorat",
+        "Paras Chopra"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.22684",
+      "primary_subject": "Digital Libraries (cs.DL)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.22684",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "RED-2400: A Public Benchmark of Algorithmically-Rejected Trading Events with Outcome Labels",
+      "abstract_url": "https://arxiv.org/abs/2605.12151",
+      "abstract": "RED-2400 is a public benchmark of 6,660 algorithmically-rejected trading events from a live Solana decentralised-exchange filter stack, observed continuously over 22 calendar days (2026-04-10T21:10Z through 2026-05-02T21:48Z, UTC). Each rejection event is linked to its post-rejection price-and-liquidity trajectory. The deposit contains 169,123 forward-outcome observations and 1,837 graveyard-tracker lifecycle snapshots, covering 1,076 distinct mints in the rejection registry and 1,075 in the forward-observation file. Outcome labels follow the five-tier classification rule introduced by a related methodology paper [Kamat 2026c]. The deposit includes a lifecycle-tracker file that permits external validation of any subset of those labels against observed token-lifecycle ground truth. Filter labels are anonymised to filter_1 through filter_8; source-collector identifiers to source_a and source_b. Liquidity and 24-hour volume are quantised to the nearest power of two, preserving heavy-tailed shape while preventing operational-threshold inference. This is the first window of a planned series; subsequent windows will extend the time horizon and enable regime-stratified analysis. \"RED-2400\" is a brand name, not a count; current cohort sizes are listed below and do not equal 2,400.",
+      "authors": [
+        "Arati U. Kamat"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.12151",
+      "primary_subject": "Trading and Market Microstructure (q-fin.TR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.12151",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "A computer-assisted counterexample to the planar Pompeiu and Schiffer conjectures",
+      "abstract_url": "https://arxiv.org/abs/2608.01579",
+      "abstract": "The planar Pompeiu problem, originating in 1929, and the associated Schiffer conjecture are long-standing rigidity questions linking rigid-motion integral transforms and Fourier zero sets to overdetermined Neumann eigenvalue problems. We construct a bounded simply connected noncircular domain $\\Omega\\subset\\mathbb{R}^2$ with real-analytic Jordan boundary and a nonconstant function $u$ such that $(\\Delta+k^2)u=0$ in $\\Omega$, $u=1,\\partial_\\nu u=0$ on $\\partial\\Omega $ for some $k\\in(31.967007261,31.967007293)$. Thus $u$ is a Neumann eigenfunction which is constant on the boundary, and $\\Omega$ is a counterexample to Schiffer's conjecture. Green's identity also gives $\\widehat{\\mathbf 1_\\Omega}(k\\omega)=0$ $(\\omega\\in\\mathbb S^1)$, so $\\Omega$ fails the Pompeiu property and is also a counterexample to the planar Pompeiu conjecture for bounded simply connected Lipschitz domains. We obtain the domain as $\\Omega=\\phi(\\mathbb{D})$, where $\\phi$ is a ten-fold symmetric conformal map close to an explicitly listed polynomial of degree $301$. On the unit disc, the analytic problem becomes a cubic operator equation on real coefficient spaces, $F(g,p)=g+|p|^2(1+Kg)=0$, where $K$, expressed in a disk-polynomial basis, is an explicit inverse of the Laplacian on the range compatible with zero Dirichlet and Neumann traces, and $p=k\\phi'$. Positivity of the disk-polynomial linearisation coefficients, sharp bounds for $K$, and monotone control of the infinite tails establish an a posteriori contraction near the listed polynomial in a weighted coefficient algebra, and hence an exact zero of $F$.",
+      "authors": [
+        "Matthew J. Colbrook",
+        "George Stepaniants"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.01579",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.01579",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "The IsalProgram Programming Language",
+      "abstract_url": "https://arxiv.org/abs/2605.17008",
+      "abstract": "We introduce IsalProgram (Instruction Set and Language for Programming), a novel assembly-like programming language with three distinctive theoretical properties: (1) it is a regular language in the sense of formal language theory, meaning its programs are accepted by a finite automaton; (2) every finite string over the instruction alphabet is a syntactically valid program; and (3) it makes no explicit use of memory addresses or variable names, absolute or relative. Programs are finite sequences of tokens drawn from a fixed instruction set, and are executed on a virtual machine whose sole data structure is a circular doubly linked list (CDLL) navigated by three data pointers, with control flow governed by two code pointers. We give a complete formal definition of the language and its virtual machine, prove its regularity, and demonstrate its expressive power. We further discuss IsalProgram's potential advantages as a target language for neural program synthesis, the amenability of its program space to metric-based exploration via the Levenshtein edit distance, and directions for analyzing computability and complexity within this framework.",
+      "authors": [
+        "Ezequiel López-Rubio"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.17008",
+      "primary_subject": "Programming Languages (cs.PL)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.17008",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "LiST: Lipschitz Scaling Training for Robust and Calibrated Neural Networks",
+      "abstract_url": "https://arxiv.org/abs/2607.07745",
+      "abstract": "While accuracy, robustness, and calibration are all essential for reliable neural networks, they are often studied separately; developing models that satisfy all three simultaneously remains a central challenge. Lipschitz-constrained models guarantee robustness by design, yet the manual selection of the Lipschitz constraint L governs the resulting accuracy-robustness trade-off, and their calibration properties remain largely underexplored. In this work, we highlight a theoretical and empirical link between the enforced Lipschitz constraint and Temperature Scaling, a state-of-the-art calibration method. Specifically, we find that for a given training scheme, there exists a non-trivial value L* that yields an out-of-the-box calibrated network, and that calibration acts as a principled criterion to select a well-defined operating point on the accuracy-robustness Pareto front. Leveraging these insights, we introduce Lipschitz Scaling Training (LiST), a novel training paradigm that iteratively adjusts the global Lipschitz constant to reach this operating point. Through a margin parameter in the training loss, LiST further enables the construction of a fully calibrated Pareto front, allowing users to navigate the accuracy-robustness trade-off while remaining calibrated throughout. At convergence, LiST also enables the reintegration of calibration data into training, improving sample efficiency without sacrificing calibration. We validate LiST on CIFAR-10/100 and Tiny-ImageNet, demonstrating competitive accuracy and robustness against constrained and unconstrained baselines, while remaining calibrated out of the box. Code is available at GitHub.",
+      "authors": [
+        "Arthur Chiron",
+        "Franck Mamalet",
+        "Thomas Massena",
+        "Thomas Deltort",
+        "Mathieu Serrurier"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.07745",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.07745",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Geography in Online Capital Allocation: Evidence from Equity-Based Crowdfunding",
+      "abstract_url": "https://arxiv.org/abs/2607.29162",
+      "abstract": "Digital investment platforms reduce search costs, yet realized investments can remain geographically concentrated. Such concentration alone cannot distinguish whether local investment reflects initial salience, proximity-related information, prior ties, or nonpecuniary motives such as support for firms in one's home prefecture. We use user-campaign records from Fundinno, Japan's dominant equity-based crowdfunding platform, which link listing exposure, campaign-page views, and investments to user residence and issuer location. For campaigns outside the Tokyo metropolitan area (non-TMA), same-prefecture users are 6.7 percentage points more likely to invest after viewing a campaign page, relative to an other-prefecture investment rate of roughly 10 percent. The corresponding adjacent-prefecture difference is only 0.9 percentage points, and the same-prefecture premium is small for campaigns inside the Tokyo metropolitan area. The premium therefore remains after observed campaign-page access, is much larger than the adjacent-prefecture difference, and is concentrated outside the metropolitan core. These findings show that online access does not make investment demand geographically neutral: for regional issuers, same-prefecture investors remain disproportionately important even after campaign-page access. The data do not identify the underlying motive, but the pattern is difficult to explain by discovery alone or by smooth proximity.",
+      "authors": [
+        "Keiichi Kawai",
+        "Akira Matsushita"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.29162",
+      "primary_subject": "General Economics (econ.GN)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.29162",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "When to Treeify Hash Table Buckets: A Reproducible C Study of List, Hybrid, and Red-Black Tree Chaining",
+      "abstract_url": "https://arxiv.org/abs/2607.26530",
+      "abstract": "Practitioner summary. Do not copy Java's threshold of eight alone: when bins grow long, hybrid-batch (convert after load) still walks lists during insert, while hybrid-incremental (convert as soon as a bin hits k) matches always-tree. Prefer hybrid-incremental or always-tree for overloaded bins; reserve hybrid-batch for pure bulk load then query when chains stay short after resize. Hybrid-incremental approximates Java conversion timing, not a HashMap port. Lead metrics below are strcmp counts and heap - more stable than long-list wall-clock. When individual hash buckets grow long, linked-list separate chaining incurs linear per-bucket cost. We show that when conversion runs (hybrid-batch finalize vs. hybrid-incremental) dwarfs the choice of threshold k for C implementers. Using one C separate-chaining API, we compare policies under uniform-hash FNV (including a fixed-m probe at alpha ~ 122), forced-bucket chaining stress, and a moderate-load same-API scale run (alpha = 16). Under stress, list lookup averages ~31,250 comparisons vs ~15 once treeified; mid-load probes need ~37M comparisons under hybrid-batch vs ~46k under hybrid-incremental; final post-load comparisons converge (~15). Tree buckets use about 1.7x more heap than lists. Stress wall-clock for long lists is illustrative and run-noisy; we therefore headline comparisons and memory. Replaying real trigram posting-list lengths through the same policies yields the same ranking. At alpha ~ 122 without resize, some tree wins are really deferred rehash - resize first when m is simply too small.",
+      "authors": [
+        "Georgii Kashintsev"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.26530",
+      "primary_subject": "Data Structures and Algorithms (cs.DS)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.26530",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "A Gate-and-Menu Theory of Collective Tourism Brand Value",
+      "abstract_url": "https://arxiv.org/abs/2607.17827",
+      "abstract": "A collective tourism brand is jointly produced by assets managed by different custodians, so destination managers must decide which assets require collective protection. We model a destination as a gate times a menu. The gate combines essential inputs and non-reproducible anchors as a weaker-link public good; the menu combines many reproducible attractions through love of variety. Deterioration of a binding gate element has a non-vanishing, brand-wide effect, whereas an individual menu attraction's share vanishes as the menu grows. Aumann-Shapley accounting allocates the jointly produced brand value across assets. Under stated surplus and non-use-value conditions, a decentralized custodian weakly under-maintains physical gate quality holding other qualities fixed. We measure the framework's constructs from guide text with two language models across 166 economies, subject the gate labels to a partial external check against the World Heritage List, and illustrate a within-brand contamination ordering with four French wine regions.",
+      "authors": [
+        "Johan Fourie"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.17827",
+      "primary_subject": "General Economics (econ.GN)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.17827",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "SAMD: A Tool for Identifying False Data Injection Scenarios in AI/ML-enabled Medical Devices",
+      "abstract_url": "https://arxiv.org/abs/2605.29210",
+      "abstract": "The growing integration of artificial intelligence (AI) and machine learning (ML) in medical systems requires effective measures to address emerging security risks. One such risk is that of adversaries introducing false data through vulnerable system components during inference, causing misdiagnosis and wrong treatments. These risks are challenging to anticipate and address in the design phase, as the system assembly partially occurs during actual use by end users. To address this concern, we introduce SAMD, an automated tool for performing System Theoretic Process Analysis for Security (STPA-Sec) on AI/ML-enabled medical devices during the design phase. SAMD models the medical system as a control structure, treating all system components as potential points for injecting false data into the ML engine. It leverages state-of-the-art vulnerability databases and Large Language Models (LLMs) to automate vulnerability discovery and generate a list of potential attack scenarios. We demonstrate SAMD's effectiveness through case studies on five FDA-cleared medical devices, showcasing its ability to identify vulnerable points and potential attack paths. We find that SAMD has 100% precision in identifying target device technologies in the case studies' documents, retrieves the known vulnerabilities linked to them (with 63.2% precision), and generates highly relevant attack scenarios on the ML model, including detailed steps that an adversary might take (with 95.3% accuracy, and the highest time taken being 191.64s).",
+      "authors": [
+        "Mohammadreza Hallajiyan",
+        "Xueren Ge",
+        "Athish Pranav Dharmalingam",
+        "Gargi Mitra",
+        "Shahrear Iqbal",
+        "Homa Alemzadeh",
+        "Karthik Pattabiraman"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.29210",
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.29210",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Cross-country structure of a sexual contact network derived from a commercial-sex review platform",
+      "abstract_url": "https://arxiv.org/abs/2607.21972",
+      "abstract": "Sexual contact networks are fundamental to understanding the spread of sexually transmitted infections (STIs), yet their large-scale structure remains difficult to observe because of technical, ethical, and privacy constraints. Here, we analyze a large bipartite commercial-sex contact network comprising 1,436,738 client-sex worker links, constructed from reviews posted between 1999 and 2024 on The Erotic Review (TER), a review platform covering sex workers listed across 97 countries and territories. We examine the network's cross-country structure, focusing on how clients, sex workers, locations, and time periods are connected. The network formed a giant connected component containing most clients and sex workers and exhibited small-world-like properties, including short average path lengths, high bipartite clustering, and disassortative degree correlations. Although most reviews were associated with the United States, a small fraction of clients reviewed sex workers in multiple countries or territories, creating spatial bridges between otherwise distant regions. Long-term users created temporal bridges, making the aggregated network more compact than networks built from shorter time windows. Contacts involving transgender female sex workers were structurally concentrated: clients who reviewed both cisgender and transgender female sex workers represented a small minority but accounted for a large share of transgender-related reviews and showed higher cross-country activity. These findings show how a small number of highly connected clients with cross-country review activity can shape the large-scale connectivity of commercial-sex contact networks. More broadly, our results demonstrate the value and limitations of digital trace data for studying cross-country contact structures relevant to STI transmission.",
+      "authors": [
+        "Hiromu Ito",
+        "Keiko Shigeta",
+        "Toshiaki R. Asakura",
+        "Satoru Morita"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.21972",
+      "primary_subject": "Social and Information Networks (cs.SI)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.21972",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Snippet-Driven Supply Chain Discovery with LLMs: Scaling Visibility in China",
+      "abstract_url": "https://arxiv.org/abs/2605.27845",
+      "abstract": "Financial and economic research often relies on structured supply-chain disclosures and commercial databases. In China, supplier--customer disclosure is typically limited to major partners of listed firms, leaving unlisted firms and long-tail inter-firm links poorly captured in structured data. Public web evidence can partly complement this gap through corporate, government, and trade-media disclosures; however, full-text web mining at scale is costly because pages are often inaccessible or expensive to process with large language models (LLMs). We propose a snippet-driven method for constructing a supply chain knowledge graph (SCKG), with firms as nodes and inter-firm relationships as edges. Web search snippets are query-biased summaries returned with search results. We use them as a scalable first-pass evidence layer for LLM-based relationship extraction. We evaluate the pipeline in terms of extraction efficiency and coverage. For extraction efficiency, exhaustive full-text chunking discovers 19.8$\\times$ more unique relationships than snippets, but requires 251.2$\\times$ more input tokens and yields higher redundancy. For coverage, we use 130,685 Chinese firms as search seeds, covering Shanghai/Shenzhen-listed firms and large unlisted firms as of 2024. In the listed-firm subset, the resulting SCKG covers 7.2$\\times$ more firms and 9.3$\\times$ more relationships than the CSMAR disclosure-based benchmark, while revealing heavy-tailed degree patterns. Retained provenance metadata make the SCKG an auditable complement to disclosure-based databases.",
+      "authors": [
+        "Hiroto Fukada",
+        "Takayuki Mizuno"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.27845",
+      "primary_subject": "Social and Information Networks (cs.SI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.27845",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Fisher's ideas and the design of field experiments in agronomy and plant breeding",
+      "abstract_url": "https://arxiv.org/abs/2605.29758",
+      "abstract": "R. A. Fisher was one of the greatest scientists of the last century. He made many ground-breaking contributions, so many indeed that it seems almost impossible to list all of them. His revolutionary contributions to the design of experiments can mostly be traced to the early part of his academic career, and they are inextricably linked to his involvement with agricultural field experiments at Rothamsted Experiment Station. In this talk I will review Fisher's key ideas on experimental design and relate them to some of the work I am involved in, most of which directly focuses on field experiments in agriculture. Topics covered include systematic designs, row-column designs, augmented row-column designs, multi-environment trials, partially replicated designs, optimal allocation of trials to zones in sub-divided target populations of environments, and the connection of trialling systems across countries.",
+      "authors": [
+        "Hans-Peter Piepho"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.29758",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2605.29758",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Bridging Probabilistic LLMs and Deterministic Statistical Validation: The PROVE Multi-Agent Framework for Clinical Trial Reporting",
+      "abstract_url": "https://arxiv.org/abs/2607.28218",
+      "abstract": "Ensuring the accuracy and consistency of clinical trial Tables, Figures, and Listings (TFLs) remains a major challenge in regulatory reporting. Independent programming and manual review are essential quality-control practices, but cross-output verification still depends heavily on reviewer inspection and may miss structural, logical, or arithmetic discrepancies. Large language models (LLMs) can help interpret varied table language and navigate lengthy study documents, but they are not reliable substitutes for programmed statistical checks. We introduce PROVE (Programmatic Reporting and Output Verification Engine), an auditable framework that uses optional LLM and retrieval support for table interpretation while reserving numerical and logical decisions for programmed validators. PROVE links findings to source evidence, supports cross-output consistency checks, and allows LLM use to be enabled or disabled based on study requirements. We evaluated PROVE using ten replicated synthetic oncology reporting packages generated from raw data through SDTM, ADaM, and TFL outputs, with paired clean and discrepancy-injected packages; each replicate included 15 randomly injected discrepancies. We examined two table-label settings: exact labels matching the validator vocabulary and labels with similar clinical meaning but different wording. Within the implemented rule classes, all automated PROVE variants achieved perfect classification in the exact-label setting. In the label-variation setting, LLM-assisted semantic matching improved overall recall from 0.588 to 0.993 and overall F1 from 0.735 to 0.996 compared with exact-match, fuzzy lexical, and embedding-similarity variants. These findings suggest that LLMs are most useful for interpreting real-world variation in TFL wording and formatting, while executable checks should remain responsible for final numerical validation.",
+      "authors": [
+        "Zhaohua Lu",
+        "Cheng Zheng",
+        "Yuanyuan Han"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.28218",
+      "primary_subject": "Applications (stat.AP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.28218",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Code as Anchor, Memory and Metaphor as Support: Learner Experiences with Multi-View Visualizations",
+      "abstract_url": "https://arxiv.org/abs/2606.19570",
+      "abstract": "Program visualizations are widely used to support novice programmers, yet students often ignore or resist well-designed visual scaffolds. Research on multiple external representations (MERs) offers cognitive design principles for coordinating views, but less is known about what shapes learners' engagement with available representations. We conducted a within-subjects study with 19 undergraduates who had completed CS1 and CS2. Students completed think-aloud tasks, reflective interviews, and webcam-based gaze tracking while using a multi-representational probe with synchronized code, memory, and metaphor views, and Python Tutor, across scope, while loops, and linked lists. Gaze analysis showed that students spent nearly half their time focused on code despite available visual scaffolds. Students without prior experience anchored even more heavily in code and engaged minimally with metaphor views. Interviews identified three factors shaping selective engagement: agency, as students sought control over cognitive effort rather than simply having it reduced; representational fit, as identical designs differed in whether they felt helpful or overwhelming; and legitimacy, as some students avoided metaphorical scaffolds they perceived as childish or insufficiently rigorous for university-level work. These findings suggest that multi-representational tools in computing education require attention to affective and social factors alongside cognitive design. Practical considerations include positioning visualizations as verification instruments, offering toggleable abstraction levels, and framing tools to signal disciplinary legitimacy. More broadly, the themes help explain why cognitively sound visualization tools may fail to engage the students they are designed to help.",
+      "authors": [
+        "Naaz Sibia",
+        "Jessica Wen",
+        "Amber Richardson",
+        "Yashika Jain",
+        "Khushi Malik",
+        "Bogdan Simion",
+        "Carolina Nobre",
+        "Angela Zavaleta Bernuy",
+        "Andrew Petersen",
+        "Michael Liut"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.19570",
+      "primary_subject": "Human-Computer Interaction (cs.HC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2606.19570",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Sensorimotor features of a reversal learning task bias decision behavior without disrupting individual difference structure",
+      "abstract_url": "https://arxiv.org/abs/2608.08206",
+      "abstract": "In computational psychiatry, task-irrelevant factors such as a task's perceptual and motor features are typically assumed not to bias decision behavior, but at most to add noise. Yet growing evidence links sensorimotor processing to decision-making through multiple pathways, challenging this assumption. We tested this directly using a two-choice probabilistic reversal learning task completed by 90 participants under two sensorimotor conditions: a stationary condition requiring only arm movements to respond, and an active condition requiring participants to walk between physically separated computers. Task performance, measured as the propensity to choose the more probable rewarding option, did not differ between conditions. However, stay rate (the tendency to repeat the previous choice) was significantly elevated in the stationary condition, but only among participants who completed the active condition first; those who completed the stationary condition first showed no such difference. Logistic regression weights capturing the influence of recent win history on choice showed the same pattern, with stationary-condition elevation restricted to the active-first group. Cross-condition correlations for both measures were strong, indicating that this order-dependent effect shifted absolute measurements without disrupting individual difference structure. Prior sensorimotor history therefore does not compromise the task's ability to extract stable cognitive variables, but does bias the values it yields - a non-random source of variance that, if it generalizes beyond this experiment, could shift patients across diagnostic thresholds in proposed clinical applications. The finding adds to a growing list of potential methodological contaminants in computational psychiatry's cognitive-task paradigms that must be characterized and mitigated before clinical translation.",
+      "authors": [
+        "Elliot Huang",
+        "William Xu",
+        "Robert C. Wilson"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08206",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08206",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Cofinal towers with vanishing homology torsion",
+      "abstract_url": "https://arxiv.org/abs/2608.06601",
+      "abstract": "Problem 3.6 in the $\\mathrm{K3}$ problem list of Baykur, Kirby and Ruberman asks whether every cofinal tower \\[ M_0\\longleftarrow M_1\\longleftarrow M_2\\longleftarrow\\cdots \\] of finite covers of a finite-volume hyperbolic $3$-manifold satisfies \\[ \\lim_{n\\to\\infty} \\frac{\\log|\\operatorname{Tor} H_1(M_n;\\mathbb Z)|} {\\operatorname{vol}(M_n)} =\\frac{1}{6\\pi}. \\] We give a negative answer. For every ideal right-angled polyhedron $P_0$, the checkerboard manifold associated to $P_0$ admits a cofinal tower all of whose levels are hyperbolic link complements in $S^3$. Thus $\\operatorname{Tor} H_1(M_n;\\mathbb Z)=0$ at every level, and the normalized logarithmic homology torsion is identically zero.",
+      "authors": [
+        "Qilong Guo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.06601",
+      "primary_subject": "Geometric Topology (math.GT)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.06601",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "One Score, Two Decisions: Selective Prediction on the Rare-Disease Tail",
+      "abstract_url": "https://arxiv.org/abs/2608.14683",
+      "abstract": "Given a patient's clinical findings, a diagnostic system ranks possible diseases and must decide when to endorse its first prediction or defer it for review. This decision is usually made by thresholding the top score. Selective prediction over ranked outputs begins with two checks. First, the ranker must produce enough correct top-ranked predictions to make the target feasible. Across 2,000 patient records stratified by disease prevalence, eight small open-weight LLMs achieve at most 4.6% Recall@1 on ultra-rare diseases. At 10% coverage, even a perfect confidence ranking of their existing predictions therefore cannot reach 50% selective accuracy. More accurate models pass the same check, showing that the limit is regime-specific. Second, the confidence signal must match the decision being made. For fixed-candidate rankers, the top-two margin cancels components shared across candidates. On phenotype-only Exomiser, it selects 10% of cases at 29.0% accuracy, compared with 13.3% overall, while the top score provides no reliable gate. Yet that cancellation can remove information needed to detect whether the candidate list contains an answer. SciFact retrieval and biomedical entity linking confirm this distinction. Finally, we prove that unlabelled scores alone cannot determine whether switching to the margin will help.",
+      "authors": [
+        "Zhaoyang Jiang",
+        "Zhizhong Fu",
+        "Yunsoo Kim",
+        "Zicheng Li",
+        "Xuanqi Peng",
+        "Fei Teng",
+        "Jiacong Mi",
+        "Honghan Wu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14683",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14683",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Nuclear Isomers and Their Impact on Gamma-Ray Emission in Binary Neutron Star Mergers",
+      "abstract_url": "https://arxiv.org/abs/2606.26447",
+      "abstract": "The multi-messenger observations of GW170817 have provided strong evidence that binary neutron star mergers are a site of heavy-element production through the rapid neutron capture process. The decay of unstable $r$-process nuclei produces a significant number of $\\gamma$-rays, which not only power the associated kilonova, but may also be observable in current and future $\\gamma$-ray observatories, providing a direct probe of the nuclei synthesized. Current models of the emitted $\\gamma$-rays link a nuclear reaction network with individual decay spectra. Typically, only the population of the ground state of the nuclei is tracked in the reaction network, and rapid de-excitation of the daughter nuclei is assumed when calculating the decay spectra. This may not be accurate in nuclei where there are longer-lived, high-energy nuclear isomers. In this work, we relax these assumptions, modeling the dynamic behavior of nuclear isomers for a select list of nuclei. These isomers are included as independent states in the network, with temperature-dependent effective transition rates between ground and isomeric states and $\\beta$-feeding probabilities calculated using the nuclear level structure. We estimate the $\\gamma$-ray flux from isomeric transitions, finding that the 743.3 keV line of Nb-97m and the 555.6 keV line of Y-91m may be detectable in $\\gamma$-ray observatories such as COSI, AMEGO, and LOX at galactic distances. These results, calculated for a small fraction of nuclei with isomers, highlight the need for the robust inclusion of nuclear isomers in nuclear reaction networks, as well as careful modeling of the resultant $\\gamma$-ray spectroscopy to characterize observational signals.",
+      "authors": [
+        "M. C. Babiuc Hamilton",
+        "A. P. Gross",
+        "O. T. Odney"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.26447",
+      "primary_subject": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2606.26447",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "SIREN (Luring LLMs onto the Rocks): PAIR-Driven Preference Manipulation in Web-RAG Recommenders",
+      "abstract_url": "https://arxiv.org/abs/2607.21951",
+      "abstract": "This paper investigates the adversarial manipulation of the ranked recommendations produced by web-augmented large language models (LLMs). When an LLM answers a recommendation query by retrieving and reading live webpages, it acts as a recommender, and each retrieved page becomes a potential attack surface. Prior work has examined fabricated products, retrieval poisoning, and rank promotion. However, these studies do not compare how different edits to an already retrieved page change the model's final ranking while the surrounding source set remains unchanged. To address this gap, we propose SIREN, an automated attacker--judge method that adapts the PAIR jailbreaking loop to competitive rank manipulation, with the goal of moving a chosen entity to rank~1 in an LLM-generated recommendation. SIREN retrieves and captures webpages using Anthropic's web tools, then iteratively edits a retrieved source using an interpretable taxonomy of 23 content-poisoning techniques. The custom-RAG replay platform keeps the same sources in the same order, so changes in the model's ranking can be linked to changes in the supplied content rather than to differences in retrieval. Across two production Claude models, SIREN reaches rank~1 in 62 of 124 technique trials nested within eight query--model contexts. The payloads that reached rank~1 were then tested in fresh sessions, where they reproduced the result with a mean success rate of 0.805. Across the evaluated settings, declarative ranking claims and seeded lists were generally more effective than directive-form injections, although the strength of this difference depended on the target model. To the best of our knowledge, this is among the first controlled studies of competitive rank manipulation in production LLMs where the supplied source context is kept fixed.",
+      "authors": [
+        "Evan Caville",
+        "Siamak Layeghy",
+        "Billy Sung",
+        "Sara Dolnicar",
+        "Marius Portmann"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.21951",
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.21951",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "DungeonBench: A Benchmark for Rules-Rich Tactical Reasoning in Dungeons & Dragons Combat",
+      "abstract_url": "https://arxiv.org/abs/2607.29577",
+      "abstract": "Games and simulators make valuable benchmarks by turning decisions into measurable outcomes, but many current suites under-test rules-rich tactical reasoning: the ability to choose well when geometry, timing, resources, objectives, and rule interactions all matter at once. We introduce DungeonBench, a benchmark for tactical reasoning in Dungeons & Dragons combat, built to cover the vast majority of combat-relevant 2014 System Reference Document content whose effects can be resolved by the simulator while retaining mechanics that simplified combat simulators often abstract away. At each step, DungeonBench exposes a complete tactical observation, a pending decision, and an indexed list of executable options spanning movement, attacks, spells, reactions, objectives, preparation, and scarce resources. The task is to value legal choices whose consequences depend on action economy, creature traits, battlefield geometry, timing windows, and future encounters. DungeonBench has two tracks: Encounter, which evaluates local tactical play in single fights, and Day, which links encounters through persistent hit points, spell slots, consumables, preparation, and short-rest timing, forcing policies to trade off immediate tactical advantage against future survivability. The same engine-generated decision stream supports heuristic controllers, language-model policies, learned option rankers, and masked-action reinforcement-learning agents. We evaluate frontier language-model policies on this shared decision stream. Results show that full tactical observations do not saturate the benchmark: frontier policies often win direct encounters, but linked encounter days expose failures in resource budgeting, rest timing, and rule-aware tactical discipline.",
+      "authors": [
+        "Ismayil Ismayilov",
+        "Atakan Kara",
+        "Kaan Oktay"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.29577",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.29577",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Axial Algebras: Questions and Conjectures",
+      "abstract_url": "https://arxiv.org/abs/2606.30048",
+      "abstract": "Axial algebras are non-associative algebras generated by idempotents, called axes, whose adjoint action satisfies a fusion law. When this fusion law is graded, axes naturally lead to automorphisms of the algebra, and so such axial algebras are inextricably linked with groups. This article is meant to complement the recent survey \\cite{ms} by significantly expanding the list of interesting open problems suggested by the specialists in the field, and providing a further discussion of the related concepts and available results.",
+      "authors": [
+        "I. Gorshkov",
+        "S. Shpectorov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.30048",
+      "primary_subject": "Rings and Algebras (math.RA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2606.30048",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "The Evolution of Digital Search: From Blue Links to Delegated Decision-Making",
+      "abstract_url": "https://arxiv.org/abs/2607.21459",
+      "abstract": "Digital search is undergoing a fundamental transformation from a human-driven process of discovery to an agent-mediated system of delegated decision-making. In the traditional model of digital search, users translate intent into keyword-based queries, evaluate ranked lists of links, and execute decisions outside the search interface. In an AI-native world, users express goals in natural language, agents interpret these intentions, and outcomes are returned as recommendations or executed decisions. This shift moves search from a link-based user interface to an embedded system component, with implications for transparency, competition, and monetization. The resulting system design problem raises key questions about information quality and access, trust, incentive alignment, and market structure. Early evidence from experimental agent-mediated marketplaces and economic theory suggests that small design choices, such as how stakeholders access information, how options are surfaced, and how actions are executed, have first-order effects on efficiency, competition, and the welfare of consumers and firms. We propose that the future of search will be determined not by incremental improvements in ranking algorithms and natural-language interfaces, but by the design of open, transparent, and competitive agentic systems that govern how decisions are made and how markets operate, highlighting a set of grand challenges at the intersection of AI, economics, and system design.",
+      "authors": [
+        "David M. Rothschild",
+        "Nicole Immorlica",
+        "Brendan Lucier",
+        "Markus Mobius",
+        "Aleksandrs Slivkins"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.21459",
+      "primary_subject": "General Economics (econ.GN)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.21459",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Voting Biases in Decentralized Autonomous Organization (DAO) Governance",
+      "abstract_url": "https://arxiv.org/abs/2607.09435",
+      "abstract": "Decentralized Autonomous Organizations (DAOs) use token-weighted voting to allocate resources, set protocol rules, and legitimate collective decisions. Yet, support in DAO voting is strikingly concentrated. What happens inside the ballot that produces this concentration? We study DAOs' governance at the proposal-choice level, linking each choice's voting-power share to three observable features: whether it expresses an approval-oriented stance, where it appears in the choice list, and whether it is selected by the proposal author. We find that (i) author-selected choices show the strongest and most robust association with voting-power share, with a 58.8% increase relative to non-author choices; (ii) approval-oriented choices retain a positive but slightly less consistent advantage (27.1%); and (iii) first-listed choices also attract systematically higher shares, consistent with position and order effects (7.7%). Results are robust across several specifications, which include subtracting an author's own voting power from computations. We use bias descriptively, to denote systematic associations rather than proven causal distortion. The results shift attention from proposal outcomes alone to the interface and social signals through which choices are presented. In DAO governance, ordering, author signals, and vote visibility should be treated as institutional design choices, not neutral implementation details.",
+      "authors": [
+        "Stefano Balietti",
+        "Pietro Saggese",
+        "Markus Strohmaier"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.09435",
+      "primary_subject": "Computers and Society (cs.CY)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.09435",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "A Gaia-linked High-purity QSO Candidate Catalog in Selected Fields with Extinction-binned Calibration and Spectrum-informed Training",
+      "abstract_url": "https://arxiv.org/abs/2605.23136",
+      "abstract": "We present an extinction-calibrated, Gaia-source-level QSO candidate catalog for selected fields, designed as a high-purity input catalog for fiber-spectroscopic follow-up rather than as an all-sky QSO census. The deployed selector uses Gaia astrometry and photometry, optical/infrared catalog features, and E(B-V)-binned threshold calibration; spectra are used only during training via a source-grouped spectrum-teacher model. The sample definition is layered: a four-field core domain ladder provides the main validation baseline, four application/stress-test fields probe portability, and COSMOS is treated separately as an Extreme Deep boundary case. At the recommended conservative operating point, calibrated to a validation-set purity of 0.98, the P3 spectrum-informed catalog selector achieves a measured test-set purity of 0.9809 and a spectroscopic-label completeness of 0.8869 within the frozen Gaia-linked benchmark, whereas the Gaia official QSO probability yields a spectroscopic-label completeness of 0.4493 under the same threshold protocol. The evaluation protocol excludes downstream validation/test Gaia source IDs from teacher fitting and checkpoint selection, and uses teacher probabilities only for downstream training rows. Relative to the earlier P2 teacher, P3 yields a modest mean completeness gain across five seeds, with a small decrease in purity and a small increase in false positives; the gain is most evident in higher-extinction and faint-source diagnostics. The released product is a catalog and empirical selection-function data product with source identifiers, field-layer assignments, input-coverage flags, calibrated scores, threshold flags, validation metadata, and provenance/QC fields. In COSMOS, the Gaia-linked parent set is much shallower than COSMOS2020; the robust 39-object subset is interpreted as a purity-oriented priority list rather than a completeness measurement.",
+      "authors": [
+        "Zi-Huang Cao",
+        "Zhao-Xiang Qi",
+        "Juan-Juan Ren",
+        "Bo Zhang",
+        "Dongwei Fan",
+        "Shi-Long Liao",
+        "Yuzhou Wang",
+        "Yong-Heng Zhao",
+        "Yong Zhang",
+        "Meng-Xin Wang",
+        "Yihan Tao",
+        "Gao-Yuan Zhang",
+        "Yong Yu",
+        "A-Li Luo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2605.23136",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2605.23136",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    },
+    {
+      "title": "Contextual Associations Between Webpage Elements for Web Accessibility: An Empirical Study",
+      "abstract_url": "https://arxiv.org/abs/2606.27506",
+      "abstract": "[Context] Screen reader users navigating webpages by element list often encounter accessible names such as \"Read more\" that are valid under the W3C Accessible Name and Description Computation specification but uninterpretable in isolation. The surrounding elements that would make these names meaningful exist in the page but are not linked to the target by any mechanism. No prior work has empirically studied how to select which surrounding elements are contextually relevant to a given target. [Objective] This registered report investigates whether human-perceived contextual associations between webpage elements can be recovered from the accessibility tree using link prediction, and whether the learned associations generalize across websites. [Method] We will construct a dataset of human-annotated contextual associations on 35 websites, stratified across the Tranco top-million list, with three independent annotators per page. Each page is represented as a graph derived from its accessibility tree, augmented with spatial and semantic features from the DOM and CSS. We compare four machine learning models (MLP, GCN, GAT, and SEAL) against two heuristic baselines under leave-one-site-out cross-validation with a pre-registered statistical framework, using Hit@K and MRR. [Results] We have conducted a five-site author-annotated pilot study to establish the pipelines and parameterize the power simulation, with pilot Hit@10 ranging from 0.16 to 0.85 across four learned models and 0.08 to 0.30 across two heuristic baselines. The final results will be reported after the planned experiments and analyses are completed. [Conclusion] The study contributes a human-annotated dataset of contextual associations on webpages, an empirical evaluation of link prediction for context selection on accessibility-tree graphs, and a cross-site generalization analysis.",
+      "authors": [
+        "Kishan Rakesh",
+        "Shiyi Wei"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2606.27506",
+      "primary_subject": "Software Engineering (cs.SE)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2606.27506",
+      "input": {
+        "url": "https://arxiv.org/search/?query=linked%20lists&searchtype=all"
+      }
+    }
+  ]
+}

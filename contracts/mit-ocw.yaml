@@ -1,0 +1,79 @@
+# Extraction contract for the MIT OpenCourseWare collector.
+#
+# Written against the collector's first real run (20 rows, 2026-08-22), not
+# against what the scraper was asked for. The two differ, which is the point:
+# the contract records what a healthy run must look like, and the gap between
+# that and reality is what gets healed.
+#
+# Two clauses below exist because of what that first run actually returned:
+#
+#   licence  - every one of the 20 rows returned the string "Creative Commons
+#              License". Nothing was null and every field was populated, so the
+#              run looked healthy by every conventional measure, yet the value
+#              is useless: it names no clauses and no version, so Libra cannot
+#              tell a learner whether they may reuse the material. maxUniformity
+#              catches it. This is the failure the oracle was written for.
+#
+#   summary  - the generated scraper declared a description field and filled it
+#              in 4 of 20 rows. A 0.6 floor is deliberately below what a good
+#              run should manage; OCW genuinely omits descriptions on some
+#              course cards, so demanding 0.95 would raise an incident that no
+#              amount of healing could clear.
+
+source: mit-ocw
+minRows: 5
+
+fields:
+  title:
+    type: string
+    minFillRate: 1.0
+    minLength: 3
+    # Course titles repeat across terms; a little duplication is honest here.
+    maxUniformity: 0.3
+
+  url:
+    type: url
+    minFillRate: 1.0
+    sameHostAs: ocw.mit.edu
+
+  licence:
+    type: string
+    minFillRate: 0.9
+    # Uniformity is the WRONG test for this field, and the heal proved it.
+    #
+    # MIT licenses essentially its entire OCW catalogue under CC BY-NC-SA 4.0,
+    # so 20 identical licences across 20 courses is correct data, not a leaked
+    # page constant. A 0.9 ceiling failed the collector for being accurate.
+    maxUniformity: 1.0
+    #
+    # What actually distinguishes the broken run from the healthy one is
+    # whether the value is a SPECIFIC licence or a generic label. Before
+    # healing this field returned "Creative Commons License" on every row:
+    # uniform, fully populated, and useless, because it names no clauses and
+    # no version so no reuse decision can be made from it. After healing it
+    # returns the deed URL, which maps to CC-BY-NC-SA-4.0.
+    #
+    # So the contract asks for specificity rather than variety. This still
+    # fails the pre-heal output, and stops punishing MIT for standardising.
+    matches: '(creativecommons\.org/licenses/[a-z-]+/\d)|(CC[ -]BY[A-Z-]*[ -]\d)'
+
+  summary:
+    type: string
+    minFillRate: 0.6
+    minLength: 20
+    critical: true
+
+  authors:
+    type: string[]
+    minFillRate: 0.8
+    # Many courses share an instructor, so uniformity here is expected.
+    maxUniformity: 1.0
+    critical: false
+
+  year:
+    type: integer
+    min: 1990
+    max: 2100
+    minFillRate: 0.8
+    maxUniformity: 0.5
+    critical: false

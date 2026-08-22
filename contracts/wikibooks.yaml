@@ -1,0 +1,49 @@
+# Extraction contract for the Wikibooks collector.
+#
+# Written against the collector's first real run (310 rows, 2026-08-22).
+#
+# The `licence` clause here is the interesting one, and it is the opposite of
+# the arXiv and MIT cases. Every Wikibooks page really is CC BY-SA, so a
+# uniform licence column is correct data rather than a leaked page constant,
+# and `maxUniformity: 1.0` opts the check out on purpose.
+#
+# That is not a free pass. `licence_item_level: false` in sources.yaml records
+# that the value is a site-wide statement rather than something read from the
+# page itself, so Libra shows these resources as "check first" and never awards
+# them a reuse badge. The uniformity check is relaxed; the reuse claim is not.
+
+source: wikibooks
+minRows: 5
+
+fields:
+  title:
+    type: string
+    minFillRate: 0.95
+    minLength: 3
+    maxUniformity: 0.1
+
+  url:
+    type: url
+    minFillRate: 1.0
+    sameHostAs: wikibooks.org
+    # Wikibooks serves articles at both /wiki/Title and the older
+    # /w/index.php?title=Title. Both resolve to the same page, so the pattern
+    # accepts both rather than manufacturing a failure out of a cosmetic
+    # preference for the canonical form.
+    matches: '^https://en\.wikibooks\.org/(wiki/|w/index\.php\?title=).+'
+
+  summary:
+    type: string
+    # Many Wikibooks pages are stubs or navigation nodes with no lead
+    # paragraph, so a strict floor here would raise an incident that healing
+    # cannot fix. 0.6 catches a real regression without punishing the corpus.
+    minFillRate: 0.6
+    minLength: 20
+    maxUniformity: 0.2
+    critical: true
+
+  licence:
+    type: string
+    minFillRate: 0.9
+    # Genuinely one licence for the whole project. See the note above.
+    maxUniformity: 1.0

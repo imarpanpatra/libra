@@ -1,0 +1,69 @@
+# Extraction contract for the Openshelf test fixture.
+#
+# Openshelf exists to be broken on purpose, so this contract is written to
+# catch the two breaks the fixture is designed to demonstrate — and, just as
+# importantly, to pass cleanly when the page is intact. A contract that only
+# ever fails proves nothing.
+#
+# The page is one static listing with fifteen books and no detail pages, which
+# is why every threshold here is strict. Unlike the real sources there is no
+# catalogue drift, no partially populated record, and no reason for any field
+# to be missing: if something is empty, a selector broke.
+#
+#   licence maxUniformity 0.6 - the fifteen books carry five distinct licences,
+#     but they are not evenly spread: seven of them are public-domain classics,
+#     so the most common value legitimately covers 47% of the rows. The first
+#     draft of this contract set the ceiling at 0.4 and failed the intact page
+#     — the same mistake recorded in mit-ocw.yaml, where a 0.9 ceiling failed a
+#     collector for being accurate. The dry run caught it before a credit was
+#     spent, which is the entire argument for having one.
+#
+#     0.6 sits above the real distribution and far below the 100% that a footer
+#     constant produces, so it still fires the moment the selector is repointed
+#     at the site-wide notice. That is the arXiv `view license` failure,
+#     reproduced deliberately.
+#
+#   licence minFillRate 1.0 - every book on the page states its own licence.
+#     Renaming the `.book-licence` class leaves the collector matching all
+#     fifteen cards and returning all fifteen rows with the field empty, which
+#     is a low_fill_rate finding rather than a crash. That distinction is the
+#     whole point of the fixture.
+
+source: libra-testbed
+minRows: 10
+
+fields:
+  title:
+    type: string
+    minFillRate: 1.0
+    minLength: 3
+    # Fifteen distinct titles, so any repetition means a page-level element was
+    # captured instead of the per-card heading.
+    maxUniformity: 0.2
+
+  url:
+    type: url
+    minFillRate: 1.0
+    # Deliberately not `sameHostAs`: Openshelf links out to the original hosts
+    # (Gutenberg, OpenStax, Wikibooks, arXiv), so every URL is off-site by
+    # design. Checking the host here would fail the healthy page.
+    matches: "^https://"
+
+  authors:
+    type: string
+    minFillRate: 1.0
+    maxUniformity: 0.3
+
+  licence:
+    type: string
+    minFillRate: 1.0
+    maxUniformity: 0.6
+    minLength: 6
+
+  year:
+    type: integer
+    minFillRate: 1.0
+    # 1687 (Newton) to 2024 (Wikibooks). Wide on purpose — the check exists to
+    # catch a year field that captured something that is not a year at all.
+    min: 1400
+    max: 2100

@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # Deliberately manual. This workflow used to carry `schedule: cron: '0 2 * * *'`,
+  # which would have run four collectors unattended every night the moment this
+  # repo gained a remote and an API key. Wikibooks alone bills ~1,500 page loads
+  # a run, so a nightly schedule is a standing invoice nobody reads. Collection
+  # is now something a person starts on purpose.
+  workflow_dispatch:
+
+# Commits land in bursts near a deadline, and a run started three commits ago
+# is answering a question nobody is asking any more. Superseded runs on the
+# same branch are cancelled so the newest push gets the runner first.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Rules, types and tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Runs first on purpose. A source that breaks the hackathon rules —
+      # a government operator, a login wall, a missing justification — should
+      # stop the build before anything else is spent on it.
+      - name: Source eligibility
+        run: npm run lint:sources
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Tests
+        run: npm test
+
+      - name: Build the web client
+        run: npm run build
+
+  collector-health:
+    name: Collector health (manual)
+    # Runs only when a human clicks "Run workflow", and only where a Bright Data
+    # token exists. Pushes, pull requests and forks must never reach this job:
+    # it spends credits, and the four sources below cost roughly 1,700 page
+    # loads between them.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      # `collect` exits 0 even when the oracle fails: the run happened and the
+      # fixture is on disk. The heal loop is what acts on a failure, and it is
+      # the step whose exit code matters.
+      - name: Collect and check every source
+        env:
+          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+        run: |
+          for source in arxiv wikibooks mit-ocw openstax; do
+            npm run collect -- --source "$source" --topic "fourier transform"
+          done
+
+      - name: Upload run records
+        uses: actions/upload-artifact@v4
+        with:
+          name: collector-runs
+          path: fixtures/**/*.json

@@ -1,0 +1,965 @@
+{
+  "runId": "run_20260821203929_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "fourier transform",
+  "sourceUrl": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T20:39:29.641Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 0.94,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.48936170212765956,
+        "authors": 0.02,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Statistical Characterization and Block-EM Estimation of Frequency-Domain NSI for OFDM Systems in Bursty Impulsive Noise",
+      "abstract_url": "https://arxiv.org/abs/2608.17683",
+      "abstract": "Impulsive noise (IN), characterized by its high power and non-Gaussian distribution, poses a critical challenge in modern orthogonal frequency-division multiplexing (OFDM) systems, driven by the proliferation of electronic devices. Current IN mitigation techniques rely heavily on time-domain processing. These methods apply before the discrete Fourier transform (DFT), introducing additional complexity, failing to align with OFDM's inherent frequency-domain processing flow, and risking the destruction of subcarrier orthogonality due to imperfect IN subtraction. To address these limitations, we propose a frequency-domain, block-based framework for mitigating IN. The statistical representation of IN in the frequency domain is first derived using a transformed Gaussian mixture model. Based on this model, we develop an optimal receiver that leverages perfect noise state information (NSI), thereby identifying scenarios in which NSI is critical. We then propose an unsupervised block-based expectation-maximization (EM) framework for NSI estimation and develop three variants for evaluation. These include a simple symbol-by-symbol variance-updated EM, a sequence-based transition-updated EM, and a MAP-based EM that exploits a sparsity-promoting prior to automatically prune the number of states. Our frequency-domain design operates after the DFT, seamlessly integrates with the OFDM processing chain, preserves subcarrier orthogonality, and leverages the known IN block structure to achieve substantial performance gains without the immense complexity of time-domain impulse reconstruction.",
+      "authors": [
+        "Chin-Hung Chen",
+        "Wim van Houtum",
+        "Yan Wu",
+        "Alex Alvarado"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17683",
+      "primary_subject": "Signal Processing (eess.SP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17683",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "A Multiplicative Fourier Proof of the Length-Four Index Conjecture",
+      "abstract_url": "https://arxiv.org/abs/2608.12310",
+      "abstract": "Let $C_n$ be a cyclic group of order $n$. The index conjecture in zero-sum theory asserts that if $(n,6)=1$, then every minimal zero-sum sequence of length four over $C_n$ has index one. Ge proved the conjecture for all sufficiently large $n$, and Pendleton reduced the known explicit threshold to $4.6\\cdot 10^{13}$. We give a different argument based on multiplicative Fourier analysis on $(\\mathbb{Z}/n\\mathbb{Z})^\\times$. Starting from the exact index-two residue identity, we take its multiplicative Fourier transform and express the odd Fourier coefficients through first moments of Dirichlet characters. The imprimitive characters for which this moment vanishes form an exceptional spectrum of cardinality at most $157\\varphi(n)/1440$, hence strictly less than $\\varphi(n)/9$. A finite-group support uncertainty inequality then forces the four-term multiset to be invariant under negation, contradicting minimality. We also give a minimal-modulus reduction, using the theorem of Shen-Xia-Li, from the general conjecture to the unit case. This proves the length-four index conjecture for every $n$ coprime to $6$.",
+      "authors": [
+        "Hongjian Li",
+        "Pingzhi Yuan",
+        "Shijie Yuan",
+        "Weilin Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12310",
+      "primary_subject": "Number Theory (math.NT)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12310",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Exponential quantum advantage for learning signals with a single qubit",
+      "abstract_url": "https://arxiv.org/abs/2608.13521",
+      "abstract": "Quantum technology has the potential to transform scientific discovery, but quantum advantages often require processing capabilities well beyond the reach of experimental platforms. We show that coupling a single controllable qubit to an otherwise conventional sensor can exponentially reduce the number of measurements required to learn classical signals. These rigorous quantum advantages apply to fundamental sensing tasks, including learning Fourier coefficients, extracting temporal correlations from time-varying signals, and estimating transformations of physical observables. Using a superconducting cavity--qubit architecture, we experimentally demonstrate $10^7$-fold reductions in the number of measurements required for Fourier-amplitude and time-varying signal learning. Our $\\textit{quantum feature sensing}$ algorithms further enable orders-of-magnitude improvements in simulations of weak-signal dark matter detection and wireless communication applications. These quantum advantages are derived from Quantum Phase-Space Inference (Q$\\Psi$), a unifying theory of quantum-enhanced experiments that simultaneously converts a set of experimental objectives and constraints into tight lower bounds and optimal quantum-enhanced learning algorithms while producing a certificate of quantum advantage. Q$\\Psi$ extends beyond the regimes captured by quantum Fisher information and provides a framework for systematically identifying rigorous quantum advantages in practical experimental tasks. Together, our results establish that near-term quantum technology can exponentially enhance our ability to learn from classical signals.",
+      "authors": [
+        "Ishaan Kannan",
+        "Sridhar Prabhu",
+        "Saeed A. Khan",
+        "Mandar M. Sohoni",
+        "Xingrui Song",
+        "Saswata Roy",
+        "Alen Senanian",
+        "Valla Fatemi",
+        "Peter L. McMahon",
+        "Jordan Cotler"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13521",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13521",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "$\\mathbb{R}$eal Ambitwistors & Massive Twistors for CFT$_4$",
+      "abstract_url": "https://arxiv.org/abs/2608.18210",
+      "abstract": "We develop a real twistor-space formulation of four-dimensional CFT Wightman correlators. We write the conformal generators and little-group constraints in ambitwistor space. The quadric condition $Z\\cdot W$=0 arises naturally from the little-group constraints. We then solve for both the parity-even and parity-odd correlators in the ambitwistor variables. We further establish the connection between the ambitwistor correlators and the ones in the helicity-basis Grassmannian via a half-Fourier transform, and also develop the Penrose transform to recover the corresponding position-space correlators. We notice that for correlators with multiple tensor structures, the Penrose transform yields the full space of conformally invariant structures, but regularizing the associated Schwinger integrals selects the physical correlator. Finally, starting from the covariant Grassmannian formulation, we construct massive twistors that make the little-group symmetries manifest and develop their Penrose transform, which again reproduces the correct position-space correlators.",
+      "authors": [
+        "Aswini Bala",
+        "Sachin Jain",
+        "Deep Mazumdar",
+        "Adithya A Rao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18210",
+      "primary_subject": "High Energy Physics - Theory (hep-th)",
+      "product_page_url": "https://arxiv.org/abs/2608.18210",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Optical development of the BISOU breadboard",
+      "abstract_url": "https://arxiv.org/abs/2608.13225",
+      "abstract": "BISOU (Balloon Interferometer for Spectral Observations of the primordial Universe) is an astronomical balloon-borne pathfinder developed as part of a preparatory study for a future space mission aimed at measuring spectral distortions of the cosmic microwave background (CMB). A laboratory breadboard of the instrument is being developed at the Institut d'Astrophysique Spatiale (IAS), enabling the characterization of subsystems and instrument systematic effects, particularly in the optical system. The optical system is based on a differential polarizing Fourier Transform Spectrometer (FTS) that receives inputs from both a sky-facing telescope and an internal calibration source. The FTS focal planes include sub-K detectors coupled to multimode feed horns. The full spectral band, spanning between 90 and 1500 GHz, is sub-divided into two frequency sub-bands, thanks to the use of a dichroic. The optical analysis first relies on ray-tracing simulations to establish the overall configuration of the system, before proceeding to more advanced Gaussian beam and physical optics analyses.",
+      "authors": [
+        "Morgane Loquet Le Gall",
+        "Creidhe O'Sullivan",
+        "Bruno Borgo",
+        "Clémence De Jabrun",
+        "Valentin Sauvage",
+        "Neil Trappe",
+        "Bruno Maffei"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13225",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13225",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Multiscale Correlation of Morphological, Chemical, and Optical Properties in p-Type Porous Silicon",
+      "abstract_url": "https://arxiv.org/abs/2608.13802",
+      "abstract": "We report a systematic study of the correlations among electrochemical processing conditions and the morphological, chemical, and optical properties of porous silicon (pSi). Twenty pSi samples were fabricated from boron-doped (100) crystalline silicon by varying current density, etching time, and hydrofluoric-acid concentration. Scanning electron microscopy, Fourier-transform infrared spectroscopy, and photoluminescence were used to characterize the resulting structures. The two-dimensional porosity varied only moderately, whereas porous-layer thickness increased with etching time and current density. The silicon oxide to silicon hydride ratio showed comparatively small variations. Corrected photoluminescence spectra were fitted with a four-component quantum-wire/quantum-dot model including localized surface-state transitions. The extracted quantum-wire and quantum-dot dimensions decreased systematically with increasing current density, while the photoluminescence maximum under 375 nm excitation showed no clear monotonic dependence on processing conditions. The results demonstrate that no single descriptor adequately captures the multiscale behavior of porous silicon.",
+      "authors": [
+        "Arturo Ramírez-Porras",
+        "Isaac Prado-Bermúdez"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13802",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13802",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Quantum Simulation of QCD in Axial Gauge",
+      "abstract_url": "https://arxiv.org/abs/2608.16783",
+      "abstract": "We study quantum simulation of SU(3) non-Abelian gauge theory dynamically coupled with fundamental fermions in $3+1$ dimensions by employing the lattice Hamiltonian in axial gauge that avoids Gauss's law constraints. The temporal component of the gauge field is analytically solved in terms of independent field degrees of freedom and a lattice regulated Green's function. The axial gauge condition is trivially maintained in time evolution, even under Trotterization. The gauge field degrees of freedom are expressed in the local field basis and can be efficiently transformed into the canonical conjugate momentum basis by local quantum Fourier transforms. We prove the number of qubits needed for describing all states up to an energy $E$ with an accuracy $\\epsilon$ on a lattice of volume $V$ at bare coupling $g$ is bounded as $16n_A V + 12n_f V$, where $n_A \\approx \\log_2 (\\frac{64 E' V^{4/3}}{\\pi^2\\epsilon} + \\frac{32\\sqrt{2}g n_f E'^{1/2} V^{7/6}}{\\sqrt{3}\\pi^3\\epsilon^{1/2}} ) $ is the number of qubits needed for each independent gauge field per site with a shifted energy $E'$, and $n_f$ denotes the number of fermion flavors. We then analyze a quantum algorithm for time evolution that is based on Trotterization, quantum Fourier transform, and Jordan-Wigner transformation, for which quantum circuits can be explicitly constructed under arbitrary gauge field truncation and digitization. We find the numbers of CNOT and single-qubit rotation gates both scale as $O(n_A^4 V^{4/3}) + O(V^{5/3})$ per Trotter step for fixed $n_f\\leq 6$. We conclude that quantum resources needed for simulating real-time dynamics of lattice QCD scale polynomially with volume, energy, time, accuracy, and bare Hamiltonian parameters.",
+      "authors": [
+        "Xiaojun Yao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.16783",
+      "primary_subject": "High Energy Physics - Lattice (hep-lat)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.16783",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Impulse Response Estimation via Laguerre-Fourier Expansion",
+      "abstract_url": "https://arxiv.org/abs/2608.14769",
+      "abstract": "The empirical transfer function estimate (ETFE) is a widely used method for system identification of linear time-invariant (LTI) systems in engineering disciplines such as acoustics, audio engineering, seismography, and tomography. However, ETFE suffers from numerical limitations when the excitation signal is band-limited or vanishes at certain frequencies, which is a common physical constraint of the excitation in practice. In such cases, division in the frequency domain becomes heavily ill-conditioned, and small measurement disturbances or numerical inaccuracies can degrade the solution. This paper presents L-ETFE, a generalization of ETFE based on Laguerre-Fourier expansions that addresses these limitations. After a suitable transformation, the method can yield a well-conditioned circulant problem even when the original ETFE system is ill-conditioned. Solving this problem via classical ETFE yields the discrete Laguerre-Fourier coefficients of the system's transfer function. The desired impulse response (IR) of the system-to-be-identified can then be recovered by a subsequent transformation pipeline. We derive novel and efficient algorithms for performing these transformations and analyse the conditioning of the transformed problem, explicitly characterizing its dependence on the input and a parameter used in the Laguerre-Fourier expansion. We evaluate the method on two simulated discrete-time LTI systems of varying complexity. The experiments demonstrate accurate IR recovery for spectral-zero and band-limited excitation, where standard ETFE fails.",
+      "authors": [
+        "Tamás Dózsa",
+        "Art J. R. Pelling",
+        "Matthias Voigt"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14769",
+      "primary_subject": "Signal Processing (eess.SP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14769",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Aggressive Non-Orthogonal Transmission with DFT-s-OFDM for Direct Device-to-Satellite Communications",
+      "abstract_url": "https://arxiv.org/abs/2608.16361",
+      "abstract": "Direct Device-to-Satellite (D2S) communications promise global connectivity to unmodified user equipment (UE), extending coverage beyond terrestrial networks. Realizing this promise is fundamentally challenging: severe path loss and limited UE transmit power push uplink SNRs far below terrestrial norms, while suitable spectrum remains scarce. Together, these constraints impose a spectral-efficiency (SE) bottleneck, and under such conditions the efficiency of the UE power amplifier becomes critical, jointly governing transmit power and battery life. To improve UE-side power efficiency, 3GPP has adopted Discrete Fourier Transform-spread OFDM (DFT-s-OFDM) as an optional uplink waveform, exploiting its substantially lower Peak-to-Average Power Ratio (PAPR) relative to OFDM. To break the SE bottleneck, we show that aggressive non-orthogonal transmission, in which the number of concurrent users exceeds the number of receive antennas by more than 2x, can unlock substantial capacity gains that remain entirely unexploited. Realising these gains, however, requires receiver architectures that, to the best of our knowledge, have not yet been developed. DFT-s-OFDM intensifies the difficulty: the DFT spreading couples signal components across subcarriers, inflating the effective dimensionality of the detection problem. We address both challenges with a novel receiver design that jointly exploits the SE gains of aggressive non-orthogonal transmission and the power-efficiency benefits of DFT-s-OFDM. Simulations under realistic channel-estimation errors and high-mobility Doppler show that the proposed scheme achieves 2x the SE of baseline, surpasses recent nonlinear MIMO receivers by 40% at 15% of their complexity, and reduces PAPR by up to 6 dB relative to DFT-s-OFDM MIMO and 11 dB relative to OFDM.",
+      "authors": [
+        "Chathura Jayawardena",
+        "Konstantinos Nikitopoulos"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.16361",
+      "primary_subject": "Signal Processing (eess.SP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.16361",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "A Novel Fourier Feature Network for Solving Partial Differential Equations",
+      "abstract_url": "https://arxiv.org/abs/2608.14733",
+      "abstract": "Building on the foundation of single-hidden-layer neural networks, Fourier Feature Networks (FENs) are proposed, which incorporate Fourier features using $\\cos$, $\\sin$, or a combination of both. Similar to Extreme Learning Machines (ELMs), FENs employ a single-hidden-layer architecture to generate a set of basis functions. The target function is then approximated as a linear combination of these basis functions, with the coefficients determined using the least squares method. However, unlike ELMs, which often rely on affine transformations to improve representational power, FENs can achieve high-precision solutions without requiring such transformations on the input variables. To evaluate the representational capacity of these networks, we search for an optimal scaling factor within a predefined range for the randomly initialized and fixed weights and biases. By adjusting this scaling factor, we ensure a fair comparison between FENs and ELMs using various activation functions, such as $\\text{sigmoid}$, $\\tanh$, and $\\text{swish}$. Our numerical experiments demonstrate that FENs consistently achieve higher accuracy than ELMs.",
+      "authors": [
+        "Qihong Yang",
+        "Zhijie Su",
+        "Yangtao Deng",
+        "Qiaolin He"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14733",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14733",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Classical Limits of Spectral Filtering in Quantum Generative Models",
+      "abstract_url": "https://arxiv.org/abs/2608.14169",
+      "abstract": "Spectral filtering has been proposed as a route to regularization in quantum generative models: the quantum Fourier transform exposes the amplitude spectrum of a quantum circuit Born machine, and a diagonal filter suppresses the high frequencies associated with finite-sample noise, an operation whose classical counterpart seemingly requires manipulating an exponentially long amplitude vector. We examine whether this coherent operation produces anything that classical post-processing of samples from the unfiltered model cannot match. Measuring the filter against convolution with a symmetric probability kernel at matched sampling cost, which accounts for the post-selection overhead of attenuation, we derive necessary and sufficient conditions for the gap between the two to vanish. Magnitude (attenuating) filters obey a dichotomy: at a fixed affordability threshold, the filtered output is either a constant-size Fourier object with an efficient classical sampler, or the passband must widen until no fixed frequency is attenuated and the filter no longer smooths. In neither case does the filter create a quantum-classical separation. Whatever separation survives is inherited from the spectral phase of the input state. Numerical experiments on trained circuit Born machines confirm the classification and show that the deciding phases are invisible to the Born-rule training loss and set by the initialization. Within the diagonal family, pure phase filters remain the only spectral operations exempt from these constraints.",
+      "authors": [
+        "Marco Roth"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14169",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14169",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Efficient calculation of real-space lattice propagators in the presence of a Fermi sea",
+      "abstract_url": "https://arxiv.org/abs/2608.18466",
+      "abstract": "We present an efficient method for computing the real-space propagators (lattice Green's functions) of any tight-binding Hamiltonian in the presence of a Fermi sea with carrier concentration $x$. The method is valid for any lattice, dispersion, and dimension, provided the corresponding $x=0$ propagators are known. We show that suitable combinations of the finite-$x$ particle-addition propagators have a real or imaginary part trivially related to their $x=0$ counterpart, while the remaining part follows from a Kramers-Kronig relation that can be evaluated for all energies at once using the fast Fourier transforms. The computational cost is therefore independent of the dimensionality, unlike that of direct Brillouin-zone integration. The particle-removal propagators follow from general identities. We validate the method against direct integration for hypercubic lattices in one, two, and three dimensions, and use the 2D square lattice to illustrate how the shape of the Fermi surface is imprinted on the spatial structure of the propagators. In particular, at energies far outside the band, the propagator maps converge to the Fraunhofer diffraction pattern whose aperture is the unoccupied part of the Brillouin zone.",
+      "authors": [
+        "Oliver Tong",
+        "Mona Berciu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18466",
+      "primary_subject": "Other Condensed Matter (cond-mat.other)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18466",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "The Calderón problem for the infinity Laplacian with large affine boundary data",
+      "abstract_url": "https://arxiv.org/abs/2608.17797",
+      "abstract": "We study the Calderón problem for the equation $-\\Delta_\\infty u+q(x)u=0$ in a bounded convex domain with $C^2$ boundary. We prove that a positive potential $q$ is uniquely determined and explicitly reconstructible from the measurements $\\Lambda_q\\bigl(t(e\\cdot x+b)|_{\\partial\\Omega}\\bigr)$, where $e\\in\\mathbb S^{n-1}$, the offset $b>\\sup_{\\overline\\Omega}|x|$ is fixed, and $t\\to\\infty$. The first potential-dependent term in the large amplitude asymptotics determines weighted integrals of $q$ over the chords parallel to $e$. Combining the measurements in the directions $e$ and $-e$ gives the X-ray transform of the zero extension of $q$, and the Fourier slice identity yields reconstruction and uniqueness.",
+      "authors": [
+        "Yi-Hsuan Lin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17797",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17797",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Simulation-to-real transfer learning for infrared spectroscopic chemical sensing and analysis from molecules to complex samples",
+      "abstract_url": "https://arxiv.org/abs/2608.13341",
+      "abstract": "Infrared (IR) spectroscopy is widely used for chemical sensing, but extracting reliable chemical information from spectra remains challenging. Conventional interpretation is labor-intensive, relies on prior knowledge and reference spectra, and is difficult to scale, whereas most machine-learning methods are tailored to individual tasks or datasets, require large labeled training sets, and transfer poorly across analytical objectives and experimental datasets. Here we introduce UltraIR, a foundation model for IR spectroscopy with more than 100 million parameters that enables simulation-to-real transfer learning for chemical sensing and analysis from molecules to complex samples. UltraIR is pretrained on approximately 60 million simulated IR spectra using spectral reconstruction, molecular fingerprint similarity alignment, and functional-group prediction, then adapted to downstream objectives with task-specific labels or targets. Across functional-group prediction, molecular structure elucidation, physicochemical property prediction, mixture-component identification and quantification, bacterial classification, medicinal-herb geographic origin traceability and constituent quantification, microplastics classification, and soil property prediction, UltraIR outperforms conventional machine-learning and task-specific deep-learning baselines. It performs strongly with limited labeled experimental spectra and in zero-shot inference for the same analytical task across Fourier-transform infrared spectrometers and laboratories, providing a route to adaptable, data-efficient chemical sensing from complex real-world samples.",
+      "authors": [
+        "Yusen Tan",
+        "Yixuan Chen",
+        "Zheng Fang",
+        "Pan Liu",
+        "Yifan Li",
+        "Qinyu Guo",
+        "Zhedong Lin",
+        "Yuqiang Li",
+        "Xiangxiang Zeng",
+        "Tong Wang",
+        "Jun Xia"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13341",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13341",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "CardiacMamba: Fair and Robust RGB-RF Fusion for Remote Heart Rate Estimation via State Space Modeling",
+      "abstract_url": "https://arxiv.org/abs/2608.15831",
+      "abstract": "Remote photoplethysmography (rPPG) enables non-contact heart rate (HR) monitoring from facial videos, but RGB-only methods are vulnerable to illumination changes, motion artifacts, and skin-tone-dependent optical reflectance. We propose CardiacMamba, a fair and robust RGB-RF fusion framework that integrates optical facial cues and radio-frequency cardiac motion cues through state space modeling. CardiacMamba introduces a Temporal Difference Mamba Module (TDMM) to enhance subtle RF temporal variations, a bidirectional SSM-based interaction mechanism to align heterogeneous RGB-RF dynamics, and a Channel-wise Fast Fourier Transform (CFFT) module for channel-domain spectral refinement. On the EquiPleth dataset, CardiacMamba achieves state-of-the-art performance with 0.96 bpm MAE, 3.06 bpm RMSE, and 0.97 Pearson correlation, while reducing the observed light-dark skin-tone MAE gap to 0.26 bpm and maintaining robustness under RGB degradation and RF-missing conditions",
+      "authors": [
+        "Bo Zhao",
+        "Zheng Wu",
+        "Yiping Xie",
+        "Zitong YU"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15831",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15831",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Pego theorem for Hilbert space-valued functions on compact groups",
+      "abstract_url": "https://arxiv.org/abs/2608.13142",
+      "abstract": "We prove a Hilbert space-valued analogue of Pego's compactness theorem on compact groups. For square-integrable functions taking values in a Hilbert space rather than in the complex numbers, we show that a bounded family is precompact exactly when it is simultaneously well behaved in two complementary senses: its members do not change much under small translations of the group, and their Fourier coefficients decay uniformly across the family. This equivalence holds without restriction when the Hilbert space is finite-dimensional, and it specializes to the known scalar-valued theorem when the Hilbert space is just the complex numbers. We then construct an explicit example showing that the equivalence genuinely breaks down once the Hilbert space is allowed to be infinite-dimensional. To repair this, we introduce a uniform tightness condition and we show that under this extra hypothesis the equivalence is restored regardless of the dimension of the Hilbert space. Along the way we establish the Plancherel isometry, the Hausdorff-Young inequality and its inverse for this vector-valued Fourier transform.",
+      "authors": [
+        "Anaté Kodjovi Lakmon",
+        "Yaogan Mensah"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13142",
+      "primary_subject": "Functional Analysis (math.FA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13142",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Single-axis high-energy X-ray diffraction tomography for elastic residual strain: uniqueness and stability of solutions in the presence of equilibrium constraints",
+      "abstract_url": "https://arxiv.org/abs/2608.12364",
+      "abstract": "It is well-established that single-axis Transverse Ray Transform tomography data from high-energy X-ray diffraction is insufficient for general reconstruction of three-dimensional elastic strain. In this paper we show that, when combined with the constraint of mechanical equilibrium, this problem becomes uniquely solvable for isotropic elastic samples with known elastic constants and non-zero Poisson's ratio. Building on the reconstruction framework of Desai and Lionheart [N.M. Desai, W.R.B. Lionheart, An explicit reconstruction algorithm for the transverse ray transform of a second rank tensor field from three axis data, Inverse Problems 32 (11) (2016) 115009], we formulate this constrained single-axis tomography problem in the Fourier domain and show that the resulting system is invertible everywhere outside a finite collection of measure zero characteristic planes. In the case of bounded samples, this is sufficient to establish uniqueness for reconstructions. We further derive conditional stability estimates that quantify the regularity requirements associated with reconstruction of the various strain components.",
+      "authors": [
+        "Christopher Wensrich",
+        "Sean Holman",
+        "Matias Courdurier",
+        "William Lionheart"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12364",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12364",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "A Radon-Transform Perspective on Exoplanet Transits",
+      "abstract_url": "https://arxiv.org/abs/2608.13163",
+      "abstract": "Transit light curves are usually analyzed under the assumption that the transiting planet has a circular sky-projected silhouette. However, planetary rotation, tides, rings, or atmospheric inhomogeneities can produce non-circular silhouettes. This raises the question of what information transit light curves can provide about the underlying two-dimensional attenuation map. In this paper, we show that, in a simple and transparent limit, the time derivative of the transit light curve during ingress or egress can be interpreted as a Radon-transform measurement of the planetary attenuation map, with the projection direction set by the local normal to the stellar limb. This viewpoint makes the information content of a single transit clear. Ingress and egress provide at most two projection angles, so the data constrain the Fourier transform of the attenuation map only along at most two radial slices, leaving a large null space. Physical constraints on the attenuation values and shape priors can reduce the range of viable solutions, but non-uniqueness generally remains. We further examine how realistic effects modify this picture. In particular, small stellar-limb curvature introduces weak sensitivity to transverse Fourier-space structure around the ideal slices, a sensitivity that is absent in the strict Radon-transform limit. These results provide a framework for understanding what transit light curves can and cannot reveal about non-circular planetary silhouettes.",
+      "authors": [
+        "Shotaro Tada"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13163",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13163",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Full-Covariance Bayesian Inference of Stochastic Gravitational Wave Backgrounds with Time-Domain Simulations for Taiji-like Missions",
+      "abstract_url": "https://arxiv.org/abs/2608.11276",
+      "abstract": "For Taiji-like missions, we implement a Bayesian spectral inference framework that combines second-generation time-domain (TD) simulations of time-delay interferometry (TDI) with a frequency-domain (FD) spectral likelihood for stochastic gravitational-wave background (SGWB) analyses. The \\(X,Y,Z\\) Michelson streams generated with \\trianglesim{} are divided into finite segments, Fourier transformed, and modeled with a segment-dependent complex \\(3\\times3\\) covariance matrix. For each segment we evaluate the orbit-dependent response functions and noise transfer functions, allowing unequal-arm and time-evolving effects to enter through the full \\(XYZ\\) covariance. Controlled simulations performed with \\trianglesim{} show that the calculated functions reproduce the realization-averaged spectra at the few-percent level over the retained frequency band away from TDI nulls. We then compare parameter-estimation results for static equal-arm FD, equal-arm TD, and unequal-arm TD configurations, using in each case a full \\(XYZ\\)-covariance likelihood matched to the corresponding detector configuration. All three yield consistent uncertainty trends and Bayesian-evidence diagnostics for astrophysical-background recovery after marginalizing over instrumental noise and an effective Galactic double-white-dwarf foreground. Finally, in a ten-parameter model containing instrumental noise, an effective Galactic double-white-dwarf foreground, a stochastic astrophysical background, and a sound-wave spectrum from a cosmological first-order phase transition, we recover its peak amplitude and frequency and find Bayesian evidence favoring its inclusion in all three matched configurations.",
+      "authors": [
+        "Qingyuan Liang",
+        "Ju Chen",
+        "Minghui Du",
+        "Huai-Ke Guo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11276",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11276",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "AFDM-ISAC With Fractional Delay-Doppler Coupling",
+      "abstract_url": "https://arxiv.org/abs/2608.11998",
+      "abstract": "Affine frequency division multiplexing (AFDM) is a promising chirp-based multicarrier waveform for high-mobility integrated sensing and communication (ISAC). Accurate angle, delay, and Doppler estimation is essential for AFDM sensing. Since target delays and Doppler shifts are generally continuous-valued, representing them on a discrete delay--Doppler grid causes energy leakage and peak displacement in the discrete affine Fourier transform (DAFT) domain. The AFDM chirp also induces delay--Doppler coupling in the DAFT-domain response. The resulting DAFT-domain matching-score surface exhibits a local ridge that is not aligned with the normalized-delay and normalized-Doppler axes. To address these issues, this paper investigates joint estimation of angle and continuous-valued delay--Doppler parameters for a colocated AFDM-ISAC sensing architecture. A transform-domain sparse sensing model is formulated from the fractional DAFT-domain response. Based on this model, a coupled-coordinate Newtonized orthogonal matching pursuit (CC-NOMP) estimator is developed. CC-NOMP uses the AFDM-induced coupling coordinate to parameterize the dominant local ridge. It combines coupled-coordinate Newton refinement with safeguarded updates, coupling-aligned delay refinement, and cyclic multi-target refinement to estimate angle, continuous normalized delay, and normalized Doppler. A deterministic Cramér--Rao bound and a dominant-order complexity analysis are also derived. Simulation results with continuous-valued off-grid target parameters show that CC-NOMP achieves lower delay and Doppler error floors than the considered baselines while maintaining comparable angle-estimation accuracy.",
+      "authors": [
+        "Shaohua Li",
+        "Cunhua Pan",
+        "Hong Ren",
+        "Ruizhe Wang",
+        "Jiangzhou Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11998",
+      "primary_subject": "Information Theory (cs.IT)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11998",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Beyond endoscopy for $\\mathsf{GL}_2$ over $\\mathbb{Q}$ with ramification 5: cancellation theory",
+      "abstract_url": "https://arxiv.org/abs/2608.15553",
+      "abstract": "We complete our work on $\\mathsf{GL}_2$ over $\\mathbb{Q}$ in the ramified setting for \\emph{Beyond Endoscopy} proposed by Langlands. We prove that the asymptotic formula for each term of the trace formula when summing over $n<X$ with arbitrary smooth test functions at places in $S=\\{\\infty,q_1,\\dots q_r\\}$ with $2\\in S$, for the standard representation, is $o(X)$. We prove an identity with a variable $X$, called the \\emph{limit form of the trace formula} for $\\mathsf{GL}_2$ over $\\mathbb{Q}$, directly. The proof uses Arthur's result on the Fourier transform of weighted orbital integrals to rewrite the term involving intertwining operators, and then compares the expansion with the results of the real case due to Arthur-Herb-Sally and Hoffmann, and the nonarchimedean case by direct computation using Arthur's definition.",
+      "authors": [
+        "Yuhao Cheng"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15553",
+      "primary_subject": "Number Theory (math.NT)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15553",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Essential spectra and eigenvalue asymptotics of Fourier blocks of the elastic Neumann-Poincaré operator on tori",
+      "abstract_url": "https://arxiv.org/abs/2608.18499",
+      "abstract": "We study the spectral behavior of the Fourier blocks of the elastic Neumann-Poincaré operator on a torus. For the full elastic Neumann-Poincaré operator, it is known that eigenvalues accumulate at three points, namely zero and a symmetric pair of nonzero points determined by the Lamé parameters. It remains unclear whether this spectral structure persists within each individual Fourier block. We prove that, for every fixed Fourier mode, each of these three points is approached by infinitely many discrete eigenvalues from both sides. Moreover, we establish precise one-sided eigenvalue counting asymptotics with explicit and strictly positive leading coefficients. Consequently, the essential spectrum of every Fourier block is exactly given by these three points. The proof combines a rotating-frame Fourier decomposition and the Plemelj symmetrization principle to obtain a self-adjoint realization of each block. A cubic polynomial transformation removes the order-zero principal part and reduces the problem to compact pseudodifferential operators of order $-1$. The eigenvalue counting asymptotics are then determined by the principal symbols of these reduced operators.",
+      "authors": [
+        "Wanjing Tang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18499",
+      "primary_subject": "Spectral Theory (math.SP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18499",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Optimal control of a swimming robot based on Purcell's microswimmer model",
+      "abstract_url": "https://arxiv.org/abs/2608.17455",
+      "abstract": "Purcell's swimmer is a well-known planar model of a swimming microorganism, governed by low Reynolds number hydrodynamics, which is comprised of three rigid links connected by actuated rotary joints. This model has been analyzed as a robotic locomotion system governed by first-order nonlinear dynamics with a periodic input (gait) of the two joint angles. In this work, we present a robotic macro-scale realization of this three-link swimmer moving in a highly viscous fluid. We propose a simple variant of Purcell's theoretical model with non-slender links and a central rigid sphere which represents the added drag of the robot's central flotation block, and calibrate the model's parameters to fit experimental measurements. Next, we apply optimal control formulation based on Pontryagin's Maximum Principle (PMP) in order to find optimal gaits that maximize the displacement per cycle under bounds on the joint angles. Employing a differential geometric method that transforms the problem to area integral enclosed by the gait trajectory in the plane of joint angles, enables visual interpretation which explains topological changes in displacement-optimal gaits upon varying the bound on the joint angles. We then apply PMP formulation to the problem of maximizing Lighthill's energy efficiency in order to obtain a boundary value problem (BVP) whose solution gives efficiency-optimal gaits for Purcell's swimmer model, as well as its variant with a central sphere. Finally, we utilize numerical methods such as parameterizing the input gait as a truncated Fourier series, as well as GPOPS-II solver, to produce sufficient initial guess values for solving the BVPs and obtaining efficiency-optimal gaits.",
+      "authors": [
+        "Noam Berkovich Lahav",
+        "Oren Wiezel",
+        "Yizhar Or"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17455",
+      "primary_subject": "Fluid Dynamics (physics.flu-dyn)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17455",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "The nonlinear Hausdorff-Young inequality",
+      "abstract_url": "https://arxiv.org/abs/2608.15895",
+      "abstract": "We prove the constant-one discrete nonlinear Hausdorff-Young inequality. As a consequence, by a discrete-to-continuous limiting argument, we obtain $$ \\|(\\log|a_f|^{2})^{1/2}\\|_{L^{p'}(\\mathbb{R})} \\le \\|f\\|_{L^{p}(\\mathbb{R})},\\quad 1\\le p<2, $$ for all $f\\in L^{p}(\\mathbb{R})$, where $a_f$ denotes the transmission coefficient of the nonlinear Fourier transform. In particular, this resolves the Muscalu-Tao-Thiele uniformity problem. The proof uncovers a hidden Hilbert-space structure that reduces the nonlinear inequality to classical interpolation.",
+      "authors": [
+        "Durvudkhan Suragan"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15895",
+      "primary_subject": "Functional Analysis (math.FA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15895",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Combinatorics of the Fourier transform: Stokes data, Gale duality and frieze patterns",
+      "abstract_url": "https://arxiv.org/abs/2608.17992",
+      "abstract": "We study the action of the Fourier transform on the Stokes data of irregular connections on the complex affine line with symmetric irregular classes at infinity, both from the point of view of Stokes filtered local systems and of Stokes local systems, and we show that it is governed by a rich combinatorial structure: (1) Observing that, in this setup, a Stokes filtration is fully determined by the data of either its recessive or subdominant solution spaces, and making the link with results of T. Mochizuki, we show that the Fourier transform amounts to exchanging recessive and subdominant solutions via the Gale transform of configurations of points in projective spaces. (2) We show that the equivalence between recessive solutions and Stokes local systems is deeply connected with the triality relating point configurations, superperiodic linear difference equations and frieze patterns obtained by Morier-Genoud-Ovsienko-Schwartz-Tabachnikov: Up to signs, the coefficients of the difference equations and friezes coincide with the nontrivial Stokes matrix entries. It follows from this Stokes-frieze correspondence that the Fourier transform of Stokes representations is given by their combinatorial Gale transform, leading to explicit closed formulas.",
+      "authors": [
+        "Jean Douçot",
+        "Andreas Hohl"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17992",
+      "primary_subject": "Algebraic Geometry (math.AG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17992",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Boundary-Weighted Fourier Inequalities for Convex Domains",
+      "abstract_url": "https://arxiv.org/abs/2608.19806",
+      "abstract": "We consider the natural family of Fourier inequalities for the Paley--Wiener space $\\mathrm{PW}^q(\\Omega)$, consisting of $L^q$-functions with Fourier support in a convex set $\\Omega \\subset \\mathbb{R}^n$, $n \\geq 2$, free of affine lines. Namely, \\[ \\int_{\\Omega}\\dfrac{|\\hat{f}(x)|^p}{\\omega_{\\Omega}^d(x)}dx\\leq C\\|f\\|_{L^q}^p,\\quad f\\in \\mathrm{PW}^q(\\Omega). \\] Here $\\hat{f}$ is the Fourier transform of $f$, $1 \\leq p, q < \\infty$, $d \\in \\mathbb{R}$, and $\\omega_\\Omega$ is the frequency multiplier weight associated with the Paley--Wiener space of $\\Omega$, \\[ \\omega_{\\Omega}(x)=m(\\Omega\\cap (2x-\\Omega)), \\qquad x \\in \\Omega. \\] For an arbitrary polyhedron $P$, we completely characterize the triples $(p,q,d)$ which yield valid Fourier inequalities. For a ball $B$, we characterize the valid triples when $p \\geq 2$. When $p < 2$, the situation is different for the ball, and natural critical inequalities fail. However, we show that the spherical restriction conjecture implies a family of subcritical Fourier inequalities for the ball, which in turn imply the Kakeya conjecture (in its Minkowski-form). Finally, we link our family of Fourier inequalities to the theory of truncated Hankel operators acting on the Paley--Wiener space of $\\Omega$.",
+      "authors": [
+        "Konstantinos Bampouras",
+        "Karl-Mikael Perfekt"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19806",
+      "primary_subject": "Classical Analysis and ODEs (math.CA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19806",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Unique Ergodicity for the Projective Process of the 2D Navier--Stokes Equation with Nondegenerate Noise",
+      "abstract_url": "https://arxiv.org/abs/2608.18075",
+      "abstract": "We prove unique ergodicity of the projective process associated with the two dimensional Navier--Stokes equation in vorticity form, with additive diagonal noise acting on every nonzero real Fourier phase and satisfying two sided power law bounds. Consequently, the exact Furstenberg--Khasminskii formula for the top Lyapunov exponent holds. The main new ingredient is a compact dense mechanism for asymptotic generalized coupling in the absence of a Foiaş--Prodi type high-low mode decomposition for the projective dynamics. Using the dense range of the Malliavin derivative and compactness of the state derivative, we construct finite rank perturbations of the Wiener path that compensate, to first order, for perturbations of the initial condition, leaving a residual whose logarithmic growth has negative stationary mean and hence contracts locally at an exponential rate, with a cost controlled by a triangular scheme of blockwise Ramer transformations.",
+      "authors": [
+        "Zeng Lian",
+        "Rongchang Liu",
+        "Kening Lu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18075",
+      "primary_subject": "Probability (math.PR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18075",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Fractal Uncertainty and Quantitative Uniqueness for the Fourier Bessel Transform",
+      "abstract_url": "https://arxiv.org/abs/2608.15126",
+      "abstract": "We establish quantitative uniqueness and a fractal uncertainty principle for the Fourier Bessel transform. In arbitrary dimension, we prove a quantitative uniqueness estimate on relatively dense sets for functions whose Fourier Bessel transforms decay according to a quasi-analytic weight. In dimension one, if $X\\subset[0,1]$ and $Y\\subset[a,a+h^{-1}]$ are$\\delta$-regular on the relevant scales, then, for $a\\geq a_0h^{-1}$, \\[ \\operatorname{supp}\\mathcal H_\\nu f\\subset Y \\quad\\Longrightarrow\\quad \\|\\mathbf 1_Xf\\|_{L^2_\\nu} \\leq Ch^\\beta\\|f\\|_{L^2_\\nu}. \\] The lack of translation invariance prevents a direct application of the classical Fourier argument. We overcome this by constructing damping functions adapted to translated regular sets and combining Beurling Malliavin multipliers with large-argument Bessel asymptotics and a Bourgain Dyatlov multiscale iteration.",
+      "authors": [
+        "Xingyu Zhao",
+        "Longben Wei",
+        "Zhiwen Duan"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15126",
+      "primary_subject": "Classical Analysis and ODEs (math.CA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15126",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Weight decomposition for toroidal abelian fibrations",
+      "abstract_url": "https://arxiv.org/abs/2608.14337",
+      "abstract": "We study the action of the rational multiplication by $N$ map on the Chow groups of degenerations of principally polarized abelian varieties of torus rank at most one, as well as its interaction with the Fourier transform. As applications, we compute the class of the unit section, prove a generalized weight decomposition of the relative Chow motive of the universal family of such degenerations, and completely determine its tautological ring.",
+      "authors": [
+        "Younghan Bae",
+        "Jeremy Feusi",
+        "Aitor Iribar Lopez",
+        "Sam Molcho"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14337",
+      "primary_subject": "Algebraic Geometry (math.AG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14337",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Optical concept model of the future cosmology project BISOU",
+      "abstract_url": "https://arxiv.org/abs/2608.13257",
+      "abstract": "We present an optical analysis of BISOU (Balloon Interferometer for Spectral Observations of the primordial Universe), an astronomical balloon-borne pathfinder spectrometer developed as part of a preparatory study for a future space mission aiming at measuring spectral distortions of the cosmic microwave background (CMB). The BISOU optical system is based on a differential polarizing Fourier Transform Spectrometer (FTS) that receives inputs from both a sky-facing telescope and an internal calibration source. The FTS focal planes are equipped with bolometric detectors coupled to multimode feed horns, with distinct focal planes dedicated to the low (90 - 300GHz) and high (0.3 - 1.5THz) frequency bands. The optical analysis first relies on ray-tracing simulations to establish the overall configuration of the system, before proceeding to more advanced Gaussian beam and physical optics analyses.",
+      "authors": [
+        "Morgane Loquet Le Gall",
+        "Bruno Maffei",
+        "Pierre Guiot",
+        "Creidhe O'Sullivan",
+        "Neil Trappe"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13257",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13257",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Torus computed tomography for experimental data",
+      "abstract_url": "https://arxiv.org/abs/2608.16453",
+      "abstract": "We implement the torus-based X-ray tomography method introduced by Ilmavirta, Koskela, and Railo in \"Torus computed tomography\", SIAM J. Appl. Math., 80(4):1947--1976, 2020, for experimental X-ray tomographic data. The numerical implementation is extended to accommodate fan-beam measurements by converting the data to a parallel-beam format and mapping the projection angles to the closed-geodesic directions on the torus. In addition, we consider two extensions of the original framework: the Star TCT method which extends the frequency coverage of the reconstruction, and a numerical implementation of torus backprojection developed by Railo in \"Fourier analysis of periodic Radon transforms\", J. Fourier Anal. Appl., 26(4):64, 2020, for which we also derive a corresponding regularized formulation. We demonstrate the methods on experimental X-ray data of a walnut and compare them with filtered backprojection. We also introduce a pointwise positivity constraint as a post-processing step, which substantially improves the reconstruction accuracy. The simulated data experiments are revisited using an updated implementation. The results indicate that the proposed extensions improve reconstruction quality and support the applicability of torus-based reconstruction methods to experimental data.",
+      "authors": [
+        "Ella Salo",
+        "Alexander Meaney",
+        "Olli Koskela",
+        "Jesse Railo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.16453",
+      "primary_subject": "Numerical Analysis (math.NA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.16453",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Fourier Transforms of Color Glass Condensate Multi-Wilson-Line Correlators via Filon Quadrature",
+      "abstract_url": "https://arxiv.org/abs/2608.18589",
+      "abstract": "Calculating cross sections in the Color Glass Condensate effective theory requires Fourier transforms of multi-Wilson-line correlators from transverse coordinate space to transverse momentum space. Under the common assumption of impact-parameter independence, each transform reduces to a set of Hankel transforms whose Bessel-function kernels oscillate rapidly at phenomenologically relevant momenta, making direct quadrature prohibitively expensive. We present a Filon-type quadrature, applicable to any integrand, that integrates these oscillatory factors in closed form on the stored coordinate grid, reducing each Hankel transform to a precomputed weight vector and the full nested transform chain to a sequence of matrix products. We develop and validate the method on the deep inelastic scattering dijet cross section beyond the correlation-limit approximation, where an exprel-based reformulation of the quadrupole Wilson-line correlator removes a numerical $0/0$ instability inherent to its standard parametrization. Porting the calculation to the Graphics Processing Unit (GPU), with custom CUDA kernels that fuse the momentum-space contraction directly into the correlator evaluation, brings the runtime for one dipole input down to about two minutes on a single NVIDIA A800, from several hours on a multi-core Central Processing Unit (CPU). We further generalize the algorithm to three sequential Hankel transforms and validate the resulting six-dimensional transform against an analytic Gaussian integrand family with closed-form results at every stage. This general, process-independent algorithm is directly applicable to next-to-leading-order proton-nucleus and electron-ion scattering cross-section calculations performed without the correlation-limit approximation. The code is publicly available at this https URL .",
+      "authors": [
+        "Haowu Duan",
+        "Si-Wei Dai",
+        "Cong Yi",
+        "Wenbin Zhao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18589",
+      "primary_subject": "High Energy Physics - Phenomenology (hep-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18589",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Average hitting times and recurrence structures II: Cartesian products of powers of cycles and regular graphs",
+      "abstract_url": "https://arxiv.org/abs/2608.11734",
+      "abstract": "In our previous work \\cite{MiezakiTamura2026}, we clarified the second-order linear recurrence structures appearing in the average hitting times on the $k$-th power graph $C_N^k$ of the cycle graph. In this paper, for a connected $r$-regular graph $G$ on $m$ vertices, we investigate the average hitting times of the simple random walk on the Cartesian product graph $C_N^k \\square G$. By using discrete Fourier analysis in the $C_N^k$ direction and the Laplacian spectral decomposition of $G$, we decompose the average hitting time into a component proportional to the average hitting time on $C_N^k$ and correction terms arising from the nonzero Laplacian eigenspaces of $G$. For each nonzero Laplacian eigenvalue, we introduce a Chebyshev-type polynomial, and when all of its roots are simple, we express the correction term as a finite Green-type sum. Furthermore, for two vertices having the same $G$-coordinate, we transform this expression into a second-order linear recurrence representation of the form $V_\\ell V_{N-\\ell}/V_N$. When $G$ is a walk-regular graph, the average hitting time between two vertices having the same $G$-coordinate depends only on the Laplacian eigenvalues of $G$ and their multiplicities. We also derive formulas for the number of spanning trees and the number of two-component spanning forests of $C_N^k \\square G$, and give several explicit examples.",
+      "authors": [
+        "Tsuyoshi Miezaki",
+        "Shunya Tamura"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11734",
+      "primary_subject": "Combinatorics (math.CO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11734",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Recovery of Integer Signals from Limited DFT Samples: Lattice Methods and Stability Analysis",
+      "abstract_url": "https://arxiv.org/abs/2608.17024",
+      "abstract": "We analyze lattice-based algorithms for recovering integer-valued signals from partial discrete Fourier transform (DFT) measurements. These algorithms formulate signal recovery as the problem of finding short vectors in an appropriately constructed lattice. We derive parameter estimates that guarantee successful recovery and quantify how these estimates depend on the signal length, the error of an initial guess, and the number of sampled DFT coefficients. The analysis characterizes the stability of the inversion algorithms, as the lattice parameters are closely related to the required measurement precision. Numerical experiments demonstrate close agreement between the theoretical predictions and observed recovery thresholds over a broad range of problem parameters.",
+      "authors": [
+        "Howard Levinson",
+        "Isaac Viviano"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17024",
+      "primary_subject": "Numerical Analysis (math.NA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17024",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Uniform weak type $(1,1)$ bounds for Riesz transforms on stratified Lie groups",
+      "abstract_url": "https://arxiv.org/abs/2608.20267",
+      "abstract": "Let $G$ be a stratified Lie group and $\\mathcal L$ its sub-Laplacian. We prove that the full horizontal Riesz transform $\\nabla_{H} \\mathcal L^{-1/2}$ is of weak type $(1,1)$ on real-valued functions, with constant at most $2$. In particular, the constant is independent of the horizontal dimension, the homogeneous dimension, the step, and the underlying group structure of $G$. Our result provides a noncommutative generalization of the dimension-free Euclidean theorem of Ouyang, Spector, and Stockdale arXiv:2608.18068 [math.CA], with the same universal constant. Our proof constitutes a fractional obstacle problem formulated through the heat semigroup and the associated Dirichlet form, adapted to the stratified structure. This extends the method of Ouyang, Spector, and Stockdale arXiv:2608.18068 [math.CA] without using the Fourier analytic ingredients.",
+      "authors": [
+        "Sheng-Chen Mao",
+        "Yaojun Wang",
+        "Ye Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20267",
+      "primary_subject": "Classical Analysis and ODEs (math.CA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20267",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Few-cycle electro-optic light on thin-film lithium niobate",
+      "abstract_url": "https://arxiv.org/abs/2608.11393",
+      "abstract": "The twin fields of ultrafast optics and nonlinear photonics enable applications ranging from attosecond science [1, 2] and ultrafast electronics [3] to molecular spectroscopy [4, 5], nonlinear optics [6-8], quantum nanophotonics [9] and precision metrology [10]. However, bringing these capabilities-including ultrashort pulse generation, dispersion control, and strong nonlinear interactions-together within a scalable photonic integrated platform requires exceptional performance and cooperation between components while preserving sufficient optical power across the circuit. Here we demonstrate an integrated multi-functional nonlinear photonic system that transforms continuous-wave (CW) light into high-peak-power femtosecond pulses and harnesses them for pulse-driven nonlinear optics on thin-film lithium niobate (TFLN). Microwave-driven electro-optic (EO) broadening followed by integrated dispersive compression generates 230-fs Fourier-transform-limited pulses with energies up to 3.3 pJ at 30.7 GHz, representing orders of magnitude higher pulse energy than previous integrated pulse synthesis at comparable repetition rates [11]. In a 0.3-meter dispersion-engineered TFLN waveguide, soliton dynamics compress the pulses to 35 fs (6.7 optical cycles), accompanied by coherent spectral broadening exceeding 330 nm. In a fully-monolithic architecture, EO synthesis, dispersive compression and a high-Q nonlinear resonator are integrated on a single TFLN chip, enabling resonantly-enhanced pulse pumping and coherent spectral broadening at pulse energies as low as 400 fJ. By unifying microwave-controlled pulse synthesis and pulse-driven nonlinear interactions, our work establishes a direct path from CW excitation to few-cycle nonlinear optics on chip, with opportunities spanning microwave photonics [12], optical frequency synthesis and metrology, and mid-infrared and terahertz generation [13, 14].",
+      "authors": [
+        "Xinyi Ren",
+        "Chun-Ho Lee",
+        "Ian Christen",
+        "Clayton Cheung",
+        "Reshma Kopparapu",
+        "Yue Yu",
+        "Lian Zhou",
+        "Zaijun Chen",
+        "Mengjie Yu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11393",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11393",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Hybrid Qubit-Rotor Quantum Systems: Clifford Structure, Universal Control, and Applications",
+      "abstract_url": "https://arxiv.org/abs/2608.20227",
+      "abstract": "A $U(1)$ quantum rotor pairs a periodic angle with an integer-valued conjugate momentum, and occurs in molecular rotation, superconducting phase-charge circuits, and compact gauge fields. Coupling such a rotor coherently to qubits gives a hybrid register whose control structure is not inherited from either the oscillator-qubit or the qudit case. We develop a Clifford theory, together with a universal-control result, for registers of $n$ qubits and $r$ rotors. We classify all automorphisms of the hybrid phase space $\\mathbb{F}_2^{2n}\\times\\mathbb{Z}^r\\times\\mathbb{T}^r$ that preserve the Weyl commutation relations, and give an explicit finite Clifford circuit for each one. The classification is directional: rotor momentum parity may control qubit Pauli operations within the Clifford group, while every nonzero qubit-controlled rotor momentum shift is non-Clifford. It also yields normal forms for the mixed qubit-rotor couplings and the exact minimum number of elementary mixed gates needed to synthesize them. Adding a rotor cosine potential and one fixed qubit-rotor conditional phase to the local Clifford operations gives universal control on the full Hilbert space in the strong operator topology. We then apply this structure in three settings: an exact controlled-shift realization of gauge-covariant matter hopping, which is necessarily non-Clifford; rotor phase estimation with direct angle readout and probe optimization under momentum-support and energy constraints; and finite Fourier transforms on rotor momentum codes, where the one-rotor transform for $d=2^s$ compiles into $O(s)$ momentum-selective and controlled-shift instructions and each cross-register Fourier factor is implemented by one quadratic rotor Clifford gate.",
+      "authors": [
+        "Dengyao Luo",
+        "Arvin Kushwaha",
+        "Mastawal Tirfe",
+        "Bojko N. Bakalov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20227",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20227",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Variable-Path-Length FTIR of E. coli in Aqueous Media",
+      "abstract_url": "https://arxiv.org/abs/2608.14219",
+      "abstract": "Transmission infrared spectroscopy has been widely used for chemical analysis of biological samples in aqueous environments. However, its scope of applications has been limited by the path length, which is either too large or fixed, posing challenges for analyzing highly absorbing or heterogeneous samples. In this work, a mid-infrared (mid-IR) optical fiber probe was used for Fourier transform infrared (FTIR) micro-spectroscopy of aqueous Escherichia coli (E. coli) samples, providing continuous tuning of optical path length and sampling of near-surface and bulk regions. The mid-IR absorbance of the protein signal at 1548 cm-1 increased linearly with path length, consistent with the Beer-Lambert law. Path-length dependent spectra were used to calculate the spatially heterogeneous absorption coefficient of E. coli suspensions in aqueous media. The results demonstrate the ability of our fiber-based technique to resolve signals originating from different depths into the biological solution.",
+      "authors": [
+        "Jonathan Matsuura",
+        "Andrew Huang",
+        "Jaehyeon Kim",
+        "Ching-Ping Chang",
+        "Kai Zhang",
+        "Yingjie Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14219",
+      "primary_subject": "Instrumentation and Detectors (physics.ins-det)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14219",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Four-point functions, Twistors and Supersymmetry in the Symplectic Bi-Grassmannian for CFT$_4$ and AdS$_5$",
+      "abstract_url": "https://arxiv.org/abs/2608.14451",
+      "abstract": "We initiate the study of four point functions in the symplectic bi-Grassmannian framework for four dimensional conformal field theories. We derive factorization formulae analogous to those for scattering amplitudes and bootstrap several examples of AdS$_5$ exchange correlation functions involving scalars, photons, fermions, gluons and gravitons. These correlators are rational functions of the minors of the Grassmannian matrices in contrast to their momentum space counterparts which are much more complicated. We then develop the $GL(2,\\mathbb{R})$ twistor space formalism, deriving the Penrose transform and the twistorial Grassmannian where we find remarkably simple expressions. We also find an elegant and natural extension to $\\mathcal{N}=1$ supersymmetry, deriving the supersymmetric Penrose transform and the super-twistor Grassmannian. Performing a half-Fourier transform from twistor space, we derive the supersymmetric symplectic bi-Grassmannian corresponding to spinor-helicity variables. We test our formalism in the context of AdS$_5$ $\\mathcal{N}=1$ super-Yang Mills theory where we impose consistent factorization and input the bootstrapped four-fermion correlator to obtain those involving gluons, scalars and fermions. Finally, we discuss the application to supergravity theories.",
+      "authors": [
+        "Dhruva K.S"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14451",
+      "primary_subject": "High Energy Physics - Theory (hep-th)",
+      "product_page_url": "https://arxiv.org/abs/2608.14451",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Alignment of Similarity-Transformed Images Based on Fourier--Mellin Transform Using Auxiliary Function Method",
+      "abstract_url": "https://arxiv.org/abs/2608.11565",
+      "abstract": "This paper proposes an algorithm for estimating the similarity transformation, namely translation, scale, and rotation, between two images with subpixel accuracy. Image registration is a fundamental technique for aligning images acquired under different viewpoints and imaging conditions, and a representative approach based on maximizing discrete cross-correlation is the Fourier--Mellin registration. However, the Fourier--Mellin approach often fails to achieve sufficient alignment accuracy when subpixel-level estimation is required. The proposed method integrates (i) scale-and-rotation estimation from the Fourier magnitude spectrum in a log-polar representation and (ii) maximization of phase-only correlation based on the auxiliary function method. This integration enables a two-stage estimation procedure: it first estimates scale and rotation without being affected by translation, and then estimates translation with subpixel precision in the spatial domain using the corrected image pair. A simulation experiment on image pairs subjected to random similarity transformations demonstrates that the proposed method reduces estimation errors in scale, rotation, and translation compared with Fourier--Mellin-based registration methods using discrete cross-correlation.",
+      "authors": [
+        "Shinji Yamashita",
+        "Yuma Kinoshita",
+        "Hitoshi Kiya"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11565",
+      "primary_subject": "Image and Video Processing (eess.IV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11565",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Shadow models of a quantum model for cloud cover and the influence of finite sampling noise",
+      "abstract_url": "https://arxiv.org/abs/2608.20076",
+      "abstract": "Quantum computing is a quickly growing field that is promising various advantages compared to conventional computing. However, currently stand-alone quantum applications are scarce and hybrid (quantum-classical) computing is needed, especially in quantum machine learning (QML). Due to current limitations of quantum computing hardware and the coupling between HPC and quantum devices, integrating a trained (QML) model in classical applications is challenging. In this case, it is helpful to couple so-called shadows of the QML model instead, i.e., classical models that imitate the input-output relations of QML models such that quantum resources are only needed during the training stage. Here we consider constructive shadowing processes without an explicit training or regression stage to avoid rendering the QML model redundant, and apply them to a previously developed QML model for cloud cover [1] to allow for an efficient coupling to a climate model. We compare classical interpolation methods to an approximation of the quantum Fourier model, the representation of the circuit as a partial Fourier series. The encoding strategy in [1] allows the use of the discrete Fourier transform to efficiently reconstruct the circuits classically. Truncating the partial Fourier series further reduces the size of the shadow models. Both methods have the effect of mitigating finite sampling noise under certain conditions, which yields a motivation to use shadow models also beyond the era of limited hardware availability. Further, we compute the shadow models on the quantum system Euro-Q-Exa, based on the IQM Radiance system with superconducting qubits, where error mitigating effects can also be observed, albeit it is still difficult to distinguish them from errors connected to the calibration of the system.",
+      "authors": [
+        "Hedwig Keller",
+        "Mierk Schwabe",
+        "Veronika Eyring"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20076",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20076",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Logarithmically Correlated Landscapes and Localization in Non-Hermitian Quasicrystals",
+      "abstract_url": "https://arxiv.org/abs/2608.11700",
+      "abstract": "We study a one-dimensional Hatano-Nelson ring whose nonreciprocal hopping is quasiperiodically modulated through zero. A gauge transformation maps every eigenstate onto a single spatial envelope, whose logarithm becomes a deterministic, logarithmically correlated field once the hopping vanishes along the quasiperiodic orbit. We derive an exact Fourier representation and prove that the landscape variance grows logarithmically with system size, with a stiffness set by the modulation power and the arithmetic of the incommensurate frequency. The extended phase terminates at an algebraic boundary given by Jensen's formula. Inside the singular regime, localization requires the stiffness to exceed a critical threshold: above it, the wavefunction weight concentrates on the few highest landscape peaks and the state is localized; below it, the weight spreads over too many competing peaks and the state is a critical multifractal. The extreme-value statistics are anomalous: peak gaps grow as a power of the logarithm of rank, with an exponent that encodes the continued-fraction type of the frequency, distinct from the Anderson, Aubry-André, and random-gauge universality classes. The stiffness adds across channels in multiband lattices, and all signatures survive percent-level component disorder, placing the mechanism within reach of nonreciprocal topolectrical circuits.",
+      "authors": [
+        "Xianqi Tong",
+        "Qifeng Ding",
+        "Xiaosen Yang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11700",
+      "primary_subject": "Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11700",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Structural, Optical and Magnetic Properties of Superparamagnetic Fe3O4@TiO2 and Fe3O4@SiO2@TiO2 CoreShell Nanostructures",
+      "abstract_url": "https://arxiv.org/abs/2608.11165",
+      "abstract": "Tailoring core-shell nanostructures using iron oxide core (Fe3O4) and titanium dioxide shell (TiO2) offer a promising multifunctional platform for multimodal cancer therapies. TiO2 shell exhibits photo-responsive optical properties suitable for optical imaging and phototherapies, while Fe3O4 magnetic core enables magnetic resonance imaging (MRI) and magnetic hyperthermia therapy (MHT). This present work reports synthesis and characterization from core-shell Fe3O4@TiO2 and Fe3O4@SiO2@TiO2 nanostructures. Structural and physical properties were evaluated using X-ray Diffraction (XRD), Fourier-Transform Infrared Spectroscopy (FTIR), Transmission Electron Microscopy (TEM), High-Resolution Scanning Electron Microscopy (HRSEM), Diffuse UV-Vis Reflectance Spectroscopy (DRS) and SQUID magnetometry. This work highlights the potential use of magnetic (core) and optically activated (shell) nanostructures for multimodal therapies assisted by magnetic hyperthermia.",
+      "authors": [
+        "Wagner Henrique Gamas",
+        "Rosana R. Rangela",
+        "Grecia Alejandra Gomez-Iriarteb",
+        "Sergio Seabra. Pablo",
+        "L. Bernardo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11165",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11165",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "A Generative Approach for Improving Multi-Label Defect Classification in Photovoltaic Modules",
+      "abstract_url": "https://arxiv.org/abs/2608.12725",
+      "abstract": "This paper addresses the challenge of multi-label defect classification in electroluminescence (EL) images of photovoltaic (PV) cells. Training models on images where multiple defects co-occur creates learning ambiguity, making it difficult to disentangle visual features for specific defect types, a problem compounded by the scarcity of examples for individual classes. To tackle this, we introduce Generative Defect Isolation (GDI), utilizing the LaMa inpainting model with Fast Fourier Convolutions to remove selected defects and generate realistic, single-defect training samples. Extensive experiments on Vision Transformer (ViT-S, ViT-L) and EfficientNetV2-L architectures demonstrate that GDI significantly outperforms baselines. The performance gains are most pronounced in low-data scenarios; class-wise analysis shows substantial improvements, boosting the F1-Score for rare defect classes by up to 63.6%. Furthermore, GDI effectively resolves learning ambiguity from co-occurring defects, yielding a 26% reduction in such co-occurring classification errors. Our work establishes GDI as an effective method for maximizing the value of existing segmentation datasets and sets a new performance benchmark for multi-label classification in this domain.",
+      "authors": [
+        "Abdul Mueez",
+        "Yogesh S. Rawat",
+        "Shruti Vyas"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12725",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12725",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "ChatGPT Solves All Tested Qiskit Homework Assignments",
+      "abstract_url": "https://arxiv.org/abs/2608.19707",
+      "abstract": "Generative AI creates an assessment challenge in quantum software education: a student can provide a homework notebook to ChatGPT and request a completed submission. This study examined whether introductory Qiskit homework could remain autogradable while requiring students to run, review, and discuss results rather than banning AI. Three packages were tested: seeded basis-state circuits with bit flips and customized measurement mappings; Quantum Fourier Transform followed by inverse-transform recovery; and seeded Deutsch-Jozsa with customized oracle masks. The designs used personalization, simulator execution, JSON submissions, hidden references, circuit metrics, reflections, and optional IBM Quantum execution. For each package, one student-visible instance was tested in 50 separate ChatGPT sessions, yielding 150 sessions overall. Every final artifact was executed and passed its grader. Nine sessions were fully archived; none required operator code changes or correction of quantum logic. Under the study's operational definition, each tested instance had zero observed ChatGPT-resiliency. Seeds changed parameters rather than task structure, expected results remained derivable from visible assignment logic, scaffolding exposed key solution steps, and hidden grading verified output consistency without establishing independent authorship or understanding. Because one instance was repeated for each package, the results do not establish solvability for every seed or possible Qiskit assessment. The tested personalized, execution-oriented take-home designs therefore did not prevent successful completion under a minimally engaged-student workflow. Correct artifacts should be complemented by direct assessment through supervised modification, oral defense, prediction, and transfer tasks.",
+      "authors": [
+        "Alexei Kaltchenko",
+        "Gurnivaj Tiwana"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19707",
+      "primary_subject": "Computers and Society (cs.CY)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19707",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Classical gravitational scattering with a massive scalar mediator",
+      "abstract_url": "https://arxiv.org/abs/2608.14267",
+      "abstract": "We consider the classical scattering of two gravitating compact objects in the presence of a massive scalar mediator, providing a simple model of exotic phenomena. Through dimensional analysis, we argue that such a process can only be classical in the presence of gravity, a consequence of which is that perturbing in the coupling of the scalar to a worldline is not separate from the post-Minkowskian expansion. When computing asymptotic observables, the massive mediator complicates the Fourier transforms to impact-parameter space at next-to-leading order. We reduce these to univariate parametric integrals - amenable to numerical integration - and produce analytic results for the linear impulse and the scattering angle to the second post-Minkowskian order. The scattering angle exhibits a resonance when the range of the scalar-mediated force is comparable to the impact parameter, offering a distinctive signature of a massive mediator. In the opposite, large-mass regime we uncover a screening effect: the scalar cloud sourced by each compact object carries negative energy, reducing its gravitational mass by an amount linear in the scalar's mass. Both of these phenomena are next-to-leading-order effects.",
+      "authors": [
+        "Birgitta Biendarra",
+        "Kays Haddad",
+        "Jan Plefka"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14267",
+      "primary_subject": "High Energy Physics - Theory (hep-th)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14267",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Christoffel functions of measures on the real line with divergent logarithmic integral",
+      "abstract_url": "https://arxiv.org/abs/2608.14834",
+      "abstract": "Let $\\sigma$ be a Poisson-finite measure on the real line. If its logarithmic integral diverges, then the functions from the classical Hardy space $H^2$ with compactly supported Fourier transform are dense in $L^2(\\mathbb{R}, \\sigma)$. We give a quantitative version of this result, adapting the ideas from the 2020 paper by Borichev, Kononova and Sodin, where a similar question was studied in the setting of polynomial approximation.",
+      "authors": [
+        "Pavel Gubkin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14834",
+      "primary_subject": "Complex Variables (math.CV)",
+      "product_page_url": "https://arxiv.org/abs/2608.14834",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "An FFT-Accelerated Boundary Integral Equation Method for Wave Scattering by Smooth Surfaces in Three Dimensions",
+      "abstract_url": "https://arxiv.org/abs/2608.16208",
+      "abstract": "For wave scattering by axisymmetric surfaces, the fast Fourier transform (FFT) method provides an effective tool to accelerate standard boundary integral equation (BIE) solvers. Surface integral equations can be decoupled into a series of curve integral equations on the generating curve, due to the convolution-like integral operators. The Fourier coefficients of the three-dimensional fundamental kernels can be rapidly computed through three-term recurrence relations based on Miller's algorithm. Such well-established techniques break down for nonaxisymmetric surfaces. This paper proposes a novel FFT-accelerated boundary integral method for wave scattering by smooth surfaces of arbitrary shapes. The Fourier coefficients of the singular kernels now satisfy higher-order recurrence relations. Although they can be solved with an optimal linear complexity by the standard Olver's algorithm, it turns out that a singularity swapping approach, that rewrites each kernel as the product of a smooth function and an axisymmetric-related singular factor, is realistically much faster. Consequently, Miller's algorithm together with the standard FFT convolution yields an ${\\cal O}(M\\log M)$ approach for evaluating the ${\\cal O}(M)$ Fourier modes of the kernels, attaining exactly the same order of complexity for axisymmetric surfaces! With such FFT-based efficient procedures, we rewrite the surface integral equations in terms of ${\\cal O}(M)$ weakly singular curve integrals, discretize them by panel-based generalized Gaussian quadratures, and obtain highly accurate linear systems to approximate the wavefields. Extensive numerical experiments are carried out to demonstrate the effectiveness of the new approach.",
+      "authors": [
+        "Wenmao Hua",
+        "Jun Lai",
+        "Huiyi Li",
+        "Wangtao Lu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.16208",
+      "primary_subject": "Numerical Analysis (math.NA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.16208",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "The Atacama Cosmology Telescope: Passband Measurements with an Analysis of Systematic Errors",
+      "abstract_url": "https://arxiv.org/abs/2608.18348",
+      "abstract": "We present measurements of the spectral response of the four Advanced ACTPol (AdvACT) multichroic detector arrays, which observed in frequency bands centered near 30, 40, 90, 150, and 220 GHz. The passbands were measured with a Fourier transform spectrometer (FTS) combined with coupling optics that direct and match the output of the FTS to the AdvACT receiver. We perform optical simulations of the FTS and coupling optics in order to model frequency-dependent systematic effects in this system. We use these simulations to apply corrections to the measurements and evaluate the remaining systematic uncertainty. We combine these systematic estimates with statistical errors to determine the measured passbands and their uncertainties from our FTS measurement, which are typically 0.75 to 1.5% per detector array. We present the passband characteristics for all measurements made by ACT in a common framework. Additionally, we discuss the performance achieved as well as ways to improve passband measurements in the future.",
+      "authors": [
+        "Thomas Alford",
+        "Rahul Datta",
+        "Erminia Calabrese",
+        "Steve K. Choi",
+        "Shannon M. Duff",
+        "Adriaan J. Duivenvoorden",
+        "Joseph Golec",
+        "Matthew Hasselfeld",
+        "J. Colin Hill",
+        "Johannes Hubmayr",
+        "Jeffrey McMahon",
+        "Michael D. Niemack",
+        "Lyman A. Page",
+        "Alex Thomas",
+        "Cristian Vargas",
+        "Yuhan Wang",
+        "Edward J. Wollack"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18348",
+      "primary_subject": "Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18348",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    },
+    {
+      "title": "Bayesian epidemic alignment for causal evaluation of seasonal infectious-disease interventions",
+      "abstract_url": "https://arxiv.org/abs/2608.16537",
+      "abstract": "Seasonal infectious-disease interventions are commonly evaluated with interrupted time-series or pre--post designs that align epidemics by calendar week. When epidemic onset, speed or peak timing differs between seasons, such comparisons confound a shift in epidemic phase with a change in disease burden. We propose a Bayesian causal count model in which season-specific affine transformations map calendar time to a latent epidemic clock, and intervention effects are estimated on that clock rather than on the calendar. The alignment is a model component rather than a preprocessing step, so uncertainty about epidemic timing propagates into every causal contrast. The model uses a negative-binomial observation distribution, hierarchical area, season and area-season effects, a shrunk Fourier epidemic curve, and a continuous programme-intensity exposure. Posterior g-computation yields prevented cases, prevented fractions, peak attenuation and epidemic displacement, under both a controlled contrast and a dynamic contrast that propagates disease history within each arm. A two-tier simulation study evaluates bias, root mean squared error, interval coverage and parameter recovery under stable timing, epidemic-clock variation, intensity-dependent ascertainment and area-level confounding. We illustrate the framework using open Catalan primary-care surveillance and respiratory syncytial virus immunisation data, with explicit attention to the overlap in programme intensity that identifies the effect.",
+      "authors": [
+        "David Moriña"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.16537",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.16537",
+      "input": {
+        "url": "https://arxiv.org/search/?query=fourier%20transform&searchtype=all"
+      }
+    }
+  ]
+}

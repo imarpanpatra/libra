@@ -1,0 +1,79 @@
+{
+  "_comment": "An oracle report for a failing collector, plus the heal prompt generated from it. This is the input to the heal loop.",
+  "sourceId": "openstax",
+  "collectorId": "c_mt3dz4rr179tawowyz",
+  "report": {
+    "source": "openstax",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "title",
+        "message": "'title' is empty in 33 of 33 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 33,
+          "totalRows": 33,
+          "observed": "0%",
+          "expected": ">= 95%"
+        }
+      },
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "url",
+        "message": "'url' is empty in 33 of 33 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 33,
+          "totalRows": 33,
+          "observed": "0%",
+          "expected": ">= 100%"
+        }
+      },
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "summary",
+        "message": "'summary' is empty in 33 of 33 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 33,
+          "totalRows": 33,
+          "observed": "0%",
+          "expected": ">= 70%"
+        }
+      },
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "licence",
+        "message": "'licence' is empty in 33 of 33 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 33,
+          "totalRows": 33,
+          "observed": "0%",
+          "expected": ">= 90%"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 33,
+      "fillRates": {
+        "title": 0,
+        "url": 0,
+        "summary": 0,
+        "licence": 0
+      },
+      "uniformity": {
+        "title": 0,
+        "url": 0,
+        "summary": 0,
+        "licence": 0
+      }
+    }
+  },
+  "healPrompt": "The OpenStax scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"title\" is empty in 33/33 rows (0% filled, expected >= 95%). Find where that value now lives on the page and extract it again. 2) Field \"url\" is empty in 33/33 rows (0% filled, expected >= 100%). Find where that value now lives on the page and extract it again. 3) Field \"summary\" is empty in 33/33 rows (0% filled, expected >= 70%). Find where that value now lives on the page and extract it again. 4) Field \"licence\" is empty in 33/33 rows (0% filled, expected >= 90%). Find where that value now lives on the page and extract it again."
+}

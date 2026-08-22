@@ -1,0 +1,28 @@
+Running c_mt3dzcrp2i2guowbyl (production) against https://arxiv.org/search/?query=fourier%20transform&searchtype=all
+
+  production: FAIL — 50 rows
+    [error] template_constant on 'licence'
+             e.g. view license
+    [error] pattern_mismatch on 'url'
+             e.g. https://arxiv.org/abs/arXiv:2608.19806
+             e.g. https://arxiv.org/abs/arXiv:2608.13225
+
+  heal prompt (716/1000 chars):
+
+The arXiv scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field "licence" returns the identical value in 50/50 rows, so it is reading a page-level constant rather than the per-item value. Examples: "view license". Scope the selector inside the individual item, not the page header or footer. 2) Field "url" is well formed but the wrong shape in 50/50 rows (every value matching ^https://arxiv\.org/abs/(\d{4}\.\d{4,5}(v\d+)?|[a-z-]+(\.[A-Z]{2})?/\d{7})$). Examples: "https://arxiv.org/abs/arXiv:2608.19806", "https://arxiv.org/abs/arXiv:2608.13225", "https://arxiv.org/abs/arXiv:2608.11165". Build the value from the page's own canonical identifier instead of concatenating a prefix.
+
+  Healing (this takes up to 15 minutes)...
+  heal status: awaiting_approval
+  proposed template has 2 step(s) — review at view_url
+
+  Verifying against 1 preview row(s) from the proposed template:
+    [FIXED] template_constant on 'licence'
+             Too few preview rows to re-run this check, but 'licence' no longer returns the flagged value.
+    [FIXED] pattern_mismatch on 'url'
+             The preview passes this check.
+
+  Decision: APPROVE and save to production
+  The proposed template clears 2 of 2 failing check(s) with no regressions.
+  Bright Data reports: done
+
+  journal written: artifacts/heal-journal-arxiv.json

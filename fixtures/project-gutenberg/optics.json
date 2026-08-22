@@ -1,0 +1,509 @@
+{
+  "runId": "run_20260821215234_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "optics",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=optics",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-21T21:52:34.539Z",
+  "rowCount": 25,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "pass",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "authors",
+        "message": "17 of 25 rows hold a 'authors' that is not a valid string[].",
+        "evidence": {
+          "samples": [
+            "Pepper, John Henry, 1821-1900",
+            "Poincaré, Henri, 1854-1912 Larmor, Joseph, 1857-1942",
+            "Optic, Oliver, 1822-1897"
+          ],
+          "affectedRows": 17,
+          "totalRows": 25,
+          "observed": "17 invalid values",
+          "expected": "every value a valid string[]"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 25,
+      "fillRates": {
+        "title": 0.72,
+        "url": 0.72,
+        "authors": 0.68,
+        "licence": 0.72,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0.05555555555555555,
+        "url": 0.05555555555555555,
+        "authors": 0.6470588235294118,
+        "licence": 1,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      },
+      "error": "Crawler error: Navigation failed for https://www.gutenberg.org/ebooks/36776: too many requests",
+      "error_code": "rate_limit"
+    },
+    {
+      "book_title": "The Boy's Playbook of Science by John Henry Pepper",
+      "book_url": "https://www.gutenberg.org/ebooks/41839",
+      "author": "Pepper, John Henry, 1821-1900",
+      "release_date": "2013-01-13T00:00:00.000Z",
+      "subjects": [
+        "Science -- Juvenile literature"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Science - Physics",
+        "Science - Chemistry/Biochemistry",
+        "How To ..."
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/41839",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "Science and hypothesis by Henri Poincaré",
+      "book_url": "https://www.gutenberg.org/ebooks/37157",
+      "author": "Poincaré, Henri, 1854-1912 Larmor, Joseph, 1857-1942",
+      "release_date": "2011-08-21T00:00:00.000Z",
+      "subjects": [
+        "Science -- Philosophy",
+        "Mathematics -- Philosophy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "Physics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/37157",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      },
+      "error": "Crawler error: Navigation failed for https://www.gutenberg.org/ebooks/23351: too many requests",
+      "error_code": "rate_limit"
+    },
+    {
+      "book_title": "All Adrift; Or, The Goldwing Club by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/25577",
+      "author": "Optic, Oliver, 1822-1897",
+      "release_date": "2008-05-23T00:00:00.000Z",
+      "subjects": [
+        "Conduct of life -- Juvenile fiction",
+        "Adventure stories",
+        "Sailing -- Juvenile fiction",
+        "Ship captains -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Adventure",
+        "Novels",
+        "American Literature"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/25577",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      },
+      "error": "Crawler error: Navigation failed for https://www.gutenberg.org/ebooks/22433: too many requests",
+      "error_code": "rate_limit"
+    },
+    {
+      "book_title": "Up The Baltic; Or, Young America in Norway, Sweden, and Denmark by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/26653",
+      "author": "Optic, Oliver, 1822-1897",
+      "subjects": [
+        "Conduct of life -- Juvenile fiction",
+        "Adventure stories",
+        "Sailing -- Juvenile fiction",
+        "Young men -- Juvenile fiction",
+        "Scandinavia -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Adventure",
+        "Novels",
+        "Travel Writing"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26653",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      },
+      "error": "Crawler error: Navigation failed for https://www.gutenberg.org/ebooks/67222: too many requests",
+      "error_code": "rate_limit"
+    },
+    {
+      "book_title": "Little Bobtail; or, The Wreck of the Penobscot. by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/25466",
+      "author": "Optic, Oliver, 1822-1897",
+      "subjects": [
+        "Conduct of life -- Juvenile fiction",
+        "Yachts -- Juvenile fiction",
+        "Ship captains -- Juvenile fiction",
+        "Shipwrecks -- Juvenile fiction",
+        "Smuggling -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Adventure",
+        "Novels",
+        "American Literature"
+      ],
+      "language": "Anglais",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/25466",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "The Progress of Invention in the Nineteenth Century. by Edward W. Byrn",
+      "book_url": "https://www.gutenberg.org/ebooks/41538",
+      "author": "Byrn, Edward W. (Edward Wright), 1849-1921",
+      "release_date": "2012-12-02T00:00:00.000Z",
+      "subjects": [
+        "Inventions -- History",
+        "Inventions -- History -- 19th century"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Modern (1750+)",
+        "Engineering & Technology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/41538",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      },
+      "error": "Crawler error: Navigation failed for https://www.gutenberg.org/ebooks/27666: too many requests",
+      "error_code": "rate_limit"
+    },
+    {
+      "book_title": "Little By Little; or, The Cruise of the Flyaway by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/22365",
+      "author": "Optic, Oliver, 1822-1897",
+      "release_date": "2007-08-21T00:00:00.000Z",
+      "subjects": [
+        "Christian life -- Juvenile fiction",
+        "Boys -- Conduct of life -- Juvenile fiction",
+        "Boats and boating -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Adventure",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/22365",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "Dikes and Ditches; Or, Young America in Holland and Belgium by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/25485",
+      "author": "Optic, Oliver, 1822-1897",
+      "release_date": "2008-05-16T00:00:00.000Z",
+      "subjects": [
+        "Americans -- Netherlands -- Juvenile fiction",
+        "Americans -- Belgium -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Adventure",
+        "Novels",
+        "Travel Writing"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/25485",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "Twentieth Century Standard Puzzle Book by A. Cyril Pearson",
+      "book_url": "https://www.gutenberg.org/ebooks/63884",
+      "release_date": "2020-11-26T00:00:00.000Z",
+      "subjects": [
+        "Amusements",
+        "Puzzles"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Sports/Hobbies"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/63884",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      },
+      "error": "Crawler error: Navigation failed for https://www.gutenberg.org/ebooks/60687: too many requests",
+      "error_code": "rate_limit"
+    },
+    {
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      },
+      "error": "Crawler error: Navigation failed for https://www.gutenberg.org/ebooks/28553: too many requests",
+      "error_code": "rate_limit"
+    },
+    {
+      "book_title": "Make or Break; or, The Rich Man's Daughter by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/26695",
+      "author": "Optic, Oliver, 1822-1897",
+      "release_date": "2008-09-23T00:00:00.000Z",
+      "subjects": [
+        "Conduct of life -- Juvenile fiction",
+        "Merchants -- Juvenile fiction",
+        "Adopted children -- Juvenile fiction",
+        "Inheritance and succession -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Novels",
+        "American Literature"
+      ],
+      "language": "Anglais",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26695",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "Down the River; Or, Buck Bradford and His Tyrants by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/24283",
+      "author": "Optic, Oliver, 1822-1897",
+      "release_date": "2008-01-14T00:00:00.000Z",
+      "subjects": [
+        "Conduct of life -- Juvenile fiction",
+        "Children -- Conduct of life -- Juvenile fiction",
+        "Siblings -- Juvenile fiction",
+        "Children with disabilities -- Juvenile fiction",
+        "Mississippi River -- Juvenile fiction",
+        "Cruelty -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children's Fiction",
+        "Children & Young Adult Reading",
+        "Novels",
+        "American Literature"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/24283",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "An Undivided Union by Oliver Optic and Edward Stratemeyer",
+      "book_url": "https://www.gutenberg.org/ebooks/25440",
+      "author": "Optic, Oliver, 1822-1897 Stratemeyer, Edward, 1862-1930",
+      "subjects": [
+        "United States -- History -- Civil War, 1861-1865 -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "US Civil War",
+        "Historical Novels",
+        "Adventure",
+        "American Literature",
+        "History - American",
+        "History - Warfare"
+      ],
+      "language": "Anglais",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/25440",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "Three millions! : or, The way of the world by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/76553",
+      "author": "Optic, Oliver, 1822-1897",
+      "subjects": [
+        "Millionaires -- Juvenile fiction",
+        "Inheritance and succession -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Romance",
+        "Novels",
+        "American Literature"
+      ],
+      "language": "英文",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/76553",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "Opticks : or, A treatise of the reflections, refractions, inflections and…",
+      "book_url": "https://www.gutenberg.org/ebooks/33504",
+      "author": "Newton, Isaac, 1642-1727",
+      "subjects": [
+        "Optics -- Early works to 1800"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Physics",
+        "Science - Physics"
+      ],
+      "language": "Inglés",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/33504",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "Visual Illusions: Their Causes, Characteristics and Applications by Luckiesh",
+      "book_url": "https://www.gutenberg.org/ebooks/36297",
+      "author": "Luckiesh, Matthew, 1883-1967",
+      "release_date": "2011-06-01T00:00:00.000Z",
+      "subjects": [
+        "Optical illusions"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Architecture",
+        "Art",
+        "Psychiatry/Psychology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/36297",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "A Spelling-Book for Advanced Classes by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/26513",
+      "author": "Optic, Oliver, 1822-1897",
+      "release_date": "2008-09-03T00:00:00.000Z",
+      "subjects": [
+        "Spellers"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Language & Communication",
+        "Teaching & Education"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26513",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "Field and Forest; Or, The Fortunes of a Farmer by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/24582",
+      "author": "Optic, Oliver, 1822-1897",
+      "release_date": "2008-02-11T00:00:00.000Z",
+      "subjects": [
+        "Christian life -- Juvenile fiction",
+        "Conduct of life -- Juvenile fiction",
+        "Indians of North America -- Juvenile fiction",
+        "Farmers -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Adventure",
+        "Novels",
+        "American Literature"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/24582",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    },
+    {
+      "book_title": "The Coming Wave; Or, The Hidden Treasure of High Rock by Oliver Optic",
+      "book_url": "https://www.gutenberg.org/ebooks/23773",
+      "author": "Optic, Oliver, 1822-1897",
+      "release_date": "2007-08-12T00:00:00.000Z",
+      "subjects": [
+        "Conduct of life -- Juvenile fiction",
+        "Treasure troves -- Juvenile fiction",
+        "Shipwrecks -- Juvenile fiction",
+        "Ships -- Juvenile fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children's Fiction",
+        "Adventure",
+        "Novels"
+      ],
+      "language": "Angličtina",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/23773",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=optics"
+      }
+    }
+  ]
+}
