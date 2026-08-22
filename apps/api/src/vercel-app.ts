@@ -28,9 +28,9 @@
 
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Config } from '../apps/api/src/config.ts';
-import { createServer } from '../apps/api/src/server.ts';
-import { CollectionStore } from '../apps/api/src/store/collection-store.ts';
+import type { Config } from './config.ts';
+import { createServer } from './server.ts';
+import { CollectionStore } from './store/collection-store.ts';
 
 const root = process.cwd();
 

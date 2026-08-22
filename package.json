@@ -13,9 +13,9 @@
   ],
   "scripts": {
     "dev": "concurrently -n api,web -c blue,magenta \"npm:dev:api\" \"npm:dev:web\"",
-    "build": "npm run build --workspace @libra/web",
+    "build": "npm run build --workspace @libra/web && npm run build:fn",
     "test": "npm run test --workspaces --if-present",
-    "typecheck": "npm run typecheck --workspaces --if-present && tsc -p api",
+    "typecheck": "npm run typecheck --workspaces --if-present",
     "lint:sources": "tsx scripts/check-source-eligibility.ts",
     "collectors:create": "tsx scripts/create-collectors.ts",
     "collect": "tsx scripts/collect.ts",
@@ -24,10 +24,12 @@
     "dev:web": "npm run dev --workspace @libra/web",
     "check": "npm run lint:sources && npm run typecheck && npm test",
     "check:query": "tsx scripts/check-query-sensitivity.ts",
+    "build:fn": "esbuild apps/api/src/vercel-app.ts --bundle --platform=node --format=esm --target=node22 --outfile=apps/api/dist/vercel-app.mjs --banner:js=\"import{createRequire}from'node:module';const require=createRequire(import.meta.url);\"",
     "testbed": "tsx scripts/testbed-dryrun.ts"
   },
   "devDependencies": {
     "concurrently": "^9.1.0",
+    "esbuild": "^0.24.2",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
     "vite": "^5.4.21"
