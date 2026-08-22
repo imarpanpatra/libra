@@ -17,8 +17,14 @@
  * "break" detected because page two lists different books is not a break at
  * all, so the catalogues are compared before any verdict is trusted.
  *
- *   npm run testbed
+ *   npm run testbed                                    # the files on disk
+ *   npm run testbed -- --site https://openshelf-l5da.onrender.com
  *   npm run testbed -- --site ../elsewhere/openshelf
+ *
+ * Pointing it at the deployed URL tests something the disk copy cannot: that
+ * what the host actually serves still carries the markup the collector reads.
+ * A build step, a CDN rewrite or a half-finished deploy can all break that
+ * without touching a file in the repository.
  */
 
 import { readFileSync } from 'node:fs';
@@ -40,10 +46,11 @@ const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 function siteRoot(): string {
   const flag = process.argv.indexOf('--site');
   const given = flag === -1 ? null : process.argv[flag + 1];
-  return given === undefined || given === null
-    ? join(REPO_ROOT, '..', 'openshelf')
-    : resolve(given);
+  if (given === undefined || given === null) return join(REPO_ROOT, '..', 'openshelf');
+  return /^https?:\/\//.test(given) ? given.replace(/\/$/, '') : resolve(given);
 }
+
+const isUrl = (site: string): boolean => /^https?:\/\//.test(site);
 
 const EXPECTED_BOOKS = 15;
 
@@ -64,13 +71,22 @@ interface Extracted {
   titles: string[];
 }
 
+/**
+ * Fetches a page the way a Discovery-only collector would: one request, no
+ * JavaScript, read whatever the server actually sent.
+ */
+async function fetchPage(url: string): Promise<string> {
+  const response = await fetch(url, { headers: { Accept: 'text/html' } });
+  if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+  return await response.text();
+}
+
 /** What a Discovery-only collector would pull off one page, in one load. */
-function extract(file: string): Extracted {
-  const html = readFileSync(file, 'utf8');
+function extract(html: string, where: string): Extracted {
   const cards = html.split('<article class="book">').slice(1);
   if (cards.length !== EXPECTED_BOOKS) {
     throw new Error(
-      `${file}: expected ${EXPECTED_BOOKS} books, found ${cards.length}. ` +
+      `${where}: expected ${EXPECTED_BOOKS} books, found ${cards.length}. ` +
         'The markup changed — update EXPECTED_BOOKS or fix the page.',
     );
   }
@@ -99,20 +115,30 @@ const contract = sourceContractSchema.parse(
 );
 
 const SITE = siteRoot();
+const REMOTE = isUrl(SITE);
+
+// A directory on disk and a static host name the same page differently: one
+// holds an `index.html`, the other resolves the directory to it.
 const CASES = [
-  { label: '/            intact', file: 'index.html', expect: 'pass' },
-  { label: '/broken/     renamed', file: 'broken/index.html', expect: 'fail' },
-  { label: '/constant/   constant', file: 'constant/index.html', expect: 'fail' },
+  { label: '/            intact', file: 'index.html', path: '/', expect: 'pass' },
+  { label: '/broken/     renamed', file: 'broken/index.html', path: '/broken/', expect: 'fail' },
+  { label: '/constant/   constant', file: 'constant/index.html', path: '/constant/', expect: 'fail' },
 ] as const;
 
-console.log('Openshelf dry run — no deploy, no collector, no credits.');
+console.log(
+  REMOTE
+    ? 'Openshelf check — reads the deployed pages. No collector, no credits.'
+    : 'Openshelf dry run — no deploy, no collector, no credits.',
+);
 console.log(`Site: ${SITE}\n`);
 
 let failures = 0;
 const catalogues: string[][] = [];
 
 for (const testCase of CASES) {
-  const { rows, titles } = extract(join(SITE, testCase.file));
+  const where = REMOTE ? SITE + testCase.path : join(SITE, testCase.file);
+  const html = REMOTE ? await fetchPage(where) : readFileSync(where, 'utf8');
+  const { rows, titles } = extract(html, where);
   catalogues.push(titles);
 
   const report = check(rows);

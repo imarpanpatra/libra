@@ -10,6 +10,13 @@ the licence, and every value links back to the page it was scraped from.
 Built for the [Into the Scrape-Verse](https://www.wemakedevs.org/hackathons/scrape-verse)
 hackathon on Bright Data Scraper Studio.
 
+### [Try it — libra-sand-two.vercel.app](https://libra-sand-two.vercel.app)
+
+No sign-up, no credentials, and nothing you can click will spend a credit.
+
+<!-- Screenshot of the home page. Drop the file at assets/home.png. -->
+![Libra's home page: one search box, and the five-rung climb it returns](assets/home.png)
+
 ```
 🏫  School        Digital Signal Processing/Continuous-Time Fourier Transform   CC BY-SA 4.0
 📗  Undergraduate  —
@@ -31,18 +38,20 @@ Open <http://localhost:5173>.
 
 **No Bright Data credentials are required and no sign-up exists anywhere in the
 product.** Libra boots from real collector output committed under `fixtures/`,
-so you are looking at genuine scraped data, checked by the same code that runs
-in live mode. Add a token later if you want to drive the collectors yourself.
+so you are looking at genuine scraped data, checked by the same oracle that
+gates a real collector run. Add a token later if you want to drive the
+collectors yourself.
 
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | API on :8787 and web client on :5173 |
-| `npm test` | 70 unit tests, no network |
+| `npm test` | 88 unit tests, no network |
 | `npm run check` | Source-eligibility gate, typecheck, tests |
 | `npm run lint:sources` | Fails the build if any source breaks the hackathon rules |
 | `npm run collect -- --source arxiv --topic "fourier transform"` | Run a collector and check its output |
 | `npm run heal -- --source arxiv` | The evidence-gated heal loop |
 | `npm run check:query -- --source openstax` | Ask a collector two unrelated questions and see whether it notices |
+| `npm run testbed` | Run the oracle against the break-on-demand fixture below |
 
 ---
 
@@ -216,8 +225,8 @@ Worth stating plainly, because it is an architectural decision rather than an
 accident: **no request to the API can cost money.**
 
 Serving a ladder reads collector output committed under `fixtures/`. It never
-calls Bright Data. Collection is an operator action — the CLI scripts or the
-nightly CI job — and the web client has no way to ask for one.
+calls Bright Data. Collection is an operator action — a CLI script, or a CI job somebody
+starts by hand — and the web client has no way to ask for one.
 
 That is what makes the no-auth decision defensible. Running a collector costs
 one page load per result, so an unauthenticated endpoint that collected on
@@ -260,7 +269,7 @@ This project was built with AI assistance (Claude Code) over the hackathon week,
 as the rules permit and require to be disclosed. Architecture, the oracle's
 check design, contract tolerances and every judgement call about licence
 semantics were reviewed and decided by the author; the two CLI findings above
-were discovered by debugging real failures, not generated. All 70 tests were
+were discovered by debugging real failures, not generated. All 88 tests were
 written to fail first against real collector output.
 
 ## Data ethics
@@ -274,7 +283,7 @@ respects that a licence stated for a site is not a licence stated for a page.
 ## Layout
 
 ```
-packages/core/        domain model, contracts, oracle, ladder — pure, 70 tests
+packages/core/        domain model, contracts, oracle, ladder — pure, 88 tests
 packages/brightdata/  typed Scraper Studio client: CLI wrapper + /dca REST
 apps/api/             HTTP API. No auth, by design
 apps/web/             React client: the ladder, the reliability console
@@ -287,20 +296,64 @@ artifacts/            run logs and heal journals from the real runs above
 
 ## Collectors
 
+Five collectors, every one of them built in Scraper Studio. Three needed
+healing; all three heals were verified against the preview and promoted.
+
 | Source | Collector ID | State |
 | --- | --- | --- |
-| MIT OpenCourseWare | `c_mt3dz8zmbpycb37k9` | licence + summary healing |
-| arXiv | `c_mt3dzcrp2i2guowbyl` | **healed and promoted**, oracle passes |
-| Wikibooks | `c_mt3dzggmdeu29ijkh` | oracle passes |
-| OpenStax | `c_mt3dz4rr179tawowyz` | failing — extracts no fields |
+| arXiv | `c_mt3dzcrp2i2guowbyl` | **healed and promoted.** Oracle passes, and it answers the query it is given |
+| MIT OpenCourseWare | `c_mt3dz8zmbpycb37k9` | **healed and promoted.** Licence now names its clauses; summary fill went 20% to 100% |
+| OpenStax | `c_mt3dz4rr179tawowyz` | **healed and promoted**, and still not trustworthy: it returns its whole catalogue whatever you ask for |
+| Wikibooks | `c_mt3dzggmdeu29ijkh` | Passes. Never needed healing |
+| Project Gutenberg | `c_mt3h8jokbpg3nuyi8` | Passes. Classical subjects only, by the nature of the corpus |
+
+OpenStax is the one worth reading twice. Every field is populated, the oracle
+passes it, and it is still wrong — the query never reaches the results. No
+per-row check can see that, because every row is individually fine. It takes
+`npm run check:query`, which asks one collector two unrelated questions and
+compares the answers.
 
 Going live:
 
 ```bash
 npx -p @brightdata/cli bdata login --device
-cp .env.example .env      # set BRIGHTDATA_API_KEY, LIBRA_MODE=LIVE
+cp .env.example .env      # set BRIGHTDATA_API_KEY
 npm run collect -- --source arxiv --topic "quantum entanglement"
 ```
 
 Scraper generation takes 5–25 minutes and Bright Data caps concurrent AI jobs at
 three; the CLI backs off and retries on the 429.
+
+---
+
+## A break you can trigger on demand
+
+The five failures above are the real evidence: they happened on third-party
+sites, unstaged, and nobody could arrange them again to order. That is also
+their limitation — you cannot watch one happen.
+
+So there is a sixth site, [Openshelf](https://openshelf-l5da.onrender.com),
+written for this and saying so in its own first paragraph. Plain HTML, fifteen
+openly licensed books, three URLs differing only in their licence markup:
+
+| URL | What changed | Verdict |
+| --- | --- | --- |
+| `/` | nothing | **pass** — 15/15 filled, 5 distinct licences |
+| `/broken/` | `.book-licence` renamed to `.licence-tag` | **fail** — `low_fill_rate`, 0/15 |
+| `/constant/` | every card shows the site footer notice | **fail** — `template_constant`, 15/15 filled, 1 distinct |
+
+`/broken/` styles the renamed class identically, so the break is invisible to a
+reader and visible only to a collector. `/constant/` is the better one: fill
+rate stays at 100%, nothing is null, and any monitor counting empty fields
+calls the run healthy. Only uniformity catches it. That is the arXiv
+`view license` failure, reproduced deliberately.
+
+```bash
+npm run testbed                                                # the files on disk
+npm run testbed -- --site https://openshelf-l5da.onrender.com  # what the host serves
+```
+
+Both run Libra's real `runOracle` against `contracts/libra-testbed.yaml`, and
+both confirm the three pages still list the same fifteen books — a "break"
+detected because one page had different content would mean nothing. No
+collector, no deploy, no credits.

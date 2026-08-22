@@ -69,10 +69,11 @@ function Failed({ message }: { message: string }): JSX.Element {
 /**
  * The line above the header.
  *
- * The loudest slot on the page, so it states the promise rather than a caveat:
- * every rung tells you what you may legally do with it. That is the thing Libra
- * does that a search engine does not, and it is worth saying before anyone
- * reaches the first result.
+ * The loudest slot on the page, so it says what Libra is rather than
+ * advertising one of its features. Someone arriving cold needs the shape of
+ * the thing first: one concept in, a graded climb out. What each rung is
+ * licensed for is the reason to trust the climb, and it is stated on every
+ * rung a few hundred pixels below — it does not need the banner too.
  */
 function Notice(): JSX.Element {
   return (
@@ -80,12 +81,12 @@ function Notice(): JSX.Element {
       className="px-5 py-2 text-center text-[12.5px]"
       style={{ background: 'var(--accent)', color: 'var(--on-accent)' }}
     >
-      <span className="font-semibold">Every rung shows its licence.</span>{' '}
-      {/* The second clause is the explanation, not the point. On a phone it
-          costs three lines, so it waits for a wider screen. */}
+      <span className="font-semibold">Every topic, from school desk to research desk.</span>{' '}
+      {/* The second clause explains the first. On a phone it costs three
+          lines, so it waits for a wider screen. */}
       <span className="hidden opacity-85 sm:inline">
-        Read from the page it came from, never guessed &mdash; so you know what you can actually
-        reuse.
+        One concept in, five rungs of openly licensed material out &mdash; the plain-language
+        explainer up to the paper the field is built on.
       </span>
     </div>
   );
