@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "declaration": false,
+    "declarationMap": false,
+    "types": ["node"],
+    "paths": {
+      "@libra/core": ["../packages/core/src/index.ts"],
+      "@libra/brightdata": ["../packages/brightdata/src/index.ts"]
+    }
+  },
+  "include": ["**/*.ts", "../apps/api/src/**/*.ts"]
+}
