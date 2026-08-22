@@ -42,11 +42,31 @@ import {
 
 const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
-/** Openshelf is its own repository, checked out beside this one by default. */
+/**
+ * Where to read Openshelf from: its own repository beside this one by default.
+ *
+ * Three spellings are accepted, and the third is the one that matters. `npm
+ * run testbed -- --site URL` looks correct and does not work: npm treats
+ * `--site` as one of its own config flags and strips it before the script is
+ * called, leaving a bare URL behind. Silently falling back to the local copy
+ * then reports on the wrong pages, which is worse than an error. So a bare
+ * argument is honoured too, and the site in use is printed on every run.
+ */
 function siteRoot(): string {
-  const flag = process.argv.indexOf('--site');
-  const given = flag === -1 ? null : process.argv[flag + 1];
-  if (given === undefined || given === null) return join(REPO_ROOT, '..', 'openshelf');
+  const args = process.argv.slice(2);
+
+  const flagIndex = args.indexOf('--site');
+  const inline = args.find((arg) => arg.startsWith('--site='));
+  const bare = args.find((arg) => !arg.startsWith('-'));
+
+  const given =
+    flagIndex !== -1 && args[flagIndex + 1] !== undefined
+      ? args[flagIndex + 1]
+      : inline !== undefined
+        ? inline.slice('--site='.length)
+        : bare;
+
+  if (given === undefined || given === '') return join(REPO_ROOT, '..', 'openshelf');
   return /^https?:\/\//.test(given) ? given.replace(/\/$/, '') : resolve(given);
 }
 

@@ -1,0 +1,140 @@
+{
+  "runId": "run_20260822181747_libra-testbed",
+  "sourceId": "libra-testbed",
+  "collectorId": "c_mt4n3xip2odel1hwl4",
+  "topic": "books",
+  "sourceUrl": "https://openshelf-l5da.onrender.com/?q=books",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-22T18:17:47.700Z",
+  "rowCount": 15,
+  "report": {
+    "source": "libra-testbed",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.2,
+        "licence": 0.4666666666666667,
+        "year": 0.13333333333333333
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Alice's Adventures in Wonderland",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "authors": "Lewis Carroll",
+      "year": 1865,
+      "licence": "Public Domain"
+    },
+    {
+      "title": "Beowulf",
+      "url": "https://www.gutenberg.org/ebooks/16328",
+      "authors": "Anonymous, trans. Lesslie Hall",
+      "year": 1892,
+      "licence": "Public Domain"
+    },
+    {
+      "title": "The Adventures of Tom Sawyer",
+      "url": "https://www.gutenberg.org/ebooks/74",
+      "authors": "Mark Twain",
+      "year": 1876,
+      "licence": "Public Domain"
+    },
+    {
+      "title": "College Physics 2e",
+      "url": "https://openstax.org/details/books/college-physics-2e",
+      "authors": "Paul Peter Urone, Roger Hinrichs",
+      "year": 2022,
+      "licence": "CC BY 4.0"
+    },
+    {
+      "title": "Calculus, Volume 1",
+      "url": "https://openstax.org/details/books/calculus-volume-1",
+      "authors": "Gilbert Strang, Edwin Herman",
+      "year": 2016,
+      "licence": "CC BY-NC-SA 4.0"
+    },
+    {
+      "title": "Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "authors": "Paul Flowers, Klaus Theopold",
+      "year": 2019,
+      "licence": "CC BY 4.0"
+    },
+    {
+      "title": "Linear Algebra",
+      "url": "https://en.wikibooks.org/wiki/Linear_Algebra",
+      "authors": "Wikibooks contributors",
+      "year": 2024,
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "title": "Algorithms",
+      "url": "https://en.wikibooks.org/wiki/Algorithms",
+      "authors": "Wikibooks contributors",
+      "year": 2023,
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "title": "Digital Signal Processing",
+      "url": "https://en.wikibooks.org/wiki/Digital_Signal_Processing",
+      "authors": "Wikibooks contributors",
+      "year": 2024,
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "title": "Attention Is All You Need",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "authors": "Ashish Vaswani and others",
+      "year": 2017,
+      "licence": "arXiv non-exclusive"
+    },
+    {
+      "title": "Deep Residual Learning for Image Recognition",
+      "url": "https://arxiv.org/abs/1512.03385",
+      "authors": "Kaiming He and others",
+      "year": 2015,
+      "licence": "arXiv non-exclusive"
+    },
+    {
+      "title": "On the Origin of Species",
+      "url": "https://www.gutenberg.org/ebooks/2009",
+      "authors": "Charles Darwin",
+      "year": 1859,
+      "licence": "Public Domain"
+    },
+    {
+      "title": "Philosophiae Naturalis Principia Mathematica",
+      "url": "https://www.gutenberg.org/ebooks/28233",
+      "authors": "Isaac Newton",
+      "year": 1687,
+      "licence": "Public Domain"
+    },
+    {
+      "title": "A Mathematical Theory of Communication",
+      "url": "https://www.gutenberg.org/ebooks/33283",
+      "authors": "Claude E. Shannon",
+      "year": 1948,
+      "licence": "Public Domain"
+    },
+    {
+      "title": "Euclid's Elements, Book I",
+      "url": "https://www.gutenberg.org/ebooks/37729",
+      "authors": "Euclid, trans. Thomas Heath",
+      "year": 1908,
+      "licence": "Public Domain"
+    }
+  ]
+}

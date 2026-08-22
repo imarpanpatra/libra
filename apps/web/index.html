@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
     <title>Libra — every topic, from school desk to research desk</title>
     <meta
       name="description"
@@ -23,6 +25,29 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
     />
+    <!--
+      Sets the theme before the first paint.
+
+      A stored choice wins; otherwise the operating system decides. This runs
+      here, inline and synchronously, rather than in React: mounting happens
+      after the browser has already painted, so choosing the theme there shows
+      every dark-mode visitor a white flash first.
+    -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('libra-theme');
+          var dark = stored === null
+            ? window.matchMedia('(prefers-color-scheme: dark)').matches
+            : stored === 'dark';
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        } catch (error) {
+          // Private mode can throw on localStorage. A missing theme is a
+          // cosmetic problem; a blank page is not.
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

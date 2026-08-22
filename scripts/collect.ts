@@ -26,6 +26,7 @@ import {
   runOracle,
   type OracleReport,
 } from '../packages/core/src/index.ts';
+import { readArgs } from './lib/args.ts';
 import { REPO_ROOT, findSource, loadContract, loadRegistry, searchUrlFor, topicSlug } from './lib/registry.ts';
 
 interface Args {
@@ -36,21 +37,51 @@ interface Args {
 }
 
 function parseArgs(argv: readonly string[]): Args {
-  const get = (flag: string): string | null => {
-    const index = argv.indexOf(flag);
-    return index === -1 ? null : (argv[index + 1] ?? null);
-  };
-  const source = get('--source');
-  const topic = get('--topic');
+  // Positional order matches the documented flag order, because npm strips the
+  // flag names and leaves their values behind in exactly that sequence.
+  const args = readArgs(argv, ['source', 'topic', 'from', 'version']);
+  const source = args.get('source');
+  const topic = args.get('topic');
   if (source === null || topic === null) {
     throw new Error('Usage: collect --source <source-id> --topic "<topic>" [--from <file>] [--version dev]');
   }
   return {
     source,
     topic,
-    from: get('--from'),
-    version: get('--version') === 'dev' ? 'dev' : 'production',
+    from: args.get('from'),
+    version: args.get('version') === 'dev' ? 'dev' : 'production',
   };
+}
+
+/**
+ * Unwraps a Discovery collector that returns one record per page.
+ *
+ * Scraper Studio may answer a listing page with a single record holding the
+ * results in a nested array -- `[{ books: [...15 objects], input: {...} }]` --
+ * rather than one record per item. The data is right and the shape is not:
+ * the oracle would see one row, fail `minRows`, and report a break that is
+ * really a wrapper.
+ *
+ * Flattening only happens when *every* record has exactly one array-valued
+ * property and that array holds objects. A normal flat run has no array-valued
+ * properties at all, so it falls through untouched.
+ */
+function flatten(rows: Array<Record<string, unknown>>): Array<Record<string, unknown>> {
+  if (rows.length === 0) return rows;
+
+  const nested = rows.map((row) => {
+    const arrays = Object.values(row).filter(
+      (value): value is Array<Record<string, unknown>> =>
+        Array.isArray(value) && value.length > 0 && value.every((item) => typeof item === 'object' && item !== null),
+    );
+    return arrays.length === 1 ? arrays[0] : null;
+  });
+
+  if (nested.some((items) => items === null)) return rows;
+
+  const flattened = nested.flat() as Array<Record<string, unknown>>;
+  console.log(`  unwrapped ${rows.length} page record(s) into ${flattened.length} rows`);
+  return flattened;
 }
 
 /** A run record, written next to the fixture so the console can replay it. */
@@ -118,6 +149,8 @@ async function main(): Promise<void> {
       version: args.version,
     });
   }
+
+  rows = flatten(rows);
 
   const canonical = rows.map(canonicaliseRow);
   const collectedAt = new Date().toISOString();

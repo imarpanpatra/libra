@@ -41,6 +41,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ScraperClient } from '../packages/brightdata/src/index.ts';
+import { readArgs } from './lib/args.ts';
 import {
   buildHealPrompt,
   canonicaliseRow,
@@ -84,19 +85,16 @@ interface HealJournalEntry {
 type Journal = (entry: Omit<HealJournalEntry, 'finishedAt'>) => void;
 
 function parseArgs(argv: readonly string[]): Args {
-  const get = (flag: string): string | null => {
-    const index = argv.indexOf(flag);
-    return index === -1 ? null : (argv[index + 1] ?? null);
-  };
-  const source = get('--source');
+  const args = readArgs(argv, ['source', 'topic'], ['dry-run', 'resume']);
+  const source = args.get('source');
   if (source === null) {
     throw new Error('Usage: heal --source <source-id> [--topic "..."] [--dry-run] [--resume]');
   }
   return {
     source,
-    topic: get('--topic') ?? 'fourier transform',
-    dryRun: argv.includes('--dry-run'),
-    resume: argv.includes('--resume'),
+    topic: args.get('topic') ?? 'fourier transform',
+    dryRun: args.has('dry-run'),
+    resume: args.has('resume'),
   };
 }
 

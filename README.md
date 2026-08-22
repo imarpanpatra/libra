@@ -10,20 +10,18 @@ the licence, and every value links back to the page it was scraped from.
 Built for the [Into the Scrape-Verse](https://www.wemakedevs.org/hackathons/scrape-verse)
 hackathon on Bright Data Scraper Studio.
 
-### [Try it — libra-sand-two.vercel.app](https://libra-sand-two.vercel.app)
+## [Try it - Libra](https://libra-sand-two.vercel.app)
 
-No sign-up, no credentials, and nothing you can click will spend a credit.
-
-<!-- Screenshot of the home page. Drop the file at assets/home.png. -->
 ![Libra's home page: one search box, and the five-rung climb it returns](assets/home.png)
 
-```
-🏫  School        Digital Signal Processing/Continuous-Time Fourier Transform   CC BY-SA 4.0
-📗  Undergraduate  —
-🎓  University     Fourier Analysis · MIT OpenCourseWare
-📄  Survey         …
-🔬  Seminal        Combinatorics of the Fourier transform · arXiv               CC BY 4.0
-```
+---
+
+| What the judging asks for | Where it is |
+| --- | --- |
+| A working create-and-run flow, Collector ID as proof | Five IDs in [`sources.yaml`](sources.yaml), served at `/api/sources`, shown in the Sources tab. Creation logs in [`artifacts/`](artifacts/) |
+| A self-healing demonstration | Reliability tab - three real heals, recomputed live from the runs that caused them |
+| The Collector ID wired into something downstream | Collector ID, contract, oracle, fixture, HTTP API, reliability dashboard and the ladder itself |
+| Reproducible setup, and the generated code explained | [Below](#run-it-in-thirty-seconds-with-no-account), and [What the agents wrote](#what-the-agents-wrote-and-how-it-was-checked) |
 
 ---
 
@@ -62,7 +60,7 @@ A field comes back `null`, an alert fires, someone fixes it.
 
 The failures that destroy data pipelines are the ones that **don't** come back
 null. The scraper still returns a beautifully shaped row, every field populated,
-row count normal — and the values are wrong. Nothing alerts, because by every
+row count normal and the values are wrong. Nothing alerts, because by every
 conventional measure the run is healthy.
 
 Libra was built around catching that, and the sources proved the point on the
@@ -72,7 +70,7 @@ very first run. These are all real, none staged:
 | --- | --- | --- |
 | **arXiv** | `license` = `"view license"` on **50 of 50** rows | 100% fill rate. That string is the anchor text of the licence *link*. |
 | **arXiv** | `https://arxiv.org/abs/arXiv:2608.16361` | A valid URL, on the right host, and a 404 on every row. |
-| **MIT OCW** | `license` = `"Creative Commons License"` on **20 of 20** | Populated, plausible, and names no clauses or version — useless for deciding reuse. |
+| **MIT OCW** | `license` = `"Creative Commons License"` on **20 of 20** | Populated, plausible, and names no clauses or version useless for deciding reuse. |
 | **OpenStax** | 33 rows containing only a URL | A client-rendered React app; the collector found the cards and read nothing inside them. |
 
 Three of those four have a 100% fill rate. A null check sees nothing wrong with
@@ -81,7 +79,7 @@ any of them.
 ### Why licence is the field that matters
 
 Libra tells a student or a teacher whether they may legally reuse something. So
-the dangerous failure is not a missing licence — it is a **confidently wrong**
+the dangerous failure is not a missing licence, it is a **confidently wrong**
 one. A site-wide notice from the page footer gets captured as if it were the
 resource's own licence, every row looks healthy, and Libra tells a teacher they
 may redistribute something they may not.
@@ -95,7 +93,7 @@ handling refuses to guess:
   marked **"check first"** and never earns a reuse badge, even when the licence
   is permissive. Wikibooks is genuinely all CC BY-SA, and it still does not get
   the badge, because that value was never shown to apply to the individual page.
-- `nonexclusive-distrib` — arXiv's own licence — grants *arXiv* distribution
+- `nonexclusive-distrib` - arXiv's own licence grants *arXiv* distribution
   rights and the reader none, so it makes no reuse claim.
 
 ---
@@ -129,24 +127,24 @@ sources.yaml ──► Scraper Studio collector ──► canonical field names
 Eight checks in `packages/core/src/oracle/`, run against every collector's
 output. The interesting ones are not the null checks:
 
-- **`template_constant`** — one value dominates a column, so it is page
+- **`template_constant`** - one value dominates a column, so it is page
   furniture rather than extracted data. This is what caught `"view license"`
   ×50 and `"Creative Commons License"` ×20.
-- **`pattern_mismatch`** — the value is well formed and still wrong. This is
+- **`pattern_mismatch`** - the value is well formed and still wrong. This is
   what caught `arxiv.org/abs/arXiv:2608.16361`: valid URL, correct host, 404.
-- **`extraction_collapse`** — rows came back and *every* contracted field is
+- **`extraction_collapse`** - rows came back and *every* contracted field is
   empty in all of them. Reported as one systemic failure rather than one
   finding per column, because that changes the repair: four findings each
   saying "find this field again" send the healer hunting four selectors, while
   one saying "you are matching containers and reading nothing out of them"
   points at the actual defect. This is what OpenStax does.
-- **`boilerplate_value`** — `Loading…`, `404`, a cookie banner captured as
+- **`boilerplate_value`** - `Loading…`, `404`, a cookie banner captured as
   content.
-- **`foreign_host`** — a listing that started yielding advertiser links.
+- **`foreign_host`** - a listing that started yielding advertiser links.
 - Plus row-count, schema/bounds, fill-rate and drift-against-last-healthy-run.
 
 Contracts declare tolerances, and both directions matter. `maxUniformity: 1.0`
-opts a field out where uniformity is *correct* — every Project Gutenberg work
+opts a field out where uniformity is *correct* every Project Gutenberg work
 really is public domain. `maxViolationRate` keeps five odd rows in three hundred
 from failing a healthy run, because a needless heal costs real money and fifteen
 minutes.
@@ -157,7 +155,7 @@ minutes.
 `--auto-approve`.**
 
 1. Run production, check against the contract.
-2. On failure, build a heal prompt **from the findings** — field names, measured
+2. On failure, build a heal prompt **from the findings** field names, measured
    rates and up to three real offending values, inside the CLI's 1000-character
    budget, errors first and worst-affected first. Never "the scraper is broken".
 3. `bdata scraper heal` stops at the approval gate.
@@ -172,7 +170,7 @@ the AI produced a diff, not that the diff is correct.
 [`artifacts/heal-loop-arxiv.log`](artifacts/heal-loop-arxiv.log):
 
 ```
-production: FAIL — licence identical in 50/50, url off-pattern in 50/50
+production: FAIL licence identical in 50/50, url off-pattern in 50/50
   ↓ heal prompt, 716/1000 chars, written from the evidence
   ↓ heal → awaiting_approval
   ↓ preview: [FIXED] template_constant  [FIXED] pattern_mismatch
@@ -212,33 +210,12 @@ that.
 
 This one also exposed a bug of our own worth admitting: the first version of
 `classifyCliFailure` matched a bare `401` anywhere in stderr and reported "not
-authenticated" for what was actually a 409 — then discarded the original text,
+authenticated" for what was actually a 409, then discarded the original text,
 so the real cause was unrecoverable. Every branch now keeps the raw stderr.
 Classification is a guess about cause; throwing away the evidence turns a wrong
 guess into a dead end.
 
 ---
-
-## Searching never spends credits
-
-Worth stating plainly, because it is an architectural decision rather than an
-accident: **no request to the API can cost money.**
-
-Serving a ladder reads collector output committed under `fixtures/`. It never
-calls Bright Data. Collection is an operator action — a CLI script, or a CI job somebody
-starts by hand — and the web client has no way to ask for one.
-
-That is what makes the no-auth decision defensible. Running a collector costs
-one page load per result, so an unauthenticated endpoint that collected on
-demand would be a stranger's billing form. A judge can search this site all day
-and the balance will not move.
-
-The visible consequence is that a topic nobody has collected shows a distinct
-state saying so, rather than five empty rungs. Those two emptinesses mean
-opposite things — "the open web has no accessible material on this" versus
-"Libra never looked" — and asserting the first when the truth is the second
-would be the same confident wrongness the oracle exists to catch, committed by
-the product itself.
 
 ## Rules compliance
 
@@ -250,27 +227,69 @@ lacks one. The rules are enforced by CI rather than remembered.
   works themselves.
 - **No government sites.** Checked on the *operator*, not the domain suffix,
   because `.org` tells you nothing. Public and state-run universities are
-  treated as government-adjacent and excluded on purpose — LibreTexts, the Open
+  treated as government-adjacent and excluded on purpose LibreTexts, the Open
   Textbook Library and CORE are all openly licensed and all left out for this
   reason. NCERT, SWAYAM, NPTEL and PubMed are excluded outright.
 - **No login walls, no paywalls, no personal data.** Author names on published
   scholarship are bibliographic credit, not personal data.
 - Sources kept: Khan Academy, Wikibooks, OpenStax (Rice), Project Gutenberg,
-  MIT OpenCourseWare, OER Commons, arXiv (Cornell), Open Library — every
+  MIT OpenCourseWare, OER Commons, arXiv (Cornell), Open Library every
   operator an independent non-profit or a private university.
 
 The exclusions are served at `/api/sources` and shown in the UI, because "we
 only use eligible sources" is a claim and a list of what was rejected is
 evidence.
 
-## AI usage disclosure
+## What the agents wrote, and how it was checked
 
-This project was built with AI assistance (Claude Code) over the hackathon week,
-as the rules permit and require to be disclosed. Architecture, the oracle's
-check design, contract tolerances and every judgement call about licence
-semantics were reviewed and decided by the author; the two CLI findings above
-were discovered by debugging real failures, not generated. All 88 tests were
-written to fail first against real collector output.
+Two different agents generated code in this project, and only one of them is
+usually disclosed.
+
+**Scraper Studio's agent wrote the extraction templates.** Five collectors, each
+built from a prompt rather than hand-written selectors, and three of them
+rewritten again by the heal tool. That code is generated, unreviewable from
+outside, and changes underneath you when a heal runs.
+
+Libra is, in the end, a set of load-bearing assumptions about that fact:
+
+- Its output is checked against a declared contract on every run, because a
+  generated extractor can be confidently wrong in ways no type check sees
+  `view license` on 50 of 50 rows being the example that started all of this.
+- A heal is never trusted because it completed. The proposed template's own
+  preview is run back through the same contract, and only a preview that clears
+  the previously-failing checks gets promoted. Bright Data's own documented
+  workflow offers `--auto-approve` for this step. This repository never passes
+  it.
+- What one collector returns is compared against what it returns for a
+  different question, because a generated template can pass every per-row check
+  and still ignore the query entirely. OpenStax does exactly that.
+
+**Claude Code wrote most of the application code**, as the rules permit and
+require to be disclosed: the workspace scaffolding, the Express routes, the
+React client, and the first draft of most modules in `packages/core`.
+
+What was not delegated: the architecture, which checks the oracle performs and
+why, every contract tolerance, and every judgement about licence semantics 
+`nonexclusive-distrib` granting the reader nothing, a site-wide licence never
+earning a reuse badge. Those are the decisions that make the project either
+honest or worthless, and they are not the kind of thing to accept a suggestion
+on.
+
+How the generated code was kept honest:
+
+- **All 88 tests were written to fail first**, against real collector output
+  rather than invented fixtures. A test that has never failed has demonstrated
+  nothing.
+- **The generated code was wrong in ways worth recording.** The first
+  `classifyCliFailure` matched a bare `401` anywhere in stderr and reported
+  "not authenticated" for what was really a 409, then discarded the original
+  text, so the true cause was unrecoverable. Every branch now keeps the raw
+  stderr. Likewise, the first heal loop verified fixes by running `--version=dev`
+  before approval, which silently returns *production* output; it rejected a
+  correct fix, and the loop was rebuilt around the preview instead.
+- **The two CLI findings above were not generated.** They came from debugging
+  real failures against `@brightdata/cli` 0.3.5, and both are documented at the
+  call site in `packages/brightdata/src/cli.ts`.
 
 ## Data ethics
 
@@ -283,12 +302,12 @@ respects that a licence stated for a site is not a licence stated for a page.
 ## Layout
 
 ```
-packages/core/        domain model, contracts, oracle, ladder — pure, 88 tests
+packages/core/        domain model, contracts, oracle, ladder pure, 88 tests
 packages/brightdata/  typed Scraper Studio client: CLI wrapper + /dca REST
 apps/api/             HTTP API. No auth, by design
 apps/web/             React client: the ladder, the reliability console
 contracts/            one extraction contract per source
-fixtures/             real collector output — what makes the no-credentials boot work
+fixtures/             real collector output, what makes the no-credentials boot work
 samples/              example structured output
 scripts/              collect, heal, source-eligibility gate
 artifacts/            run logs and heal journals from the real runs above
@@ -296,8 +315,10 @@ artifacts/            run logs and heal journals from the real runs above
 
 ## Collectors
 
-Five collectors, every one of them built in Scraper Studio. Three needed
-healing; all three heals were verified against the preview and promoted.
+Five collectors over real sources, every one built in Scraper Studio. Three
+needed healing; all three heals were verified against the preview and promoted.
+A sixth, `c_mt4n3xip2odel1hwl4`, reads the controlled fixture described at the
+end of this file and is listed separately because it is not part of the corpus.
 
 | Source | Collector ID | State |
 | --- | --- | --- |
@@ -308,7 +329,7 @@ healing; all three heals were verified against the preview and promoted.
 | Project Gutenberg | `c_mt3h8jokbpg3nuyi8` | Passes. Classical subjects only, by the nature of the corpus |
 
 OpenStax is the one worth reading twice. Every field is populated, the oracle
-passes it, and it is still wrong — the query never reaches the results. No
+passes it, and it is still wrong, the query never reaches the results. No
 per-row check can see that, because every row is individually fine. It takes
 `npm run check:query`, which asks one collector two unrelated questions and
 compares the answers.
@@ -330,17 +351,19 @@ three; the CLI backs off and retries on the 429.
 
 The five failures above are the real evidence: they happened on third-party
 sites, unstaged, and nobody could arrange them again to order. That is also
-their limitation — you cannot watch one happen.
+their limitation that you cannot watch one happen.
 
 So there is a sixth site, [Openshelf](https://openshelf-l5da.onrender.com),
 written for this and saying so in its own first paragraph. Plain HTML, fifteen
-openly licensed books, three URLs differing only in their licence markup:
+openly licensed books, and its own collector — `c_mt4n3xip2odel1hwl4`,
+Discovery-only, so a run reads the whole page for one credit. Three URLs,
+differing only in their licence markup:
 
 | URL | What changed | Verdict |
 | --- | --- | --- |
-| `/` | nothing | **pass** — 15/15 filled, 5 distinct licences |
-| `/broken/` | `.book-licence` renamed to `.licence-tag` | **fail** — `low_fill_rate`, 0/15 |
-| `/constant/` | every card shows the site footer notice | **fail** — `template_constant`, 15/15 filled, 1 distinct |
+| `/` | nothing | **pass** - 15/15 filled, 5 distinct licences |
+| `/broken/` | `.book-licence` renamed to `.licence-tag` | **fail** - `low_fill_rate`, 0/15 |
+| `/constant/` | every card shows the site footer notice | **fail** - `template_constant`, 15/15 filled, 1 distinct |
 
 `/broken/` styles the renamed class identically, so the break is invisible to a
 reader and visible only to a collector. `/constant/` is the better one: fill
@@ -354,6 +377,6 @@ npm run testbed -- --site https://openshelf-l5da.onrender.com  # what the host s
 ```
 
 Both run Libra's real `runOracle` against `contracts/libra-testbed.yaml`, and
-both confirm the three pages still list the same fifteen books — a "break"
+both confirm the three pages still list the same fifteen books, a "break"
 detected because one page had different content would mean nothing. No
 collector, no deploy, no credits.

@@ -206,9 +206,9 @@ function NotCollected({
         className="mx-auto mt-4 max-w-lg text-[13.5px] leading-relaxed"
         style={{ color: 'var(--ink-soft)' }}
       >
-        This is a gap in Libra, not in the open web. Searching never runs a scraper &mdash; that
-        would let any visitor spend real money &mdash; so topics are collected deliberately, by an
-        operator running <code className="font-mono text-[12.5px]">npm run collect</code>.
+        Libra only shows material it has actually read and checked, so a topic appears here once
+        it has been collected and verified. The climbs below are ready now &mdash; each one
+        graded from a plain-language explainer up to the paper the field is built on.
       </motion.p>
 
       {availableTopics.length > 0 && (

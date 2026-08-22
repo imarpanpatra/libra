@@ -5,14 +5,26 @@ import type { LadderStep } from './components/HeroLadder.tsx';
 import { Wordmark } from './components/Brand.tsx';
 import { LadderView } from './components/LadderView.tsx';
 import { ReliabilityConsole } from './components/ReliabilityConsole.tsx';
+import { ClimbSearch } from './components/ClimbSearch.tsx';
+import { HomeSections } from './components/HomeSections.tsx';
 import { SourcesView } from './components/SourcesView.tsx';
+import { ThemeToggle } from './components/ThemeToggle.tsx';
 import { useLadder, useQueryParam, useReliability, useSources, useTopics } from './lib/api.ts';
 import { DURATION, EASE, spring, useMotionSafe } from './lib/motion.ts';
 
-type Tab = 'ladder' | 'reliability' | 'sources';
+/**
+ * `home` explains the product; `climb` answers a question.
+ *
+ * They were one page, which meant a first-time visitor and a returning one got
+ * the same thing: a landing page they had to scroll past, or an answer buried
+ * under an argument. Searching now moves between them, so each page has one
+ * job. The wordmark returns home; the nav does not list it, because a logo that
+ * goes home is a convention and a fourth tab is a decision.
+ */
+type Tab = 'home' | 'climb' | 'reliability' | 'sources';
 
 const TABS: Array<{ id: Tab; label: string }> = [
-  { id: 'ladder', label: 'Ladder' },
+  { id: 'climb', label: 'Climb' },
   { id: 'reliability', label: 'Reliability' },
   { id: 'sources', label: 'Sources' },
 ];
@@ -93,7 +105,7 @@ function Notice(): JSX.Element {
 }
 
 export function App(): JSX.Element {
-  const [tab, setTab] = useState<Tab>('ladder');
+  const [tab, setTab] = useState<Tab>('home');
   const [topic, setTopic] = useQueryParam('topic', 'fourier transform');
   const [focusKey, setFocusKey] = useState(0);
   const { enabled } = useMotionSafe();
@@ -177,21 +189,21 @@ export function App(): JSX.Element {
     return 'Five rungs, from a plain-language explainer up to the seminal paper.';
   }, [ladder]);
 
-  const applyTopic = useCallback(
-    (next: string, scrollToResults: boolean) => {
+  /**
+   * Searching is a navigation, not a scroll.
+   *
+   * Asking a question moves you to the page that answers it. From the climb
+   * page that is a no-op on the tab and a scroll to the top; from home it is
+   * the whole point of the search box.
+   */
+  const submitTopic = useCallback(
+    (next: string) => {
       setTopic(next);
-      if (!scrollToResults) return;
-      // Bring the climb into view rather than leaving the answer below the fold
-      // on a page whose hero fills the screen.
-      requestAnimationFrame(() => {
-        resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
+      setTab('climb');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     },
     [setTopic],
   );
-
-  /** Submitting the search box is an explicit "show me the results". */
-  const submitTopic = useCallback((next: string) => applyTopic(next, true), [applyTopic]);
 
   /**
    * Picking a chip in the hero is not.
@@ -202,7 +214,14 @@ export function App(): JSX.Element {
    * off screen within 400ms, so the rebuild happens where nobody is looking.
    * The results are still one scroll down, where they already were.
    */
-  const pickTopic = useCallback((next: string) => applyTopic(next, false), [applyTopic]);
+  const pickTopic = useCallback(
+    (next: string) => {
+      setTopic(next);
+      setTab('climb');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [setTopic],
+  );
 
   const openTab = useCallback((next: Tab) => {
     setTab(next);
@@ -224,9 +243,14 @@ export function App(): JSX.Element {
             330px and a 320px phone gives the row 280, so below that the nav
             drops to its own line instead of pushing the page sideways. */}
         <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-3 sm:gap-x-4 sm:px-5">
-          <a href="/" className="shrink-0" aria-label="Libra home">
+          <button
+            type="button"
+            onClick={() => openTab('home')}
+            className="shrink-0"
+            aria-label="Libra home"
+          >
             <Wordmark />
-          </a>
+          </button>
 
           <nav className="ml-auto flex gap-0.5" aria-label="Sections">
             {TABS.map((entry) => (
@@ -253,10 +277,12 @@ export function App(): JSX.Element {
             ))}
           </nav>
 
+          <ThemeToggle />
+
           <button
             type="button"
             onClick={() => {
-              openTab('ladder');
+              openTab('climb');
               setFocusKey((key) => key + 1);
             }}
             className="hidden shrink-0 rounded-full px-4 py-2 text-[13px] font-semibold sm:block"
@@ -275,7 +301,7 @@ export function App(): JSX.Element {
           exit={enabled ? { opacity: 0, y: -6 } : undefined}
           transition={{ duration: DURATION.base, ease: EASE }}
         >
-          {tab === 'ladder' && (
+          {tab === 'home' && (
             <>
               <Hero
                 topic={topic}
@@ -288,18 +314,33 @@ export function App(): JSX.Element {
                 inputRef={searchRef}
                 focusKey={focusKey}
               />
-              <div ref={resultsRef} id="climb" className="mx-auto max-w-4xl scroll-mt-16 px-5 pb-24">
-                {ladder.status === 'loading' && <Loading label="Building the climb…" />}
-                {ladder.status === 'error' && <Failed message={ladder.message} />}
-                {ladder.status === 'ready' && (
-                  <LadderView
-                    ladder={ladder.data}
-                    sourceNames={sourceNames}
-                    onPickTopic={submitTopic}
-                  />
-                )}
-              </div>
+              <HomeSections
+                sources={sources.status === 'ready' ? sources.data : null}
+                runs={reliability.status === 'ready' ? reliability.data.runs : null}
+                onOpenReliability={() => openTab('reliability')}
+                onOpenSources={() => openTab('sources')}
+              />
             </>
+          )}
+
+          {tab === 'climb' && (
+            <div ref={resultsRef} className="mx-auto max-w-4xl px-5 pt-10 pb-24">
+              <ClimbSearch
+                topic={topic}
+                onSubmit={submitTopic}
+                inputRef={searchRef}
+                focusKey={focusKey}
+              />
+              {ladder.status === 'loading' && <Loading label="Building the climb…" />}
+              {ladder.status === 'error' && <Failed message={ladder.message} />}
+              {ladder.status === 'ready' && (
+                <LadderView
+                  ladder={ladder.data}
+                  sourceNames={sourceNames}
+                  onPickTopic={submitTopic}
+                />
+              )}
+            </div>
           )}
 
           {tab === 'reliability' && (

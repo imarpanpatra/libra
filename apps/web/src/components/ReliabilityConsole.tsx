@@ -50,6 +50,93 @@ function Verdict({ verdict }: { verdict: 'pass' | 'fail' | 'unchecked' }): JSX.E
 }
 
 /**
+ * The two monitors, disagreeing, on the same run.
+ *
+ * This is the whole argument of the project in one box, so it says it in words
+ * rather than leaving it to be inferred from two coloured bars.
+ *
+ * A field that is 100% populated and carries one identical value on every row
+ * is the failure that no null check, no row count and no schema validator can
+ * see. Every conventional health signal reads green. The run is worthless.
+ *
+ * It renders only when that situation is actually present. A permanent banner
+ * making the claim would be marketing; a box that appears exactly when the
+ * condition holds, naming the field and the count, is evidence.
+ *
+ * The trigger is a `template_constant` finding, not a uniformity threshold read
+ * off the stats. Uniformity alone is not a defect: every Project Gutenberg work
+ * really is public domain, and arXiv's `year` is legitimately identical across
+ * a topic, so both are opted out in their contracts. Re-deriving a threshold
+ * here would accuse those fields of a failure the oracle deliberately allowed.
+ * Only the contract knows which uniformity is a bug.
+ */
+function SilentFailure({ run }: { run: RunSummary }): JSX.Element | null {
+  if (run.stats === null) return null;
+
+  const finding = run.findings.find(
+    (entry) => entry.code === 'template_constant' && entry.field !== null,
+  );
+  if (finding?.field === undefined || finding.field === null) return null;
+
+  const field = finding.field;
+  const fill = run.stats.fillRates[field] ?? 0;
+  // The box only makes its point when the field is also full. A constant that
+  // is half empty gets caught by fill rate anyway.
+  if (fill < 0.99) return null;
+
+  const rows = run.stats.totalRows;
+  const same = finding.evidence.affectedRows;
+
+  return (
+    <div
+      className="mt-4 overflow-hidden rounded-xl"
+      style={{ border: '1px solid var(--bad-edge)', background: 'var(--bad-wash)' }}
+    >
+      <p
+        className="px-3.5 pt-3 text-[10px] font-semibold tracking-[0.12em] uppercase"
+        style={{ color: 'var(--bad)' }}
+      >
+        The same run, two monitors
+      </p>
+
+      <dl className="grid gap-1.5 px-3.5 py-3 text-[12px]">
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+          <dt className="min-w-0 flex-1" style={{ color: 'var(--ink-soft)' }}>
+            A check watching for empty fields
+          </dt>
+          <dd className="font-semibold tabular-nums" style={{ color: 'var(--ok)' }}>
+            PASS
+          </dd>
+          <dd className="w-full font-mono text-[11px]" style={{ color: 'var(--ink-faint)' }}>
+            {field} populated on {rows} of {rows} rows
+          </dd>
+        </div>
+
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+          <dt className="min-w-0 flex-1" style={{ color: 'var(--ink-soft)' }}>
+            The uniformity check
+          </dt>
+          <dd className="font-semibold tabular-nums" style={{ color: 'var(--bad)' }}>
+            FAIL
+          </dd>
+          <dd className="w-full font-mono text-[11px]" style={{ color: 'var(--ink-faint)' }}>
+            {field} is the same value on {same} of {rows} rows
+          </dd>
+        </div>
+      </dl>
+
+      <p
+        className="border-t px-3.5 py-2.5 text-[11.5px] leading-relaxed"
+        style={{ borderColor: 'var(--bad-edge)', color: 'var(--ink-soft)' }}
+      >
+        Nothing is null, nothing is missing and the row count is normal, so every conventional
+        health signal reads green. The values are still wrong on every row.
+      </p>
+    </div>
+  );
+}
+
+/**
  * A field's fill rate and uniformity, side by side.
  *
  * Both bars matter and they fail in opposite directions: an empty bar on the
@@ -293,6 +380,7 @@ export function ReliabilityConsole({ data }: { data: Reliability }): JSX.Element
             </div>
 
             <FieldBars run={run} />
+            <SilentFailure run={run} />
 
             {run.findings.length > 0 && (
               <ul className="mt-3 grid gap-2">

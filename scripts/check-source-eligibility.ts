@@ -74,8 +74,16 @@ function checkRegistry(): Violation[] {
     if (!source.eligibility.robots_reviewed) {
       add('robots.txt has not been reviewed for this source');
     }
-    // A justification that merely restates the booleans is not a justification.
-    if (!/\b(non-?profit|private|foundation|university|archive|independent|wikimedia)\b/i.test(
+    // A justification that merely restates the booleans is not a justification:
+    // it has to name who runs the site, because "not a government site" is a
+    // claim about an operator, and the operator is the thing being judged.
+    //
+    // `individual` joined the list when the controlled test fixture arrived. One
+    // person is a real operator category the original vocabulary missed, and the
+    // alternative was wording that justification to catch `private` -- a word
+    // meant here for private universities. Widening the list in the open beats a
+    // source that passes on a technicality.
+    if (!/\b(non-?profit|private|foundation|university|archive|independent|wikimedia|individual)\b/i.test(
       source.eligibility.justification,
     )) {
       add('justification does not identify who operates the site');

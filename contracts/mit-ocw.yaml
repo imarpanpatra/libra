@@ -55,7 +55,7 @@ fields:
     #
     # So the contract asks for specificity rather than variety. This still
     # fails the pre-heal output, and stops punishing MIT for standardising.
-    matches: '(creativecommons\.org/licenses/[a-z-]+/\d)|(CC[ -]BY[A-Z-]*[ -]\d)'
+    matches: '(creativecommons\.org/licenses/[a-z-]+/\d)|(\bCC[ -]BY[A-Z-]*[ -]\d)'
 
   summary:
     type: string

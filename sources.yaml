@@ -242,6 +242,44 @@ sources:
         licensed. Libra records only bibliographic metadata and never touches
         the lending system, which is the part that requires an account.
 
+  # -------------------------------------------------------------------------
+  # Not a content source. A page the author controls, so a break can be caused
+  # on purpose and the detection watched rather than described. Listed here
+  # rather than hidden: a fixture that pretends to be a real source is the
+  # staged demo this project exists to argue against.
+  #
+  # `search_url` carries a query the site ignores, because the site has no
+  # search: it is one static listing and always returns the same fifteen books.
+  # Stated plainly rather than dressed up -- and note that `npm run check:query`
+  # would correctly report this collector as query-independent, which for a
+  # single-page fixture is the truth rather than a defect.
+  # -------------------------------------------------------------------------
+  - id: libra-testbed
+    name: Openshelf (controlled test fixture)
+    homepage: https://openshelf-l5da.onrender.com
+    operator: Arpan Patra -- test fixture authored for this project, not a content source
+    rungs: [school, undergraduate, university, survey, seminal]
+    search_url: https://openshelf-l5da.onrender.com/?q={query}
+    primary_rung: undergraduate
+    default_format: book
+    licence_item_level: true
+    scraper:
+      type: discovery
+      collector_id: c_mt4n3xip2odel1hwl4
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Operated by one individual, the author of this project, on a static host
+        he controls. It exists so a break can be caused deliberately and the
+        detection watched rather than described. Fifteen entries, each a real
+        openly licensed work linked to its own publisher. It contributes no
+        material to the ladder and says on its own face that it is a fixture.
+
 # ---------------------------------------------------------------------------
 # Explicitly excluded, and why. Kept in the registry so the reasoning is
 # reviewable rather than invisible.

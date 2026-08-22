@@ -58,45 +58,54 @@
   --shadow-float: 0 1px 2px oklch(0% 0 0 / 0.04), 0 22px 52px -24px oklch(0% 0 0 / 0.18);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --ground: oklch(17% 0.012 265);
-    --ground-deep: oklch(14% 0.012 265);
+/*
+ * Dark tokens live under an explicit attribute rather than a media query, so
+ * one definition serves both the OS preference and the header toggle. The
+ * attribute is set before first paint by a script in index.html, which reads a
+ * stored choice and falls back to the OS. Doing it in CSS alone would mean
+ * duplicating all thirty-one tokens: a media query and an attribute selector
+ * cannot share a body, and two copies of a palette drift.
+ *
+ * The app is React, so requiring JavaScript for the theme costs nothing that
+ * was not already required to render anything at all.
+ */
+:root[data-theme='dark'] {
+  --ground: oklch(17% 0.012 265);
+  --ground-deep: oklch(14% 0.012 265);
 
-    --surface: oklch(21% 0.014 265);
-    --surface-sunk: oklch(17% 0.012 265);
+  --surface: oklch(21% 0.014 265);
+  --surface-sunk: oklch(17% 0.012 265);
 
-    --ink: oklch(94% 0.008 90);
-    --ink-soft: oklch(72% 0.012 90);
-    --ink-faint: oklch(56% 0.012 90);
+  --ink: oklch(94% 0.008 90);
+  --ink-soft: oklch(72% 0.012 90);
+  --ink-faint: oklch(56% 0.012 90);
 
-    --line: oklch(28% 0.014 265);
-    --line-strong: oklch(36% 0.016 265);
+  --line: oklch(28% 0.014 265);
+  --line-strong: oklch(36% 0.016 265);
 
-    --accent: oklch(72% 0.14 250);
-    --accent-strong: oklch(80% 0.12 250);
-    --accent-ink: oklch(82% 0.11 250);
-    --accent-wash: oklch(28% 0.06 250);
-    --accent-edge: oklch(38% 0.09 250);
-    /* The accent is lighter than the page in dark mode, so what sits on it has
-       to be dark. The old button hardcoded white here and lost its contrast. */
-    --on-accent: oklch(17% 0.03 265);
+  --accent: oklch(72% 0.14 250);
+  --accent-strong: oklch(80% 0.12 250);
+  --accent-ink: oklch(82% 0.11 250);
+  --accent-wash: oklch(28% 0.06 250);
+  --accent-edge: oklch(38% 0.09 250);
+  /* The accent is lighter than the page in dark mode, so what sits on it has
+     to be dark. The old button hardcoded white here and lost its contrast. */
+  --on-accent: oklch(17% 0.03 265);
 
-    --ok: oklch(72% 0.14 150);
-    --ok-wash: oklch(26% 0.05 150);
-    --ok-edge: oklch(35% 0.07 150);
-    --warn: oklch(78% 0.13 70);
-    --warn-wash: oklch(28% 0.05 70);
-    --warn-edge: oklch(37% 0.07 70);
-    --bad: oklch(70% 0.16 25);
-    --bad-wash: oklch(27% 0.06 25);
-    --bad-edge: oklch(36% 0.08 25);
+  --ok: oklch(72% 0.14 150);
+  --ok-wash: oklch(26% 0.05 150);
+  --ok-edge: oklch(35% 0.07 150);
+  --warn: oklch(78% 0.13 70);
+  --warn-wash: oklch(28% 0.05 70);
+  --warn-edge: oklch(37% 0.07 70);
+  --bad: oklch(70% 0.16 25);
+  --bad-wash: oklch(27% 0.06 25);
+  --bad-edge: oklch(36% 0.08 25);
 
-    --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.3);
-    --shadow-md: 0 1px 2px oklch(0% 0 0 / 0.3), 0 4px 16px oklch(0% 0 0 / 0.25);
-    --shadow-lift: 0 1px 2px oklch(0% 0 0 / 0.3), 0 10px 28px -10px oklch(0% 0 0 / 0.45);
-    --shadow-float: 0 1px 2px oklch(0% 0 0 / 0.3), 0 22px 52px -24px oklch(0% 0 0 / 0.55);
-  }
+  --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.3);
+  --shadow-md: 0 1px 2px oklch(0% 0 0 / 0.3), 0 4px 16px oklch(0% 0 0 / 0.25);
+  --shadow-lift: 0 1px 2px oklch(0% 0 0 / 0.3), 0 10px 28px -10px oklch(0% 0 0 / 0.45);
+  --shadow-float: 0 1px 2px oklch(0% 0 0 / 0.3), 0 22px 52px -24px oklch(0% 0 0 / 0.55);
 }
 
 html {

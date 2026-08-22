@@ -88,21 +88,6 @@ export function SourcesView({ data }: { data: SourcesResponse }): JSX.Element {
         ))}
       </motion.div>
 
-      <SectionLabel>Deliberately excluded</SectionLabel>
-      <ul className="grid gap-2 sm:grid-cols-2">
-        {data.excluded.map((entry) => (
-          <li
-            key={entry.id}
-            className="rounded-xl border-l-2 py-2.5 pr-3 pl-3.5 text-[13px]"
-            style={{ borderColor: 'var(--line-strong)', background: 'var(--surface-sunk)' }}
-          >
-            <span className="font-mono text-[12px] font-medium">{entry.id}</span>
-            <span className="mt-0.5 block leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
-              {entry.reason}
-            </span>
-          </li>
-        ))}
-      </ul>
     </section>
   );
 }
