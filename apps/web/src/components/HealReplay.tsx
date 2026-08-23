@@ -203,7 +203,7 @@ function Result({ replay, elapsedMs }: { replay: Replay; elapsedMs: number | nul
 
       <Step
         index={4}
-        title="The promoted template, re-checked"
+        title={AFTER_TITLE[replay.verification.decision]}
         aside={
           <>
             <StageBadge verdict={replay.after.verdict} />
@@ -214,7 +214,7 @@ function Result({ replay, elapsedMs }: { replay: Replay; elapsedMs: number | nul
         }
       >
         <p className="text-[12.5px] leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
-          The same contract, over the rows the promoted template returned.
+          {AFTER_BODY[replay.verification.decision]}
         </p>
       </Step>
 
@@ -230,6 +230,33 @@ function Result({ replay, elapsedMs }: { replay: Replay; elapsedMs: number | nul
     </motion.ol>
   );
 }
+
+/**
+ * What the last step is called, and it is not always "promoted".
+ *
+ * The word was hardcoded while every heal on disk had been promoted, and then
+ * the Openshelf repair came back `inconclusive` — a panel reading "could not be
+ * verified" at step three and "the promoted template" at step four, in the one
+ * product whose claim is that it refuses to promote a fix it has not seen work.
+ *
+ * The inconclusive case is the more interesting one to state plainly. The gate
+ * withheld a verdict because two preview rows cannot demonstrate that a fill
+ * rate recovered; the template was approved in Scraper Studio anyway, and the
+ * full run afterwards is what actually settles it.
+ */
+const AFTER_TITLE = {
+  promote: 'The promoted template, re-checked',
+  inconclusive: 'The approved template, re-checked',
+  reject: 'The rejected template, re-checked',
+} as const;
+
+const AFTER_BODY = {
+  promote: 'The same contract, over the rows the promoted template returned.',
+  inconclusive:
+    'Libra withheld its verdict on a preview that small, so the full run is what settles it — the same contract, over every row the approved template returned.',
+  reject:
+    'Production was left untouched. This is the same contract over the rows the rejected template returned, kept so the refusal can be checked.',
+} as const;
 
 export function HealReplayPanel({
   sourceId,

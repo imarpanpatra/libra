@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { HealReplay, Ladder, Reliability, SourcesResponse } from './types.ts';
 
 /**
@@ -154,17 +154,29 @@ export function useHealReplay(sourceId: string): {
 } {
   const [state, setState] = useState<AsyncState<HealReplay> | null>(null);
   const [elapsedMs, setElapsedMs] = useState<number | null>(null);
+  // One controller per panel, aborted before each new press and on unmount.
+  // A fresh `new AbortController()` passed inline is a signal nothing can ever
+  // fire: pressing the button twice left two requests racing to set the same
+  // state, so the elapsed time on screen could belong to the request that lost.
+  const inFlight = useRef<AbortController | null>(null);
+
+  useEffect(() => () => inFlight.current?.abort(), []);
 
   const run = useCallback(() => {
+    inFlight.current?.abort();
+    const controller = new AbortController();
+    inFlight.current = controller;
+
     const started = performance.now();
     setState({ status: 'loading' });
     setElapsedMs(null);
-    getJson<HealReplay>(`/api/heals/${encodeURIComponent(sourceId)}`, new AbortController().signal)
+    getJson<HealReplay>(`/api/heals/${encodeURIComponent(sourceId)}`, controller.signal)
       .then((data) => {
         setElapsedMs(Math.round(performance.now() - started));
         setState({ status: 'ready', data });
       })
       .catch((error: unknown) => {
+        if (error instanceof DOMException && error.name === 'AbortError') return;
         setState({
           status: 'error',
           message: error instanceof Error ? error.message : 'Something went wrong.',

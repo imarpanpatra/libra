@@ -111,7 +111,6 @@ export function App(): JSX.Element {
   const { enabled } = useMotionSafe();
 
   const searchRef = useRef<HTMLInputElement | null>(null);
-  const resultsRef = useRef<HTMLDivElement | null>(null);
 
   const ladder = useLadder(topic);
   const reliability = useReliability();
@@ -195,26 +194,13 @@ export function App(): JSX.Element {
    * Asking a question moves you to the page that answers it. From the climb
    * page that is a no-op on the tab and a scroll to the top; from home it is
    * the whole point of the search box.
+   *
+   * One function serves the search box and the topic chips alike. They were
+   * two identical callbacks, and the second carried a comment explaining that
+   * picking a chip deliberately does *not* navigate — describing behaviour it
+   * had lost, in a codebase whose comments are the argument for trusting it.
    */
   const submitTopic = useCallback(
-    (next: string) => {
-      setTopic(next);
-      setTab('climb');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    },
-    [setTopic],
-  );
-
-  /**
-   * Picking a chip in the hero is not.
-   *
-   * The chips sit directly above the diagram, and clicking one is how someone
-   * compares coverage between topics — the gap moving from Undergraduate to
-   * School is the thing worth seeing. Scrolling away from it takes the diagram
-   * off screen within 400ms, so the rebuild happens where nobody is looking.
-   * The results are still one scroll down, where they already were.
-   */
-  const pickTopic = useCallback(
     (next: string) => {
       setTopic(next);
       setTab('climb');
@@ -306,7 +292,7 @@ export function App(): JSX.Element {
               <Hero
                 topic={topic}
                 onSubmit={submitTopic}
-                onPickTopic={pickTopic}
+                onPickTopic={submitTopic}
                 topics={topics.status === 'ready' ? topics.data.topics : []}
                 steps={heroSteps}
                 caption={heroCaption}
@@ -324,7 +310,7 @@ export function App(): JSX.Element {
           )}
 
           {tab === 'climb' && (
-            <div ref={resultsRef} className="mx-auto max-w-4xl px-5 pt-10 pb-24">
+            <div className="mx-auto max-w-4xl px-5 pt-10 pb-24">
               <ClimbSearch
                 topic={topic}
                 onSubmit={submitTopic}

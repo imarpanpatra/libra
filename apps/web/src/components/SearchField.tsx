@@ -42,6 +42,15 @@ export function SearchField({
 
   const submit = (event: FormEvent): void => {
     event.preventDefault();
+    // An empty box is not a search, and submitting one used to hang the page:
+    // the ladder hook skips fetching for a blank topic, so its state stayed
+    // `loading` and the climb sat under "Building the climb…" for ever. The
+    // field is put back to what is actually on screen instead, which says
+    // "nothing changed" rather than leaving a cleared box above stale results.
+    if (draft.trim() === '') {
+      setDraft(value);
+      return;
+    }
     onSubmit(draft);
   };
 
