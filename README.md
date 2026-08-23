@@ -10,7 +10,7 @@ the licence, and every value links back to the page it was scraped from.
 Built for the [Into the Scrape-Verse](https://www.wemakedevs.org/hackathons/scrape-verse)
 hackathon on Bright Data Scraper Studio.
 
-## [Try it - Libra](https://libra-sand-two.vercel.app)
+## [Try it - Libra](https://libra-sand-two.vercel.app) · [Demo video](https://youtu.be/xNRwmxuTjT4)
 
 ![Libra's home page: one search box, and the five-rung climb it returns](assets/home.png)
 
@@ -22,6 +22,7 @@ hackathon on Bright Data Scraper Studio.
 | A self-healing demonstration | Reliability tab - four heals, recomputed live from the runs that caused them. Two promoted, two `inconclusive`, and two more refused outright - every verdict the gate can reach, on real evidence |
 | The Collector ID wired into something downstream | Collector ID, contract, oracle, fixture, HTTP API, reliability dashboard and the ladder itself |
 | Reproducible setup, and the generated code explained | [Below](#run-it-in-thirty-seconds-with-no-account), and [What the agents wrote](#what-the-agents-wrote-and-how-it-was-checked) |
+| A demo | [Three-minute walkthrough](https://youtu.be/xNRwmxuTjT4) - the ladder, the failure no null check sees, and a repair the gate refused |
 
 ---
 

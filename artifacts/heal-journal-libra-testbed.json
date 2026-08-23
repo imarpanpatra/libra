@@ -1,22 +1,186 @@
 {
   "sourceId": "libra-testbed",
   "collectorId": "c_mt4n3xip2odel1hwl4",
-  "startedAt": "2026-08-23T12:30:00.000Z",
-  "finishedAt": "2026-08-23T12:35:00.000Z",
+  "startedAt": "2026-08-23T15:14:01.705Z",
+  "before": {
+    "source": "libra-testbed",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "error",
+        "field": "licence",
+        "message": "15 of 15 rows hold a 'licence' shorter than the 6 characters the contract requires.",
+        "evidence": {
+          "samples": [
+            "n/a",
+            "n/a",
+            "n/a"
+          ],
+          "affectedRows": 15,
+          "totalRows": 15,
+          "observed": "15 out-of-range values",
+          "expected": "every value at least 6 characters"
+        }
+      },
+      {
+        "code": "template_constant",
+        "severity": "error",
+        "field": "licence",
+        "message": "'licence' holds the same value in 15 of 15 rows, which reads as a template constant rather than extracted data.",
+        "evidence": {
+          "samples": [
+            "n/a"
+          ],
+          "affectedRows": 15,
+          "totalRows": 15,
+          "observed": "100% identical",
+          "expected": "<= 60% identical"
+        }
+      },
+      {
+        "code": "boilerplate_value",
+        "severity": "error",
+        "field": "licence",
+        "message": "15 of 15 rows captured page furniture in 'licence' instead of content.",
+        "evidence": {
+          "samples": [
+            "n/a",
+            "n/a",
+            "n/a"
+          ],
+          "affectedRows": 15,
+          "totalRows": 15,
+          "observed": "15 boilerplate values",
+          "expected": "no loading, error or consent text"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.2,
+        "licence": 1,
+        "year": 0.13333333333333333
+      }
+    }
+  },
+  "healPrompt": "The Openshelf (controlled test fixture) scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"licence\" holds values of the wrong shape in 15/15 rows (every value at least 6 characters). Examples: \"n/a\", \"n/a\", \"n/a\". Select the correct element and coerce the value before output. 2) Field \"licence\" returns the identical value in 15/15 rows, so it is reading a page-level constant rather than the per-item value. Examples: \"n/a\". Scope the selector inside the individual item, not the page header or footer. If the value is rendered as a link, take the link target rather than its text, since the text is often a fixed label. 3) Field \"licence\" captured page furniture instead of content in 15/15 rows. Examples: \"n/a\", \"n/a\", \"n/a\". Wait for the real content to render and select the content node.",
+  "healStatus": "awaiting_approval",
   "previewRows": [
     {
-      "title": "Alice's Adventures in Wonderland",
-      "url": "https://www.gutenberg.org/ebooks/11",
-      "authors": "Lewis Carroll",
-      "year": 1865,
-      "licence": "Public Domain"
-    },
-    {
-      "title": "Beowulf",
-      "url": "https://www.gutenberg.org/ebooks/16328",
-      "authors": "Anonymous, trans. Lesslie Hall",
-      "year": 1892,
-      "licence": "Public Domain"
+      "books": [
+        {
+          "title": "Alice's Adventures in Wonderland",
+          "url": "https://www.gutenberg.org/ebooks/11",
+          "authors": "Lewis Carroll",
+          "year": 1865,
+          "licence": "Public Domain"
+        },
+        {
+          "title": "Beowulf",
+          "url": "https://www.gutenberg.org/ebooks/16328",
+          "authors": "Anonymous, trans. Lesslie Hall",
+          "year": 1892,
+          "licence": "Public Domain"
+        },
+        "13 more items"
+      ]
     }
-  ]
+  ],
+  "verdict": {
+    "decision": "reject",
+    "verdicts": [
+      {
+        "finding": {
+          "code": "schema_violation",
+          "severity": "error",
+          "field": "licence",
+          "message": "15 of 15 rows hold a 'licence' shorter than the 6 characters the contract requires.",
+          "evidence": {
+            "samples": [
+              "n/a",
+              "n/a",
+              "n/a"
+            ],
+            "affectedRows": 15,
+            "totalRows": 15,
+            "observed": "15 out-of-range values",
+            "expected": "every value at least 6 characters"
+          }
+        },
+        "outcome": "resolved",
+        "rationale": "The preview passes this check."
+      },
+      {
+        "finding": {
+          "code": "template_constant",
+          "severity": "error",
+          "field": "licence",
+          "message": "'licence' holds the same value in 15 of 15 rows, which reads as a template constant rather than extracted data.",
+          "evidence": {
+            "samples": [
+              "n/a"
+            ],
+            "affectedRows": 15,
+            "totalRows": 15,
+            "observed": "100% identical",
+            "expected": "<= 60% identical"
+          }
+        },
+        "outcome": "inconclusive",
+        "rationale": "This check needs at least 5 rows and the preview has 1."
+      },
+      {
+        "finding": {
+          "code": "boilerplate_value",
+          "severity": "error",
+          "field": "licence",
+          "message": "15 of 15 rows captured page furniture in 'licence' instead of content.",
+          "evidence": {
+            "samples": [
+              "n/a",
+              "n/a",
+              "n/a"
+            ],
+            "affectedRows": 15,
+            "totalRows": 15,
+            "observed": "15 boilerplate values",
+            "expected": "no loading, error or consent text"
+          }
+        },
+        "outcome": "resolved",
+        "rationale": "The preview passes this check."
+      }
+    ],
+    "regressions": [
+      {
+        "code": "extraction_collapse",
+        "severity": "error",
+        "field": null,
+        "message": "All 5 contracted fields are empty across all 1 rows: the collector is matching items but extracting nothing from them.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 1,
+          "totalRows": 1,
+          "observed": "0% filled on every field (title, url, authors, licence, year)",
+          "expected": "each field populated per the contract"
+        }
+      }
+    ],
+    "rowsInspected": 1,
+    "summary": "The proposed template introduces 1 new problem(s); production was left untouched."
+  },
+  "decision": "rejected",
+  "reason": "The proposed template introduces 1 new problem(s); production was left untouched.",
+  "finishedAt": "2026-08-23T15:22:40.012Z"
 }

@@ -247,15 +247,19 @@ function Result({ replay, elapsedMs }: { replay: Replay; elapsedMs: number | nul
 const AFTER_TITLE = {
   promote: 'The promoted template, re-checked',
   inconclusive: 'The approved template, re-checked',
-  reject: 'The rejected template, re-checked',
+  reject: 'Production, still as it was',
 } as const;
 
 const AFTER_BODY = {
   promote: 'The same contract, over the rows the promoted template returned.',
   inconclusive:
     'Libra withheld its verdict on a preview that small, so the full run is what settles it — the same contract, over every row the approved template returned.',
+  // A rejected template is never promoted, so it never runs again and there are
+  // no rows of its own to show. What can honestly be displayed is production,
+  // unchanged and still failing — which is the point: the refusal cost nothing
+  // except the repair, and the original defect is still there to be fixed.
   reject:
-    'Production was left untouched. This is the same contract over the rows the rejected template returned, kept so the refusal can be checked.',
+    'The rejected template was never promoted, so it produced nothing further. This is production afterwards: the same contract, the same rows, still failing. Refusing a bad repair does not fix the break — it stops a worse one replacing it.',
 } as const;
 
 export function HealReplayPanel({
