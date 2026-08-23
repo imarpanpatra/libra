@@ -73,6 +73,7 @@ very first run. These are all real, none staged:
 | **MIT OCW** | `license` = `"Creative Commons License"` on **20 of 20** | Populated, plausible, and names no clauses or version useless for deciding reuse. |
 | **OpenStax** | 33 rows containing only a URL | A client-rendered React app; the collector found the cards and read nothing inside them. |
 | **Open Library** | the same 245 records for every topic | Every field populated and varied, every URL on the right host. Only asking twice and comparing shows it. |
+| **Openshelf** | a heal that cleared two of three checks | The proposed template returned empty rows, which pass "not page furniture" and "long enough" vacuously. Caught as a regression, not by a check. |
 | **PLOS** | `licence` parsed as `CC-BY-2` | Read from the `2` of "© 2012" in the licence sentence. Not the wrong version a version that does not exist. |
 
 Three of those four have a 100% fill rate. A null check sees nothing wrong with

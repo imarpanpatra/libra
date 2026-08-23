@@ -17,7 +17,12 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ScraperClient } from '../packages/brightdata/src/index.ts';
-import { canonicaliseRow, checkQuerySensitivity, type Row } from '../packages/core/src/index.ts';
+import {
+  buildQueryHealPrompt,
+  canonicaliseRow,
+  checkQuerySensitivity,
+  type Row,
+} from '../packages/core/src/index.ts';
 import { REPO_ROOT, findSource, loadRegistry, searchUrlFor, topicSlug } from './lib/registry.ts';
 
 /**
@@ -138,10 +143,24 @@ async function main(): Promise<void> {
     console.log(`    shared across both topics: ${example}`);
   }
 
+  // The repair instruction, printed where the defect is found.
+  //
+  // This is the one failure the row-level oracle structurally cannot describe:
+  // every finding it raises comes from a single run, and a collector returning
+  // the same well-formed catalogue for every question is perfect by every
+  // within-run measure. So the prompt is built here, by the comparison that can
+  // see it, and carries the same evidence the oracle's prompts do — the two
+  // topics asked, the overlap, and real URLs that came back for both.
+  const healPrompt = buildQueryHealPrompt(result, args.topics as [string, string]);
+  if (healPrompt !== null) {
+    console.log(`\n  heal prompt (${healPrompt.length}/1000 chars):\n`);
+    console.log(healPrompt);
+  }
+
   const path = join(REPO_ROOT, 'artifacts', `query-sensitivity-${source.id}.json`);
   writeFileSync(
     path,
-    `${JSON.stringify({ sourceId: source.id, collectorId, topics: args.topics, ...result }, null, 2)}\n`,
+    `${JSON.stringify({ sourceId: source.id, collectorId, topics: args.topics, healPrompt, ...result }, null, 2)}\n`,
   );
   console.log(`\n  written: artifacts/query-sensitivity-${source.id}.json`);
 
