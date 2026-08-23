@@ -1,0 +1,579 @@
+{
+  "runId": "run_20260823111233_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "geometry",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=geometry",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:12:33.219Z",
+  "rowCount": 25,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "pass",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "authors",
+        "message": "25 of 25 rows hold a 'authors' that is not a valid string[].",
+        "evidence": {
+          "samples": [
+            "Phin, John, 1830-1913",
+            "Smith, David Eugene, 1860-1944",
+            "De Morgan, Augustus, 1806-1871"
+          ],
+          "affectedRows": 25,
+          "totalRows": 25,
+          "observed": "25 invalid values",
+          "expected": "every value a valid string[]"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 25,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0.04,
+        "url": 0.04,
+        "authors": 0.04,
+        "licence": 1,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "book_title": "The Seven Follies of Science [2nd ed.] by John Phin",
+      "book_url": "https://www.gutenberg.org/ebooks/36547",
+      "author": "Phin, John, 1830-1913",
+      "release_date": "2011-06-28T00:00:00.000Z",
+      "subjects": [
+        "Geometry -- Famous problems",
+        "Scientific recreations"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Other",
+        "Science - Physics",
+        "Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/36547",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "The Teaching of Geometry by David Eugene Smith",
+      "book_url": "https://www.gutenberg.org/ebooks/37681",
+      "author": "Smith, David Eugene, 1860-1944",
+      "release_date": "2011-10-10T00:00:00.000Z",
+      "subjects": [
+        "Geometry -- Study and teaching"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "Teaching & Education"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/37681",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "First notions of logic (preparatory to the study of geometry) by Augustus De Morgan",
+      "book_url": "https://www.gutenberg.org/ebooks/67017",
+      "author": "De Morgan, Augustus, 1806-1871",
+      "release_date": "2021-12-26T00:00:00.000Z",
+      "subjects": [
+        "Logic"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "Philosophy & Ethics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/67017",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "The Elements of non-Euclidean Geometry by Julian Lowell Coolidge",
+      "book_url": "https://www.gutenberg.org/ebooks/26373",
+      "author": "Coolidge, Julian Lowell, 1873-1954",
+      "release_date": "2008-08-20T00:00:00.000Z",
+      "subjects": [
+        "Geometry, Non-Euclidean"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26373",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Plane Geometry by G. A. Wentworth",
+      "book_url": "https://www.gutenberg.org/ebooks/33063",
+      "author": "Wentworth, G. A. (George Albert), 1835-1906",
+      "release_date": "2010-07-03T00:00:00.000Z",
+      "subjects": [
+        "Geometry, Plane"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/33063",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Literary Lapses by Stephen Leacock",
+      "book_url": "https://www.gutenberg.org/ebooks/6340",
+      "author": "Leacock, Stephen, 1869-1944",
+      "release_date": "2004-06-01T00:00:00.000Z",
+      "subjects": [
+        "Humorous stories, Canadian"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Humor",
+        "Short Stories",
+        "Humour"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/6340",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Science and hypothesis by Henri Poincaré",
+      "book_url": "https://www.gutenberg.org/ebooks/37157",
+      "author": "Poincaré, Henri, 1854-1912 Larmor, Joseph, 1857-1942",
+      "release_date": "2011-08-21T00:00:00.000Z",
+      "subjects": [
+        "Science -- Philosophy",
+        "Mathematics -- Philosophy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "Physics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/37157",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Ethics by Benedictus de Spinoza",
+      "book_url": "https://www.gutenberg.org/ebooks/3800",
+      "author": "Spinoza, Benedictus de, 1632-1677",
+      "release_date": "2003-02-01T00:00:00.000Z",
+      "subjects": [
+        "Ethics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Philosophy",
+        "Philosophy & Ethics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3800",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "An Elementary Course in Synthetic Projective Geometry by Derrick Norman Lehmer",
+      "book_url": "https://www.gutenberg.org/ebooks/17001",
+      "author": "Lehmer, Derrick Norman, 1867-1938",
+      "release_date": "2005-11-04T00:00:00.000Z",
+      "subjects": [
+        "Geometry, Projective"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "Mathematics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/17001",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Mathematical Recreations and Essays by W. W. Rouse Ball",
+      "book_url": "https://www.gutenberg.org/ebooks/26839",
+      "author": "Ball, W. W. Rouse (Walter William Rouse), 1850-1925",
+      "subjects": [
+        "Numbers, Prime",
+        "Astrology",
+        "Matter",
+        "Mathematical recreations",
+        "Geometry -- Famous problems",
+        "Cryptography",
+        "Ciphers",
+        "Space and time",
+        "Magic squares",
+        "University of Cambridge -- History",
+        "Mathematics -- Study and teaching -- England -- Cambridge"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26839",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "The Beautiful Necessity by Claude Fayette Bragdon",
+      "book_url": "https://www.gutenberg.org/ebooks/12648",
+      "author": "Bragdon, Claude Fayette, 1866-1946",
+      "release_date": "2004-06-01T00:00:00.000Z",
+      "subjects": [
+        "Theosophy",
+        "Architecture"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Architecture",
+        "Racism",
+        "Essays, Letters & Speeches",
+        "Architecture",
+        "Art",
+        "Philosophy & Ethics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/12648",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "The Way To Geometry by Petrus Ramus",
+      "book_url": "https://www.gutenberg.org/ebooks/26752",
+      "author": "Ramus, Petrus, 1515-1572",
+      "release_date": "2008-10-02T00:00:00.000Z",
+      "subjects": [
+        "Geometry -- Early works to 1800",
+        "Mathematics -- Early works to 1800"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "Mathematics",
+        "How To ..."
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26752",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Insect Adventures by Jean-Henri Fabre and Louise Hasbrouck Zimm",
+      "book_url": "https://www.gutenberg.org/ebooks/45812",
+      "author": "Fabre, Jean-Henri, 1823-1915 Zimm, Louise Hasbrouck, 1883-",
+      "release_date": "2014-05-29T00:00:00.000Z",
+      "subjects": [
+        "Spiders",
+        "Insects"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Nature/Gardening/Animals"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/45812",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Mechanical Drawing Self-Taught by Joshua Rose",
+      "book_url": "https://www.gutenberg.org/ebooks/23319",
+      "author": "Rose, Joshua",
+      "release_date": "2007-11-04T00:00:00.000Z",
+      "subjects": [
+        "Mechanical drawing",
+        "Drawing instruments"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Technology",
+        "Engineering & Technology",
+        "How To ..."
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/23319",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "La géométrie by René Descartes",
+      "book_url": "https://www.gutenberg.org/ebooks/26400",
+      "author": "Descartes, René, 1596-1650",
+      "subjects": [
+        "Geometry -- Early works to 1800",
+        "Geometry, Analytic -- Early works to 1800"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "FR Sciences et Techniques"
+      ],
+      "language": "Französisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26400",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Side-Lights on Astronomy and Kindred Fields of Popular Science by Simon Newcomb",
+      "book_url": "https://www.gutenberg.org/ebooks/4065",
+      "author": "Newcomb, Simon, 1835-1909",
+      "subjects": [
+        "Flying-machines",
+        "Astronomy",
+        "Compass",
+        "Hyperspace",
+        "Learning and scholarship",
+        "Rain-making"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Essays, Letters & Speeches",
+        "Science - Physics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/4065",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Curiosa mathematica, part II : Pillow-problems thought out during wakeful…",
+      "book_url": "https://www.gutenberg.org/ebooks/79080",
+      "author": "Carroll, Lewis, 1832-1898",
+      "release_date": "2026-12-07T00:00:00.000Z",
+      "subjects": [
+        "Mathematics -- Problems, exercises, etc.",
+        "Parallels (Geometry)"
+      ],
+      "bookshelves": [
+        "Readers also downloaded"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/79080",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "An essay on the foundations of geometry by Bertrand Russell",
+      "book_url": "https://www.gutenberg.org/ebooks/52091",
+      "author": "Russell, Bertrand, 1872-1970",
+      "release_date": "2016-05-17T00:00:00.000Z",
+      "subjects": [
+        "Geometry -- Foundations"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "Philosophy & Ethics",
+        "Nobel Prizes in Literature"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/52091",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Einstein's Theories of Relativity and Gravitation by J. Malcolm Bird",
+      "book_url": "https://www.gutenberg.org/ebooks/63372",
+      "author": "Bird, J. Malcolm (James Malcolm), 1886-1964",
+      "release_date": "2020-10-04T00:00:00.000Z",
+      "subjects": [
+        "Relativity (Physics)"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Physics",
+        "Philosophy & Ethics"
+      ],
+      "language": "Anglais",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/63372",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Sidelights on Relativity by Albert Einstein",
+      "book_url": "https://www.gutenberg.org/ebooks/7333",
+      "author": "Einstein, Albert, 1879-1955",
+      "release_date": "2005-01-01T00:00:00.000Z",
+      "subjects": [
+        "Relativity (Physics)"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Physics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/7333",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "The Mathematicall Praeface to Elements of Geometrie of Euclid of Megara by John Dee",
+      "book_url": "https://www.gutenberg.org/ebooks/22062",
+      "author": "Dee, John, 1527-1608",
+      "release_date": "2007-07-13T00:00:00.000Z",
+      "subjects": [
+        "Geometry -- Early works to 1800",
+        "Philosophy -- Early works to 1800",
+        "Mathematics -- Early works to 1800"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/22062",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Über die Geometrie der alten Aegypter. by Emil Weyr",
+      "book_url": "https://www.gutenberg.org/ebooks/24817",
+      "author": "Weyr, Emil, 1848-1894",
+      "release_date": "2008-03-13T00:00:00.000Z",
+      "subjects": [
+        "Geometry -- History",
+        "Egypt -- History -- To 332 B.C."
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "DE Sachbuch",
+        "History - Ancient",
+        "Mathematics"
+      ],
+      "language": "German",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/24817",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Encyclopaedia Britannica, 11th Edition, \"Geodesy\" to \"Geometry\" by Various",
+      "book_url": "https://www.gutenberg.org/ebooks/37461",
+      "author": "Various",
+      "subjects": [
+        "Encyclopedias and dictionaries"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Earth/Agricultural/Farming",
+        "Mathematics",
+        "Encyclopedias/Dictionaries/Reference"
+      ],
+      "language": "अंग्रेज़ी",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/37461",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "The Foundations of Geometry by David Hilbert",
+      "book_url": "https://www.gutenberg.org/ebooks/17384",
+      "author": "Hilbert, David, 1862-1943",
+      "release_date": "2005-12-23T00:00:00.000Z",
+      "subjects": [
+        "Geometry -- Foundations"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/17384",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    },
+    {
+      "book_title": "Solid Geometry with Problems and Applications (Revised edition) by H. E. Slaught et al.",
+      "book_url": "https://www.gutenberg.org/ebooks/29807",
+      "author": "Slaught, H. E. (Herbert Ellsworth), 1861-1937 Lennes, N. J. (Nels Johann), 1874-",
+      "release_date": "2009-08-26T00:00:00.000Z",
+      "subjects": [
+        "Geometry, Solid"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/29807",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=geometry"
+      }
+    }
+  ]
+}

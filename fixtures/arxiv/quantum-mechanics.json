@@ -1,0 +1,947 @@
+{
+  "runId": "run_20260823102815_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "quantum mechanics",
+  "sourceUrl": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:28:15.237Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.5,
+        "authors": 0.02,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Long-range Nonlinear Sigma Model for a Singular Quantum Kicked Rotor",
+      "abstract_url": "https://arxiv.org/abs/2608.17649",
+      "abstract": "Singular kicked rotors have long been compared with power-law random banded matrices (PRBM) because their momentum-space Floquet matrix elements decay algebraically. However, it has remained unclear whether the deterministic correlations of the rotor become irrelevant at long distances and, consequently, under what conditions the two systems share the same infrared theory. To address this question, we derive a nonlocal supersymmetric nonlinear sigma model directly from a quantum kicked rotor with a power-law or logarithmic singularity. By carrying out the renormalization-group analysis up to two-loop order, we show that, after matching the symmetry class and coupling convention, the rotor reproduces the long-range Anderson transition of the corresponding PRBM, including its localized, critical, and extended infrared regimes.",
+      "authors": [
+        "Weitao Chen",
+        "Yunxiang Liao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17649",
+      "primary_subject": "Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17649",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Operational Foundations for Quaternionic and Octonionic Quantum Models: Exact Quaternionic Channels and Error Correction, Para-Linear Operators, and Categorical Closure Boundaries Beyond Associativity",
+      "abstract_url": "https://arxiv.org/abs/2608.20259",
+      "abstract": "A scalar field alone does not determine a quantum theory: states, effects, processes, symmetries, composition, and discard are equally structural. Realification illustrates this point: an orthogonal complex structure J^2 = -I selects the physical real operators and the balanced composite. Quaternionic quantum mechanics has an analogous exact representation on a doubled complex space selected by an antiunitary symplectic structure Theta^2 = -I. Within that sector, a Choi fixed-point condition characterizes when a complex channel admits quaternionic Kraus operators, while exact correction of a finite-dimensional right-quaternionic code is characterized by compression coefficients in the real center and admits an explicit recovery. For octonions, nonassociativity precludes a unique continuation; para-linear, categorical, sectorial, Jordan, Clifford-envelope, and Moufang models are compared by the operational structures they retain and the additional data required to define composites, channels, or recovery. Across these cases, an exact ambient representation does not erase the complex or symplectic structure that selects the physical theory.",
+      "authors": [
+        "Santiago Pineda Montoya",
+        "Johan H. Rua Munoz"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20259",
+      "primary_subject": "Quantum Algebra (math.QA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20259",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Thermal Throttling of Quantum State Transfer",
+      "abstract_url": "https://arxiv.org/abs/2608.19315",
+      "abstract": "Quantum state transfer on qubit lattices is a crucial step in a panoply of quantum information processing tasks. Understanding its fundamental limits in the presence of practical imperfections remains a pressing open question. In particular, it is unclear how thermal noise in the intermediate ancilla sites impedes transfer. In this work, we derive tight lower bounds on the necessary growth of commutator norms to achieve approximate state transfer. Specializing to 1D power-law systems with thermal ancilla states, we demonstrate that state transfer runtimes depend sensitively on the scaling of temperature with system size, improving logarithmic bounds to algebraic ones. Our work extends previous results on exact state transfer to the qualitatively different and more practically relevant regime of approximate state transfer.",
+      "authors": [
+        "Twesh Upadhyaya",
+        "T. C. Mooney",
+        "Yifan Hong",
+        "Alexey V. Gorshkov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19315",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19315",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Glassy dynamics with softened kinetic constraints on a noisy quantum computer",
+      "abstract_url": "https://arxiv.org/abs/2608.19335",
+      "abstract": "Mid-circuit measurements provide direct access to trajectory-level observables, revealing dynamical structures in many-body systems that are invisible in ensemble-averaged quantities. We exploit this capability to realize and study an instance of the Floquet-East model on a superconducting quantum processor. Here, the combination of mid-circuit measurements, kinetically constrained unitary operations and hardware noise gives rise to intricate many-body phenomena. Analyzing trajectories obtained from temporally and spatially resolved mid-circuit measurements, we identify dynamical heterogeneity --- a hallmark of glassy dynamics. We quantify this emergent behavior by studying the probability of finding inactive space-time regions of a given size. This quantity displays a crossover from an area- to perimeter-dominated scaling, which is a characteristic property of glasses and is associated with the proximity to a dynamical first-order phase transition. Our results establish current noisy intermediate-scale quantum devices as scalable testbeds for investigating correlated many-body phenomena at the level of measurement trajectories.",
+      "authors": [
+        "Marcel Cech",
+        "Igor Lesanovsky",
+        "Federico Carollo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19335",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19335",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Nuclear-Electronic Orbital Subsystem Density Functional Theory",
+      "abstract_url": "https://arxiv.org/abs/2608.19834",
+      "abstract": "We present a new computational approach based on Nuclear-Electronic Orbital and Subsystem Density Functional Theory. The resulting NEO-sDFT methodology enables quantum chemical calculations of large molecular systems composed of thousands of atoms while also describing selected protons quantum mechanically. A key feature of the associated program implementation is its flexibility in assigning quantum protons to subsystems, allowing different embedding schemes to be employed within a unified framework. The accuracy of NEO-sDFT is assessed by computing water dimer interaction energies, which exhibit errors of only a few meV compared to reference Nuclear-Electronic Orbital Density Functional Theory results. The favorable computational scaling of NEO-sDFT is further showcased through calculations on water clusters of increasing size, with up to 303 protons being treated quantum mechanically. Our results demonstrate that NEO-sDFT is an accurate and efficient approach for incorporating nuclear quantum effects into large-scale simulations, providing a foundation for future applications to proton transfer processes in biochemical systems.",
+      "authors": [
+        "Denis G. Artiukhin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19834",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19834",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Holographic Local Operator Quenches with Conserved Momentum and Spin",
+      "abstract_url": "https://arxiv.org/abs/2608.19305",
+      "abstract": "We investigate the holographic dictionary relating point particles carrying longitudinal momentum or angular momentum in asymptotically AdS$_3$ spacetimes to suitably regulated, time-evolved states created by local primary operators in the dual two-dimensional conformal field theory (2D CFT). We find that asymmetric left/right Euclidean smearing of local operators produces states carrying momentum, and the corresponding bulk excitation is a particle with conserved momentum. We compute the energy density and entanglement entropy in these states and in their dual back-reacted geometries, finding exact agreement between the CFT and gravity descriptions. We further extend this correspondence to particles with intrinsic spin, whose CFT duals are primary operators with unequal holomorphic and anti-holomorphic scaling dimensions. We again find a precise match between CFT and holographic calculations of energy densities and entanglement entropies. Finally, we explore applications of these setups beyond holography by deriving the evolution of Rényi entropies in 2D rational CFTs and introducing a new class of local quantum quench protocols with conserved longitudinal or angular momentum.",
+      "authors": [
+        "Pawel Caputa",
+        "Pedro Castellini Grand",
+        "Justin R. David",
+        "Rahul Metya"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19305",
+      "primary_subject": "High Energy Physics - Theory (hep-th)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19305",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Imaging the vacuum fluctuations of a quantum field",
+      "abstract_url": "https://arxiv.org/abs/2608.20311",
+      "abstract": "Heisenberg uncertainties lead to inevitable fluctuations in the measurement outcomes for quantum-mechanical observables. For quantum fields, these uncertainties result in random spatial structures in snapshots of a field, even when the field is in its ground (vacuum) state. Such `vacuum fluctuations' are at the heart of a wide range of phenomena, from spontaneous decay processes to the Casimir force and Hawking radiation. Their existence is a key manifestation of the quantumness of the physical world, but usually it is only their consequences that are directly observed. Here, we directly observe spatial vacuum fluctuations of a bosonic quantum field. Our experiments are based on a homogeneous planar atomic Bose--Einstein condensate. The condensate comprises two coherently coupled interacting components (spin states), and the quantum field describes its spin degrees of freedom. In the regime where the interactions dominate over the coherent coupling, our system emulates a (massive relativistic) sine-Gordon field. Images of the field reveal simultaneous fluctuations on different length scales, with scale-dependent amplitudes consistent with theoretical predictions for a vacuum state. Observing such fluctuations in the sine-Gordon limit opens many possibilities for laboratory simulations of relativistic fields in regimes that are presently not theoretically tractable.",
+      "authors": [
+        "Yansheng Zhang",
+        "Feiyang Wang",
+        "Yi Jiang",
+        "Alexander C. Jenkins",
+        "Paul H. C. Wong",
+        "Christoph Eigen",
+        "Gehrig Carlse",
+        "Zoran Hadzibabic"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20311",
+      "primary_subject": "Quantum Gases (cond-mat.quant-gas)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20311",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Optical decoherence in Er$^{3+}$-doped CeO$_2$ spin qubit platforms",
+      "abstract_url": "https://arxiv.org/abs/2608.17867",
+      "abstract": "Erbium ions (Er$^{3+}$) in cerium dioxide (CeO$_2$) represent a promising spin-photon interface for quantum communication, but the mechanisms limiting their optical coherence remain poorly understood. Using periodic hybrid density functional theory calculations with finite-size corrections, we identify Ce$^{3+}$ polarons and their complexes with oxygen vacancies and Er$^{3+}$ dopants as likely sources of optical decoherence. These defects exhibit finite photoionization cross-sections at 0.8 eV, coinciding with both the laser excitation energy used experimentally and the emission energy of Er$^{3+}$. This resonance enables photoionization of the polarons and photoluminescence quenching of Er$^{3+}$, leading to the broadening of optical linewidths, shortening of excited-state lifetimes, and introduction of charge noise. Our concentration-dependent photocurrent measurements in Er$^{3+}$-doped CeO$_2$ films under 0.8 eV illumination validate the predicted decoherence pathway. Our combined computational and experimental results identify a concrete defect-engineering target for improving the Er$^{3+}$-doped CeO$_2$ platform, and point to a decoherence mechanism likely relevant to other Er$^{3+}$-doped multivalent-oxide quantum platforms.",
+      "authors": [
+        "Vrindaa Somjit",
+        "Ignas Masiulionis",
+        "Gregory D. Grant",
+        "Weiguo Jing",
+        "Matteo Giantomassi",
+        "Supratik Guha",
+        "Gian-Marco Rignanese",
+        "F. Joseph Heremans",
+        "Jiefei Zhang",
+        "Giulia Galli"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17867",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17867",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Rigorous existence and location of quantum phase transitions in lattice Hamiltonian systems",
+      "abstract_url": "https://arxiv.org/abs/2608.20209",
+      "abstract": "We extend the analysis of the class of quantum phase transitions (QPTs) that can be interpreted as condensations in state space, first introduced in [M. Ostilli and C. Presilla, J. Phys. A 54, 055005 (2021)], by generalizing the arguments of [M. Ostilli and C. Presilla, Phys. Rev. Lett. 127, 040601 (2021)] to prove the existence and determine the location (via simple bounds) of QPTs in general one-parameter lattice Hamiltonians. Unlike our original formulation, this extension also encompasses second-order QPTs, for which we provide the explicit example of the transverse-field Ising model. Our analysis suggests that, under conditions typically satisfied in physical contexts, any QPT taking place in lattice systems can be interpreted as a condensation in state space.",
+      "authors": [
+        "Massimo Ostilli",
+        "Carlo Presilla"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20209",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20209",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Frustration without Glass in Non-Abelian Simplicial Networks",
+      "abstract_url": "https://arxiv.org/abs/2608.17817",
+      "abstract": "We formulate a non-Abelian theory of structural consistency for systems in which dynamical transformations reside on the links of a simplicial network. Gauge covariance follows from freedom to choose local representation frames, while plaquette holonomies quantify the incompatibility of alternative paths. For an SU(2) model on the complete simplicial $2$-complex with quenched random plaquette couplings, parallel-tempering simulations reveal a continuous disorder-driven loss of global compatibility. In the high-disorder phase, the uniform compatibility $M_P$ decreases with system size, the integrated adjacent correlation weight $\\mathcal I_{\\mathrm{adj}}$ remains finite value. Moreover, the connected replica-overlap width approaches the numerical noise floor and its distribution narrows, providing no evidence for thermodynamic replica-symmetry breaking. Dense frustration therefore produces a non-glassy correlated gauge liquid in which individual pair correlations are geometrically diluted while a finite integrated correlation weight survives.",
+      "authors": [
+        "Xuanhua Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17817",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17817",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "JANUS: A Multi-modal Foundation Neural Sampler for Disordered Materials",
+      "abstract_url": "https://arxiv.org/abs/2608.19116",
+      "abstract": "Many problems in disordered materials require sampling beyond fixed composition and volume, where coupled changes in atomic identities and structure create a prohibitively expensive discrete-continuous sampling problem. Here we introduce JANUS, a multimodal neural sampler that couples continuous and masked discrete diffusion through an equivariant graph neural network trained directly from energy evaluations, without pre-generated equilibrium data. In benchmark Ising and isobaric $\\Delta\\mu NPT$ alloy systems, JANUS reproduces reference Monte Carlo equilibrium observables and recovers free energies and phase behavior with more than three orders of magnitude fewer energy evaluations. In multicomponent alloys, JANUS enables conditional steering toward prescribed chemical short-range order and enhanced bulk modulus and, when coupled to a large language model evolutionary agent, performs efficient inverse design for balanced optical and mechanical properties. In semiconductors like silicon and diamond, JANUS explores vacancies and dopants spanning 15 elements in grand-canonical $\\mu VT$ ensembles, recovers established defects including the silicon $E$ centre, and identifies new candidate defect pairs and triplets for quantum engineering, including S-Ti in silicon and B-O-O in diamond, with deep in-gap states validated by hybrid-functional density functional theory. By unifying discrete site identities with continuous structural and volumetric relaxation, JANUS provides a foundation for thermodynamic sampling, characterization and inverse design of chemically disordered materials.",
+      "authors": [
+        "Denis Blessing",
+        "Mouyang Cheng",
+        "Maximilian Schebek",
+        "Jutta Rogal",
+        "Mingda Li",
+        "Carles Domingo-Enrich",
+        "Yuanqi Du"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19116",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19116",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "TT-net: Quantum Inspired Tensor Network Denoising in Conditional GANs",
+      "abstract_url": "https://arxiv.org/abs/2608.19789",
+      "abstract": "Developed as a workhorse for classical simulations of quantum algorithms and quantum many-body systems, Tensor Network methods have entered the scientific mainstream in quantum physics. Among various types of tensor networks, Tensor Trains (commonly know as Matrix Product States in the quantum computing community) have already found applications in machine learning. These methods often rely on a powerful linear algebra tool called the Singular Value Decomposition (SVD). Several conditional GAN architectures for image denoising incorporate SVD as a single-cut decomposition step applied to generator feature maps. In this work we introduce TT-Net, which replaces the per-channel SVD denoising block with a two-cut tensor-train decomposition capable of accessing cross-channel information directly, a capability absent from contemporary alternatives. In a controlled comparison differing only in this decomposition mechanism, TT-Net outperforms SVD-Net on PSNR and SSIM across all three noise types tested (Gaussian, motion blur, and salt-and-pepper), supporting the hypothesis that cross-channel access improves denoising quality. Training-dynamics analysis further shows that TT-Net's adversarial loss term consistently saturates to a stagnant state across all three noise types, more so than SVD-Net's, while reconstruction quality continues to improve regardless, raising an open question about the adversarial component's contribution that this work identifies but does not resolve. Furthermore, for Gaussian noise our method outperforms both the EigenGAN and the state of the art Pix2pix method which does not assume any linear algebra decompositions and does not retain any linear algebra information. Our manuscript shows how quantum inspired tools can be used as practical real world feature filters for deep learning applications.",
+      "authors": [
+        "Michal A. Sterzel",
+        "Marko J. Rančić"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19789",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19789",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Quantum Rényi-Jarzynski Equality",
+      "abstract_url": "https://arxiv.org/abs/2608.19320",
+      "abstract": "The Jarzynski equality provides a strict link between nonequilibrium work and equilibrium free energy changes. Its typical quantum formulations, however, rely on measurement protocols that destroy coherence. In this Letter, we use the resource-theoretic approach to derive a non-destructive quantum Jarzynski equality conditioned on the outcomes of an arbitrary bath observable. This yields the Rényi-Jarzynski equality, which quantifies a finite bath's drift from equilibrium under a non-adiabatic drive via the Rényi $k$-divergence. We further demonstrate that the Rényi-Jarzynski equality provides a tunable cost function for quantum optimal control problems where minimizing bath drift is desired, such as state preparation and gate design, enabling the minimization of cross-talk in finite quantum systems. Our toy model exhibits a transition between competing minima for some critical value of $k$, illustrating how the Rényi order tunes sensitivity to different regions of a bath distribution. Strikingly, when drive parameters vary across bath energy levels, minimizing bath drift requires generating system-bath entanglement.",
+      "authors": [
+        "Benjamin Bobell",
+        "Mert Okyay",
+        "Rahul Nandkishore"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19320",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19320",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "KPZ scaling in one-dimensional arrays of photon condensates",
+      "abstract_url": "https://arxiv.org/abs/2608.17602",
+      "abstract": "Bose-Einstein condensates of photons in dye filled microcavities are known to feature many properties of the ideal bose gas at thermal equilibrium. Nevertheless, the finite photon life time renders them driven dissipative systems where losses are balanced by continuous driving by a pump laser. We show here with simulations based on a classical field model that their driven-dissipative nature causes their first order coherence to feature Kardar-Parisi-Zhang (KPZ) scaling, a phenomenon well known in the related condensates of exciton-polaritons. Remarkably, we find that the KPZ scaling even occurs in a regime with large density fluctuations. We discuss the modification of the scaling by the occupation of excited states and how to recover the universal scaling behavior by spectral filtering.",
+      "authors": [
+        "Michiel Yzewyn",
+        "Michiel Wouters"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17602",
+      "primary_subject": "Quantum Gases (cond-mat.quant-gas)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17602",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Biorthogonal Conformal Dynamics in Non-Hermitian Quantum Quenches",
+      "abstract_url": "https://arxiv.org/abs/2608.20156",
+      "abstract": "Global quenches at one-dimensional critical points admit a boundary conformal field theory (BCFT) description in which Euclidean strip correlators are analytically continued to real time. We formulate this construction for interacting non-Hermitian critical systems, where a right ket alone does not specify the dynamical readout and the left covector is part of the microscopic quench protocol. Independent left and right preparations flowing to the same conformal boundary define the two temporal boundaries of a strip with generally complex one-sided extrapolation parameters; linear and antilinear symmetry pairings are exploited to constrain this geometry. In the interacting Yang-Lee spin chain, statically calibrated boundary data determine the biorthogonal dynamics of the complete-character return amplitude, a primary one-point function, and a spatial correlator. The imaginary part of the linear-paired extrapolation parameter predicts the temporal center of an independently evolved antilinear-paired one-point function at the $10^{-3}$ relative level; the same preparation phase controls local phase evolution and the analytic-continuation path of boundary blocks. Further results test this formalism with a direct field-on quench, mixed left and right preparations, and a complex five-state Potts fixed point with complex primary dimensions. These results establish a BCFT framework for biorthogonal global quenches in interacting non-Hermitian critical systems, in which complex temporal-boundary data organize universal post-quench dynamics.",
+      "authors": [
+        "Yifan Liu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20156",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20156",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Interference-engineered shortcut to perfect state transfer",
+      "abstract_url": "https://arxiv.org/abs/2608.18794",
+      "abstract": "Achieving fast, high-fidelity state transfer is fundamental to scalable integrated photonics and quantum information processing. While adiabatic evolution provides inherent robustness against control and fabrication imperfections, its requirement for slow driving leads to impractically long propagation distances in photonic circuits. Existing acceleration strategies, such as shortcuts to adiabaticity (STA), can dramatically shorten evolution times but generally rely on non-native auxiliary couplings or delicate Hamiltonian engineering that are difficult to implement in practice. Here we introduce evolution-pause synthesis (EPS), an interference engineered shortcut protocol that achieves fast, near-perfect state transfer strictly within the native system Hamiltonian. It achieves this by treating transient excitations as coherent resources and canceling their accumulated amplitudes via strategically interleaved pauses. By decoupling relative dynamical phase accumulation from parameter variations, EPS steers open transition trajectories into a closed loop in complex amplitude space, enabling perfect state transfer without auxiliary fields or complex parameter detours. We demonstrate this mechanism in Landau-Zener dynamics and extend it to a multilevel STIRAP process, achieving an 11.8-fold acceleration over the adiabatic baseline. Further, we experimentally validate EPS on a silicon photonic platform, realizing high-fidelity state transfer in a $16\\,{\\mu}\\mathrm{m}$ footprint, a nearly tenfold reduction in device length compared with a $150\\,{\\mu}\\mathrm{m}$ adiabatic reference. EPS offers a general hardware-compatible framework for fast, practical coherent control across wave and quantum platforms.",
+      "authors": [
+        "Yichuan Zhang",
+        "Xuanyu Liu",
+        "Zemeng Lin",
+        "Wange Song",
+        "Shuang Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18794",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18794",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Hidden Variables in Quantum Mechanics: A Journey Into de Broglie-Bohm Pilot-Wave Theory",
+      "abstract_url": "https://arxiv.org/abs/2608.18829",
+      "abstract": "This work provides an introduction to the most influential hidden-variable interpretation of the quantum formalism, i.e., the de Broglie-Bohm pilot-wave theory. As the reader will see, the chapter offers a detailed discussion of the main formulations of the theory. Moreover, cogent topics such as the origin of the Born rule, the interpretation of probability, the nature of the wave function, the status of spin, as well as extensions of the pilot-wave approach beyond non-relativistic quantum mechanics will be examined. This essay, however, not only reviews existing relevant literature but also contributes new insights about (i) the existence of spin in the context of pilot-wave theory, and (ii) whether the latter framework is formally and conceptually simpler than standard quantum mechanics.",
+      "authors": [
+        "Andrea Oldofredi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18829",
+      "primary_subject": "History and Philosophy of Physics (physics.hist-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18829",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Lensing and enhanced single atom detection via a single-pixel nanostructure",
+      "abstract_url": "https://arxiv.org/abs/2608.20032",
+      "abstract": "We propose and demonstrate a general mechanism for nanoscale lensing based on the phase gradient imposed by a single nanostructure scattering light in its near-field. We verify this effect using an optical waveguide on a substrate, with single atoms serving as quantum probes that sample the near-field intensity through their fluorescence. This quantum probing technique provides a unique, non-destructive approach to characterizing focused optical fields and reveals a 4-fold enhancement in single atom detection efficiency. This work establishes on-chip nanostructures as a multi-functional quantum optics platform that can efficiently route photons, localize fields, and enhance atom-photon coupling, offering new opportunities for trapping and manipulating single atoms and realizing hybrid nanophotonic-atomic systems for quantum applications.",
+      "authors": [
+        "Ling-Xiao Wang",
+        "Lei Xu",
+        "Ai-Ping Liu",
+        "Guang-Jie Chen",
+        "Yuan-Hao Yang",
+        "Jia-Qi Wang",
+        "Xin-Biao Xu",
+        "Guang-Can Guo",
+        "Chang-Ling Zou",
+        "Guo-Yong Xiang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20032",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20032",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Branching (Almost) Everywhere And All at Once",
+      "abstract_url": "https://arxiv.org/abs/2608.18644",
+      "abstract": "It is sometimes said that a reason to prefer Everettian quantum mechanics is that it allows one to avoid the kind of spooky action at a distance that is a consequence of quantum entanglement according to other approaches. There is a straightforward argument to show EQM has this virtue, however some advocates argue that this requires we see branching as a local causal process. I explain this reasoning and then show why, given the way Everettians standardly conceive of worlds and branching as emergent phenomena, branching need not be viewed as a causal process for EQM to be relativistically local. Forthcoming in Local Quantum Mechanics, OUP 2026.",
+      "authors": [
+        "Alyssa Ney"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18644",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18644",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Nonlinear Drude weight of the one-dimensional Hubbard model",
+      "abstract_url": "https://arxiv.org/abs/2608.20269",
+      "abstract": "We investigate nonlinear Drude weights (NLDWs) in the one-dimensional repulsive Hubbard model by combining exact Bethe-ansatz calculations with low-energy effective field theory. At quarter filling, we first derive the strong-coupling expansion of the NLDWs and confirm it numerically over a wide range of interaction strength. We then compare the numerical results with the prediction of the Tomonaga-Luttinger liquid (TLL) description including irrelevant perturbations. While band-curvature corrections yield finite contributions to higher-order NLDWs, the Umklapp interaction predicts divergent NLDWs when the order $n$ of the Drude weight exceeds a threshold determined by the TLL parameter. In contrast, finite-size scaling of the exact Bethe-ansatz results indicates that all calculated NLDWs remain finite in the thermodynamic limit, revealing a discrepancy between the exact results and the predictions of the low-energy effective field theory. At half filling, we analyze the finite-size scaling of the NLDWs across the Mott metal-insulator transition. We derive their asymptotic behavior in the insulating phase and propose a hyperscaling ansatz for NLDWs near the critical point, which is verified numerically. Our results clarify the interaction dependence and critical scaling of nonlinear transport coefficients in the one-dimensional Hubbard model and highlight limitations of the conventional low-energy effective description for higher-order transport.",
+      "authors": [
+        "Tetsuya Iwasaki",
+        "Hosho Katsura"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20269",
+      "primary_subject": "Strongly Correlated Electrons (cond-mat.str-el)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20269",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Integer Linear Programming Decoder for Abelian and Non-Abelian Topological Codes",
+      "abstract_url": "https://arxiv.org/abs/2608.18512",
+      "abstract": "Topological orders (TOs) are widely used as quantum error-correcting codes, with anyon excitations serving as error syndromes. For certain Abelian TOs, decoding can be performed by independently matching particle-antiparticle pairs of each species. However, matching-based decoders cannot handle more general fusion rules in either Abelian or non-Abelian TOs, nor account for noise that correlates different anyon species. While clustering decoders are more broadly applicable, they typically neglect anyon data and fusion properties, leading to poor performance in practice. In this work, we introduce a fundamentally different decoder for arbitrary TOs based on integer linear programming (ILP). The ILP formulation linearizes the error-correction problem through the introduction of auxiliary variables and encodes fusion rules as linear constraints. Classical optimization then identifies the minimum-weight error configuration. As concrete examples, we determine error-correction thresholds for three TOs: the Abelian $\\mathbb{Z}_2$ TO under depolarizing noise, where charge and flux errors are correlated; the Abelian $\\mathbb{Z}_3$ TO, which does not admit a pairwise matching decoder; and the non-Abelian $D_4$ TO under noise channels that generate all anyon species. We demonstrate the versatility of the ILP decoder by showing a clear performance advantage over most existing decoders in all three cases. We further extend the method to incorporate noisy syndrome measurements and propose a just-in-time variant for continuous error correction. Our results establish ILP as a natural framework for handling correlated errors and general anyon fusion rules, and as a powerful and flexible general-purpose decoder for incoherent anyon noise in arbitrary TOs, with applications to fault-tolerant quantum computation.",
+      "authors": [
+        "Dian Jing",
+        "Aubrey Zhang",
+        "Liang Jiang",
+        "Ruben Verresen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18512",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18512",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Imaginary time evolution of a quantum system through analytic continuation from real-time quantum simulation",
+      "abstract_url": "https://arxiv.org/abs/2608.19943",
+      "abstract": "Though quantum computing naturally offers an advantage for simulations of real-time quantum systems, implementing Imaginary-Time Evolution (ITE) is comparatively more difficult. Nevertheless, quantum implementations of ITE are useful both in cases where classical implementations have associated sign problems, and also as an exact method of preparing eigenstates on quantum computers. In this work we present an algorithm to obtain ITE of a generic quantum Hamiltonian by performing analytic continuation of measured real-time correlation functions. We present simulations and demonstrations on IBM quantum hardware of 1D Fokker-Planck equations for classical diffusion process and imaginary-time evolution of integrated correlation functions in 1D quantum mechanical scattering as examples to demonstrate the effectiveness of the method.",
+      "authors": [
+        "Peng Guo",
+        "Anto Shibu",
+        "Joshua Lin",
+        "Yong Zhao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19943",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19943",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Distinct Modes of Quantum Information Transfer in Power-Law Long-Range Spin Networks",
+      "abstract_url": "https://arxiv.org/abs/2608.19057",
+      "abstract": "We identify different regimes of quantum state transfer in long-range coupled spin-$\\frac{1}{2}$ systems, where naturally occurring power-law interactions enable rapid, high-fidelity transfer with minimal engineering. Across a broad range of interaction profiles, from effectively nearest-neighbour coupling to Coulomb interactions, we show how long-range connectivity fundamentally reshapes the mechanisms underlying information propagation within such systems. For effectively short-range interactions, transfer follows familiar ballistic transfer dynamics: an initially localised excitation spreads across many eigenmodes concentrated within the approximately linear region of the spectrum, enabling robust wavepacket motion. In contrast, increasing long-distance interactions via lowering the power-law exponent $\\alpha$ ($\\alpha=1-2$) drives a striking transformation, where the initial state becomes confined to progressively fewer eigenmodes, ultimately reducing the dynamics to the coherent participation of only a few states corresponding to the highest eigenenergies. This spectral localization gives rise to emergent long-range oscillations between distant sites, revealing a distinct -- and faster -- transfer mechanism arising from the intrinsic structure of long-range quantum interactions rather than from full-system engineering pathways.",
+      "authors": [
+        "E.E. Marshall",
+        "C.C. Nelmes",
+        "T.J.G. Apollaro",
+        "T.P. Spiller",
+        "I. D'Amico"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19057",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19057",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "The ebbs and flows of quantum learning and sensing",
+      "abstract_url": "https://arxiv.org/abs/2608.20155",
+      "abstract": "What is the relation between subsystem quantum complexity and the emergence of computationally useful structure? We address this by studying a family of minimally tunable postvariational quantum circuits, and show how spectral nonflatness and metrological response directly control the ensemble-typical information processing power. This unveils an intermediate \"learning phase\" that precedes the onset of quantum chaos, characterized by pronounced nonflatness and sensitivity of readout states. The optimal information processing capacity improves with system size, while deep scrambling suppresses observable response. The results reveal how such features of random quantum dynamics can be viewed as computational resources for scalable nonlinear computation.",
+      "authors": [
+        "Matias Karjula",
+        "Teemu Ojanen",
+        "Tapio Ala-Nissila",
+        "Moein N. Ivaki"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20155",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20155",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Gauge-constrained Spinon Complexes Near Deconfined Quantum Criticality",
+      "abstract_url": "https://arxiv.org/abs/2608.17631",
+      "abstract": "Quantum magnets provide a microscopic platform for studying confinement and gauge-constrained structures mediated by emergent gauge fields. We investigate confined spinon complexes in the columnar valence-bond-solid (VBS) phase near deconfined quantum criticality using pinned-spin defects and quantum Monte Carlo simulations. The pinned spins act as static spinon sources with controlled positions, spin projections, and VBS vorticities, enabling measurement of defect energies and direct real-space visualization of the associated VBS domain-wall strings. For matched spinon-antispinon sources, the excitation energy saturates beyond a characteristic separation as one extended dipole reorganizes into two shorter neutral dipoles, providing energetic and real-space evidence of string breaking. We further show that domain-wall connectivity is governed by lattice-scale VBS phase offsets in addition to vorticity and spin-projection neutrality. Compatible multi-pin patterns generate connected four-spinon complexes and extended domain-wall networks that retain their global connectivity under local distortions. These results establish pinned-spin defects as a controlled tool for assembling and resolving multi-spinon structures and their confining strings in a VBS phase.",
+      "authors": [
+        "Zhi-Yao Ning",
+        "Xue-Feng Zhang",
+        "Naoki Kawashima",
+        "Jun Takahashi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17631",
+      "primary_subject": "Strongly Correlated Electrons (cond-mat.str-el)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17631",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Universal meson spectra near $(1+1)$-dimensional Ising criticality",
+      "abstract_url": "https://arxiv.org/abs/2608.20221",
+      "abstract": "Near $(1+1)$-dimensional [$(1+1)$D] Ising criticality, a magnetic perturbation induces confinement and produces a cascade of bound-state excitations known as mesons. Here we show these mesons share a universal mass scaling after independently rescaling the model-dependent microscopic couplings. The number of stable mesons is controlled by the lightest two-meson threshold, while the lightest-meson mass follows a continuous trajectory characterized by a single scaling parameter. Using Hamiltonian truncation method, we obtain the trajectory numerically in both Ising field theory and the near-critical mixed-field Ising chain (MFIC). Under the rescaling, the trajectory and stable-meson-count crossover windows of MFIC both collapse onto the field-theory results. To further demonstrate the above universal organization of the meson spectra, we consider a class of four-periodic spin-$1/2$ Heisenberg-Ising chains under transverse fields, whose parameter space contains a family of quantum Ising critical points. The Hamiltonian family includes effective spin models for the quasi-one-dimensional antiferromagnets Ba(Sr)Co$_2$V$_2$O$_8$. Using tensor-network calculations, we obtain the corresponding lightest-meson mass trajectory for BaCo$_2$V$_2$O$_8$ and find that it also collapse onto the same universal curve given by field-theory result. Our results suggest that the universal scaling structure of quantum Ising criticality extends into the nearby confining regime, governing the organization of the meson spectrum. They thereby provide a practical criterion for interpreting excitations of quasi-1D Ising-like magnets in mixed fields beyond $E_8$ integrability.",
+      "authors": [
+        "Xiao Wang",
+        "Jianda Wu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20221",
+      "primary_subject": "Strongly Correlated Electrons (cond-mat.str-el)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20221",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Optical poling of a quantum ferroelectric metal across the order-disorder phase transition",
+      "abstract_url": "https://arxiv.org/abs/2608.18427",
+      "abstract": "Electron-doped strontium titanate has emerged as a prototypical quantum ferroelectric metal. It provides a fertile ground to explore how ferroelectric instability intertwined with itinerant electrons creates quantum phenomena, including unconventional superconductivity. Despite extensive studies, the microscopic origin of the ferroelectric transition remains unsettled, with distinct interpretations based on displacive mechanism driven by soft mode and order-disorder alignment of local dipoles. In particular, the local dipoles form nanoscale, spatially heterogeneous clusters, termed polar nanoregions, posing a significant challenge for probing or manipulating them. Here, using rotational anisotropy second harmonic generation, a symmetry-resolved probe, we quantify the orientational statistics of polar nanoregions in dilute electron-doped Sr$_{0.95}$Ba$_{0.05}$Ti$_{1-x}$Nb$_x$O$_3$. By tracking the alignment and meltdown of polar nanoregions in thermal cycles, we unambiguously demonstrate the order-disorder nature of the ferroelectric transition. We further show that, above transition temperature, femtosecond optical fields enable deterministic control of otherwise disordered polar nanoregions, realizing reversible write and readout of polar textures on ultrafast timescales. Our findings provide new insight into ferroelectric instability and establish an all-optical route of controlling polar metal systems where conventional electrical approaches are not feasible.",
+      "authors": [
+        "Mohamed Kandil",
+        "Yasuhide Tomioka",
+        "Yafei Ren",
+        "Ryan Comes",
+        "Isao H. Inoue",
+        "Wencan Jin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18427",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18427",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "On the Expressive Power of the Transverse-Field Ising Model for Graph Learning",
+      "abstract_url": "https://arxiv.org/abs/2608.17750",
+      "abstract": "We study the quantum evolution induced by graph-indexed Ising Hamiltonians as a source of structural signal for graph learning. Graph automorphisms preserve symmetries of the Hamiltonian, and these symmetries constrain the quantum evolution in a way that turns time-dependent local measurements into informative probes of graph structure. Leveraging this idea, we introduce QDAGer, a quantum-inspired graph-pair Transformer that injects quantum-dynamical features from time series of node occupations and connected two-point correlators directly into the attention mechanism. We apply QDAGer to learning Graph Edit Distance (GED), an NP-hard similarity measure, using either a direct permutation-invariant embedding discrepancy or an alignment-based surrogate loss. Experiments on multiple GED benchmarks under different edit cost settings show that the proposed dynamical features provide a stronger inductive bias than classical structural alternatives under the same training protocol. In addition, we report ablations where the dynamical signal is replaced by standard random-walk and heat-kernel features while keeping the architecture fixed, highlighting that the gain comes from the injected dynamics rather than model capacity alone.",
+      "authors": [
+        "Mehdi Djellabi",
+        "Louis-Paul Henry"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17750",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17750",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Can Stochastic Clocks in FLRW Minisuperspace Prevent Dynamical Singularities?",
+      "abstract_url": "https://arxiv.org/abs/2608.19695",
+      "abstract": "We develop a stochastic extension of the Wheeler--DeWitt equation in FLRW minisuperspace and show that quantum backreaction can dynamically regulate the big bang singularity without imposing external boundary conditions. Using Laplace--Beltrami quantisation and an open-system treatment of coarse-grained graviton modes, we obtain a stochastic Hamiltonian evolution equation in which the diffusion coefficient takes the form $\\sigma(a)\\propto a^2$. This multiplicative noise vanishes at the origin and renders $a=0$ an entrance boundary in Feller's classification, leading to super-exponential suppression of the Laplace--Beltrami weighted stationary density and zero probability flux into the singular point. At large scale factor, the global behaviour depends on the cosmological sector: de Sitter and positive potential-dominated regimes exhibit power-law stationary tails, whereas confining potentials or negative effective cosmological constant lead to an entrance boundary at infinity and a globally normalizable steady state. Taken together, these results indicate that stochastic backreaction arising from semiclassical coarse-graining provides a consistent and dynamical mechanism for singularity avoidance in minisuperspace quantum cosmology.",
+      "authors": [
+        "Pradosh Keshav MV"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19695",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19695",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Kibble--Zurek Scaling in the Dicke Model at Mesoscopic Scales",
+      "abstract_url": "https://arxiv.org/abs/2608.20067",
+      "abstract": "The Dicke model is a paradigmatic setting for collective light-matter physics and the superradiant phase transition. Yet extracting the critical exponents is challenging at experimentally accessible mesoscopic sizes, due to the slow divergence of the correlation time under all-to-all coupling and a photon-loss-driven crossover to a distinct dissipative universality class. Here, we perform a large-$N$ analysis that identifies distinct coherent and dissipative fixed points for the closed and open Dicke models. We then develop a unified mesoscopic scaling framework that incorporates the leading irrelevant correction and, going beyond static and spectral probes, brings ramping dynamics under the same scaling description. It recovers the corresponding exponents, verifies Kibble-Zurek scaling, and clarifies how finite size, dissipation, and speed compete in the ramping dynamics. Our work thus establishes a unified framework for resolving static and dynamical critical scaling in closed and open quantum systems, with broader applicability to mesoscopic systems with long-range interactions.",
+      "authors": [
+        "Haowei Li",
+        "Hanteng Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20067",
+      "primary_subject": "Quantum Gases (cond-mat.quant-gas)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20067",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Boltzmann counting in Hilbert space",
+      "abstract_url": "https://arxiv.org/abs/2608.20136",
+      "abstract": "We introduce a geometric entropy for quantum preparations, defined as the logarithm of the Hilbert-space volume of pure states compatible with a given set of constraints. This construction extends Boltzmann's counting perspective to the quantum setting, where compatible states need not be orthogonal and the relevant notion of \"number of states\" is naturally replaced by a volume in state space. We analyze three classes of constraints: restriction to a subspace, fixed expectation values, and coarse-grained subsystem descriptions. For representative examples, including subspace projection, spin expectation values, partial trace, and an imperfect detector map, we obtain explicit scaling laws and closed-form expressions for the associated volumes. The resulting framework provides a geometric measure of quantum ignorance at the level of the preparation and complements entropy notions based on density matrices and coarse graining.",
+      "authors": [
+        "Raúl O. Vallejos",
+        "Isadora Veeren",
+        "Frederico Brito",
+        "Fernando de Melo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20136",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20136",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Statistical Mechanics of Non-Abelian Learnability Transitions",
+      "abstract_url": "https://arxiv.org/abs/2608.19325",
+      "abstract": "Monitored many-body quantum systems can undergo sharp learnability transitions characterized by how much information can be learned by the observer. When the dynamics conserves a non-Abelian charge, such as an $SU(2)$ spin, understanding how the observer learns the total charge remains an outstanding problem. Unlike the Abelian case, where charge measurements on distinct sites commute, the $SU(2)$-symmetric readouts are noncommuting fusion measurements, making learning a genuinely quantum inference problem. In this work, we propose a theory of $1+1d$ monitored quantum dynamics with $SU(2)$ symmetry, and show that it can be described by an effective replicated loop model comprised of a replica-pairing field and a diffusive ($z=2$) background sector that carries the $SU(2)$ charge and remains gapless throughout the phase diagram. Our theory predicts that the \"spin-sharpening'' and entanglement transitions coincide as a single transition. Ordering of the pairing field produces volume-law entanglement and hides the background sector from measurements, leading to a learning time of $t\\sim L^{3}$ for the total spin. When the pairing field disorders, the background sector alone gives logarithmic entanglement and a diffusive learning time $t\\sim L^{2}$. Our analysis is controlled by a large-loop-fugacity expansion.",
+      "authors": [
+        "Ruochen Ma",
+        "Romain Vasseur"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19325",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19325",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "A Zoology of Quantum Turing Patterns",
+      "abstract_url": "https://arxiv.org/abs/2608.20151",
+      "abstract": "We explore quantum Turing pattern zoology, where the same Lindblad equation supports a morphology atlas of stripes, spots, holes, labyrinths, and defects. The stable stripe species provides a quantitatively controlled case in which morphology and Gaussian witness loss separate parametrically. In particular, visible Turing stripes can remain after two Gaussian witness margins associated with the same $k_*$ mode cross zero in a completely positive Lindblad lattice. The witness thresholds on the exact shell fall as $\\mathcal{N}^{-1}$. The stripe nematic threshold tends to a nonzero value at fixed lattice size, time window, and morphology criterion. The ratio of the morphology threshold to either witness threshold therefore grows with $\\mathcal{N}$. Imaging and momentum-resolved covariance measurements probe these sectors separately.",
+      "authors": [
+        "Kazuki Ikeda"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20151",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20151",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Photogalvanic transport of nonreciprocal Cooper-pair fluctuations",
+      "abstract_url": "https://arxiv.org/abs/2608.20166",
+      "abstract": "We develop a theory of the nonlinear optical and transport responses of two-dimensional noncentrosymmetric superconductors in the fluctuation regime above the transition temperature, encompassing the photogalvanic effect, second-harmonic generation, and the photovoltaic Hall effect. In the vicinity of the transition these responses are strongly enhanced by preformed Cooper pairs, whose nonreciprocity enters the time-dependent Ginzburg-Landau description in two physically distinct ways: through thermodynamic Lifshitz invariants, which encode an asymmetric pair spectrum, and through kinetic Lifshitz invariants, which encode an asymmetric pair relaxation and are locked to the Langevin noise by the fluctuation-dissipation theorem. We derive generalized master formulas for the paraconductivity (Aslamazov-Larkin) and the quantum-interference (Maki-Thompson) channels of the nonlinear current, valid at arbitrary drive frequency and to linear order in the nonreciprocal perturbations, and reduce them to closed-form dimensionless functions. Circular polarization discriminates sharply between the mechanisms: for reciprocal momentum-structureless noise the Aslamazov-Larkin channel is polarization insensitive and its circular photogalvanic response vanishes for any pair spectrum, whereas the Maki-Thompson channel and the nonreciprocal noise support helicity-odd rectified currents, including a fluctuation photovoltaic Hall current flowing transverse to the strain axis. Applications to Rashba-type ($C_{3v}$) and Ising-type ($D_{3h}$) superconductors demonstrate how the point-group symmetry dictates the allowed vector structures of the nonlinear currents, and how polarization analysis together with the frequency and dephasing dependences can be used to separate the individual channels experimentally.",
+      "authors": [
+        "Joaquim Telles de Miranda",
+        "Alex Levchenko"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20166",
+      "primary_subject": "Superconductivity (cond-mat.supr-con)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20166",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Electromagnetic and Acoustic Fano Interference in Surface Acoustic Wave Resonators",
+      "abstract_url": "https://arxiv.org/abs/2608.18771",
+      "abstract": "Surface acoustic wave-based resonators are sensitive probes of condensed matter systems, as well as surface-selective sensors for chemistry and biology. Surface acoustic wave devices have also been integrated into hybrid quantum systems with qubit platforms for applications in quantum information processing and sensing. The sensitivity of piezoelectric surface wave-based resonators to investigate these various systems can be enhanced by optimizing the device architecture and electrical measurement techniques. Alternatively, tailoring the spectral symmetry, arising from interference effects, offers a promising route to further improve sensitivity. In this work, we demonstrate the simultaneous introduction of both electromagnetic and acoustic Fano interference to shape the spectral response of GHz-frequency surface acoustic wave resonators. By systematically modifying the acoustic reflectivity of the resonators, we are able to isolate and analyze each interference mechanism independently. The broad range of temperature operation, from ambient to cryogenic temperatures highlights the potential for both classical and quantum sensing applications.",
+      "authors": [
+        "P.K. Rath",
+        "J.M. Kitzman",
+        "M. Mesbah",
+        "C. Undershute",
+        "J. Pollanen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18771",
+      "primary_subject": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18771",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "The exact price of local realism in CHSH experiments: a measurement-dependence-detection trade-off surface, a moiré phase-locking mechanism that saturates it, and an unmeasured fringe in the fourfold coincidence sum",
+      "abstract_url": "https://arxiv.org/abs/2608.18886",
+      "abstract": "For local hidden-variable accounts of the CHSH experiment that are faithful -- reproducing the observed singles and coincidence rates and unbiased marginals of a polarization singlet with symmetric detector efficiency $\\eta_{\\rm eff}$ -- I determine the minimal measurement dependence $M$ (Hall's variational measure) needed to achieve a CHSH value $S$. Linear programming over all local strategies yields, to machine precision at 32 grid points, $M(S,\\eta_{\\rm eff})=\\max\\{0,\\eta_{\\rm eff}((S+2)\\eta_{\\rm eff}-4)/6\\}$, whose edges reproduce Hall's tight bound at $\\eta_{\\rm eff}=1$, the Garg-Mermin detection threshold, and the postselection ceiling $S=4/\\eta_{\\rm eff}-2$. The quantum point is certified exactly: $M(2\\sqrt{2},9/10)=(27\\sqrt{2}-33)/100$, with primal and dual certificates in $\\mathbb{Q}(\\sqrt{2})$ arithmetic. I solve the unique detection profile $D(m)=\\sqrt{m}\\,h(m)$ under which a deterministic sign model reproduces the singlet exactly, derive the $\\sqrt{m}$ edge law, and prove exact quantum correlations and angle-independent coincidence rates jointly impossible for any pure-detection model of this class. Surviving local accounts trade off measurement dependence against a $\\cos 4(a-b)$ modulation of the fourfold coincidence sum, of relative amplitude up to 12.4%, which vanishes identically at the CHSH angles and appears never to have been bounded below 1%. A settings-torus protocol reaches $5\\sigma$ sensitivity at 0.1% within hours: a flat result forces $M\\gtrsim 95\\%$ of Hall's floor; a fringe would contradict the flat-rate prediction of quantum mechanics. Finally I exhibit a local mechanism -- moire phase locking -- with deterministic phase evolution and all randomness quenched in frozen lattice offsets and flight times, which attains the certified floor exactly at $\\eta_{\\rm eff}=1$ (10% uniform fidelity); its softening of the correlation extremes is a falsifiable fingerprint.",
+      "authors": [
+        "Aaron Alai"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18886",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18886",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Holographic Bit Threads from String-Diagrammatic Quantum Information Flow",
+      "abstract_url": "https://arxiv.org/abs/2608.19428",
+      "abstract": "Bit threads, arising as the convex dual of the minimal-surface formula for holographic entanglement entropy, are line-like structures with nontrivial bulk trajectories. Their physical picture has long been associated with Bell-pair interpretations, yet the meaning of their detailed trajectories, particularly their nonuniqueness, remains unclear. We propose to apply Coecke's notion of quantum information flow (QIF) in protocol-network geometry, developed within categorical quantum mechanics, to a holographic setup, and show that its trajectories within the discrete holographic bulk---the tensor network---obey the divergence-free and density-bound conditions of bit threads. From this process-centered perspective, bit-thread nonuniqueness becomes natural: for a given resource state, different protocols realizing the same distillation task can give rise to different QIF trajectories. We further analyze stabilizer-type holographic tensor networks using ZX string diagrams and show that QIF trajectories can probe finer entanglement structure beyond the level captured by entanglement entropy.",
+      "authors": [
+        "Yi-Yu Lin",
+        "Song Cheng"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19428",
+      "primary_subject": "High Energy Physics - Theory (hep-th)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19428",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Learning Potts Models and $Z_3$ Toric Codes: Higher and Ordinary Nishimori Criticality",
+      "abstract_url": "https://arxiv.org/abs/2608.20268",
+      "abstract": "Motivated by a previous Ising study, we identify a ${\\it higher}$ Nishimori line in the learning phase diagram of the $2D$ $q$-state Potts model $(2 < q\\leq 4)$ under bond-energy measurements. This ${\\it higher}$ Nishimori line meets the critical temperature line of the Potts model, in a ${\\it higher}$ Nishimori critical point -- a tricritical point at finite inference strength that separates a paramagnetic, a ferromagnetic and a 'spin-glass' phase. With analytical tools, we discuss the general structure of the rich phase diagram, which contains two unstable and three stable fixed points, and obtain a number of exact results for universal quantities, including the decay exponent of the Edwards-Anderson correlator, using a Gaussian measurement protocol which allows for exact calculations. Using extensive numerical tools, we confirm these statements for a generic, discrete $q$-state measurement protocol and determine precise numerical estimates for the location of higher and ordinary Nishimori critical points as well as RG flows between the various fixed points. We also discuss the Casimir effective central charges of the critical points in the learning phase diagram, and their monotonic ${\\it decrease}$ along measurement-induced RG flows, as established non-perturbatively by the c-effective theorem and its extensions, and contrast it to the monotonic increase along the corresponding RG flows in the random-bond Potts model. Finally, we discuss a general argument based on ${\\it Elitzur's \\; theorem}$ that establishes stability of the ordinary Nishimori critical points in their respective learning phase diagrams. Equivalently, our results describe a monitored deformed $\\mathbb{Z}_q$ toric code where the tricritical ${\\it higher}$ Nishimori point is an 'information' critical point that separates stable quantum, classical, and no memory phases.",
+      "authors": [
+        "Rushikesh A. Patil",
+        "Malte Pütz",
+        "Rohit Mukherjee",
+        "Guo-Yi Zhu",
+        "Simon Trebst",
+        "Andreas W. W. Ludwig"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20268",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20268",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Single-atom detection with a quantum-controlled mechanical oscillator",
+      "abstract_url": "https://arxiv.org/abs/2608.17656",
+      "abstract": "Using supersonic expansion, we create a time-gated, directional beam of Xe atoms with a narrow momentum distribution and detect their collisions with a levitated nanosphere cooled to its quantum ground state. We observe individual momentum kicks below 50 keV/c with 96% confidence and distinguish directional momentum transfer from the atomic beam against the background of thermal collisions. Our experiments constitute a first step toward the exploration of distance-dependent short-range interactions between atoms and levitated systems, as well as toward the use of levitated platforms for impulsive force sensing in previously unexplored parameter regimes.",
+      "authors": [
+        "Maxime Perdriat",
+        "Maciej Dziewiecki",
+        "Josef-Anton Agner",
+        "Massimiliano Rossi",
+        "Frederic Merkt",
+        "Martin Frimmer",
+        "Lukas Novotny"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17656",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17656",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Subsystem Symmetries and Fracton Models in Quantum Error Correction",
+      "abstract_url": "https://arxiv.org/abs/2608.18961",
+      "abstract": "Constructing new quantum codes and understanding their error resilience are central challenges in the development of robust quantum memories. Topological codes are particularly promising due to their favorable error-correcting properties and their connections to phases of matter in many-body physics. In this thesis, we explore the interplay between classical Ising models and quantum error correction through subsystem symmetries, fracton topological order, and Kramers-Wannier-type duality. We study two three-dimensional classical self-dual Ising models with subsystem symmetries, the Tetrahedral Ising model and the Fractal Ising model, investigating their thermal behavior, their relation to fracton phases through subsystem-symmetry gauging, and the properties of the resulting fracton codes. Using a statistical-mechanical mapping, we determine the optimal code-capacity threshold of the Checkerboard code to be $0.107(3)$, which saturates the theoretical limit for CSS codes and represents the highest optimal error threshold among known three-dimensional codes. We relate this saturation to a generalized entropy relation for classical spin models satisfying a Kramers-Wannier-type duality, and argue how this prediction extends to CSS codes with zero encoding rate whose $X$- and $Z$-noise models map to classically dual spin models. These findings establish fracton codes as highly resilient candidates for quantum memories and demonstrate the power of the statistical-mechanical framework, together with its duality predictions, in analyzing and constructing robust quantum error-correcting codes.",
+      "authors": [
+        "Giovanni Canossa"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18961",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18961",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Embedding Paired Free-Fermion Gaussian States into Gutzwiller-Projected Bardeen--Cooper--Schrieffer Wave Functions",
+      "abstract_url": "https://arxiv.org/abs/2608.18168",
+      "abstract": "Gutzwiller-projected Bardeen--Cooper--Schrieffer (BCS) wave functions of Abrikosov fermions are widely used to describe quantum many-body states. Taking the one-dimensional transverse-field Ising model as an example, we exactly embed any even-parity spinless fermionic Gaussian state representable as a paired exponential in the chosen particle basis into a projected BCS state of spinful Abrikosov fermions. The construction provides controlled initial states for variational Monte Carlo studies of nonintegrable models.",
+      "authors": [
+        "Ryui Kaneko"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18168",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18168",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Quantum Processes under Epistemic Constraints",
+      "abstract_url": "https://arxiv.org/abs/2608.18159",
+      "abstract": "This doctoral dissertation on the foundations of quantum theory isolates and then formalizes a physically relevant concept that I have called \"Epistemic Constraint.\" Here, epistemic constraints are the definite, intersubjectively agreeable, ordinary-language conditions under which experiments are described. The usual formulation of the quantum measurement problem, which I call the Schrodingerian measurement problem, has the structure of an anomaly: if we take quantum theory at face value, we expect no definite values, and yet we see definite values in experiments. The responses to this problem have been either to solve it or to dissolve it. These responses, which have taken the form of interpretation, modification, or reconstruction of quantum mechanics, seek either to derive (conceptually or mathematically) epistemic constraints from within quantum mechanics or suitable modifications of it, as is the case with certain interpretations and modifications, or to posit the epistemic constraint, or parts of it, as a primitive assumption with the goal of deriving quantum mechanics, as is the case in some reconstruction programs. In contrast to the Schrodingerian measurement problem, which had the structure of an anomaly, this dissertation develops the Bohrian Program, which (for lack of a better comparison) has a structure similar to the problem historically associated with Euclid's fifth postulate. It seeks to keep epistemic constraints as primitive in an onto-epistemic sense. It then seeks new physical conclusions from the joint consideration of quantum mechanics and epistemic constraints, without seeking to derive one from the other. Among other results, this leads to a notion of the probability of instantiability of the Born Rule that specifies when to apply the Born Rule and when to apply a unitary transformation to a quantum state.",
+      "authors": [
+        "Varun Immanuel"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18159",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18159",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "State convertibility and fluctuation theorems from a dynamical reference: majorization meets martingales",
+      "abstract_url": "https://arxiv.org/abs/2608.19391",
+      "abstract": "State convertibility represents a fundamental concept used to determine whether a transformation is possible given a specific set of resources. Within the field of Thermodynamics, where physical process are required to preserve a reference state typically in microcanonical or canonical form, this translates into the notions of majorization and thermo-majorization ---criteria that require constructing and comparing state-dependent Lorenz curves. In this work, we firstly unify and extend these notions to an arbitrary and possibly time-dependent reference distribution $g(t)$, introducing the concept of $g(t)$-majorization; we then introduce a dual picture whereby state convertibility is turned into a one-dimensional convex-order problem, which allows us to demonstrate that a transition is admissible if and only if the associated real-valued distributions of relative populations $ k_j(t)/g_j(t)$ are connected by a martingale. Building on it, we then derive an exact fluctuation theorem for a reference-relative entropy production whose average violation certifies, through a $\\chi^{2}$-divergence bound, the mismatch between an assumed and the true reference evolution---a model-independent diagnostic that requires no independent characterization of the latter and turns an observed breakdown of the fluctuation relation into a certified lower bound on the reference error.",
+      "authors": [
+        "Davide Cugini",
+        "Giacomo Guarnieri"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19391",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19391",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Exact Matching-Polynomial Solution of the Periodic Baxter-Fendley $Z_N$ Clock Chain",
+      "abstract_url": "https://arxiv.org/abs/2608.18633",
+      "abstract": "The periodic non-Hermitian Baxter-Fendley $Z_N$ clock chain has lacked a complete finite-size spectral solution, whereas its open-chain counterpart admits a solution in terms of independent quasienergies. For the periodic model we show that the operator-valued matching polynomial associated with its cyclic Weyl algebra simultaneously generates a set of conserved quantities, including the Hamiltonian, and realizes a cyclic $\\tau^{(2)}$ Yang-Baxter transfer matrix. Root-of-unity closure yields a finite system of polynomial spectral equations in each charge sector, which reproduces the complete finite-size energy spectrum counted with algebraic multiplicity. As a first application of this result, we show that Newton continuation of these equations provides a practical numerical route to the periodic ground-state energy without enumerating the full spectrum. For homogeneous chains the thermodynamic seam response yields a criterion for boundary-induced criticality; for $N=3$ it predicts two reciprocal critical couplings with singular ground-state curvature, in contrast to the single self-dual open boundary critical point.",
+      "authors": [
+        "Yuguan Li",
+        "D. C. Liu",
+        "Murray T. Batchelor"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18633",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18633",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Good Stabilizer Codes from Shallow Clifford Circuits with Random Matchings",
+      "abstract_url": "https://arxiv.org/abs/2608.18536",
+      "abstract": "Encoding quantum information with low circuit overhead is a fundamental challenge in fault-tolerant quantum computation. Random circuits provide a natural mechanism for rapidly spreading logical information through simple gates applied in parallel. Brown and Fawzi showed that random Clifford circuits on two-qubit Clifford gates provide such encoders that achieve the quantum Gilbert-Varshamov rate-distance tradeoff with depth $O(\\log^3 n)$. We show that the same asymptotic tradeoff is attained in optimal $O(\\log n)$ depth under a gate distribution with a more restricted support. For every fixed $\\delta>0$ and sufficiently large $n$, if $\\frac kn < 1 - H(\\frac{d}{n}) - \\frac{d}{n}\\log_2 3 - \\delta$, we can construct random circuits of depth $O(\\log n)$ which define, with high probability, an $[n,k]$ stabilizer code of distance at least $d+1$, which matches the $\\Omega(\\log n)$ light-cone lower bound for linear distance encoders. Our ensemble employs a random matching circuit architecture consisting of $T$ independent permutation-invariant layers. In each layer, the qubits are paired up by a uniformly random perfect matching, and a random independent two-qubit Clifford gate is applied to each pair. The gate distribution need not be uniform over, or even have full support on, the two-qubit Clifford group; rather, we allow for very general distributions on Clifford gates satisfying three regularity conditions. In particular, the construction can be implemented using $n/2$ CNOT gates on randomly matched pairs in each layer, with parallel one-qubit Clifford twirls. These regularity conditions allow us to reduce the second-moment dynamics of our random circuits to a reversible Markov chain on binary support strings. We establish logarithmic hitting-time bounds for this Markov chain and comparisons of its stationary distribution to prove the coding properties of the circuits.",
+      "authors": [
+        "Emile Anand",
+        "Elia Gorokhovsky",
+        "Jennifer Hritz",
+        "Jingtong Sun"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18536",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18536",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Reinforcement LearningtoHarness Approximation Errors for Long-Time QuantumSimulation",
+      "abstract_url": "https://arxiv.org/abs/2608.20139",
+      "abstract": "Accurate digital quantum simulation at long times is limited by the accumulation of errors inherent to approximate simulation. Here we introduce RL-Trotter, a reinforcement-learning framework that treats unavoidable approximation errors as resources for error correction rather than merely imperfections to suppress. We show that low-dimensional information from conservation laws, such as the energy and energy variance, provides a sufficient learning signal to guide the agent, which learns to adapt a single scalar---the next Trotter step size---without access to the target wave function. By optimizing the entire long-time evolution rather than individual steps, RL-Trotter discovers self-correcting sequences in which later errors compensate for those accumulated earlier, increasing the accuracy of the long-time dynamics. The learned policies are intrinsically robust to measurement noise, substantially reducing measurement overhead. They also generalize to previously unseen, physically similar initial states and transfer from small, classically simulable systems to systems an order of magnitude larger. This enables a practical protocol based on classical pretraining followed by direct deployment or limited fine-tuning on quantum hardware. Our results establish a broader perspective for quantum algorithms: errors in approximate evolution can be orchestrated into resources for accurate and resource-efficient quantum dynamics.",
+      "authors": [
+        "Yu-Bo Shi",
+        "Markus Heyl",
+        "Roderich Moessner",
+        "Marin Bukov",
+        "Hongzheng Zhao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20139",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20139",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Entropic Rigidity in Quantum Memories: How Geometry and Algebra Control the Onset of Degeneracy Corrections",
+      "abstract_url": "https://arxiv.org/abs/2608.18420",
+      "abstract": "Maximum-probability (MP) decoding selects the most probable microscopic error, whereas degenerate maximum-likelihood (MLD) decoding includes the configurational entropy of an entire logical sector. Using code-capacity Pauli noise to isolate rigidity intrinsic to the code, we determine the first physical error weight $m$ at which their logical winner sets become disjoint, even under optimal MP tie resolution. Code distance imposes the universal bound $m\\geq h=\\lceil d/2\\rceil$. We define the entropic rigidity depth $r$ through $m=h+r$ and certify a three-level hierarchy: $r=0$ for planar surface codes and two concatenated families, $r=1$ for odd-distance square toric codes and the Gross $[[144,12,12]]$ quantum low-density-parity-check code, and $r=2$ for a separable family with hypergraph product and bivariate bicycle descriptions. The onset fixes the leading operational failure gap, proportional to the $m$th power of the physical noise strength. Geometry and algebra therefore provide quantifiable controls of configurational entropy and an exact benchmark for low-noise decoder selection.",
+      "authors": [
+        "Yixin Zhao",
+        "Fei Yan"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18420",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18420",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "The Decoherence Exponent: Stable Phase Noise and Constraints on Objective State Reduction",
+      "abstract_url": "https://arxiv.org/abs/2608.18335",
+      "abstract": "Let L_u L u be a symmetric Levy process representing an unobserved phase lift, coupling to a quantum system via charge Q Q . Averaging e^{iL_uQ} e i L u Q gives a completely positive dephasing semigroup. If the characteristic exponent lacks an intrinsic charge scale, the Levy-Khintchine theorem forces \\eta(\\xi)=D | \\xi |^{\\alpha} η ( ξ ) = D | ξ | α ( 0<\\alpha\\le2 0 < α ≤ 2 ), so coherences decay at \\Gamma_{ab}=D | q_a-q_b |^{\\alpha} Γ a b = D | q a − q b | α . For integer charge differences, the process descends to the wrapped variable \\Theta_u=L_u\\bmod 2\\pi ; for real charges, the lift is the relevant phase. Schoenberg's theorem ensures complete positivity for any finite real spectrum when 0<\\alpha\\le2 , while \\alpha>2 yields an analytic obstruction. This boundary is exact, verified numerically here. A Gaussian integrated phase gives quadratic charge dependence, though colored Gaussian noise need not yield a Markov semigroup. Two idealized non-Gaussian mechanisms are analyzed: inverse-power Poisson shot noise ( \\alpha=d/p ) and Bochner subordination of Brownian phase by an \\alpha/2 -stable clock. For a bounded reduction walk, we prove Born probabilities for every symmetric bounded proposal law. Simulations of truncated stable laws ( \\alpha=0.5,1,1.5,2 ) confirm this law-independence. In continuous time, \\alpha -stable drivers fail to reduce: the exact-flow (Marcus) equation oscillates, and the naive Ito jump equation fails to preserve state. For Gaussian white noise, the Itô model collapses to Born probabilities, whereas the exact-flow (Stratonovich) model does not collapse without a threshold and yields non-Born exit probabilities. The quadratic case recovers Milburn's small-step limit, not his exact Poisson dynamics. Finally, a bi-temporal geometry is examined as a possible compact phase source, but closed timelike curves, nonunitary evolution, and an unstable mode tower prevent a consistent field-theoretic realization.",
+      "authors": [
+        "Milen V. Velev",
+        "Ivo D. Dinov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18335",
+      "primary_subject": "Mathematical Physics (math-ph)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18335",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Quantum-mechanical wave functions in singular potentials: linear and nonlinear states",
+      "abstract_url": "https://arxiv.org/abs/2608.20282",
+      "abstract": "It is known that the attractive singular inverse-square potential gives rise to the critical quantum collapse in the framework of the three-dimensional (3D) linear Schroedinger equation. This article summarizes theoretical results which demonstrate suppression of the collapse, caused by this singular potential, and the creation of the otherwise missing ground state (GS) in a 3D gas of bosonic particles, carrying an electric dipole moment, which are pulled to the central electric charge, with repulsive contact interactions between the particles. In the mean-field approximation, the repulsive interactions are represented by the cubic term in the respective Gross-Pitaevskii (GP) equation. In addition to the GS, excited states with angular momentum are briefly considered too. Another topic considered in the article is 1D and 2D bound states in the linear Schroedinger and GP equations with the repulsive potential, which demonstrates a singularity at r --> infinity. A very recent result is that such a potential, growing faster than the negative harmonic-oscillator potential, produces a full spectrum of counter-intuitive normalizable (localized) bound states. The article puts forward perspectives for further studies of linear and nonlinear bound states existing under the action of the potentials with the singularity at r --> 0 or r --> infinity.",
+      "authors": [
+        "Hidetsugu Sakaguchi",
+        "Boris A. Malomed"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20282",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20282",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    },
+    {
+      "title": "Dynamical one-from-many quantum metrology: Sum rule and matrix-free precision bound",
+      "abstract_url": "https://arxiv.org/abs/2608.19988",
+      "abstract": "Practical quantum single-parameter estimation is rarely a pristine task; it almost invariably involves nuisance parameters, casting it as a one-from-many problem. Existing approaches to this problem rely on multi-parameter metrology, reducing the matrix quantum Cramér-Rao bound to obtain scalar quantum precision limits. However, these methods are often hampered by the demanding inversion of the quantum Fisher information (QFI) matrix and the requisite choice of a weight matrix, and they break down when the QFI matrix becomes singular. Here, we show that for dynamical one-from-many estimation, a previously overlooked sum rule connecting the QFI about all model parameters to the QFI about time necessitates including the latter to consider an augmented QFI matrix while simultaneously rendering it inherently singular--precisely the scenario where conventional approaches fail. To meet this challenge, we derive a tight, matrix-free quantum precision bound that involves only scalar quantities, offers broad applicability, and subsumes existing results as special cases. Validated in both unitary and noisy settings, our findings provide a refined operational framework for practical quantum single-parameter metrology.",
+      "authors": [
+        "Ziyu Xie",
+        "Junjie Liu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19988",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19988",
+      "input": {
+        "url": "https://arxiv.org/search/?query=quantum%20mechanics&searchtype=all"
+      }
+    }
+  ]
+}

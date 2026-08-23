@@ -1,0 +1,56 @@
+{
+  "runId": "run_20260823103441_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "quantum mechanics",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=quantum%20mechanics",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:34:41.096Z",
+  "rowCount": 1,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "empty_result",
+        "severity": "error",
+        "field": null,
+        "message": "The run returned 1 rows, below the contract floor of 5.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 1,
+          "totalRows": 1,
+          "observed": "1 rows",
+          "expected": ">= 5 rows"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 1,
+      "fillRates": {
+        "title": 0,
+        "url": 0,
+        "authors": 0,
+        "licence": 0,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0,
+        "url": 0,
+        "authors": 0,
+        "licence": 0,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": "The Project Gutenberg scraper is producing bad output. Fix the extraction so the checks below pass. 1) The run returns 1 rows (expected >= 5 rows). The selector that locates result items on the listing page no longer matches — re-locate the repeating item container and re-extract every field from it.",
+  "rows": [
+    {
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=quantum%20mechanics"
+      },
+      "error": "No ebooks found in search results",
+      "error_code": "dead_page"
+    }
+  ]
+}

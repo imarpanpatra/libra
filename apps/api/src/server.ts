@@ -58,14 +58,22 @@ export function createServer(config: Config, store: CollectionStore): express.Ex
         operator: source.operator,
         rungs: source.rungs,
         collectorId: source.scraper.collector_id,
+        fixture: source.fixture,
         eligibility: source.eligibility,
       })),
       excluded: store.registry.excluded,
     });
   });
 
+  /**
+   * Topics offered to a visitor.
+   *
+   * Deliberately the climbable set rather than every topic collected: the test
+   * fixture's `books` and `books-constant` are page states, not subjects. They
+   * stay in `/api/health`'s count and on the reliability console.
+   */
   app.get('/api/topics', (_request, response) => {
-    response.json({ topics: store.topics() });
+    response.json({ topics: store.climbableTopics() });
   });
 
   app.get('/api/ladder', (request, response) => {
@@ -82,7 +90,7 @@ export function createServer(config: Config, store: CollectionStore): express.Ex
     // something uncollected is offered a way forward instead of five empty
     // rungs. Collection is never triggered by a web request — see the note on
     // `createServer` — so the client has no way to ask for one.
-    response.json({ ...store.ladder(raw, CURRENT_YEAR), availableTopics: store.topics() });
+    response.json({ ...store.ladder(raw, CURRENT_YEAR), availableTopics: store.climbableTopics() });
   });
 
   /** Collector health for the reliability console. */

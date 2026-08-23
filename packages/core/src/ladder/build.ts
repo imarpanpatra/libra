@@ -179,6 +179,7 @@ export function buildLadder(
   currentYear: number,
 ): Ladder {
   const perRung = options.perRung ?? 3;
+  const needle = options.topic.trim().toLowerCase();
   const byRung = new Map<Rung, Resource[]>(RUNGS.map((rung) => [rung, []]));
 
   for (const resource of resources) {
@@ -190,8 +191,17 @@ export function buildLadder(
       // Topic overlap is a gate, not a score component. A resource about
       // something else entirely still earns points for a clean licence and a
       // recent year, so filtering on the total would let it through.
+      //
+      // A resource collected *for* this topic passes without needing to say so
+      // in its own text. The collector was asked the question, so the answer is
+      // on topic by construction — and requiring the word as well threw away
+      // almost everything from the sources that return no summary. Five topics
+      // sat at one filled rung out of five for this reason, and a PLOS paper
+      // titled "Genomic regions of current low hybridisation" was excluded from
+      // the genetics ladder for not containing the word "genetics".
       .filter(
         (resource) =>
+          resource.provenance.topic.trim().toLowerCase() === needle ||
           relevance(options.topic, resource.title) > 0 ||
           relevance(options.topic, resource.summary) > 0,
       )

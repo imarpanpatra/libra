@@ -1,0 +1,601 @@
+{
+  "runId": "run_20260823115844_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "genetics",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=genetics",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:58:44.626Z",
+  "rowCount": 25,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "pass",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "authors",
+        "message": "25 of 25 rows hold a 'authors' that is not a valid string[].",
+        "evidence": {
+          "samples": [
+            "Morgan, Thomas Hunt, 1866-1945",
+            "Schenk, Samuel Leopold, 1840-1902",
+            "Knight, Melvin M. (Melvin Moses), 1887-1981 Blanchard, Phyl…"
+          ],
+          "affectedRows": 25,
+          "totalRows": 25,
+          "observed": "25 invalid values",
+          "expected": "every value a valid string[]"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 25,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0.04,
+        "url": 0.04,
+        "authors": 0.36,
+        "licence": 1,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "book_title": "The genetic and the operative evidence relating to secondary sexual characters",
+      "book_url": "https://www.gutenberg.org/ebooks/57460",
+      "author": "Morgan, Thomas Hunt, 1866-1945",
+      "release_date": "2018-07-07T00:00:00.000Z",
+      "subjects": [
+        "Poultry",
+        "Sex (Biology)",
+        "Genetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/57460",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Schenk's Theory: The Determination of Sex by Samuel Leopold Schenk",
+      "book_url": "https://www.gutenberg.org/ebooks/47185",
+      "author": "Schenk, Samuel Leopold, 1840-1902",
+      "release_date": "2014-10-24T00:00:00.000Z",
+      "subjects": [
+        "Sex determination, Genetic",
+        "Sex preselection"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/47185",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Taboo and genetics : A study of the biological, sociological and psychological…",
+      "book_url": "https://www.gutenberg.org/ebooks/14325",
+      "author": "Knight, Melvin M. (Melvin Moses), 1887-1981 Blanchard, Phyllis, 1895-1986 Peters, Iva Lowther, 1876-1961",
+      "release_date": "2004-12-11T00:00:00.000Z",
+      "subjects": [
+        "Women",
+        "Sex (Psychology)",
+        "Taboo",
+        "Sex (Biology)"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology",
+        "Archaeology & Anthropology",
+        "Psychiatry/Psychology",
+        "Gender & Sexuality Studies",
+        "Sociology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/14325",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Problems of Genetics by William Bateson",
+      "book_url": "https://www.gutenberg.org/ebooks/44582",
+      "author": "Bateson, William, 1861-1926",
+      "release_date": "2014-01-04T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Variation (Biology)",
+        "Genetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/44582",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Versuche über Pflanzenhybriden by Gregor Mendel",
+      "book_url": "https://www.gutenberg.org/ebooks/40854",
+      "author": "Mendel, Gregor, 1822-1884",
+      "release_date": "2012-09-24T00:00:00.000Z",
+      "subjects": [
+        "Plant hybridization",
+        "Plant genetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "DE Sachbuch",
+        "Science - Biology"
+      ],
+      "language": "German",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/40854",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Some possible bearings of genetics on pathology by Thomas Hunt Morgan",
+      "book_url": "https://www.gutenberg.org/ebooks/71234",
+      "author": "Morgan, Thomas Hunt, 1866-1945",
+      "release_date": "2023-07-20T00:00:00.000Z",
+      "subjects": [
+        "Heredity",
+        "Diseases -- Causes and theories of causation",
+        "Pathology",
+        "Genetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology",
+        "Health & Medicine"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/71234",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Memoirs of the Court of Marie Antoinette, Queen of France, Volume 5 by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/3888",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2004-12-04T00:00:00.000Z",
+      "subjects": [
+        "France -- Court and courtiers",
+        "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "History - Other",
+        "History - European",
+        "History - Modern (1750+)",
+        "History - Royalty"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3888",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Grundriß der menschlichen Erblichkeitslehre und Rassenhygiene (2/2) by Fritz Lenz",
+      "book_url": "https://www.gutenberg.org/ebooks/49775",
+      "author": "Lenz, Fritz, 1887-1976",
+      "release_date": "2015-08-24T00:00:00.000Z",
+      "subjects": [
+        "Human genetics",
+        "Ethnology",
+        "Eugenics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "German",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/49775",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Memoirs of the Court of Marie Antoinette, Queen of France, Volume 7 by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/3890",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2004-12-04T00:00:00.000Z",
+      "subjects": [
+        "France -- Court and courtiers",
+        "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "History - European",
+        "History - Modern (1750+)",
+        "History - Royalty"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3890",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Essays Upon Heredity and Kindred Biological Problems by August Weismann",
+      "book_url": "https://www.gutenberg.org/ebooks/48132",
+      "author": "Weismann, August, 1834-1914",
+      "release_date": "2015-02-01T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Reproduction",
+        "Genetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/48132",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Memoirs of the Court of Marie Antoinette, Queen of France, Complete by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/3891",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2004-08-25T00:00:00.000Z",
+      "subjects": [
+        "France -- Court and courtiers",
+        "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "French Literature",
+        "History - European",
+        "History - Modern (1750+)",
+        "History - Royalty"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3891",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Body-build and its inheritance by Charles Benedict Davenport",
+      "book_url": "https://www.gutenberg.org/ebooks/78107",
+      "author": "Davenport, Charles Benedict, 1866-1944",
+      "release_date": "2026-03-04T00:00:00.000Z",
+      "subjects": [
+        "Heredity",
+        "Human anatomy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/78107",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "A doctor enjoys Sherlock Holmes by Edward J. Van Liere",
+      "book_url": "https://www.gutenberg.org/ebooks/75869",
+      "author": "Van Liere, Edward J. (Edward Jerald), 1895-1979",
+      "release_date": "2025-04-15T00:00:00.000Z",
+      "subjects": [
+        "American essays -- 20th century",
+        "Doyle, Arthur Conan, 1859-1930 -- Characters",
+        "Holmes, Sherlock (Fictitious character)",
+        "Detective and mystery stories, English -- History and criticism",
+        "Private investigators in literature"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Essays, Letters & Speeches"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/75869",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "The Methods and Scope of Genetics by William Bateson",
+      "book_url": "https://www.gutenberg.org/ebooks/52312",
+      "author": "Bateson, William, 1861-1926",
+      "release_date": "2016-06-12T00:00:00.000Z",
+      "subjects": [
+        "Heredity",
+        "Genetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/52312",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Quotes and Images From Memoirs of Marie Antoinette by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/7558",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2005-02-01T00:00:00.000Z",
+      "subjects": [
+        "Quotations"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "History - European",
+        "History - Royalty"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/7558",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Memoirs of the Court of Marie Antoinette, Queen of France, Volume 4 by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/3887",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2004-12-04T00:00:00.000Z",
+      "subjects": [
+        "France -- Court and courtiers",
+        "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "French Literature",
+        "History - European",
+        "History - Modern (1750+)",
+        "History - Royalty"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3887",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "The Biological Problem of To-day: Preformation Or Epigenesis? by Oscar Hertwig",
+      "book_url": "https://www.gutenberg.org/ebooks/37221",
+      "author": "Hertwig, Oscar, 1849-1922",
+      "release_date": "2011-08-27T00:00:00.000Z",
+      "subjects": [
+        "Developmental biology",
+        "Embryology",
+        "Genetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/37221",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Memoirs of the Court of Marie Antoinette, Queen of France, Volume 2 by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/3885",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2004-04-12T00:00:00.000Z",
+      "subjects": [
+        "France -- Court and courtiers",
+        "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "History - European",
+        "History - Royalty"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3885",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Anomalies and Curiosities of Medicine by George M. Gould and Walter L. Pyle",
+      "book_url": "https://www.gutenberg.org/ebooks/747",
+      "author": "Gould, George M. (George Milbrey), 1848-1922 Pyle, Walter L. (Walter Lytle), 1871-1921",
+      "release_date": "1996-12-01T00:00:00.000Z",
+      "subjects": [
+        "Medicine -- Anecdotes",
+        "Abnormalities, Human"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Medicine",
+        "Health & Medicine",
+        "Encyclopedias/Dictionaries/Reference"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/747",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Memoirs of the Court of Marie Antoinette, Queen of France, Volume 3 by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/3886",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2004-12-04T00:00:00.000Z",
+      "subjects": [
+        "France -- Court and courtiers",
+        "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "French Literature",
+        "History - European",
+        "History - Modern (1750+)",
+        "History - Royalty"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3886",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Memoirs of the Court of Marie Antoinette, Queen of France, Volume 1 by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/3884",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2004-12-04T00:00:00.000Z",
+      "subjects": [
+        "France -- Court and courtiers",
+        "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "French Literature",
+        "History - European",
+        "History - Modern (1750+)",
+        "History - Royalty"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3884",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Memoirs of the Court of Marie Antoinette, Queen of France, Volume 6 by Mme. Campan",
+      "book_url": "https://www.gutenberg.org/ebooks/3889",
+      "author": "Campan, Mme. (Jeanne-Louise-Henriette), 1752-1822",
+      "release_date": "2004-12-04T00:00:00.000Z",
+      "subjects": [
+        "France -- Court and courtiers",
+        "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "History - European",
+        "History - Modern (1750+)",
+        "History - Royalty"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/3889",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "The Genetic Effects of Radiation by Isaac Asimov and Theodosius Dobzhansky",
+      "book_url": "https://www.gutenberg.org/ebooks/55738",
+      "author": "Asimov, Isaac, 1920-1992 Dobzhansky, Theodosius, 1900-1975",
+      "subjects": [
+        "Radiogenetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/55738",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Being Well-Born: An Introduction to Eugenics by Michael F. Guyer",
+      "book_url": "https://www.gutenberg.org/ebooks/39751",
+      "author": "Guyer, Michael F. (Michael Frederic), 1874-1959",
+      "subjects": [
+        "Eugenics",
+        "Genetics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology",
+        "Philosophy & Ethics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/39751",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    },
+    {
+      "book_title": "Grundriß der menschlichen Erblichkeitslehre und Rassenhygiene (1/2) by Erwin Baur et al.",
+      "book_url": "https://www.gutenberg.org/ebooks/49774",
+      "author": "Baur, Erwin, 1875-1933 Fischer, Eugen, 1874-1967 Lenz, Fritz, 1887-1976",
+      "release_date": "2015-08-24T00:00:00.000Z",
+      "subjects": [
+        "Human genetics",
+        "Ethnology",
+        "Eugenics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology",
+        "Sociology"
+      ],
+      "language": "German",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/49774",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=genetics"
+      }
+    }
+  ]
+}

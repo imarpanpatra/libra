@@ -131,14 +131,6 @@ export function Hero({
               />
             </motion.div>
 
-            {topics.length > 0 && (
-              <motion.div variants={safe(riseIn)} className="mt-5">
-                <p className="mb-3 text-[12px]" style={{ color: 'var(--ink-faint)' }}>
-                  Collected so far
-                </p>
-                <TopicChips topics={topics} current={topic} onPick={onPickTopic} />
-              </motion.div>
-            )}
           </div>
 
           {/* The diagram is the headline's illustration, so it sits beside the
@@ -157,6 +149,21 @@ export function Hero({
             <HeroLadder steps={steps} topic={topic} caption={caption} />
           </motion.div>
         </div>
+
+        {/* Full width under both columns, not tucked beside the search box.
+            Sixteen topics wrapped to four cramped rows inside the left column
+            while the diagram sat in white space next to them; across the whole
+            width they take two. The list also grows with every collector run,
+            so the column it lived in was the one thing guaranteed to keep
+            getting tighter. */}
+        {topics.length > 0 && (
+          <motion.div variants={safe(riseIn)} className="mt-10">
+            <p className="mb-3 text-[12px]" style={{ color: 'var(--ink-faint)' }}>
+              Collected so far
+            </p>
+            <TopicChips topics={topics} current={topic} onPick={onPickTopic} />
+          </motion.div>
+        )}
 
         {/* The counters run the full width under both columns, because they
             describe the whole thing rather than either half. A judge reads

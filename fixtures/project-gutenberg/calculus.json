@@ -1,0 +1,249 @@
+{
+  "runId": "run_20260823103426_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "calculus",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=calculus",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:34:26.939Z",
+  "rowCount": 10,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "pass",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "authors",
+        "message": "10 of 10 rows hold a 'authors' that is not a valid string[].",
+        "evidence": {
+          "samples": [
+            "Poincaré, Henri, 1854-1912 Larmor, Joseph, 1857-1942",
+            "Hardy, G. H. (Godfrey Harold), 1877-1947",
+            "Veblen, Oswald, 1880-1960 Lennes, N. J. (Nels Johann), 1874-"
+          ],
+          "affectedRows": 10,
+          "totalRows": 10,
+          "observed": "10 invalid values",
+          "expected": "every value a valid string[]"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 10,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.1,
+        "authors": 0.2,
+        "licence": 1,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "book_title": "Science and hypothesis by Henri Poincaré",
+      "book_url": "https://www.gutenberg.org/ebooks/37157",
+      "author": "Poincaré, Henri, 1854-1912 Larmor, Joseph, 1857-1942",
+      "release_date": "2011-08-21T00:00:00.000Z",
+      "subjects": [
+        "Science -- Philosophy",
+        "Mathematics -- Philosophy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics",
+        "Physics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/37157",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "A Course of Pure Mathematics by G. H. Hardy",
+      "book_url": "https://www.gutenberg.org/ebooks/38769",
+      "author": "Hardy, G. H. (Godfrey Harold), 1877-1947",
+      "release_date": "2012-02-05T00:00:00.000Z",
+      "subjects": [
+        "Functions",
+        "Calculus"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/38769",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "Introduction to Infinitesimal Analysis; Functions of One Real Variable by Veblen et al.",
+      "book_url": "https://www.gutenberg.org/ebooks/18741",
+      "author": "Veblen, Oswald, 1880-1960 Lennes, N. J. (Nels Johann), 1874-",
+      "release_date": "2006-03-07T00:00:00.000Z",
+      "subjects": [
+        "Functions",
+        "Calculus"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/18741",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "Histoire des ducs de Normandie, suivie de: Vie de Guillaume le Conquérant",
+      "book_url": "https://www.gutenberg.org/ebooks/64008",
+      "author": "William, of Jumièges Gulielmus, Pictaviensis, 1020?-1090?",
+      "release_date": "2020-12-10T00:00:00.000Z",
+      "subjects": [
+        "William I, King of England, 1027 or 8-1087",
+        "Normandy (France) -- History"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - European",
+        "History - Medieval/Middle Ages",
+        "History - Royalty"
+      ],
+      "language": "French",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/64008",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "Calculus Made Easy by Silvanus P. Thompson",
+      "book_url": "https://www.gutenberg.org/ebooks/33283",
+      "author": "Thompson, Silvanus P. (Silvanus Phillips), 1851-1916",
+      "release_date": "2010-07-28T00:00:00.000Z",
+      "subjects": [
+        "Calculus"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/33283",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "The Integration of Functions of a Single Variable by G. H. Hardy",
+      "book_url": "https://www.gutenberg.org/ebooks/38993",
+      "author": "Hardy, G. H. (Godfrey Harold), 1877-1947",
+      "release_date": "2012-03-03T00:00:00.000Z",
+      "subjects": [
+        "Calculus, Integral",
+        "Variables (Mathematics)"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/38993",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "Mathematical Problems : Lecture delivered before the International Congress of…",
+      "book_url": "https://www.gutenberg.org/ebooks/71655",
+      "author": "Hilbert, David, 1862-1943",
+      "release_date": "2023-09-15T00:00:00.000Z",
+      "subjects": [
+        "Mathematics"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Women in Science, Technology, Engineering, and Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/71655",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "Elementary Illustrations of the Differential and Integral Calculus by De Morgan",
+      "book_url": "https://www.gutenberg.org/ebooks/39041",
+      "author": "De Morgan, Augustus, 1806-1871",
+      "release_date": "2012-03-03T00:00:00.000Z",
+      "subjects": [
+        "Calculus"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/39041",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "The calculus of logic by George Boole",
+      "book_url": "https://www.gutenberg.org/ebooks/69512",
+      "author": "Boole, George, 1815-1864",
+      "release_date": "2022-10-12T00:00:00.000Z",
+      "subjects": [
+        "Logic, Symbolic and mathematical"
+      ],
+      "bookshelves": [
+        "Readers also downloaded"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/69512",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    },
+    {
+      "book_title": "The Mathematical Analysis of Logic by George Boole",
+      "book_url": "https://www.gutenberg.org/ebooks/36884",
+      "author": "Boole, George, 1815-1864",
+      "subjects": [
+        "Logic"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mathematics"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/36884",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=calculus"
+      }
+    }
+  ]
+}

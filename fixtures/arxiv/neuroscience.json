@@ -1,0 +1,1063 @@
+{
+  "runId": "run_20260823115930_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "neuroscience",
+  "sourceUrl": "https://arxiv.org/search/?query=neuroscience&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:59:30.361Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.52,
+        "authors": 0.02,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Conflict and Congruency Effects in Large Language Models: In-Weight and In-Context Competition in a Verbal Conflict Task",
+      "abstract_url": "https://arxiv.org/abs/2608.11510",
+      "abstract": "Congruency effects, observed in conflict tasks such as Stroop and flanker tasks, have been investigated for nearly a century in psychology and neuroscience, but their mechanistic basis is not fully understood. We introduce a verbal-only LLM conflict task in which a prompt stem elicits a default same-color completion and an explicit rule either agrees with (congruent condition) or conflicts with (incongruent condition) the completion. Gemma-2-2B and six Pythia models ranging from 410M to 12B parameters showed strong default same-color tendencies, and six of seven models showed strong congruency effects. Using causal attribution analysis, attention analysis, and attention ablations, we identified distinct processing pathways in these LLMs: a pathway involving short-range attention to a superficial color cue that is preferentially activated in the congruent condition, and a pathway involving long-range attention to the rule prefix that is preferentially activated in the incongruent condition. Fine-tuning that strengthened the default same-color tendency had divergent effects on task conditions, reducing incongruent performance while increasing congruent performance. In contrast, increasing rule set size selectively impaired incongruent performance. These converging findings support an account in which congruency effects in this task arise from competition between an in-weight default mapping and an in-context rule-based mapping. More broadly, our findings illustrate how LLMs can serve as model systems for mechanistic analysis of competition between default and rule-governed response tendencies within a single learned network.",
+      "authors": [
+        "Xiaoyang Hu",
+        "Mike Angstadt",
+        "Shane Storks",
+        "Zan Huang",
+        "Aman Taxali",
+        "Alex Weigard",
+        "Richard L. Lewis",
+        "Chandra Sripada"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11510",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11510",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "IRIS: A Visual Cortex-Inspired Framework for Analyzing Orientation Selectivity in Vision Transformers",
+      "abstract_url": "https://arxiv.org/abs/2608.05122",
+      "abstract": "Vision transformers (ViTs) have become the de facto standard for image encoding across many perception tasks. Despite their empirical success, it remains mechanistically unclear how they encode low-level features, given their lack of inductive biases: ViTs process information globally rather than relying on local structure. Biological visual systems, in contrast, build low-level features, such as orientation selectivity in the primary visual cortex, by combining information from small, localized regions of the visual field. These features are general-purpose representations, shared and required across multiple specialized neural pathways, unlike higher-level, task-specific semantic features. This raises the question if such biologically-grounded features arise in ViTs. In this work, we systematically study how orientation selectivity emerges in ViTs by introducing a suite of neuroscience-inspired metrics: representational similarity score (RSS), orientation recruitment score (ORS), and orientation tuning bandwidth to quantify how orientation is encoded in representational geometry and as a function of model depth. Through extensive analysis, we find that: (1) the training paradigm is the strongest determinant of orientation selectivity, with models sharing an objective, peaking at comparable relative depths regardless of scale (2) many units are orientation-selective early in training, with early-to-middle layers recruiting more such units over time, while deeper layers lose selectivity and broaden their tuning toward semantic encoding and (3) our metrics offer a mechanistic heuristic for how many layers to unfreeze for best downstream generalization. Our framework presents a way to track biologically-grounded features during ViT training, probes how desired properties are encoded in transformer representations, and builds a systematic understanding of how ViTs generalize across tasks.",
+      "authors": [
+        "Vaishnavi B Mohan",
+        "Vijayakrishna Naganoor",
+        "Yashas Annadani",
+        "Shashank Hegde"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.05122",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.05122",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving",
+      "abstract_url": "https://arxiv.org/abs/2608.12854",
+      "abstract": "Autonomous driving requires planning under both semantic constraints and predictive dynamics. Existing end-to-end driving approaches, however, typically emphasize only one side of this requirement: Vision-Language-Action (VLA) models exploit VLM priors for semantic reasoning, while World Action Models (WAMs) provide future-aware prediction through generative world modeling. This naturally motivates a unified planner that can leverage both semantic priors and predictive dynamics. However, we find that a naive combination through joint token-level attention suffers from an attention-allocation mismatch, where semantic shortcuts dominate the shared attention space and suppress predictive dynamics. Inspired by neuroscience evidence that complex behavior arises from coordination among functionally specialized systems, we propose BrainWAM, a structured action-space coordination framework that converts semantic reasoning and predictive world modeling into two specialized action-oriented pathways, and aligns them at the level of compact action representations. We further introduce an asynchronous rectified-flow inference strategy with decoupled video and action denoising, which shortens inference latency while preserving planning-relevant predictive context. BrainWAM reaches state-of-the-art performance on both NAVSIM v1 (89.5 PDMS) and NAVSIM v2 (89.6 EPDMS), consistently outperforming VLA-only or WAM-only methods, highlighting BrainWAM as a practical and promising direction for autonomous driving systems.",
+      "authors": [
+        "Bing Zhan",
+        "Shuyao Shang",
+        "Shuo Lu",
+        "Yuan Xu",
+        "Zhao Wang",
+        "Yida Wang",
+        "Xueyang Zhang",
+        "Kun Zhan",
+        "Jiahao Gu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12854",
+      "primary_subject": "Robotics (cs.RO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12854",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "A foundation-model approach to pediatric headache classification from rs-fMRI",
+      "abstract_url": "https://arxiv.org/abs/2608.07287",
+      "abstract": "Headache is the most common neurological disorder in children and substantially affects quality of life. We investigated whether resting-state functional MRI (rs-fMRI) can support pediatric headache classification using machine learning. We encoded rs-fMRI data using NeuroSTORM, a recent foundation model, and fine-tuned it to distinguish healthy controls from children with headache and subsequently classify headache subtypes. We compared NeuroSTORM with a standard neuroscience approach using functional-connectivity (FC) matrices derived from brain activity as predictors. Using 189 rs-fMRI scans from 110 individuals collected across two visits (prevalence of any headache: 74%), NeuroSTORM achieved an area under the receiver operating characteristic curve (AUROC) of 0.82 (95% CI, 0.82-0.82) and an area under the precision-recall curve (AUPRC) of 0.93 (95% CI, 0.93-0.94) for discriminating headache from non-headache. In contrast, models trained on FC matrices showed lower performance (AUROC, 0.67 [95% CI, 0.67-0.67]; AUPRC, 0.85 [95% CI, 0.85-0.85]). In multiclass classification of healthy controls, chronic migraine, and non-chronic headaches (e.g., post-viral headache, new daily persistent headache, post-traumatic headache), NeuroSTORM achieved a macro-AUROC of 0.69 (95% CI, 0.68-0.69). Results suggest that the approach can distinguish chronic migraine but has difficulty differentiating other headache subtypes from chronic migraine. Overall, under limited-data conditions, NeuroSTORM appears to capture latent rs-fMRI representations that transfer to headache-related tasks without relying on FC features. These findings provide proof of concept for fMRI-based prediction of pediatric headache and highlight potential future utility for subtype identification and individualized treatment strategies.",
+      "authors": [
+        "Guilherme S. Imai Aldeia",
+        "Clara Moon",
+        "Julie Shulman",
+        "Navil Sethna",
+        "Allison Smith",
+        "Alyssa Lebel",
+        "William G. La Cava",
+        "Scott Holmes"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.07287",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.07287",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Focus particles and scalar inferences across humans and language models",
+      "abstract_url": "https://arxiv.org/abs/2608.08227",
+      "abstract": "Focus particles such as \"even\" and \"only\" are central to formal semantic theories that posit structured representations over sets of alternatives. \"Even\" highlights unexpected or extreme alternatives, while \"only\" enforces exclusivity. If such scalar representations are robust and generalizable, they should give rise to consistent judgments across contexts and systems. In this work, we test whether humans and large language models (LLMs) construct stable scalar representations from sentences containing these particles. Using a dataset of approximately 100 items, participants and models were asked to make scalar judgments. Preliminary results suggest that similar outputs across humans and LLMs may arise from different underlying mechanisms.",
+      "authors": [
+        "Catherine M. Brousse",
+        "Nelu D. Radpour"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08227",
+      "primary_subject": "Computation and Language (cs.CL)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08227",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "scikit-covtest: Covariance Matrix Hypothesis Testing in Python",
+      "abstract_url": "https://arxiv.org/abs/2608.01510",
+      "abstract": "Covariance matrices play a central role across diverse domains such as finance, machine learning, neuroscience, and genetics, where they are used for tasks including dimensionality reduction, connectivity inference, and risk estimation. Many of these applications require testing whether a covariance matrix follows a specific structure. While several R packages provide partial coverage of such tests, Python, an important language in machine learning, lacks a comprehensive, well-tested implementation. To address this gap, we introduce scikit-covtest, a Python package implementing a variety of hypothesis tests for covariance matrices spanning four categories: identity, sphericity, proportionality, and two-sample equality. The package provides a consistent SciPy-style API, extensive documentation, and supporting functionality for multiple testing correction, synthetic data generation, and diagnostic evaluation. scikit-covtest is open source, available through PyPI, and lowers the barrier to applying modern covariance-testing methods in scientific applications.",
+      "authors": [
+        "Austin Talbot",
+        "Ilha Hwang",
+        "Cristina Trevino",
+        "Alex V Kotlar"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.01510",
+      "primary_subject": "Computation (stat.CO)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.01510",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "NeuroRefiner: Morphology-Aware Multi-Agent Refinement for 3D Fluorescence Microscopy Neuron Segmentation",
+      "abstract_url": "https://arxiv.org/abs/2608.09636",
+      "abstract": "Accurate 3D neuron segmentation in fluorescence microscopy is critical for neuroscience. However, the sparse and elongated morphology of neurons poses significant challenges to existing segmentation methods. These methods struggle to preserve both local details and global topology, leading to fragmented results. To address this, we propose NeuroRefiner, a multi-agent system that formalizes the human expert workflow involving iterative global observation and local editing. Specifically, NeuroRefiner comprises three collaborative agents dedicated to diagnosing topological errors, generating correction instructions, and validating refinement quality. To facilitate agent instruction-guided segmentation refinement, we propose TopoRefineNet, a dedicated 3D U-Net-based tool that leverages cross-modality feature fusion to generate refined masks. Through multi-round agent reasoning and voxel-level editing, NeuroRefiner produces topologically more accurate segmentations with enhanced interpretability. Experiments on the BigNeuron, CWMBS, and ZBFWB datasets demonstrate that NeuroRefiner outperforms state-of-the-art methods, notably achieving a 3.02% improvement in F1 score on the challenging ZBFWB dataset.",
+      "authors": [
+        "Haiyang Yan",
+        "Jinyue Guo",
+        "Yanchao Zhang",
+        "Bingqing Wang",
+        "Zhenchen Li",
+        "Jing Liu",
+        "Jiazheng Liu",
+        "Linlin Li",
+        "Hua Han"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09636",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09636",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Scientific understanding across disciplines: in varietate concordia?",
+      "abstract_url": "https://arxiv.org/abs/2608.14378",
+      "abstract": "Understanding is a generally acknowledged aim of science, but the way in which understanding is pursued and criteria for when it is achieved differ widely across scientific disciplines. This paper offers a comparative analysis of this disciplinary variation, aimed at revealing differences as well as commonalities in methods and criteria for achieving understanding. Starting point is the contextual theory of scientific understanding (De Regt 2017), which was developed to accommodate contextual variation in criteria for understanding. While this work focused on historical variation and used mainly case studies from the history of physics, the current paper applies the contextual theory to disciplinary variation. We present brief descriptive accounts of how understanding figures in nine scientific disciplines: mathematics, theoretical physics, astrophysics, chemistry, geoscience, biology, neuroscience, psychology, and the engineering sciences. Subsequently, we compare and evaluate these accounts in light of the contextual theory of scientific understanding.",
+      "authors": [
+        "Henk W. de Regt",
+        "Milo D. Cornelissen",
+        "Vincent Coumans",
+        "Nina S. de Boer",
+        "Sebastian De Haro",
+        "Paul H. W. Disberg",
+        "Kristian González Barman",
+        "Maarten G. Kleinhans",
+        "Daniel Kostić",
+        "Ludo L. J. Schoenmakers"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14378",
+      "primary_subject": "History and Philosophy of Physics (physics.hist-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14378",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Vendor-Agnostic Joint Relaxometry and Myelin Water Fraction Mapping with B1 and Motion Correction",
+      "abstract_url": "https://arxiv.org/abs/2608.07687",
+      "abstract": "Obtaining consistent quantitative maps of myelin content and relaxation times across different sites and vendors is essential for advancing our understanding of brain development. Herein, we present a harmonized, vendor-agnostic magnetic resonance acquisition method designed for joint T1, T2, and myelin water fraction mapping, along with a method for rapid B1+ and B1- field estimation. We used our dictionary-based fitting and multi-compartment modeling for joint mapping of T1, T2 and myelin water fraction. Self-navigation-based retrospective motion correction was integrated with subspace reconstruction to track and correct rigid head motion during scanning, operating without the need for external hardware. Simulations, phantom and in vivo experiments confirmed the sensitivity and accuracy of the method, particularly for short T2 values corresponding to myelin, and demonstrated consistent performance across multiple scanner types. Coupled with the harmonized calibration scan, the proposed package offers a practical tool for multi-site, multi-vendor neuroimaging studies in both adult and pediatric populations.",
+      "authors": [
+        "Unay Dorken Gallastegi",
+        "Shohei Fujita",
+        "Yohan Jun",
+        "Antoine Delattre-Klauser",
+        "Gian Franco Piredda",
+        "Tom Hilbert",
+        "Cemre Ariyurek",
+        "Eugene Milshteyn",
+        "Shizhuo Li",
+        "Yuting Chen",
+        "Xingwang Yong",
+        "Kwok-Shing Chan",
+        "Qiang Liu",
+        "Seonghwan Yee",
+        "Yogesh Rathi",
+        "Maxim Zaitsev",
+        "Jon-Fredrik Nielsen",
+        "Onur Afacan",
+        "Camilo Jaimes",
+        "Patricia Ellen Grant",
+        "Borjan Gagoski",
+        "Berkin Bilgic"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.07687",
+      "primary_subject": "Medical Physics (physics.med-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.07687",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "NeuroInspector: A Local-First Environment for Inspecting and Annotating Hierarchical Neuroscience Datasets",
+      "abstract_url": "https://arxiv.org/abs/2608.02465",
+      "abstract": "The growing scale and structural complexity of neuroscience datasets have made dataset inspection an increasingly distinct stage of the research workflow. Existing inspection workflows, however, remain fragmented, often relying on exploratory scripts, manual documentation, and repeated navigation of unfamiliar file structures before meaningful scientific analysis can begin. Here we present NeuroInspector, a lightweight, browser-based environment for inspecting HDF5 and NWB files. Using WebAssembly-based HDF5 parsing (h5wasm), NeuroInspector runs entirely client-side: files are opened directly from local disk, and the application implements no file-upload endpoint, including in its hosted deployment. The tool combines structural navigation, metadata inspection, sampled data previews, and path-level annotation into portable, fingerprinted \"project packs\" that preserve inspection decisions without modifying the original file. Rather than functioning as an analysis or validation platform, NeuroInspector provides a dedicated, traceable environment for the inspection stage that precedes formal analysis.",
+      "authors": [
+        "Zihan Yang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.02465",
+      "primary_subject": "Quantitative Methods (q-bio.QM)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.02465",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Discovery by Dreaming: Cross-Domain Recombination in Artificial Memory",
+      "abstract_url": "https://arxiv.org/abs/2607.16256",
+      "abstract": "Dreams splice together people, places, and times that never met. Neuroscience suggests this recombination is not noise, but a function driving insight and creative discovery. This reframes memory consolidation: rather than merely defending against forgetting, its measurable value lies in recombining knowledge across experiences that have not yet co-occurred. We test this directly by isolating the recombinatory-replay mechanism and implementing it in two architecturally unrelated systems: a LoRA fine-tuning pipeline (DREAMS) and a symbolic engine replaying structured knowledge objects (SAPIENCE). Both systems converge on the same finding: cross-domain consolidation creates value, while within-domain rehearsal does not. The symbolic arm surfaces novel cross-domain connections at 85.7%, a +21 percentage point (pp) gain over baseline. The neural arm improves overall by +5.64 pp, but on subtasks explicitly requiring cross-domain transfer (like unseen math reasoning on GSM8K), gains reach +14.5 pp. This effect is a genuine property of the weights--not a prompt artifact--as prepending the same material in-context to a 671B-parameter model actually reverses the gain. We validate this prediction against documented discoveries across 50,000 real papers and state a falsifiable hippocampal-recording prediction to distinguish recombination from rehearsal. Ultimately, this principle is substrate-general, tracking real discovery at scale. Reading the literature teaches a model to recall what it has seen, but producing discovery requires a separate offline phase that recombines knowledge across domains--the computational analog of dreaming. Consolidation is not for remembering, but for discovering.",
+      "authors": [
+        "Oliver Zahn",
+        "James Evans",
+        "David Eagleman"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.16256",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.16256",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Empathy and the Human-Moment Gaps of AI Chatbots: Insights from Empathy Displacement Theory",
+      "abstract_url": "https://arxiv.org/abs/2607.24775",
+      "abstract": "Artificial intelligence (AI) chatbots are increasingly deployed in domains where empathy is essential, including healthcare, education, and customer service. However, their capacity to sustain authentic human moments remains structurally limited. This paper introduces two interlinked conceptual models to explain and address this limitation. First, the Human-Moment Gap Framework (HMGF) identifies three structural empathy deficits in AI-mediated interaction: affective surfaceism (emotional imitation without depth), memory fragmentation (lack of relational continuity), and moral framing mismatch (efficiency prioritised over dignity). Second, the paper develops the Empathy Displacement Theory (EDT), which explains how AI-simulated empathy can progressively substitute, distort, and displace genuine human empathy across individual, relational, and organisational contexts. HMGF serves as the causal foundation of EDT by demonstrating how technical and moral deficiencies in chatbot design may evolve into broader social and institutional consequences. The study is conceptual and exploratory, aiming to develop an integrative theoretical framework rather than provide empirical validation. Together, HMGF and EDT provide a unified framework for understanding AI-mediated empathy, generating testable propositions and implications for the responsible development and governance of empathetic AI systems. The paper concludes that the central challenge of empathetic AI is not whether machines can genuinely care, but how simulated care reshapes human emotional expectations, interpersonal behaviour, and institutional norms.",
+      "authors": [
+        "Victor Frimpong"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.24775",
+      "primary_subject": "Human-Computer Interaction (cs.HC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.24775",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Agent-Centric Animal Pose Forecasting",
+      "abstract_url": "https://arxiv.org/abs/2607.19548",
+      "abstract": "Understanding animal behavior at an algorithmic level -- what animals attend to, how they form internal models and plans, and how this maps to action -- remains a central challenge in neuroscience and ethology. Data-driven generative models offer a path toward this understanding. We introduce a framework for training agent-centric autoregressive models of animal behavior from tracked pose, applicable to single animals and to groups in which each agent senses and responds to its conspecifics. Our models input egocentric sensory observations and output egocentric movements, mirroring the biological constraint that animals observe and act on the world from their own reference frame. Social behavior emerges from agents independently sensing and responding to one another. This agent-centric formulation requires managing many parallel representations of the same data, along with ML-specific transformations like discretization. We release a general-purpose library focused on the composable sequences of operations that translate between these representations. We show that trained models capture the distribution of social behavior in groups of courting Drosophila, and our library includes quantitative tools for measuring fit. We demonstrate how the library supports systematic comparison across input and output representations and that it adapts straightforwardly to a new domain.",
+      "authors": [
+        "Eyrun Eyjolfsdottir",
+        "Kristin Branson"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.19548",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.19548",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "SeekBrain: An Autonomous Multi-Agent System for Accelerating Neuroscience Discovery",
+      "abstract_url": "https://arxiv.org/abs/2607.29347",
+      "abstract": "Modern neuroscience relies on integrating multi-scale, multimodal datasets to uncover the neural principles underlying intelligence. However, analytical challenges posed by highly heterogeneous data and fragmented workflows increasingly constrain discoveries. Here we introduce SeekBrain, an autonomous multi-agent framework designed to accelerate neuroscience discovery through domain-grounded hierarchical planning and cross-modal data analysis. SeekBrain dynamically constructs a repertoire of analysis recipes extracted from code-paper pairs. By coupling this codified expertise with agentic planning and execution engines, the framework scalably generates hypotheses and analytical pipelines on demand. Systematic evaluation on the expert-annotated BrainArena benchmark demonstrates that SeekBrain substantially outperforms state-of-the-art agent baselines across various analysis tasks. Crucially, when deployed in real-world research, SeekBrain integrated behavioral, neural, and anatomical data to reveal structured, distributed neural representations of larval zebrafish behavior and a shared axis of regional decoding strength across the brain in a mouse decision-making task. These results establish SeekBrain as a scalable and practical tool for accelerating data-driven discoveries in neuroscience.",
+      "authors": [
+        "Jiamin Wu",
+        "Peishan Xiang",
+        "Jingyang Chen",
+        "Yuqing Zhu",
+        "Yuxi Li",
+        "Ling Luo",
+        "Qihao Zheng",
+        "Jialiang Zu",
+        "Yongchao Wu",
+        "Mindong Liu",
+        "Haitao Wu",
+        "Chaofan Hu",
+        "Yijie Sun",
+        "Yuqi Hang",
+        "Yu Zhu",
+        "Shuo Li",
+        "Yue Fan",
+        "Shiyang Feng",
+        "Wanghan Xu",
+        "Tianlei Zhang",
+        "Jie Zhang",
+        "Wenlong Zhang",
+        "Bo Zhang",
+        "Kai Wang",
+        "Lei Bai",
+        "Mianxin Liu",
+        "Wanli Ouyang",
+        "Jiulin Du",
+        "Chunfeng Song"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.29347",
+      "primary_subject": "Multiagent Systems (cs.MA)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.29347",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "NeuroAdaptTrainer: A Fiji/ImageJ Plugin for YOLO-Based Neuron Segmentation, InteractiveCorrection and Transfer Learning",
+      "abstract_url": "https://arxiv.org/abs/2608.05226",
+      "abstract": "Neuron counting and segmentation in microscopy images of neuronal cultures is a routine and time-consuming task in neuroscience research, traditionally performed through manual inspection or semi-automatic tools. We present NeuroAdaptTrainer, an open-source Fiji/ImageJ plugin that integrates a YOLO instance-segmentation model directly into the microscopist's workflow. The plugin allows a user to run automatic neuron detection on a single image or a batch of images, manually correct the resulting detections from within Fiji, and use those corrections to adapt the model to new imaging conditions via transfer learning. A built-in external validation module allows the base and adapted models to be compared quantitatively on a held-out annotated set. NeuroAdaptTrainer lowers the barrier for non-specialist users to benefit from deep-learning-based segmentation while keeping expert supervision at the center of the workflow.",
+      "authors": [
+        "Daniela Eraso-Casas",
+        "Gerard Villarroya-Pique",
+        "Esther Serrano-Pertierra",
+        "M. Teresa Fernández-Sánchez",
+        "Antonello Novellie",
+        "Angel Rio-Alvarez",
+        "Víctor M. González"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.05226",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.05226",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "A continually expandable foundation model for brain MRI",
+      "abstract_url": "https://arxiv.org/abs/2608.08319",
+      "abstract": "Brain magnetic resonance imaging (MRI) is central to neuroscience and clinical assessment, but models are commonly developed for individual diseases, populations or imaging protocols. Foundation models promise more general representations, yet they are usually pretrained once and can lose earlier capabilities when updated with new data. Here we show that Alcmaeon, a three-dimensional brain MRI foundation model pretrained without manual labels on more than 425,000 volumes and derived imaging maps, can be expanded sequentially across clinical domains. Alcmaeon combines volumetric encoding and latent diffusion generation with Graph-Blueprint Pruning (GBP), which protects network modules important to earlier domains while leaving the remaining capacity trainable. Across expansion from healthy ageing and neurodegeneration to developmental, psychiatric and tumour imaging, GBP showed less forgetting than sequential adaptation and elastic weight consolidation across voxel-level reconstruction measures, with its largest advantage after adaptation to tumour imaging. The blueprints provided an inspectable record of how model capacity was protected and reused. Representations from different model levels supported image synthesis, disease classification, survival modelling and postoperative prediction, although no single representation was optimal for every task. These findings provide a route towards brain MRI foundation models that can grow with emerging data while retaining earlier capabilities.",
+      "authors": [
+        "Michail Mamalakis",
+        "Carmen Jimenez-Mesa",
+        "Yonghao Li",
+        "Hao Chen",
+        "Chao Li",
+        "Antonios Mamalakis",
+        "John Suckling",
+        "Richard Bethlehem",
+        "Stephen J. Price",
+        "Richard J. Gilbertson",
+        "Pietro Lio"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08319",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08319",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "A Bayes-Markov Neuromorphic Model of Cortical Orientation Selectivity: A Computational Re-implementation and Quantitative Simulation Study",
+      "abstract_url": "https://arxiv.org/abs/2608.12388",
+      "abstract": "The emergence of orientation selectivity in the primary visual cortex (V1) remains a central question in computational neuroscience. Shirazi's Bayes-Markov model proposed a probabilistic explanation for how orientation-selective inhibition can arise from non-oriented lateral geniculate nucleus (LGN) inputs through local inference. In that formulation, the activity pattern of striate cortical inhibitory (SCI) cells is estimated from the LGN activity pattern by a maximum a posteriori (MAP) criterion over a two-layer hierarchical Markov random field, and the resulting inference is implemented through a local parallel relaxation algorithm. We provide a computationally explicit re-implementation and quantitative simulation study of this framework. We reconstruct the mathematical model, describe its fully LGN-driven update rule, and implement a vectorized simulation framework that preserves the original local clique operations while making systematic parameter sweeps feasible. We evaluate the model using orientation tuning curves, an orientation selectivity index (OSI), controlled LGN noise perturbations, contrast tests, and model-variant comparisons. We further add a spiking SCI-layer realization using leaky integrate-and-fire and Hodgkin-Huxley neurons to examine whether the rate-coded SCI field can be expressed through temporally explicit neural activity. The simulations support the central qualitative behavior of the Bayes-Markov framework: sharp orientation selectivity, robustness to moderate LGN noise, and a biologically interpretable proof-of-concept spiking realization of the inferred inhibitory field.",
+      "authors": [
+        "Abolfazl Moslemi",
+        "Milad Sarabadani",
+        "Fatemeh Sefidian",
+        "Hossein Peyvandi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12388",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12388",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Spike-based Belief Propagation in Nonlinear Dynamical Systems",
+      "abstract_url": "https://arxiv.org/abs/2608.19907",
+      "abstract": "This paper presents a Bayesian control framework that integrates spike-based dynamics with probabilistic inference for adaptive control. Bayesian inference is widely regarded as a core computational principle of brain function, providing a normative framework for perception, decision-making, and learning under uncertainty. By combining a biologically inspired spiking neural model with Bayesian inference principles, we propose a brain-like control algorithm capable of operating in uncertain environments. We use the mountain car parking problem as a benchmark with non-linear dynamics. Our results demonstrate that the proposed controller can successfully update states in real time and generate goal-directed action plans through spike-driven dynamics. The results highlight the proposed model's potential as a bridge between computational neuroscience and probabilistic control theory.",
+      "authors": [
+        "Sepideh Adamiat",
+        "Hongye Wang",
+        "Wouter M. Kouw",
+        "Bert de Vries"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19907",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19907",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Eccentricity-Constrained CNN Training Reveals Adaptive Information Coding Around the Visual Field",
+      "abstract_url": "https://arxiv.org/abs/2607.19316",
+      "abstract": "In the primate visual system, center-preferring cortical populations have higher spatial resolution and overlap face- and word-selective regions while periphery-preferring populations have lower spatial resolution and overlap scene-selective regions. This \"eccentricity bias\" may reflect differential task-relevance: central vision may better support fine-grained tasks like face recognition and reading, while peripheral vision may better support scene understanding. To test whether eccentricity-dependent coding can emerge from natural experience, we used egocentric video and eye-tracking data from the Visual Experience Dataset (VEDB). We trained ResNet-18 models using contrastive learning (SimCLR) on frames modified to isolate different eccentricities (gaze-contingent fovea-only crops, periphery-only crops, and periphery-only crops with a NeuroFovea transform applied). We evaluated downstream task performance and model alignment with human fMRI data (Natural Scenes Dataset; encoding models). In-domain VEDB frame classification showed systematic differences between fovea- and periphery-only models across categories, indicating differential informativeness across tasks. On downstream classification, VEDB-pretrained models generalized better to scene categorization (Places365) than face recognition (VGGFace2), with fovea-only models stronger on both. Across visual cortex, VEDB-pretrained models matched neural predictivity of models trained on mid-sized non-egocentric datasets (ImageNet-100), suggesting egocentric data supports emergence of cortically-aligned representations. In scene-selective cortex (PPA, RSC), periphery-only models held a small but consistent advantage in explained variance over fovea-only models, suggesting these regions are aligned with peripheral statistics. Together, these results suggest egocentric experience may adaptively constrain cortical information processing.",
+      "authors": [
+        "Dylan M. Diaz",
+        "Margaret M. Henderson"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.19316",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.19316",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Spectral theory for population density dynamics of spiking neurons with refractoriness",
+      "abstract_url": "https://arxiv.org/abs/2607.20699",
+      "abstract": "Incorporating an absolute refractory period into the population density approach for spiking neurons remains an open problem, despite evidence that refractoriness can strongly affect nonlinear transfer functions and network stability. We develop a rigorous operator-theoretic framework for neuronal population dynamics with a finite refractory time by augmenting the state space to include refractory history and formulating the problem as a non-self-adjoint boundary eigenvalue problem for the Fokker-Planck operator. This yields a complete spectral characterization of the generator, proves dissipativity and the existence of a contraction semigroup, and identifies defective eigenvalues as exceptional points where oscillatory modes emerge from coalescing relaxational modes. Within the framework of linear response theory, we also derive an exact transfer function that accounts for boundary conditions modulated by external input, correcting previous heuristic derivations and revealing additional threshold-noise contributions. Using this transfer function under a mean-field approximation, we further show that refractoriness in populations of interacting neurons can facilitate the onset of limit cycles, that is, stable oscillations in the firing rate. These results provide a rigorous foundation for spectral decomposition methods in computational neuroscience, opening the way to their further rigorous mathematical analysis.",
+      "authors": [
+        "Luca Falorsi",
+        "Gianni Valerio Vinci.",
+        "Maurizio Mattia"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.20699",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.20699",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "A Hierarchical Energy-Based Model for Multimodal Cognition",
+      "abstract_url": "https://arxiv.org/abs/2608.12398",
+      "abstract": "We propose IM-LEPP (Integrated Multimodal Latent Energy-based Predictive Processing), a hierarchical, energy-based model of multimodal cognition that extends a previously proposed single-modality model (LEPP) to integrate vision and language. Following the view that generative neural networks are effective theories of cognitive dynamics, analogous to how statistical mechanics relates to thermodynamics, IM-LEPP models cognition as latent states flowing through learned energy landscapes rather than as an account of neural circuitry. The architecture is a hub-and-spoke hierarchy, grounded in the controlled semantic cognition framework of Lambon Ralph et al., in which predictive-coding pipelines for visual objects, scenes, and linguistic units converge on a shared amodal hub modeled on the anterior temporal lobe. Each pipeline's own prediction is conditioned by, rather than overwritten by, the current hub state, preserving pipeline-specific identity while letting every prediction reflect the full multimodal context. We show this architecture gives a mechanistic account of attentional phenomena such as inattentional blindness and Necker-cube bistability, and that its structure recovers or motivates independently established findings in psycholinguistics, including surprisal theory, the N400/P600 ERP components, and garden-path reanalysis, alongside a falsifiable contrast with transformer language models on trajectory-sensitivity in next-word prediction. We also discuss data-efficient language acquisition relative to LLMs, outline a semantic/episodic memory subsystem, situate the model against predictive coding, the free-energy principle, JEPA, and Hierarchical Temporal Memory, and propose concrete experimental predictions to test its central claims Key Words: predictive processing; predictive coding; energy-based models; diffusion models; effective theory; computational neuroscience.",
+      "authors": [
+        "Subir Varma"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12398",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12398",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "The Positive Experience Principle: Forecasting Conscious Choices with AI Embeddings",
+      "abstract_url": "https://arxiv.org/abs/2607.16659",
+      "abstract": "A fundamental challenge in the science of consciousness is the lack of a universal, predictive framework for motivated behavior. While existing theories excel at describing specific mechanisms, from neural pathways to computational models, they do not provide a foundational principle that explains the consistent direction of conscious systems toward certain states and away from others. To address this gap, we propose the Positive Experience Principle (PEP), a unifying principle stating that conscious systems have an inherent tendency to move toward states of higher positive subjective experience. This tendency is quantified by a Positive Experience Value (PEV), a scalar metric derived from the physical configurations defined by our earlier Universal Consciousness Code (UCC) theory. The PEP bridges physics, neuroscience, and psychology by positing that diverse behaviors are manifestations of a single, fundamental drive to optimize PEV. The PEP generates testable predictions for the dynamics of conscious systems, offering a path toward a unified science of behavior.",
+      "authors": [
+        "Zheng Su",
+        "Mingyan Fang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.16659",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.16659",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Multi-Source Wasserstein Distributionally Robust Graph Learning",
+      "abstract_url": "https://arxiv.org/abs/2608.19914",
+      "abstract": "Network topology inference from graph signals is central to graph signal processing with applications in neuroscience, sensor, and social networks. In practice, target-domain samples are scarce while heterogeneous source-domain data are abundant. Fusing these sources is challenging: Euclidean averaging works for homogeneous sources but degrades sharply as inter-source divergence grows, collapsing distinct geometries into an inflated, biased consensus. We exploit the Wasserstein metric's distribution-preserving properties to counter heterogeneity while preserving each source's intrinsic geometry. We propose MS-WDRO, a multi-source Wasserstein distributionally robust graph learning framework that fuses heterogeneous sources via their weighted Wasserstein barycenter, a geometrically principled nominal distribution, then builds an ambiguity ball around it to hedge residual uncertainty. Minimizing worst-case risk yields a tractable regularized Laplacian estimator solved efficiently via a provably convergent ADMM scheme. We establish non-asymptotic guarantees: a finite-sample concentration bound for the empirical barycenter, a pooling bias lower bound proving naive aggregation is suboptimal, and an out-of-sample excess risk bound decaying at a parametric rate with only logarithmic dependence on source count. To calibrate hyperparameters governing robustness, sparsity, and source fusion, we unroll the solver into a differentiable architecture trained end-to-end, achieving data-adaptive calibration beyond cross-validation while retaining interpretability. Experiments on synthetic benchmarks and the multi-site ABIDE~I neuroimaging dataset show MS-WDRO consistently outperforms seven baselines in graph recovery, sample efficiency, and downstream diagnostic utility, with the largest gains in the sample-scarce regime.",
+      "authors": [
+        "Chuansen Peng",
+        "Yifan Xia",
+        "Jinshan Zhong",
+        "Xiaojing Shen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19914",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19914",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Encoding EEG Signals to Examine Human-Like Next-Word Prediction Behaviour in Language Models",
+      "abstract_url": "https://arxiv.org/abs/2607.16549",
+      "abstract": "Language models (LMs) are trained to excel at predicting the next word in the sequence given prior context, and humans also share this predictability in reading comprehension. Neuroscience research reveals that next-word predictability influences brain response, as recorded at millisecond resolution using electroencephalography (EEG). While our evidence indicates that advanced LMs achieve accuracies closely aligned with human performance at the next-word prediction task, this raises the question: Does higher prediction accuracy necessarily mean that these models adequately capture the cognitive signals associated with human reading comprehension? Here, we generate regressors for both humans and LMs based on two information measures, including top-1 prediction and surprisal, to predict event-related potential (ERP) elicited from EEG recordings which reflect different stages of cognitive processing during reading. We argue that modelling ERP patterns offers fine-grained analysis of the cognitive plausibility of various LMs during reading. Our results indicate that only surprisal potentially correlates with language-processing ERPs, especially for open-class words with high semantic content. Moreover, our findings challenge the assumption that scaling LMs with increased parameters and computational budgets will consistently lead to improved convergence with human-like linguistic processing.",
+      "authors": [
+        "Boi Mai Quach",
+        "Binh T. Nguyen",
+        "Cathal Gurrin",
+        "Graham Healy"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.16549",
+      "primary_subject": "Computation and Language (cs.CL)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.16549",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Visual Semantic Decoding of Electrocorticography from Video Stimuli using End-to-End Deep Learning",
+      "abstract_url": "https://arxiv.org/abs/2607.18923",
+      "abstract": "ECoG-based visual semantic decoding enables inference of semantic interpretation of visual perception from complex, noisy brain activity. This study examines the feasibility of visual semantic decoding using an end-to-end deep learning framework using electrocorticography (ECoG). Specifically, the decoding task is to predict visual categories from video stimuli using time-series neural inputs. A previously collected ECoG dataset from participants ($n=17$) with drug-resistant epilepsy is used for analysis. With fewer than 50 training samples per visual category, this study evaluates multiple deep learning approaches, artificial neural network architectures, and frequency-band filtered inputs. The best-performing approach is analyzed to shed light on the discriminative information it relies on across spectral, temporal, and cortical dimensions. The selected decoding system uses mixup augmentation, a Transformer-based encoder, and high-gamma (80-150 Hz) inputs with a 900 ms post-stimulus window. Further analysis shows that early visual cortex (V2-V4), ventral stream visual cortex, MT+ complex with neighbouring visual areas, and lateral temporal cortex contributed substantially to decoding performance. This study demonstrates that an end-to-end deep learning framework can yield promising decoding performance from dynamic visual stimuli without handcrafted features, while the model behavior remains interpretable through spectral, temporal, and cortical dimensions, which are broadly consistent with established neuroscience knowledge.",
+      "authors": [
+        "Stella Ho",
+        "Joel Villalobos",
+        "Joseph West",
+        "Jingyang Liu",
+        "Weijie Qi",
+        "Haruhiko Kishima",
+        "Ryohei Fukuma",
+        "Takufumi Yanagisawa",
+        "Sam E. John",
+        "David B. Grayden"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.18923",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.18923",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Forgetting Is Not a Fix: Path Dependence in Sequential Engram Editing",
+      "abstract_url": "https://arxiv.org/abs/2607.24805",
+      "abstract": "AI Engram (Kwon et al., 2026) formalizes the four engram criteria of neuroscience as a constrained inverse problem in weight space and solves it closed-form: concept-specific memory traces become linear objects that can be extracted once and combined arithmetically. Appendix F states the Compositional Memory States Hypothesis: edited models live on \"a commutative manifold where the integration of A and B reaches a consistent equilibrium regardless of the learning sequence.\" The evidence base is single and paired edits -- in materials terms, single-cycle tests, in which fatigue accumulation is structurally invisible. Whether the hypothesis holds under sequential load is exactly the \"temporal dynamics\" question the paper defers to future work. We run that test on the authors' own reference implementation, at their reported best edit strength (TOFU alpha=0.6, a choice favoring the linearity hypothesis), with pre-registered predictions, across three model charges (two vendors, two architecture families). Four findings replicate across all three: (1) zero-shot composition and sequential re-calibrated editing diverge by 61-71% of the edit magnitude; (2) cut order is not interchangeable, and the effect scales with concept overlap -- in one charge the order of cutting two Paris landmarks decides whether an uninvolved third concept survives; (3) the survivors' layer-input covariances -- the method's own sufficient statistics, read as strain gauges -- drift monotonically with every further cut, in every surviving concept, in every charge; (4) erased knowledge partially returns under subsequent unrelated cuts. Appendix F's commutative-manifold hypothesis is thereby falsified for sequential editing; the single-edit results of the original paper are untouched. For unlearning-as-compliance: erasure certified today does not certify the artifact after its next edit.",
+      "authors": [
+        "Ferdinand M. Schessl"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.24805",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.24805",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "The Semantic Least-Energy Principle: A Hypothesis for Intelligence",
+      "abstract_url": "https://arxiv.org/abs/2607.24287",
+      "abstract": "Despite remarkable advances in artificial intelligence and cognitive neuroscience, no generally accepted first-principle explains why intelligent systems organize latent semantic states as they do. Existing frameworks such as information theory, the Information Bottleneck, the Degree of Information Abstraction, predictive coding and the Free Energy Principle provide powerful frameworks for understanding communication, learning, and prediction, but do not explicitly explain the emergence and organization of semantic intelligence. Here we propose the \\textbf{Semantic Least-Energy Principle (SLEP)} as a hypothesis that intelligent systems evolve internal representations by maximizing semantic utility while progressively minimizing semantic, predictive, and computational energy. We formulate this hypothesis within a variational framework in which semantic cognition is governed by a Semantic Action Functional whose stationary solutions define efficient trajectories on a latent semantic manifold. This formulation emerges a series of theoretical predictions, including semantic geometry, semantic thermodynamics, and low-energy latent semantic states as complementary consequences of the same underlying optimization process. SLEP unifies semantic abstraction, reasoning, planning, and communication within a common mathematical framework while generating experimentally testable predictions for both artificial and biological intelligence. Although the hypothesis remains to be rigorously validated, it provides a principled foundation for investigating semantic intelligence from a first-principle perspective.",
+      "authors": [
+        "Jie Zhang",
+        "Haoyuan Zhu",
+        "James Jinheng Zhang",
+        "Haonan Hu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.24287",
+      "primary_subject": "Information Theory (cs.IT)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.24287",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Grounded world models in biological organisms and future embodied AI",
+      "abstract_url": "https://arxiv.org/abs/2607.13560",
+      "abstract": "Recent advances in generative and embodied AI have been driven by large-scale predictive learning over multimodal data. However, the resulting systems remain largely based on passive training regimes where linguistic regularities create the scaffold onto which information from other modalities is attached. Conversely, neuroscience and cognitive science suggest that biological intelligence is organized in the opposite way, where grounded world models acquired through interaction with the environment provide the semantic scaffold to which language is attached. Here, we illustrate five examples of neural circuits supporting grounded world modelling, which underlie navigation in physical and conceptual spaces, affordance-based perception and interaction with objects, active perception and exploratory learning, allostatic control and emotion, and the distinction between self- and world-generated outcomes. These examples highlight several features largely missing from current embodied AI, including the role of intrinsic dynamics as a foundation for learning, the centrality of action in aligning these dynamics with the external world, the prominence of autonomous experience and open-ended learning over passive assimilation of externally provided data, and the fact that early predictive and control mechanisms scaffold higher cognitive abilities such as reasoning, conceptual navigation, planning, imagination, understanding others' minds, and communication. Finally, we discuss whether and how principles derived from biological systems may inform future embodied AI, including training regimes based on social interaction to construct world models that are not only grounded but also socially shared and aligned with human norms and values.",
+      "authors": [
+        "Giovanni Pezzulo",
+        "Davide Nuzzi",
+        "Marco D'Alessandro",
+        "Riccardo Proietti",
+        "Roberto Bottini",
+        "Paul Cisek"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.13560",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.13560",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "From Local Learning to Global Prediction Through Layered Surprise Cascades",
+      "abstract_url": "https://arxiv.org/abs/2608.05481",
+      "abstract": "Hierarchical predictive coding proposes a compelling hypothesis of brain computation, suggesting that the cortex builds layered predictions to minimize surprise. Yet most models rely on error-coding neurons or generative modeling of unclear biological plausibility. Here, we examine a biologically plausible framework in which the functional goals of predictive coding emerge from local contrastive learning and simple activity cancellation. Building on recent machine learning advances, we present a recurrent variant of the Forward-Forward (FF) algorithm with an inverted objective that increases activity for negative data. This setup yields predictive representations across layers, capturing hallmark features of cortical computation such as top-down modulation and surprise signaling. Our results suggest that key principles of predictive coding can emerge from simple, local learning rules, offering a new bridge between neuroscience and machine learning.",
+      "authors": [
+        "Andrew L. Smith",
+        "Linxing Preston Jiang",
+        "Jason K. Eshraghian",
+        "Matthew S. Bull",
+        "Stefano Recanatesi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.05481",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.05481",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "A class of mean-field models to bridge molecular to brain scales",
+      "abstract_url": "https://arxiv.org/abs/2608.11185",
+      "abstract": "Predicting how molecular changes affect large-scale brain activity is a difficult task because of the lack of appropriate methods to link scales. In this perspective, we review a class of mean-field models that can integrate biophysical details such as synaptic receptors or membrane ion channels. This leads to a multi-scale modeling approach that can be used to evaluate how microscopic changes can impact macroscopic brain activity. This approach is illustrated here for the case of anesthesia, where changes at the level of specific synaptic receptors can lead to a global change in brain activity and a disconnection from external inputs. This is only possible using mean-field models that can include enough detail about the microscopic biophysical properties. This biophysically-based mean-field approach could be generalized to study cellular or molecular origins of brain diseases, or to better understand how drugs acting at microscopic scales can influence global brain activity. Biophysical mean-field models also link different fields of neuroscience, from molecular studies to brain imaging.",
+      "authors": [
+        "Alain Destexhe"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11185",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11185",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "FluctlightDB: A Memory Model of Data for AI Agents",
+      "abstract_url": "https://arxiv.org/abs/2608.12365",
+      "abstract": "For fifty years, data systems have answered two questions. The relational model asked which records match a predicate; the vector model asked which vectors lie nearest a query. Neither was built for cue-driven, provenance-weighted recall across long sessions. We propose treating long-term agent memory as a distinct data model -- with its own write semantics (encoding, separation, consolidation, provenance) and read semantics (cue-driven activation across a linked memory graph) -- and present FluctlightDB, an embedded engine that implements this contract via experience() and activate(). We make that case carefully, not categorically: we do not claim novelty over Mem0, Zep, or HippoRAG-style memory layers, only an embedded engine contract beneath them. On LoCoMo (official evidence-recall metric; 10 conversations, 1,982 gold spans), CHORUS recalls 99.0% on an internally reproduced July 2026 run. On LongMemEval-S (500 questions, official session_recall@8), our retrieval harness scores 97.6% (488/500); end-to-end QA with our reader/judge stack scores 97.4% (487/500) -- these layers use different protocols than vendor leaderboard figures we cite for context only. On BEIR SciFact (shared MiniLM embeddings, same harness, Recall Fabric on), CHORUS/PRISM edges Chroma on nDCG@10 (0.646 vs. 0.645) and Recall@10 (0.792 vs. 0.783). We also report a small author-designed regression suite (FAMB; paraphrase n=10, other sub-tests n=1) at 100% macro -- internal validation, not peer benchmark. Strangers can verify the engine in under a minute via pip install \"fluctlightdb[native]\" and a minimal connect() -> experience() -> activate() script (compiled wheel, not source-only). Harnesses and frozen JSON are MIT-licensed. We claim no new neuroscience and no new transformer; we propose a missing layer of the data stack and release an engine others can reproduce and contest.",
+      "authors": [
+        "Ganesh S"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12365",
+      "primary_subject": "Databases (cs.DB)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12365",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "CORTIVA: Candidate-Score Fusion of Complementary Visual Teachers for EEG- and MEG-to-Image Retrieval",
+      "abstract_url": "https://arxiv.org/abs/2608.01355",
+      "abstract": "Decoding visual experience from non-invasive brain activity is central to neuroscience and brain-computer interfaces. Functional magnetic resonance imaging (fMRI) offers fine spatial detail, but its slow hemodynamics and burdensome acquisition limit temporally resolved decoding. Electroencephalography (EEG) and magnetoencephalography (MEG) provide millisecond resolution, making image retrieval compelling: identify the viewed image from one neural response and a fixed candidate bank. Contrastive alignment to pretrained visual representations enables zero-shot retrieval from EEG and MEG, but most systems collapse heterogeneous visual supervision into a single embedding before ranking. This early consolidation imposes one similarity geometry on every candidate order and removes encoder-specific disagreements from the final ranking. We propose CORTIVA, a candidate-score fusion framework that preserves this complementary evidence. Three decoding routes are aligned to heterogeneous visual targets, score the same indexed candidates independently, and combine only their temperature-scaled score vectors before ranking. On the 200-way THINGS-EEG2 benchmark, CORTIVA reaches 73.5% Top-1 and 95.3% Top-5 across ten participants, exceeding the strongest reported baseline by 10.3 and 5.4 percentage points. With a modality-specific neural encoder, the same fusion principle reaches 42.4% Top-1 on THINGS-MEG. Matched route-removal retraining and four weight controls demonstrate that CORTIVA's gain arises from integrating complementary route scores and persists with uniform weighting, without requiring a specialized weighting rule. Independent DINOv2 analyses further reproduce the local error neighborhoods and posterior neural-visual correspondence. These results establish candidate-score fusion as a simple and testable alternative to embedding-level consolidation for neural image retrieval.",
+      "authors": [
+        "Junhan Wang",
+        "Kani Chen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.01355",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.01355",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Inferring Non-Normal Amplification Geometry from Multivariate Time Series",
+      "abstract_url": "https://arxiv.org/abs/2607.14786",
+      "abstract": "Across hydrodynamics, ecology, neuroscience, network dynamics, non-Hermitian physics, and socio-economic systems, asymptotically stable dynamics can exhibit large transient amplifications that are invisible to eigenvalue-based analyses. The mechanism is geometric rather than spectral: perturbations entering along one direction may be expressed transiently along another, allowing asymptotic decay to coexist with strong transient or noise-driven amplification. We introduce non-normal directional response inference, a data-driven method for detecting this geometry from multivariate time series when the governing operator is unknown. A local linear operator is estimated from sliding windows and projected onto the dominant two-dimensional input-response subspace. The reduced dynamics are summarized by the eigenvalue splitting $\\Delta$, eigenvector non-orthogonality $K$, and the scale-free ratio $R=K/K_c(\\Delta)$, where $K_c(\\Delta)$ is the two-dimensional threshold for transient amplification. Controlled benchmarks show that the reduced geometry, particularly $R$, can be recovered from finite data even when the full high-dimensional operator is poorly estimated. Tests across sample size, dimension, training horizon, spectral structure, and non-stationarity confirm that the relevant response geometry requires far fewer observations than full-matrix recovery. Applied in moving windows to electrohysterogram, seizure EEG, freezing-of-gait, and unstable push-up inertial recordings, the method reveals systematic changes around known physiological or behavioral episodes through shifts in $R$, changes in $\\Delta$, or stronger projection of fluctuations onto the inferred response direction. It thus exposes interpretable changes in local response geometry without framing the problem as supervised event detection.",
+      "authors": [
+        "V.R. Saiprasad",
+        "V. Troude",
+        "D. Sornette"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.14786",
+      "primary_subject": "Data Analysis, Statistics and Probability (physics.data-an)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.14786",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Data-driven techniques for translational neuroscience and personalized neuro-health",
+      "abstract_url": "https://arxiv.org/abs/2608.13749",
+      "abstract": "Neurodegenexrative diseases such as Alzheimer's disease and Parkinson's disease are diagnosed most reliably only after substantial, often irreversible, neuronal loss has already occurred, creating an urgent need for quantitative tools that can detect subtle, early, and individual-specific brain changes from neuroimaging data. This review surveys a broad and rapidly evolving toolkit of data-driven techniques for translational neuroscience and personalized neuro-health, organized around four complementary methodological pillars. Throughout, we emphasize how these methodologically diverse approaches converge on a common translational goal: personalized, mechanistically grounded, and clinically actionable models of individual brain health, and we close by discussing the principal open statistical, computational, and clinical challenges that remain.",
+      "authors": [
+        "Vishal Subedi",
+        "Shashipraba N. K. Rajakaruna",
+        "Pratyusha Sarkar",
+        "Subhankar Chattoraj",
+        "Anjali Khasa",
+        "Siddhartha Nandy",
+        "Hamza Farooq",
+        "Animikh Biswas",
+        "Sanjay Chaudhuri",
+        "Asim K. Dey",
+        "Karuna Joshi",
+        "Christophe Lenglet",
+        "Ansu Chatterjee"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13749",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13749",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Toward a mechanistic understanding of inference in visual cortex and diffusion models",
+      "abstract_url": "https://arxiv.org/abs/2607.15693",
+      "abstract": "We describe a model of perceptual inference in primary visual cortex (V1) equivalent to a minimal diffusion model whose function can be readily understood from its parameters. The model is based on sparse coding with a non-factorial prior over latent variables in the form of an unconstrained, pairwise interaction matrix, extending standard sparse coding inference to a general recurrent dynamical system. We efficiently train these recurrent dynamics using a denoising score-matching objective and implicit differentiation. After training on natural images, the learned interaction matrix mirrors the structure of horizontal connections in superficial layers of V1 that link neurons of similar orientation tuning. This model exhibits exceptionally good denoising performance, restoring image features such as extended contours amid extreme visual ambiguity, nearly matching the behavior of standard, black-box diffusion architectures in generalization regime. Owing to the model's simplicity, the network's Jacobian can be decomposed directly in terms of the interaction matrix between latent variables, revealing mechanistically how the recurrent dynamics assign high probability over a continuous family of natural structural deformations. Intriguingly, within this circuit, a large fraction of latent variables learn to disconnect from visual input altogether, essentially forming a hierarchical representation that appears to enforce global consistency among image features. Together, the model and results bridge two distinct domains: for neuroscience, it generates concrete, testable hypotheses regarding functional connectivity in recurrent neural circuits during perceptual inference tasks; for machine learning, it elucidates the internal mechanisms learned by diffusion models that allow them to generate infinitely many novel images from a finite training set.",
+      "authors": [
+        "Zeyu Yun",
+        "Alexander Belsten",
+        "Dasheng Bi",
+        "Zahra Kadkhodaie",
+        "Yubei Chen",
+        "Bruno A. Olshausen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.15693",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.15693",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "NUMA balancing hampering performance of spiking network simulations",
+      "abstract_url": "https://arxiv.org/abs/2607.22275",
+      "abstract": "Computing centers today mostly operate conventional CPU- and GPU-based systems, where the direct way of decreasing energy consumption is a reduction in the applications' runtime. Neuromorphic computing promises an alternative architecture with improved energy efficiency for artificial intelligence. In this endeavor, code for the simulation of large-scale spiking networks on conventional supercomputers is the reference. We show that turning off automatic NUMA balancing may reduce energy consumption by 30%. This dwarfs other attempts of increasing the energy efficiency of a computing center with respect to cost effectiveness. The memory access pattern of spiking network simulation code dynamically interacts with automatic NUMA balancing. This does not affect the correctness of simulation results and thus goes unnoticed in day-to-day neuroscience research. In performance analysis, however, time measurements fluctuate obstructing attempts to optimize simulation technology. A new time- and compute-node resolved performance display exposes the fine-grained temporal variability of distributed spiking network simulations. The analysis uncovers that automatic NUMA balancing is of disadvantage and affects the jemalloc library for thread-aware memory allocation in a transient manner. The method also allows developers to detect perturbations of the HPC system and target specific improvements to simulation technology. As a consequence, we have equipped our supercomputers with an option to turn on or off automatic NUMA balancing on a per-job basis on the user level. This gives researchers the opportunity to find the best setting for the application at hand. There are indications in the literature that the effect has been observed before, yet it does not seem common knowledge in scientific computing. It remains to be investigated how widespread the phenomenon is among scientific codes.",
+      "authors": [
+        "Melissa Lober",
+        "Alp Inangu",
+        "Gorka Peraza Coppola",
+        "Dennis Terhorst",
+        "Sebastian Gillessen",
+        "Jan Vogelsang",
+        "Hans Ekkehard Plesser",
+        "Brian Wylie",
+        "Benedikt Steinbusch",
+        "Guido Trensch",
+        "Susanne Kunkel",
+        "Markus Diesmann"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.22275",
+      "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.22275",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Graph-Based Correlation Matrix Generation: A Convex Optimization Approach",
+      "abstract_url": "https://arxiv.org/abs/2607.22436",
+      "abstract": "This work addresses the generation of theoretical correlation matrices with prescribed sparsity patterns associated to graph structures. We propose a novel convex optimization framework in which an initial matrix is projected onto an elliptope under a positive semidefiniteness constraint. Several numerical schemes are implemented and compared. The problem falls within the broader class of matrix completion, where off-diagonal entries corresponding to absent edges are fixed to zero and diagonal entries are fixed to one. Beyond this structural constraint, the approach offers greater flexibility than existing methods by allowing control over the mean of the off-diagonal entry distribution, enabling the generation of correlation matrices that better reflect realistic data. This procedure is not designed to yield a uniform distribution over the feasible set; rather, it provides a principled and tunable way to construct correlation matrices suitable for benchmarking statistical methods for graphical model inference. Theoretical guarantees on the existence of solutions are established, both in the general setting and under the additional mean constraint. Simulation studies illustrate the properties of the generated matrices with respect to graph structure. The methodology is applied to two real-world datasets from neuroscience and finance, and a comparison with GAN-based correlation matrix generation is provided.",
+      "authors": [
+        "Ali Fakhar",
+        "K{é}vin Polisano",
+        "Ir{è}ne Gannaz",
+        "Sophie Achard"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.22436",
+      "primary_subject": "Machine Learning (stat.ML)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.22436",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Training Set Synthesis for Bioacoustic Denoising: A Case Study With Mice",
+      "abstract_url": "https://arxiv.org/abs/2608.10054",
+      "abstract": "Bioacoustic recordings are often degraded by ambient noise, which complicates the analysis of weak or noise-overlapped vocalizations. Convolutional neural networks, particularly U-Net architectures, have shown a strong denoising performance in speech and music processing. However, their direct application to bioacoustic signals is limited by the scarcity of clean training data. To address this issue, we propose a training set synthesis approach and develop a supervised denoising model that predicts a complex ratio mask in the time-frequency domain. The model leverages ridges, or frequency contours, that represent the fundamental frequency together with one or more harmonic partial components of vocalizations. These ridges are used both for the synthesis of training sets and to design a loss function that assigns higher weights to the ridge regions (ridge-guided loss function). This weighting step helps the network better preserve vocalization details during denoising. As a case study, we evaluate our approach using ultrasonic vocalizations (USVs) recordings of house mice, which are widely studied in behavioral biology and neuroscience. In actual field recordings, the proposed method enhances fundamental and harmonic partial ridge tracking compared to our previous signal-processing approach. In addition, a classifier trained on denoised data improves USV classification on out-of-sample, noisy recordings from wild and domesticated mice compared to classifiers trained on noisy recordings. Our proposed method also substantially improves the scale-invariant signal-to-distortion ratio on synthetic testing data across a wide range of input signal-to-noise ratios. Although we focus on USVs, the proposed approach should be broadly applicable to other bioacoustic signals with trackable ridges, and thus enables ridgebased training set synthesis and denoising.",
+      "authors": [
+        "Reyhaneh Abbasi",
+        "Peter Balazs",
+        "Vincent Lostanlen",
+        "Clara Hollomey",
+        "Dustin J. Penn",
+        "Sarah M. Zala",
+        "Nicki Holighaus"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.10054",
+      "primary_subject": "Sound (cs.SD)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.10054",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Intensity-based scattering correction enables in vivo two-photon imaging beyond 1 mm",
+      "abstract_url": "https://arxiv.org/abs/2608.20224",
+      "abstract": "Optical imaging of the deep brain with subcellular resolution is essential for neuroscience, but noninvasive imaging beyond the cortex, through scattering white matter and into the hippocampus, has generally required three-photon microscopy at longer excitation wavelengths. Here, we introduce deep-learning-enhanced Fourier-domain intensity coupling for scattering correction (DeepFOCUS), an intensity-based two-photon approach that uses deep learning to compute intensity-modulation masks for real-time modulation of excitation light during image acquisition. Unlike deep-learning-based image restoration, this method directly improves image formation by computing intensity-modulation masks that shape the excitation light in real time, with each mask experimentally validated by the acquired fluorescence signal to avoid hallucination artifacts. Using 1035 nm excitation, we achieved in vivo two-photon imaging beyond 1 mm depth in the intact mouse brain, resolving YFP-labeled neurons and FITC-labeled blood vessels through the entire cortex and white matter down to the CA1 region of the hippocampus. DeepFOCUS extends two-photon imaging to depths previously accessible mainly with three-photon microscopy and could enable broader adoption of hippocampal imaging by upgrading existing two-photon systems.",
+      "authors": [
+        "Yucheng Li",
+        "Renzhi He",
+        "Yi Xue"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20224",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20224",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "An entropic explanation of insistence on sameness in autism",
+      "abstract_url": "https://arxiv.org/abs/2608.04616",
+      "abstract": "An information theory-based framework is proposed in attempt to explain insistence on sameness in autism as an instance of a general behavior pattern in which an individual tries to reduce surprise and uncertainty. It offers a new definition of autism as an impairment in which cognitive functions are restricted to discrimination, memorization and prediction of tangible properties of the environment. An analogy between insistence on sameness and constrained minimization of the entropy metric is observed and examined for a set of assumptions that describe cognitive limitations of a person with autism. The metric is given by the formula $D_H(R, M) = H(R|M) + H(M|R)$, where $R$ represents sequences of random stimuli, $M$ is a memory that stores and retrieves them, and where $H(.|.)$ denotes their conditional entropies interpreted as surprise and uncertainty, respectively. It is first inferred that to minimize the metric an individual can learn about $R$ (and store that knowledge in $M$) or can restrict $R$ to the already known $M$. Then, it is concluded that insistence on sameness is a manifestation of the latter. Moreover, it is shown that the proposed framework: (1) Helps to quantify the concepts of surprise, uncertainty, sensory overload and deprivation, anxiety, comfort zone, disappointment, disorientation, pedantry, rigidness, observance or aberrant precision. (2) Leads to a list of guidelines for learning therapies and daily care routines, and allows them to be defined as optimization algorithms and implemented as programs for robotic live-in caregivers. (3) Can be validated with the help of a Turing test-like approach that requires no experiments involving individuals with autism. The framework-if positively validated-will provide formal foundations and design guidelines for therapies aimed at improving self-reliance of individuals with autism in basic activities of daily living.",
+      "authors": [
+        "Przemysław Śliwiński"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.04616",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.04616",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "When Language Models Meet NeuroGraphs: Exploring Enhanced Agentic LLM Framework Towards Brain Network Analysis",
+      "abstract_url": "https://arxiv.org/abs/2607.22082",
+      "abstract": "Brain network analysis is crucial for understanding cognition and neurological disorders, yet existing deep learning methods mainly treat connectome analysis as a graph-to-logit classification problem, offering limited explanatory reasoning. Large language models (LLMs) provide a promising interface for knowledge-intensive scientific analysis, but directly applying general-purpose LLMs to brain networks remains challenging due to the structure-language gap, limited neuroscience grounding, and overconfident positive predictions. In this paper, we propose \\textbf{BrainAgent}, an agentic LLM framework for knowledge-enhanced brain network analysis. BrainAgent reformulates connectome classification as an iterative process of topology-aware understanding, external retrieval, reasoning, and reflection. Specifically, it first converts raw brain networks into compact multi-level structural descriptions through brain-specific analysis tools, then retrieves relevant neuroscience knowledge and task-specific cases to ground the reasoning process, and finally generates structured predictions with reflective verification. Experiments on four public rs-fMRI datasets show that BrainAgent consistently improves different closed-source and open-source LLM backbones over direct prompting and standard reasoning baselines. Further ablation and interpretability analyses demonstrate the effectiveness of each component and show that BrainAgent produces more comprehensive, multi-level, and verifiable this http URL results indicate that agentic LLMs provide a practical route toward interpretable and knowledge-grounded brain network analysis.",
+      "authors": [
+        "Jiaxing Li",
+        "Rui Dong",
+        "Muyao Tang",
+        "Youyong Kong"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.22082",
+      "primary_subject": "Multiagent Systems (cs.MA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.22082",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "When Is a Steerable Concept Representation Real? Measurement Confounds in a Cross-Family Audit of Neuroscience Parallels in LLMs",
+      "abstract_url": "https://arxiv.org/abs/2608.08159",
+      "abstract": "Large language models (LLMs) are increasingly reported to exhibit human-like neural and cognitive signatures, including concept cells, mental number lines, and cognitive maps. These claims often rely on linear probing and activation steering applied to a single model, yet both methods are highly sensitive to measurement choices. A reported parallel may therefore reflect the model, the measurement procedure, or both. We audit four representative neuroscience-inspired paradigms across 17 models from five families, spanning $0.6$B to $72$B parameters. Our main experiment examines the causal steerability of concept directions. With raw activation units and a fixed layer and coefficient, steerability appears to increase with model scale, resembling an emergent capability. However, this pattern is produced by an uncalibrated pipeline rather than by a claim established in the steering literature. The trend depends jointly on raw units, the readout metric, and the operating point; correcting any one of these removes it. With residual-norm-comparable interventions and held-out operating-point selection, concept steering remains significant at every scale, but shows no significant trend across the Qwen3 series, although the confidence interval does not rule out a moderate positive slope. The remaining results are mixed. A linear geographic world map is consistently decodable in every tested checkpoint up to $72$B. Number magnitude is strongly encoded, but whether individual neurons appear bell-shaped or monotonic depends on the selection criterion. Language-specific structure is localizable, but the direction of the cross-lingual asymmetry reverses under a different attribution method. These results suggest that the main constraint on AI neuroscience is not a lack of phenomena, but a lack of comparable measurements and adequate controls. We release the protocol, stimuli, and code.",
+      "authors": [
+        "Yuqi Wu",
+        "Shengming Zhao",
+        "Jie Chen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08159",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08159",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Thoughtseeds as Latent Causes: A Dual-Process Computational Phenomenology of Focused-Attention Meditation",
+      "abstract_url": "https://arxiv.org/abs/2607.14833",
+      "abstract": "Meditative expertise involves sustained attention, rapid recovery from distraction, and coordinated dynamics of large-scale brain networks. We present a computational phenomenology of focused-attention meditation traversing four attractor states: breath focus, mind-wandering, meta-awareness, and redirect attention. Within a dual-process active inference formulation, the model implements a three-layer nested Markov-blanket architecture: (L1) a high-dimensional physiological neuronal substrate modeled as a stochastic multivariate Ornstein--Uhlenbeck process over attentional Yeo networks; (L2) a low-dimensional generative model (System 1) that encodes latent mental content as thoughtseeds and evaluates autonomic action tendencies; and (L3) an agentic metacognitive monitor (System 2) that implements a Global Neuronal Workspace (GNW) capacity bottleneck to selectively gate these tendencies. In L3, meta-awareness functions as the GNW ignition signal, derived from policy-prior divergence and dynamically gated by direct competition between orchestrator and distractor thoughtseeds. Policy selection actively minimizes expected free energy, and L2 actions furnish descending predictions over network activity to close the enactive perception--action cycle. Training uses variational Expectation-Maximization (EM) across expert and novice phenotypes. Simulations reproduce behavior consistent with empirical observations and findings in contemplative neuroscience, providing a tractable link between first-person phenomenology and objective neurophysiological measures.",
+      "authors": [
+        "Prakash Chandra Kavi",
+        "Daniel Ari Friedman",
+        "Gustavo Patow"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.14833",
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.14833",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "A stability-preserving polytopal discontinuous Galerkin method for the Fisher-Kolmogorov model with applications to neurodegenerative disease modelling",
+      "abstract_url": "https://arxiv.org/abs/2607.21108",
+      "abstract": "The Fisher--Kolmogorov equation models the spatio-temporal evolution of interacting biological species and is extensively employed in fields such as ecology, population dynamics, and the modelling of neurodegenerative diseases. Under suitable assumptions on the data, the solution $c$ is non-negative, a key feature because $c$ typically denotes a population density or a relative concentration. However, standard discretisation methods often fail to preserve this property, resulting in non-physical oscillations and unstable numerical approximations. In this work, we propose and analyse a numerical method to stabilise the dynamics of the Fisher--Kolmogorov model around the unstable equilibrium $c=0$. The proposed approach combines a discontinuous Galerkin spatial discretisation on general polygonal and polyhedral meshes with the Crank--Nicolson time integration scheme. The main idea is to suitably modify the formulation at the continuous level so that, on the one hand, it is strongly consistent with the original model, and, on the other hand, it ensures stability when moving to the discrete setting. We prove well-posedness of the semi-discrete formulation, derive stability bounds and prove optimal \\textit{a priori} error estimates in a suitable energy norm. The theoretical results are demonstrated through a comprehensive set of numerical examples. Moreover, we consider an application arising in computational neuroscience by simulating the propagation of $\\alpha$-synuclein, a key pathogenic protein implicated in Parkinson's disease and other neurodegenerative diseases, demonstrating that the proposed scheme is stable, high-order accurate, and robust in a biologically relevant computational setting.",
+      "authors": [
+        "Paola Francesca Antonietti",
+        "Francesca Bonizzoni",
+        "Mattia Corti",
+        "Nicola De March",
+        "Salvatore Di Noto",
+        "Francesco Regazzoni"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.21108",
+      "primary_subject": "Numerical Analysis (math.NA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.21108",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "STAR: Astrocyte-Inspired State-Augmented Repair for Supervised Memristive AI Hardware Systems",
+      "abstract_url": "https://arxiv.org/abs/2607.15415",
+      "abstract": "Memristive crossbar arrays have emerged as a promising platform for efficient on-chip learning, enabling local learning rules such as Equilibrium Propagation (EP) to be realized without the memory overhead of conventional backpropagation. However, as these devices age, permanent stuck-at (SA) faults accumulate at individual synaptic elements, irreversibly corrupting the stored weights and degrading model performance in ways that in-situ retraining alone cannot address. Existing mitigation strategies either rely on hardware redundancy at significant area and power cost, or require explicit fault localization that is impractical to perform continuously on-chip. This paper adopts a brain-inspired fault recovery route motivated by self-repair functionalities enabled by astrocytes -- a type of glial cell. We couple a computational neuroscience study of astrocytic neuromodulation under permanent synaptic faults with an algorithmic recovery mechanism for faulted crossbar-mapped networks. Our computational neuroscience study characterizes how astrocytes modulate surviving synapses in a bidirectional EP-specific network setting under both SA-0 and high-conductance stuck-at fault conditions, revealing that recovery operates at the neural population level. Motivated by this observation, we propose a retraining-based repair mechanism that augments EP with an additional repair nudge anchored to pre-fault activation targets of the healthy network, encouraging surviving weights to collectively reconstruct pre-fault internal representations without any information of which weights are faulty. To our knowledge, STAR is the first astrocyte-inspired repair mechanism to operate under a supervised local learning rule and to scale to convolutional networks.",
+      "authors": [
+        "Yusuf Ahmed Khan",
+        "Zhuangyu Han",
+        "Abhronil Sengupta"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.15415",
+      "primary_subject": "Emerging Technologies (cs.ET)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.15415",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "RTS Smoother-Guided Learning of Physics-Based Neural Differential Models",
+      "abstract_url": "https://arxiv.org/abs/2607.15180",
+      "abstract": "Ordinary differential equations (ODEs) are widely used to model dynamical systems in physics, biology, neuroscience, and physiology, but in many applications some equations of the dynamics are unknown and only a subset of the state variables are measured. We propose a hybrid neural--physics framework in which the known components of the ODE are kept explicit and the missing components are represented by a neural network. The proposed method consists of two stages where we alternate between state and parameter estimation and iterate until a predetermined criterion is met. Specifically, in the first step, we treat the model parameters as being known and we infer the latent states from the available measurements using a Rauch--Tung--Striebel (RTS) smoother. In the second stage, we treat the smoothed trajectories as being known and use them to estimate the neural networks' parameters through backpropagation. We evaluate the method on benchmark systems spanning linear, nonlinear, and stiff dynamics under partial state observation. Across these settings, the proposed method learns missing ODE components from incomplete measurements while exploiting and retaining interpretable mechanistic structure and improving latent-state reconstruction and long-horizon prediction.",
+      "authors": [
+        "Ahmet Demirkaya",
+        "Georgios Stratis",
+        "Tales Imbiriba",
+        "Zachary D. Danziger",
+        "Deniz Erdogmus"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.15180",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.15180",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Action potentials and solitons",
+      "abstract_url": "https://arxiv.org/abs/2607.20496",
+      "abstract": "During the last decade, the notion of solitons has been mentioned in neuroscience related to the propagation of action potentials (AP). In this paper, based on many studies in mathematical physics and neuroscience, the clear differences between the APs and solitons are summarised. It is stressed that the physics of the emergence of APs and solitons is fundamentally different. The numerical examples collected from earlier studies demonstrate the differences in the process of generation and interaction of corresponding waves explicitly. It is also noted that although the longitudinal mechanical waves in biomembranes can be described by the Boussinesq-type equation, the time-scale of emerging solitons from an arbitrary initial excitation exceeds the time-scale of the usual AP existence considerably.",
+      "authors": [
+        "Jüri Engelbrecht",
+        "Kert Tamm",
+        "Tanel Peets"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.20496",
+      "primary_subject": "Biological Physics (physics.bio-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2607.20496",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Scalable Training of Continuous-Time Spiking Neural Networks with Differentiable Spike-Time Discretization",
+      "abstract_url": "https://arxiv.org/abs/2607.14672",
+      "abstract": "Continuous-time spiking neural networks (SNNs) provide an event-driven framework for temporal computation, computational neuroscience, and neuromorphic hardware. However, training deep continuous-time SNNs is severely constrained by the memory required for exact spike-time computation, which evaluates and retains candidate firing times over intervals determined by presynaptic spike ordering. Here we introduce a memory-efficient training framework based on differentiable spike-time discretization (DSTD) for leaky integrate-and-fire neurons with general membrane and synaptic time constants. DSTD maps irregular presynaptic spikes onto differentiable weighted events at fixed time points, replacing the input-dependent candidate dimension with $M$ fixed time intervals while accurately approximating continuous-time membrane-potential dynamics. This reduces candidate-related activation memory from $O(N_{\\mathrm{out}}N_{\\mathrm{in}})$ to $O(N_{\\mathrm{out}}M)$ in the case of time-to-first-spike (TTFS) coding, where $N_{\\mathrm{in}}$ and $N_{\\mathrm{out}}$ denote the numbers of presynaptic and postsynaptic neurons, respectively. We further introduce synfire-chain-inspired temporal regularization that organizes layer-wise firing windows, mitigates dead-neuron failures, and enables pipeline-like processing. In dense LIF layers, DSTD reduced peak memory consumption by up to approximately 100-fold and training time by up to approximately 20-fold compared with exact spike-time computation. Together, these methods allowed us to train 9-layer convolutional SNNs on CIFAR-10 and 20-layer convolutional SNNs on Fashion-MNIST on a single GPU.",
+      "authors": [
+        "Yusuke Sakemi",
+        "Tomoya Takeuchi",
+        "Takeo Hosomi",
+        "Kazuyuki Aihara"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.14672",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.14672",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Cognitive Commons in the Age of Generative Intelligence: A Heterodox Appraisal of the Knowledge Erosion Hypothesis",
+      "abstract_url": "https://arxiv.org/abs/2607.13272",
+      "abstract": "The proposition that agentic artificial intelligence may precipitate a depletion of collective cognitive capital has circulated with unusual velocity in both scholarly and public discourse. The present paper offers a deliberately heterodox reading of the dynamic model advanced by Acemoglu, Kong and Ozdaglar (2026). Rather than reconstructing the formal apparatus or replicating its notation, we reposition the argument within three underutilized scholarly streams: the cognitive ergonomics of human-machine collaboration, the institutional ecology of knowledge stewardship, and the developmental psychology of novice expertise formation. We introduce a phase-space taxonomy that maps commons trajectories as functions of effort elasticity and knowledge complementarity, and we advance a governance typology calibrated to distinct cognitive levels - declarative, procedural, causal, and metacognitive. Drawing upon recent experimental evidence on neural offloading (Kosmyna et al., 2025), educational neuroscience (Lodge and Loble, 2026), and critical-thinking erosion under AI assistance, we argue that the collapse narrative, while theoretically coherent, overstates uniformity and understates adaptive capacity. The paper supplies a governance matrix organized by cognitive level and institutional lever. We conclude that the salient policy challenge is not the prevention of an inevitable collapse but the design of polycentric stewardship regimes that render the commons robust to heterogeneity in human responsiveness.",
+      "authors": [
+        "Maher Kallel",
+        "Mohamed El Louadi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2607.13272",
+      "primary_subject": "Computers and Society (cs.CY)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2607.13272",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    },
+    {
+      "title": "Design and Validation of a Portable EEG-tES Platform Supporting High-Rate EEG Recording and Temporal Interference Stimulation",
+      "abstract_url": "https://arxiv.org/abs/2608.06783",
+      "abstract": "Background: Closed-loop neuromodulation integrating electroencephalography (EEG) and transcranial electrical stimulation (tES) has strong potential for neuroscience research and clinical applications. However, existing platforms often rely on benchtop instrumentation or FPGA-centered architectures, limiting portability and increasing system complexity. Methods: We developed a compact wearable bidirectional platform integrating 8-channel EEG acquisition and 2-channel tES within a single microcontroller unit (MCU). An ADS1299-based front-end supports up to 8 kHz sampling per channel for simultaneous neural and stimulation signal recording. The stimulation module uses direct digital synthesis (DDS) technique to generate programmable tDCS, tACS, and tTIS waveforms, with optimized firmware design enabling real-time operation on the microcontroller. Results: Experimental evaluation demonstrated high signal fidelity, with EEG correlation coefficients reaching $99\\%$ under controlled conditions and $93.5\\%$ on a gelatine head phantom. Stimulation performance showed current errors below $1\\%$ across tDCS, tACS, and tTIS modes. The platform also reliably recorded concurrent EEG--tES signals without saturation during high-amplitude and high-frequency stimulation. Conclusion: These findings demonstrate that an MCU-centered architecture can effectively support simultaneous EEG sensing and multimodal tES delivery in a compact wearable form factor, while maintaining accurate stimulation and robust signal acquisition. Significance: This work provides a practical foundation for portable closed-loop neuromodulation systems with integrated host software, expanding access to personalized stimulation paradigms, and future point-of-care neurotechnology applications.",
+      "authors": [
+        "Le Xing",
+        "Maoxing Liang",
+        "Disi A",
+        "Yifei Jia",
+        "Gaoxiang Xie",
+        "Linfeng Xu",
+        "Xiang'ao Chen",
+        "Jiebin Shi",
+        "Gang Pan",
+        "Bicheng Han"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.06783",
+      "primary_subject": "Signal Processing (eess.SP)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.06783",
+      "input": {
+        "url": "https://arxiv.org/search/?query=neuroscience&searchtype=all"
+      }
+    }
+  ]
+}

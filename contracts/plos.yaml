@@ -1,0 +1,70 @@
+# Extraction contract for PLOS.
+#
+# The only source in the registry that states a licence a reader may actually
+# act on, printed on the article itself. Every other source either states none,
+# states one for the whole site, or states something that grants no reuse right
+# at all — arXiv's `nonexclusive-distrib` is a licence from the author to arXiv
+# and gives a reader nothing. So this is the one contract where the licence
+# field is checked because the badge downstream depends on it, not merely to
+# notice when a selector drifts.
+#
+#   licence maxUniformity 1 - opted out, and this is the case the check would
+#     get wrong. PLOS ONE publishes every article under CC BY 4.0, so a hundred
+#     percent identical licence column is the correct answer, exactly as it is
+#     for MIT's courses. The uniformity check earns its keep on sources where a
+#     repeated value means a footer leaked in; here it would accuse the
+#     collector of reading page furniture when it read the article correctly.
+#
+#     Worth stating plainly because it looks like the opposite of the project's
+#     own argument: uniformity is evidence of a template constant only when the
+#     underlying data is not itself uniform. Only the contract knows which.
+#
+#   licence minLength 40 - the licence is a full sentence here, not a code. A
+#     short value means the collector captured a label or a link's anchor text
+#     rather than the statement, which is the arXiv `view license` failure.
+#
+#   summary - absent on purpose. The search listing states no abstract and the
+#     collector was built to read the listing, so declaring the field would
+#     fail every run for a value the page does not carry.
+
+source: plos
+minRows: 10
+
+fields:
+  title:
+    type: string
+    minFillRate: 1.0
+    minLength: 10
+    maxUniformity: 0.2
+
+  url:
+    type: url
+    minFillRate: 1.0
+    # PLOS links its articles by DOI, which resolves through doi.org rather than
+    # a plos.org path, so a same-host rule would fail every healthy row.
+    matches: "^https://"
+
+  authors:
+    # An array, not a string. PLOS returns the author list already split, and
+    # declaring it a string failed all fifteen rows on every topic — the
+    # contract describing the source wrongly, not the collector misreading it.
+    type: string[]
+    minFillRate: 0.95
+
+  licence:
+    type: string
+    # Not 1.0. One article in fifteen came back without its statement on two
+    # separate topics — PLOS carries a few records whose licence block does not
+    # render the same way. Those rows still reach the ladder, and they resolve
+    # to `unknown` with no reuse claim, which is the correct outcome for an
+    # article whose licence was not read.
+    minFillRate: 0.9
+    minLength: 40
+    maxUniformity: 1
+    critical: true
+
+  year:
+    type: integer
+    minFillRate: 0.95
+    min: 2000
+    max: 2100

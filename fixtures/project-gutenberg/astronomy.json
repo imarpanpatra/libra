@@ -1,0 +1,598 @@
+{
+  "runId": "run_20260823111158_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "astronomy",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=astronomy",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:11:58.150Z",
+  "rowCount": 25,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "pass",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "authors",
+        "message": "24 of 25 rows hold a 'authors' that is not a valid string[].",
+        "evidence": {
+          "samples": [
+            "Maunder, E. Walter (Edward Walter), 1851-1928",
+            "Humboldt, Alexander von, 1769-1859",
+            "Bird, J. Malcolm (James Malcolm), 1886-1964"
+          ],
+          "affectedRows": 24,
+          "totalRows": 25,
+          "observed": "24 invalid values",
+          "expected": "every value a valid string[]"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 25,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 0.96,
+        "licence": 1,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0.04,
+        "url": 0.04,
+        "authors": 0.08333333333333333,
+        "licence": 1,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "book_title": "The story of the universe. Volume 1 (of 4) : The starry skies by Esther Singleton",
+      "book_url": "https://www.gutenberg.org/ebooks/74571",
+      "release_date": "2024-10-12T00:00:00.000Z",
+      "subjects": [
+        "Natural history",
+        "Astronomy",
+        "Earth (Planet)"
+      ],
+      "bookshelves": [
+        "Readers also downloaded"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/74571",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The Astronomy of the Bible by E. Walter Maunder",
+      "book_url": "https://www.gutenberg.org/ebooks/28536",
+      "author": "Maunder, E. Walter (Edward Walter), 1851-1928",
+      "release_date": "2009-04-08T00:00:00.000Z",
+      "subjects": [
+        "Astronomy in the Bible",
+        "Constellations"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Science - Physics",
+        "Religion/Spirituality"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/28536",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Cosmos: A Sketch of the Physical Description of the Universe, Vol. 1 by Humboldt",
+      "book_url": "https://www.gutenberg.org/ebooks/14565",
+      "author": "Humboldt, Alexander von, 1769-1859",
+      "release_date": "2005-01-03T00:00:00.000Z",
+      "subjects": [
+        "Science -- History",
+        "Astronomy",
+        "Physical geography",
+        "Cosmography"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Physics",
+        "Science - Biology",
+        "Science - Earth/Agricultural/Farming",
+        "Environmental Issues"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/14565",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Einstein's Theories of Relativity and Gravitation by J. Malcolm Bird",
+      "book_url": "https://www.gutenberg.org/ebooks/63372",
+      "author": "Bird, J. Malcolm (James Malcolm), 1886-1964",
+      "release_date": "2020-10-04T00:00:00.000Z",
+      "subjects": [
+        "Relativity (Physics)"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Physics",
+        "Philosophy & Ethics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/63372",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Triumphs and Wonders of the 19th Century: The True Mirror of a Phenomenal Era",
+      "book_url": "https://www.gutenberg.org/ebooks/55390",
+      "author": "Boyd, James P. (James Penny), 1836-1910",
+      "release_date": "2017-08-20T00:00:00.000Z",
+      "subjects": [
+        "Progress",
+        "Inventions"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Other",
+        "History - Modern (1750+)"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/55390",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The Boy's Playbook of Science by John Henry Pepper",
+      "book_url": "https://www.gutenberg.org/ebooks/41839",
+      "author": "Pepper, John Henry, 1821-1900",
+      "release_date": "2013-01-13T00:00:00.000Z",
+      "subjects": [
+        "Science -- Juvenile literature"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Children & Young Adult Reading",
+        "Science - Physics",
+        "Science - Chemistry/Biochemistry",
+        "How To ..."
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/41839",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Terrestrial and Celestial Globes Volume 1 by Edward Luther Stevenson",
+      "book_url": "https://www.gutenberg.org/ebooks/39866",
+      "author": "Stevenson, Edward Luther, 1858-1944",
+      "release_date": "2012-06-11T00:00:00.000Z",
+      "subjects": [
+        "Globes",
+        "Geography -- History"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Other",
+        "History - Ancient",
+        "History - Early Modern (c. 1450-1750)",
+        "Science - Earth/Agricultural/Farming"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/39866",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The sidereal messenger of Galileo Galilei : and a part of the preface to…",
+      "book_url": "https://www.gutenberg.org/ebooks/46036",
+      "author": "Galilei, Galileo, 1564-1642 Kepler, Johannes, 1571-1630",
+      "release_date": "2014-06-19T00:00:00.000Z",
+      "subjects": [
+        "Astronomy -- Early works to 1800",
+        "Jupiter (Planet) -- Satellites"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Early Modern (c. 1450-1750)",
+        "Science - Physics",
+        "Science - Earth/Agricultural/Farming"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/46036",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Zetetic astronomy: Earth not a globe! by Parallax",
+      "book_url": "https://www.gutenberg.org/ebooks/69892",
+      "author": "Parallax, 1816-1884",
+      "release_date": "2023-01-28T00:00:00.000Z",
+      "subjects": [
+        "Earth (Planet) -- Miscellanea",
+        "Earth (Planet) -- Figure"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Physics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/69892",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Myths and Marvels of Astronomy by Richard A. Proctor",
+      "book_url": "https://www.gutenberg.org/ebooks/26556",
+      "author": "Proctor, Richard A. (Richard Anthony), 1837-1888",
+      "release_date": "2008-09-08T00:00:00.000Z",
+      "subjects": [
+        "Astronomy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Mythology, Legends & Folklore",
+        "Essays, Letters & Speeches",
+        "History - Other",
+        "Science - Physics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26556",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Popular Scientific Recreations by Gaston Tissandier",
+      "book_url": "https://www.gutenberg.org/ebooks/52709",
+      "author": "Tissandier, Gaston, 1843-1899",
+      "release_date": "2016-08-02T00:00:00.000Z",
+      "subjects": [
+        "Scientific recreations"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Physics",
+        "Science - Chemistry/Biochemistry",
+        "Science - Earth/Agricultural/Farming",
+        "How To ..."
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/52709",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The Astronomy of Milton's 'Paradise Lost' by Thomas Nathaniel Orchard",
+      "book_url": "https://www.gutenberg.org/ebooks/28434",
+      "author": "Orchard, Thomas Nathaniel",
+      "subjects": [
+        "Milton, John, 1608-1674. Paradise lost",
+        "Milton, John, 1608-1674 -- Knowledge -- Astronomy",
+        "Epic poetry, English -- History and criticism",
+        "Astronomy in literature"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Classics of Literature",
+        "Science - Physics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/28434",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Astronomy for Amateurs by Camille Flammarion",
+      "book_url": "https://www.gutenberg.org/ebooks/25267",
+      "author": "Flammarion, Camille, 1842-1925",
+      "release_date": "2008-04-30T00:00:00.000Z",
+      "subjects": [
+        "Astronomy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Science - Physics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/25267",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The Story of the Heavens by Robert S. Ball",
+      "book_url": "https://www.gutenberg.org/ebooks/27378",
+      "author": "Ball, Robert S. (Robert Stawell), 1840-1913",
+      "release_date": "2008-12-01T00:00:00.000Z",
+      "subjects": [
+        "Astronomy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "History - Other",
+        "Science - Physics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/27378",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Astronomy for beginners by Hereward Carrington",
+      "book_url": "https://www.gutenberg.org/ebooks/78112",
+      "author": "Carrington, Hereward, 1880-1959",
+      "subjects": [
+        "Astronomy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/78112",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "La chasse au météore by Jules Verne",
+      "book_url": "https://www.gutenberg.org/ebooks/76724",
+      "author": "Verne, Jules, 1828-1905",
+      "release_date": "2025-08-24T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Fantasy fiction",
+        "Satire",
+        "Political fiction",
+        "Greed -- Fiction",
+        "Meteors -- Fiction",
+        "Amateur astronomy -- Fiction",
+        "National characteristics, American -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Novels",
+        "French Literature"
+      ],
+      "language": "Frans",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/76724",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The Story of Eclipses by George F. Chambers",
+      "book_url": "https://www.gutenberg.org/ebooks/24222",
+      "author": "Chambers, George F. (George Frederick), 1841-1915",
+      "release_date": "2008-01-10T00:00:00.000Z",
+      "subjects": [
+        "Eclipses"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Children's Instructional Books",
+        "History - Other",
+        "Science - Physics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/24222",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The Martyrs of Science, or, The lives of Galileo, Tycho Brahe, and Kepler",
+      "book_url": "https://www.gutenberg.org/ebooks/25992",
+      "author": "Brewster, David, 1781-1868",
+      "release_date": "2008-07-07T00:00:00.000Z",
+      "subjects": [
+        "Scientists -- Biography",
+        "Kepler, Johannes, 1571-1630",
+        "Galilei, Galileo, 1564-1642",
+        "Brahe, Tycho, 1546-1601"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Biographies",
+        "History - Early Modern (c. 1450-1750)",
+        "Science - Physics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/25992",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "A Popular History of Astronomy During the Nineteenth Century by Agnes M. Clerke",
+      "book_url": "https://www.gutenberg.org/ebooks/28247",
+      "author": "Clerke, Agnes M. (Agnes Mary), 1842-1907",
+      "subjects": [
+        "Astronomy -- History -- 19th century"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "History - Modern (1750+)",
+        "Science - Physics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/28247",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "A Field Book of the Stars by William Tyler Olcott",
+      "book_url": "https://www.gutenberg.org/ebooks/20769",
+      "author": "Olcott, William Tyler, 1873-1936",
+      "release_date": "2007-09-03T00:00:00.000Z",
+      "subjects": [
+        "Astronomy",
+        "Constellations"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Science - Physics",
+        "How To ..."
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/20769",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The Book of the Damned by Charles Fort",
+      "book_url": "https://www.gutenberg.org/ebooks/22472",
+      "author": "Fort, Charles, 1874-1932",
+      "release_date": "2007-08-31T00:00:00.000Z",
+      "subjects": [
+        "Meteorology -- Miscellanea",
+        "Astronomy -- Miscellanea"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Earth/Agricultural/Farming",
+        "Philosophy & Ethics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/22472",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Terrestrial and Celestial Globes Volume 2 by Edward Luther Stevenson",
+      "book_url": "https://www.gutenberg.org/ebooks/39867",
+      "author": "Stevenson, Edward Luther, 1858-1944",
+      "subjects": [
+        "Globes",
+        "Geography -- History"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Early Modern (c. 1450-1750)",
+        "History - Modern (1750+)",
+        "Science - Earth/Agricultural/Farming",
+        "Engineering & Technology",
+        "Art"
+      ],
+      "language": "अंग्रेज़ी",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/39867",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "The Witness of the Stars by E. W. Bullinger",
+      "book_url": "https://www.gutenberg.org/ebooks/49018",
+      "author": "Bullinger, E. W. (Ethelbert William), 1837-1913",
+      "subjects": [
+        "Bible and science",
+        "Astronomy",
+        "Astronomy in the Bible",
+        "Constellations"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Religion/Spirituality"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/49018",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "Great Astronomers by Robert S. Ball",
+      "book_url": "https://www.gutenberg.org/ebooks/2298",
+      "author": "Ball, Robert S. (Robert Stawell), 1840-1913",
+      "release_date": "2000-08-01T00:00:00.000Z",
+      "subjects": [
+        "Astronomers",
+        "Astronomy -- History"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "History - Other",
+        "History - Ancient",
+        "History - Modern (1750+)"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/2298",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    },
+    {
+      "book_title": "History of Astronomy by George Forbes",
+      "book_url": "https://www.gutenberg.org/ebooks/8172",
+      "author": "Forbes, George, 1849-1936",
+      "release_date": "2005-05-01T00:00:00.000Z",
+      "subjects": [
+        "Astronomy -- History"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "History - Other"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/8172",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=astronomy"
+      }
+    }
+  ]
+}

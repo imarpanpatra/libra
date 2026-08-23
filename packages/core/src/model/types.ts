@@ -49,6 +49,18 @@ export const provenanceSchema = z.object({
   collectorId: z.string().regex(/^c_[a-z0-9]+$/i, 'expected a Bright Data collector id (c_...)'),
   /** Snapshot / collection id (`j_...`) of the specific run, when known. */
   snapshotId: z.string().nullable(),
+  /**
+   * The topic the collector was asked for.
+   *
+   * Recorded because it is the only honest answer to "is this resource about
+   * what I searched for". The ladder used to decide that by looking for the
+   * topic's words in the title, which quietly discarded every row from a source
+   * that returns no summary — a PLOS paper called "Genomic regions of current
+   * low hybridisation" is unmistakably genetics and contains none of the word.
+   * A row is relevant because of the question that produced it, not because of
+   * the words it happens to use.
+   */
+  topic: z.string().min(1),
   /** Exact page the row was extracted from. */
   sourceUrl: z.string().url(),
   /** ISO-8601 instant the run completed. */
@@ -145,6 +157,15 @@ export const sourceSchema = z.object({
    * making a reuse claim Libra cannot support.
    */
   licence_item_level: z.boolean(),
+  /**
+   * True for a source Libra authored to break on purpose.
+   *
+   * Declared rather than inferred, because the landing page counts the sites it
+   * reads and a test fixture is not one of them. Inferring it from the id or
+   * from wording in `operator` would be a string match that silently miscounts
+   * the moment either is edited.
+   */
+  fixture: z.boolean().default(false),
   scraper: z.object({
     type: z.enum(['pdp', 'discovery', 'discovery_pdp', 'search', 'sitemap']),
     collector_id: z.string().nullable(),

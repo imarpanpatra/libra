@@ -1,0 +1,429 @@
+{
+  "runId": "run_20260823102219_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "machine learning",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=machine%20learning",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:22:19.822Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.05,
+        "authors": 0.1,
+        "year": 0.2
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Pattern Recognition for Machine Vision",
+      "course_url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/",
+      "course_number": "9.913",
+      "description": "The applications of pattern recognition techniques to problems of machine vision is the main focus for this course. Topics covered include, an overview of problems of machine vision and pattern classification, image formation and processing, feature extraction from images, biological object recognition, bayesian decision theory, and clustering.",
+      "summary": "The applications of pattern recognition techniques to problems of machine vision is the main focus for this course.",
+      "instructors": [
+        "Dr. Bernd Heisele",
+        "Dr. Yuri Ivanov",
+        "Dr. Bernd Heisele",
+        "Dr. Yuri Ivanov"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Machine Vision",
+      "course_url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2004/",
+      "course_number": "6.801",
+      "description": "Machine Vision provides an intensive introduction to the process of generating a symbolic description of an environment from an image. Lectures describe the physics of image formation, motion vision, and recovering shapes from shading. Binary image processing and filtering are presented as preprocessing steps. Further topics include photogrammetry, object representation alignment, analog VLSI and computational vision. Applications to robotics and intelligent machine interaction are discussed.",
+      "summary": "Machine Vision provides an intensive introduction to the process of generating a symbolic description of an environment from an image.",
+      "instructors": [
+        "Prof. Berthold Horn",
+        "Prof. Berthold Horn"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Mathematics of Machine Learning",
+      "course_url": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/",
+      "course_number": "18.657",
+      "description": "Broadly speaking, Machine Learning refers to the automated identification of patterns in data. As such it has been a fertile ground for new statistical and algorithmic developments. The purpose of this course is to provide a mathematically rigorous introduction to these developments with emphasis on methods and their analysis.\n\nYou can read more about Prof. Rigollet's work and courses {{% resource_link \"9f61dcda-01a9-43fd-a73e-986f28bc2830\" \"on his website\" %}}.",
+      "summary": "Broadly speaking, Machine Learning refers to the automated identification of patterns in data.",
+      "instructors": [
+        "Prof. Philippe Rigollet",
+        "Prof. Philippe Rigollet"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Prediction: Machine Learning and Statistics",
+      "course_url": "https://ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/",
+      "course_number": "15.097",
+      "description": "Prediction is at the heart of almost every scientific discipline, and the study of generalization (that is, prediction) from data is the central topic of machine learning and statistics, and more generally, data mining. Machine learning and statistical methods are used throughout the scientific world for their use in handling the \"information overload\" that characterizes our current digital age. Machine learning developed from the artificial intelligence community, mainly within the last 30 years, at the same time that statistics has made major advances due to the availability of modern computing. However, parts of these two fields aim at the same goal, that is, of prediction from data. This course provides a selection of the most important topics from both of these subjects.",
+      "summary": "Prediction is at the heart of almost every scientific discipline, and the study of generalization (that is, prediction) from data is the central topic...",
+      "instructors": [
+        "Prof. Cynthia Rudin",
+        "Prof. Cynthia Rudin"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Mathematics of Big Data and Machine Learning",
+      "course_url": "https://ocw.mit.edu/courses/res-ll-005-mathematics-of-big-data-and-machine-learning-january-iap-2020/",
+      "course_number": "RES.LL-005",
+      "description": "This course introduces the Dynamic Distributed Dimensional Data Model (D4M), a breakthrough in computer programming that combines graph theory, linear algebra, and databases to address problems associated with Big Data. Search, social media, ad placement, mapping, tracking, spam filtering, fraud detection, wireless communication, drug discovery, and bioinformatics all attempt to find items of interest in vast quantities of data. This course teaches a signal processing approach to these problems by combining linear algebraic graph algorithms, group theory, and database design. This approach has been implemented in software. The class will begin with a number of practical problems, introduce the appropriate theory, and then apply the theory to these problems. Students will apply these ideas in the final project of their choosing. The course will contain a number of smaller assignments which will prepare the students with appropriate software infrastructure for completing their final projects.",
+      "summary": "This course introduces the Dynamic Distributed Dimensional Data Model (D4M), a breakthrough in computer programming that combines graph theory, linear...",
+      "instructors": [
+        "Dr. Jeremy Kepner",
+        "Dr. Vijay Gadepally",
+        "Dr. Jeremy Kepner",
+        "Dr. Vijay Gadepally"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2020",
+      "product_page_url": "https://ocw.mit.edu/courses/res-ll-005-mathematics-of-big-data-and-machine-learning-january-iap-2020/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Machine Learning for Healthcare",
+      "course_url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/",
+      "course_number": "6.S897",
+      "description": "This course introduces students to machine learning in healthcare, including the nature of clinical data and the use of machine learning for risk stratification, disease progression modeling, precision medicine, diagnosis, subtype discovery, and improving clinical workflows.",
+      "summary": "This course introduces students to machine learning in healthcare, including the nature of clinical data and the use of machine learning for risk stra...",
+      "instructors": [
+        "Prof. Peter Szolovits",
+        "Prof. David Sontag",
+        "Prof. Peter Szolovits",
+        "Prof. David Sontag"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2019",
+      "product_page_url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Minds and Machines",
+      "course_url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/",
+      "course_number": "24.09",
+      "description": "This course is an introduction to many of the central issues in a branch of philosophy called philosophy of mind.",
+      "summary": "This course is an introduction to many of the central issues in a branch of philosophy called philosophy of mind..",
+      "instructors": [
+        "Prof. Alex Byrne",
+        "Prof. Alex Byrne"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2011",
+      "product_page_url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Introduction to Machine Learning",
+      "course_url": "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/",
+      "course_number": "6.036",
+      "description": "This course introduces principles, algorithms, and applications of machine learning from the point of view of modeling and prediction. It includes formulation of learning problems and concepts of representation, over-fitting, and generalization. These concepts are exercised in supervised learning and reinforcement learning, with applications to images and to temporal sequences.\n\nThis course is part of the {{% resource_link \"76dabe41-4ff8-4a77-b03c-106df1d157d2\" \"Open Learning Library\" %}}, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling.",
+      "summary": "This course introduces principles, algorithms, and applications of machine learning from the point of view of modeling and prediction.",
+      "instructors": [
+        "Prof. Leslie Kaelbling",
+        "Prof. Tomás Lozano-Pérez",
+        "Prof. Isaac Chuang",
+        "Prof. Duane Boning",
+        "Prof. Leslie Kaelbling",
+        "Prof. Tomás Lozano-Pérez",
+        "Prof. Isaac Chuang",
+        "Prof. Duane Boning"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2020",
+      "product_page_url": "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Relational Machines",
+      "course_url": "https://ocw.mit.edu/courses/mas-965-relational-machines-spring-2005/",
+      "course_number": "MAS.965",
+      "description": "This course examines the issues, principles, and challenges toward building relational machines through a combination of studio-style design and critique along with lecture, lively discussion of course readings, and assignments. Insights from social psychology, human-computer interaction, and design will be examined, as well as how these ideas are manifest in a broad range of applications for software agents and robots.",
+      "summary": "This course examines the issues, principles, and challenges toward building relational machines through a combination of studio-style design and criti...",
+      "instructors": [
+        "Prof. Cynthia Breazeal",
+        "Prof. Cynthia Breazeal"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/mas-965-relational-machines-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Deep Learning",
+      "course_url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/",
+      "course_number": "6.7960",
+      "description": "This course covers the fundamentals of deep learning, including both theory and applications. Topics include neural net architectures (MLPs, CNNs, RNNs, graph nets, transformers), geometry and invariances in deep learning, backpropagation and automatic differentiation, learning theory and generalization in high dimensions, and applications to computer vision, natural language processing, and robotics.\n\n*This course is supported for the 2026-2027 academic year in part by:*  \n*Dr. Michael Borowitz SB ’71*  \n*Steven R. Weiss SB ‘66*",
+      "summary": "This course covers the fundamentals of deep learning, including both theory and applications.",
+      "instructors": [
+        "Prof. Phillip Isola",
+        "Prof. Sara Beery",
+        "Dr. Jeremy Bernstein",
+        "Prof. Phillip Isola",
+        "Prof. Sara Beery",
+        "Dr. Jeremy Bernstein"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate Graduate",
+      "term": "Fall 2024",
+      "product_page_url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Exploring Fairness in Machine Learning for International Development",
+      "course_url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/",
+      "course_number": "RES.EC-001",
+      "description": "In an effort to build the capacity of the students and faculty on the topics of bias and fairness in machine learning (ML) and appropriate use of ML, the {{% resource_link \"a252940b-dd5d-4c68-b6a3-22a5802d1933\" \"MIT CITE\" %}} team developed capacity-building activities and material. This material covers content through four modules that an be integrated into existing courses over a one to two week period.",
+      "summary": "In an effort to build the capacity of the students and faculty on the topics of bias and fairness in machine learning (ML) and appropriate use of ML,...",
+      "instructors": [
+        "Dr. Richard Fletcher",
+        "Prof. Daniel Frey",
+        "Dr. Mike Teodorescu",
+        "Amit Gandhi",
+        "Audace Nakeshimana",
+        "Dr. Richard Fletcher",
+        "Prof. Daniel Frey",
+        "Dr. Mike Teodorescu",
+        "Amit Gandhi",
+        "Audace Nakeshimana"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Non-Credit",
+      "term": "Spring 2020",
+      "product_page_url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "STEM Concept Videos",
+      "course_url": "https://ocw.mit.edu/courses/res-tll-004-stem-concept-videos-fall-2013/",
+      "course_number": "RES.TLL-004",
+      "description": "The STEM Concept Videos are designed to help students learn a pivotal concept in science, technology, engineering, and/or mathematics (STEM). These ideas are the building blocks of many engineering curricula, and learning them will help students master more difficult material. The STEM Concept Videos were produced by the {{% resource_link \"7efdc20a-43c1-4b9a-847c-395d06f78e4f\" \"Teaching and Learning Lab\" %}} (TLL) at MIT for the Singapore University of Technology and Design (SUTD).\n\nFor more information on how these videos were developed, please see the paper presented by TLL researchers at the American Society for Engineering Education (ASEE) 2013 conference.\n\nShah, D.N., JE French, J. Rankin, L. Breslow. “{{% resource_link \"caf5761d-9fed-492d-8d37-ef5afbb3b43a\" \"Using Video to Tie Engineering Themes to Foundational Concepts\" %}}.” American Society for Engineering Education Annual Conference, June 23-26, 2013.",
+      "summary": "The STEM Concept Videos are designed to help students learn a pivotal concept in science, technology, engineering, and/or mathematics (STEM).",
+      "instructors": [
+        "Teaching and Learning Laboratory (TLL)",
+        "Singapore University of Technology and Design (SUTD)",
+        "Teaching and Learning Laboratory (TLL)",
+        "Singapore University of Technology and Design (SUTD)"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/res-tll-004-stem-concept-videos-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning",
+      "course_url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+      "course_number": "18.065",
+      "description": "Linear algebra concepts are key for understanding and creating machine learning algorithms, especially as applied to deep learning and neural networks. This course reviews linear algebra with applications to probability and statistics and optimization–and above all a full explanation of deep learning.",
+      "summary": "Linear algebra concepts are key for understanding and creating machine learning algorithms, especially as applied to deep learning and neural networks.",
+      "instructors": [
+        "Prof. Gilbert Strang",
+        "Prof. Gilbert Strang"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2018",
+      "product_page_url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Matrix Calculus for Machine Learning and Beyond",
+      "course_url": "https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/",
+      "course_number": "18.S096",
+      "description": "We all know that calculus courses such as {{% resource_link \"54fb3d8f-10d8-493c-94d7-17d7859a8c87\" \"*18.01 Single Variable Calculus*\" %}} and {{% resource_link \"6fcb92d1-f2a8-467a-b462-14945ef4fca6\" \"*18.02 Multivariable Calculus*\" %}} cover univariate and vector calculus, respectively. Modern applications such as machine learning and large-scale optimization require the next big step, \"matrix calculus\" and calculus on arbitrary vector spaces.\n\nThis class covers a coherent approach to matrix calculus showing techniques that allow you to think of a matrix holistically (not just as an array of scalars), generalize and compute derivatives of important matrix factorizations and many other complicated-looking operations, and understand how differentiation formulas must be reimagined in large-scale computing.",
+      "summary": "We all know that calculus courses such as {{% resource_link \"54fb3d8f-10d8-493c-94d7-17d7859a8c87\" \"*18.01 Single Variable Calculus*\" %}} and {{% reso...",
+      "instructors": [
+        "Prof. Alan Edelman",
+        "Prof. Steven G. Johnson",
+        "Prof. Alan Edelman",
+        "Prof. Steven G. Johnson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2023",
+      "product_page_url": "https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Algorithmic Aspects of Machine Learning",
+      "course_url": "https://ocw.mit.edu/courses/18-409-algorithmic-aspects-of-machine-learning-spring-2015/",
+      "course_number": "18.409",
+      "description": "This course is organized around algorithmic issues that arise in machine learning. Modern machine learning systems are often built on top of algorithms that do not have provable guarantees, and it is the subject of debate when and why they work. In this class, we focus on designing algorithms whose performance we can rigorously analyze for fundamental machine learning problems.",
+      "summary": "This course is organized around algorithmic issues that arise in machine learning.",
+      "instructors": [
+        "Prof. Ankur Moitra",
+        "Prof. Ankur Moitra"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/18-409-algorithmic-aspects-of-machine-learning-spring-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Electric Machines",
+      "course_url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/",
+      "course_number": "6.685",
+      "description": "This course teaches the principles and analysis of electromechanical systems. Students will develop analytical techniques for predicting device and system interaction characteristics as well as learn to design major classes of electric machines. Problems used in the course are intended to strengthen understanding of the phenomena and interactions in electromechanics, and include examples from current research.",
+      "summary": "This course teaches the principles and analysis of electromechanical systems.",
+      "instructors": [
+        "Prof. James L. Kirtley Jr.",
+        "Prof. James L. Kirtley Jr."
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Learning, Media, and Technology",
+      "course_url": "https://ocw.mit.edu/courses/cms-595-learning-media-and-technology-spring-2024/",
+      "course_number": "CMS.595",
+      "description": "New digital technologies are transforming learning for all ages—reading apps for toddlers, intelligent tutors for school children, blended learning for college students, MOOCs for adults, and interest-based learning communities for hobbyists. In this course, we explore these technologies and how they shape people’s lives and learning. Coursework will help students explore learning, media, and technology through multiple lenses—history, policy, social theory, design, and evaluation. Students will refine their thinking about the opportunities, limits, and tradeoffs of educational technology. Graduate students will complete additional assignments.",
+      "summary": "New digital technologies are transforming learning for all ages—reading apps for toddlers, intelligent tutors for school children, blended learning fo...",
+      "instructors": [
+        "Prof. Justin Reich",
+        "Prof. Justin Reich"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate Graduate",
+      "term": "Spring 2024",
+      "product_page_url": "https://ocw.mit.edu/courses/cms-595-learning-media-and-technology-spring-2024/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Machine Learning for Inverse Graphics",
+      "course_url": "https://ocw.mit.edu/courses/6-s980-machine-learning-for-inverse-graphics-fall-2022/",
+      "course_number": "6.S980",
+      "description": "This course covers fundamental and advanced techniques in this field at the intersection of computer vision, computer graphics, and geometric deep learning. It will lay the foundations of how cameras see the world, how we can represent 3D scenes for artificial intelligence, how we can learn to reconstruct these representations from only a single image, how we can guarantee certain kinds of generalizations, and how we can train these models in a self-supervised way.",
+      "summary": "This course covers fundamental and advanced techniques in this field at the intersection of computer vision, computer graphics, and geometric deep learning.",
+      "instructors": [
+        "Prof. Vincent Sitzmann",
+        "Prof. Vincent Sitzmann"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2022",
+      "product_page_url": "https://ocw.mit.edu/courses/6-s980-machine-learning-for-inverse-graphics-fall-2022/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Machine Learning",
+      "course_url": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/",
+      "course_number": "6.867",
+      "description": "6.867 is an introductory course on machine learning which gives an overview of many concepts, techniques, and algorithms in machine learning, beginning with topics such as classification and linear regression and ending up with more recent topics such as boosting, support vector machines, hidden Markov models, and Bayesian networks. The course will give the student the basic ideas and intuition behind modern machine learning methods as well as a bit more formal understanding of how, why, and when they work. The underlying theme in the course is statistical inference as it provides the foundation for most of the methods covered.",
+      "summary": "6.867 is an introductory course on machine learning which gives an overview of many concepts, techniques, and algorithms in machine learning, beginnin...",
+      "instructors": [
+        "Rohit Singh",
+        "Prof. Tommi Jaakkola",
+        "Ali Mohammad",
+        "Rohit Singh",
+        "Prof. Tommi Jaakkola",
+        "Ali Mohammad"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    },
+    {
+      "course_title": "Machine Vision",
+      "course_url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/",
+      "course_number": "6.801",
+      "description": "This course is an introduction to the process of generating a symbolic description of the environment from an image. It covers the physics of image formation, image analysis, binary image processing, and filtering. Machine vision has applications in robotics and the intelligent interaction of machines with their environment. Students taking the graduate version complete additional assignments.",
+      "summary": "This course is an introduction to the process of generating a symbolic description of the environment from an image.",
+      "instructors": [
+        "Prof. Berthold Horn",
+        "Prof. Berthold Horn"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2020",
+      "product_page_url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=machine%20learning"
+      }
+    }
+  ]
+}

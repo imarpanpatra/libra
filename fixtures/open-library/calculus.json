@@ -1,0 +1,1566 @@
+{
+  "runId": "run_20260823103719_open-library",
+  "sourceId": "open-library",
+  "collectorId": "c_mt5null62diow4hqsj",
+  "topic": "calculus",
+  "sourceUrl": "https://openlibrary.org/search?q=calculus",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:37:19.027Z",
+  "rowCount": 254,
+  "report": {
+    "source": "open-library",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 254,
+      "fillRates": {
+        "title": 0.9645669291338582,
+        "url": 0.9645669291338582,
+        "authors": 0.9645669291338582,
+        "year": 0.9645669291338582
+      },
+      "uniformity": {
+        "title": 0.11836734693877551,
+        "url": 0.004081632653061225,
+        "authors": 0.4326530612244898,
+        "year": 0.4326530612244898
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Calculus: an applied approach",
+      "authors": "Ron Larson",
+      "first_published": "1988",
+      "link": "https://openlibrary.org/books/OL24768713M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL9944563M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL1567616M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL2396751M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL22707096M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL46960573M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL22705325M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL7270691M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL9225404M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Dennis D. Berkey",
+      "first_published": "1984",
+      "link": "https://openlibrary.org/books/OL3177570M/Calculus"
+    },
+    {
+      "title": "Calculus: Early Transcendentals",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL26884974M/Calculus"
+    },
+    {
+      "title": "Calculus: Early Transcendentals",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL34400204M/Calculus_Early_Transcendentals"
+    },
+    {
+      "title": "Calculus: early transcendentals",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL37864855M/Calculus"
+    },
+    {
+      "title": "Calculus: early transcendentals",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL32083257M/Calculus"
+    },
+    {
+      "title": "Calculus: Early Transcendentals: Rensselaer Polytechnic Institute",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL26686474M/Calculus_Early_Transcendentals"
+    },
+    {
+      "title": "Calculus: Early Transcendentals",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL7650907M/Calculus"
+    },
+    {
+      "title": "Calculus: early transcendentals",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL3574788M/Calculus"
+    },
+    {
+      "title": "Calculus, Early Transcendentals",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL7784320M/Calculus_Early_Transcendentals"
+    },
+    {
+      "title": "Calculus: early transcendentals",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL1107447M/Calculus"
+    },
+    {
+      "title": "Calculus: Early Transcendentials",
+      "authors": "James Stewart",
+      "first_published": "1991",
+      "link": "https://openlibrary.org/books/OL7783533M/Calculus"
+    },
+    {
+      "title": "Single variable calculus: early transcendentals",
+      "authors": "C. H. Edwards",
+      "first_published": "1994",
+      "link": "https://openlibrary.org/books/OL3953929M/Single_variable_calculus"
+    },
+    {
+      "title": "Calculus with analytic geometry: early transcendentals",
+      "authors": "C. H. Edwards",
+      "first_published": "1994",
+      "link": "https://openlibrary.org/books/OL677841M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Single-variable calculus: early transcendentals",
+      "authors": "C. H. Edwards",
+      "first_published": "1994",
+      "link": "https://openlibrary.org/books/OL20817821M/Single-variable_calculus"
+    },
+    {
+      "title": "Multivariable calculus with analytic geometry",
+      "authors": "C. H. Edwards",
+      "first_published": "1994",
+      "link": "https://openlibrary.org/books/OL18022806M/Multivariable_calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "C. H. Edwards",
+      "first_published": "1994",
+      "link": "https://openlibrary.org/books/OL1429914M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry: early transcendentals version",
+      "authors": "C. H. Edwards",
+      "first_published": "1994",
+      "link": "https://openlibrary.org/books/OL1078174M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus & its applications",
+      "authors": "Larry Joel Goldstein",
+      "first_published": "1977",
+      "link": "https://openlibrary.org/books/OL3562419M/Calculus_its_applications"
+    },
+    {
+      "title": "Calculus and its applications",
+      "authors": "Larry Joel Goldstein",
+      "first_published": "1977",
+      "link": "https://openlibrary.org/books/OL6780427M/Calculus_and_its_applications"
+    },
+    {
+      "title": "Calculus and its applications",
+      "authors": "Larry Joel Goldstein",
+      "first_published": "1977",
+      "link": "https://openlibrary.org/books/OL357016M/Calculus_and_its_applications"
+    },
+    {
+      "title": "Calculus and its applications",
+      "authors": "Larry Joel Goldstein",
+      "first_published": "1977",
+      "link": "https://openlibrary.org/books/OL1735175M/Calculus_and_its_applications"
+    },
+    {
+      "title": "Calculus and its applications",
+      "authors": "Larry Joel Goldstein",
+      "first_published": "1977",
+      "link": "https://openlibrary.org/books/OL1491923M/Calculus_and_its_applications"
+    },
+    {
+      "title": "Calculus and its applications",
+      "authors": "Larry Joel Goldstein",
+      "first_published": "1977",
+      "link": "https://openlibrary.org/books/OL2728552M/Calculus_and_its_applications"
+    },
+    {
+      "title": "Calculus and its applications",
+      "authors": "Larry Joel Goldstein",
+      "first_published": "1977",
+      "link": "https://openlibrary.org/books/OL3161317M/Calculus_and_its_applications"
+    },
+    {
+      "title": "Calculus and its applications",
+      "authors": "Larry Joel Goldstein",
+      "first_published": "1977",
+      "link": "https://openlibrary.org/books/OL4890027M/Calculus_and_its_applications"
+    },
+    {
+      "title": "Calculus made easy: being a very-simplest introduction to those beautiful methods of reckoning which are generally called by the terrifying names of the differential calculus and the integral calculus",
+      "authors": "Silvanus Phillips Thompson",
+      "first_published": "1914",
+      "link": "https://openlibrary.org/books/OL351037M/Calculus_made_easy"
+    },
+    {
+      "title": "Calculus made easy",
+      "authors": "Silvanus Phillips Thompson",
+      "first_published": "1914",
+      "link": "https://openlibrary.org/books/OL24670153M/Calculus_made_easy"
+    },
+    {
+      "title": "Calculus made easy",
+      "authors": "Silvanus Phillips Thompson",
+      "first_published": "1914",
+      "link": "https://openlibrary.org/books/OL24763927M/Calculus_made_easy"
+    },
+    {
+      "title": "Calculus made easy: being a very-simplest introduction to those beautiful methods of reckoning which are generally called by the terrifying names of the differential calculus and the integral calculus",
+      "authors": "Silvanus Phillips Thompson",
+      "first_published": "1914",
+      "link": "https://openlibrary.org/books/OL4106318M/Calculus_made_easy"
+    },
+    {
+      "title": "Calculus made easy: being a very-simplest introduction to ... the differential calculus and the integralcalculus",
+      "authors": "Silvanus Phillips Thompson",
+      "first_published": "1914",
+      "link": "https://openlibrary.org/books/OL18956019M/Calculus_made_easy"
+    },
+    {
+      "title": "Calculus Made Easy: being a very simplest introduction to those beautiful methods of recknoning which are generally called by the terrifying names of the differntial calculus and the integral calculus.",
+      "authors": "Silvanus Phillips Thompson",
+      "first_published": "1914",
+      "link": "https://openlibrary.org/books/OL19960414M/Calculus_Made_Easy"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL22782051M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL1109987M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL2401528M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL2401499M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL3179002M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus, with analytic geometry",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL3177312M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL27983777M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL32763262M/Calculus"
+    },
+    {
+      "title": "Calculus I: MTH 151 : Miami University",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL26499492M/Calculus_I"
+    },
+    {
+      "title": "Calculus",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL3574789M/Calculus"
+    },
+    {
+      "title": "Calculus: Early Vectors",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL7784971M/Calculus"
+    },
+    {
+      "title": "Calculus: early vectors",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL365421M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL387003M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL22366363M/Calculus"
+    },
+    {
+      "title": "Student Solutions Manual for Multivariable Calculus: James Stewart",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL9573754M/Student_Solutions_Manual_for_Multivariable_Calculus"
+    },
+    {
+      "title": "Calculus: a first course",
+      "authors": "James Stewart",
+      "first_published": "1986",
+      "link": "https://openlibrary.org/books/OL21408680M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Seventh Edition WileyPlus API",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40096618M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable, Seventh Edition WileyPLUS API",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40096613M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6th Edition Paper WileyPLUS Card with Functions 4th Edition C WP4C Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40072465M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Seventh Edition WileyPLUS API",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40100367M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40037976M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40052323M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Sixth Edition, International Student Version with WileyPLUS Card and WileyPLUS LMS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40060199M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Seventh Edition WileyPLUS LMS Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40111313M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Seventh Edition WileyPLUS Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40103920M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Seventh Edition WileyPLUS Blackboard Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40100262M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable, Seventh Edition Evaluation Copy",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40043652M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40037566M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Seventh Edition WileyPLUS Blackboard Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40096310M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable, Seventh Edition Evaluation Copy",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40032467M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable, Sixth Edition Binder Ready Version with WileyPLUS Card and WileyPLUS LMS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40060186M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40036674M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Sixth Edition WileyPLUS LMS Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40106307M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Sixth Edition Wiley e-Text Reg Card with WebAssign Plus Math 1 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40111180M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, 6e WileyPLUS Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40100302M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40049447M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, WileyPLUS Registration Card + Loose-Leaf Print Companion",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40096321M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Seventh Edition Enhanced EPUB",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40022191M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Sixth Edition Binder Ready Version with WileyPLUS LMS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40069914M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Sixth Edition Binder Ready Version with WileyPLUS Card and WileyPLUS LMS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40061479M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Sixth Edition Binder Ready Version with WileyPLUS LMS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40050208M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Sixth Edition Binder Ready Version with WileyPLUS ECommerce and Combo WileyPLUS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40055164M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Sixth Edition WileyPLUS LMS Student Package",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40102588M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable 6E Wiley e-Text Reg Card with WebAssign 1 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40100164M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable 6e WileyPLUS Student Package",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39985049M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6E with WebAssign Plus Math 2 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40055160M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable Wiley AP Edition 6th Edition with WileyPLUS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40095160M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6e Binder Ready Version with WileyPLUS Blackboard Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40086429M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable, Sixth Edition International Student Version with WileyPLUS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40103992M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6e WileyPLUS Blackboard Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39990885M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6E with WebAssign Plus Math 2 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40055166M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40014110M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable 6E Binder Ready Version with WebAssign Plus Math 2 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40040120M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6e with WileyPLUS Blackboard Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40040104M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6E Binder Ready Version with WebAssign Plus Math 2 Semesters Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40090652M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable and MultiVariable 6th Edition International Student Version Wiley e-Text Reg Cards with WileyPLUS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40096480M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6e International Student Version with Calculus MV 6e ISV and WileyPLUS Card Combo Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40050221M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6E Internatitional Studeent Version with WileyPLUS Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40095167M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39990678M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, 6e International Student Version with WileyPLUS Blackboard Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40025070M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6e International Student Version with WileyPLUS Blackboard Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40096493M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable 6e Binder Ready Version with WileyPLUS Blackboard Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40025065M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6e + WileyPLUS Registration Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40035076M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6e Binder Ready Version + WileyPLUS Registration Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39983637M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable, Sixth Edition Binder Ready Version",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39993253M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, 6e WileyPLUS Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39986426M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39992697M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable, 6e WileyPLUS Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39983500M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39990906M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39984122M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition with WileyPLUS Blackboard Card Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39990750M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable 6e WileyPLUS Blackboard Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39983604M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, 6e WileyPLUS Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39986428M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 6e + WileyPLUS Registration Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39992316M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable 5th Edition Binder Ready Version with BRS Flyer and WileyPLUS SV 5th Edition Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39992120M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5E Binder Ready Version with Calculus Online Print Text SV Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40068262M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable Combo with WP SA Online Combo Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39991701M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable 5th Edition Binder Ready Version with 2 Binder and WP SA 5. 0 Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39987377M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39992460M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5E for Universtiy of Redlands with WileyPLUS Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40080676M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition with Calculus Online Print Text SV Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39985869M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable 5th Edition International Student Version with WP V5 Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40064135M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition Binder Ready Version with 2 Binder and Online Print Text SV Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39984409M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition Binder Ready Version with Binder Ready Survey Flyer Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39984374M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Fifth Edition with WebAssign Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40044302M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition Binder Ready Version with 2 Binder and Binder Ready Survey Flyer Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39991693M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable 5th Edition Binder Ready Version with Binder Ready Survey Flyer Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39982984M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition with WebAssign 2 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39977393M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition Binder Ready Version with WebAssign 2 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39978498M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition with WileyPLUS Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39978497M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition Paper with Maple Student Edition Release 11. 0 and WileyPLUS Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40072470M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39974914M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Fifth Edition Binder Ready Version W/Binder and WileyPLUS Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39975523M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Fifth Edition Binder Ready Version W/WP Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39977391M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39975992M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 4th Edition with WebAssign 2 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39981052M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Fifth Edition Binder Ready Version W/Binder, WP Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39984294M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Fifth Edition Binder Ready Version with WileyPLUS Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39982530M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Fifth Edition Binder Ready Version Comp Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40064946M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable, Fifth Edition Binder Ready Version Comp Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39980526M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39974921M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable 4th Edition with WebAssign 1 Semester Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39982083M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable 5th Edition with WileyPlus Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39981111M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 5th Edition with WileyPlus Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39974954M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable, Fifth Edition Binder Ready Version Comp Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39984293M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable 4E with StudentSolutions Manual and Wiley Plus Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39981937M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 4E Cloth with Student Solutions Manual and Wiley Plus Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39975811M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 4th Edition with Maple Student Editon Release 10 and Wiley Plus Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39979866M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable 4th Edition with Mpale Student Edition Release 10 and Wiley Plus Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39981946M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable Paper with Student Study Guide and WileyPLUS Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39980916M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable 4th Edition Paper with iClicker Radio Frequency Student Clicker and Wiley Plus Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39977809M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable Wileyplus/Blackboard Standalone Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39975713M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable WileyPlus Standalone Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39976776M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable WileyPlus Standalone Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39980807M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable Wileyplus/Blackboard Standalone Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39975710M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable Wileyplus/WebCT Standalone Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39974606M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable + Wileyplus/Blackboard Access Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39977816M/Calculus"
+    },
+    {
+      "title": "Calculus: Single Variable WileyPlus Standalone Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39977748M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable Wiley Plus Set",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39974681M/Calculus"
+    },
+    {
+      "title": "Calculus: Single and Multivariable Wileyplus/WebCT Standalone Card",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL39974636M/Calculus"
+    },
+    {
+      "title": "Student Study Guide to accompany Calculus: Single Variable, 4th Edition",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL7619788M/Student_Study_Guide_to_accompany_Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable, 3e EGrade, EGrade",
+      "authors": "Deborah Hughes-Hallett",
+      "first_published": "2004",
+      "link": "https://openlibrary.org/books/OL40096308M/Calculus"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL1705741M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry.",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL1533671M/Calculus_and_analytic_geometry."
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL2717369M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL2411474M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL7296974M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Brief Edn Calc with Analyt Geom -Wb/31",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL9251677M/Brief_Edn_Calc_with_Analyt_Geom_-Wb_31"
+    },
+    {
+      "title": "Calculus and analytical geometry",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL20949255M/Calculus_and_analytical_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL4258523M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL5214938M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "Sherman K. Stein",
+      "first_published": "1973",
+      "link": "https://openlibrary.org/books/OL5293336M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL26330517M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL28292750M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL27592550M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL22733409M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL49638185M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL4125057M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL23841685M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL13753421M/Calculus"
+    },
+    {
+      "title": "Calculus.",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL5542800M/Calculus."
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL43070324M/Calculus"
+    },
+    {
+      "title": "Calculus.",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL22729992M/Calculus."
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL7767418M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL7751898M/Calculus"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL24475413M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus With Analytic Geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL7605551M/Calculus_With_Analytic_Geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL24768714M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL709491M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL1440120M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL1440195M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL2559776M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus, with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL2559764M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus, with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL3792500M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus, with analytic geometry",
+      "authors": "Ron Larson",
+      "first_published": "1979",
+      "link": "https://openlibrary.org/books/OL4740856M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1951",
+      "link": "https://openlibrary.org/books/OL1105407M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1951",
+      "link": "https://openlibrary.org/books/OL1531349M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1951",
+      "link": "https://openlibrary.org/books/OL2385498M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1951",
+      "link": "https://openlibrary.org/books/OL3173221M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1951",
+      "link": "https://openlibrary.org/books/OL5224012M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1951",
+      "link": "https://openlibrary.org/books/OL5609985M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1951",
+      "link": "https://openlibrary.org/books/OL5793511M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Differential and integral calculus.",
+      "authors": "Clyde E. Love",
+      "first_published": "1916",
+      "link": "https://openlibrary.org/books/OL5847805M/Differential_and_integral_calculus."
+    },
+    {
+      "title": "Differential and integral calculus",
+      "authors": "Clyde E. Love",
+      "first_published": "1916",
+      "link": "https://openlibrary.org/books/OL6150209M/Differential_and_integral_calculus"
+    },
+    {
+      "title": "Differential and integral calculus",
+      "authors": "Clyde E. Love",
+      "first_published": "1916",
+      "link": "https://openlibrary.org/books/OL6452993M/Differential_and_integral_calculus"
+    },
+    {
+      "title": "Differential and integral calculus",
+      "authors": "Clyde E. Love",
+      "first_published": "1916",
+      "link": "https://openlibrary.org/books/OL6302634M/Differential_and_integral_calculus"
+    },
+    {
+      "title": "Differential and integral calculus",
+      "authors": "Clyde E. Love",
+      "first_published": "1916",
+      "link": "https://openlibrary.org/books/OL6678933M/Differential_and_integral_calculus"
+    },
+    {
+      "title": "Differential and integral calculus",
+      "authors": "Clyde E. Love",
+      "first_published": "1916",
+      "link": "https://openlibrary.org/books/OL6589645M/Differential_and_integral_calculus"
+    },
+    {
+      "title": "Differential and integral calculus",
+      "authors": "Clyde E. Love",
+      "first_published": "1916",
+      "link": "https://openlibrary.org/books/OL7177415M/Differential_and_integral_calculus"
+    },
+    {
+      "title": "Calculus with analytic geometry.",
+      "authors": "Murray H. Protter",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL2400810M/Calculus_with_analytic_geometry."
+    },
+    {
+      "title": "Calculus",
+      "authors": "Murray H. Protter",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL8330770M/Calculus"
+    },
+    {
+      "title": "Calculus with analytic geometry: a first course",
+      "authors": "Murray H. Protter",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL4883412M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry: a first course",
+      "authors": "Murray H. Protter",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL5683767M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus with analytic geometry: a first course.",
+      "authors": "Murray H. Protter",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL5547367M/Calculus_with_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry.",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22759895M/Calculus_and_analytic_geometry."
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22838563M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22825745M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry.",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22723507M/Calculus_and_analytic_geometry."
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22723500M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22830129M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22723401M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry.",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22337229M/Calculus_and_analytic_geometry."
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL13962388M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Calculus and analytic geometry",
+      "authors": "George Brinton Thomas",
+      "first_published": "1960",
+      "link": "https://openlibrary.org/books/OL22433900M/Calculus_and_analytic_geometry"
+    },
+    {
+      "title": "Thomas' Calculus",
+      "authors": "Ross L. Finney",
+      "first_published": "2000",
+      "link": "https://openlibrary.org/books/OL27978788M/Thomas'_Calculus"
+    },
+    {
+      "title": "Thomas' calculus: early transcendentals : based on the original work by George B. Thomas, Jr.",
+      "authors": "Ross L. Finney",
+      "first_published": "2000",
+      "link": "https://openlibrary.org/books/OL6782991M/Thomas'_calculus"
+    },
+    {
+      "title": "Thomas' calculus.",
+      "authors": "Ross L. Finney",
+      "first_published": "2000",
+      "link": "https://openlibrary.org/books/OL6782989M/Thomas'_calculus."
+    },
+    {
+      "title": "Skills for Professional Development",
+      "authors": "Tom M. Apostol",
+      "first_published": "1961",
+      "link": "https://openlibrary.org/books/OL10476392M/Skills_for_Professional_Development"
+    },
+    {
+      "title": "Calculus 1",
+      "authors": "Tom M. Apostol",
+      "first_published": "1961",
+      "link": "https://openlibrary.org/books/OL13124127M/Calculus_1"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Tom M. Apostol",
+      "first_published": "1961",
+      "link": "https://openlibrary.org/books/OL21930886M/Calculus"
+    },
+    {
+      "title": "Calculus: Vol. 1. One-variable calculus with an introduction to linear algebra",
+      "authors": "Tom M. Apostol",
+      "first_published": "1961",
+      "link": "https://openlibrary.org/books/OL7598501M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Tom M. Apostol",
+      "first_published": "1961",
+      "link": "https://openlibrary.org/books/OL5824535M/Calculus"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    },
+    {
+      "title": "The calculus with analytic geometry",
+      "authors": "Louis Leithold",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL2540760M/The_calculus_with_analytic_geometry"
+    },
+    {
+      "title": "The calculus with analytic geometry",
+      "authors": "Louis Leithold",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL4108317M/The_calculus_with_analytic_geometry"
+    },
+    {
+      "title": "The calculus with analytic geometry",
+      "authors": "Louis Leithold",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL4108312M/The_calculus_with_analytic_geometry"
+    },
+    {
+      "title": "The calculus, with analytic geometry",
+      "authors": "Louis Leithold",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL5202187M/The_calculus_with_analytic_geometry"
+    },
+    {
+      "title": "The calculus, with analytic geometry: part 11, vectors, functions of several variables, and infinite series",
+      "authors": "Louis Leithold",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL58737839M/The_calculus_with_analytic_geometry"
+    },
+    {
+      "title": "the Calculus with analytic geometry",
+      "authors": "Louis Leithold",
+      "first_published": "1967",
+      "link": "https://openlibrary.org/books/OL58737748M/the_Calculus_with_analytic_geometry"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    },
+    {
+      "title": "Calculus: early transcendentals single variable",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL28755257M/Calculus"
+    },
+    {
+      "title": "Calculus: Multivariable",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL30733498M/Calculus_Multivariable"
+    },
+    {
+      "title": "Calculus: multivariable.",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL3421114M/Calculus"
+    },
+    {
+      "title": "Calculus: early transcendentals.",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL3433863M/Calculus"
+    },
+    {
+      "title": "Calculus",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL3941010M/Calculus"
+    },
+    {
+      "title": "Calculus.",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL3701195M/Calculus."
+    },
+    {
+      "title": "Calculus: a new horizon",
+      "authors": "Howard Anton",
+      "first_published": "1980",
+      "link": "https://openlibrary.org/books/OL354202M/Calculus"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    },
+    {
+      "input": {
+        "url": "https://openlibrary.org/search?q=calculus"
+      },
+      "error": "Human verification challenge appeared - bot protection triggered",
+      "error_code": "blocked"
+    }
+  ]
+}

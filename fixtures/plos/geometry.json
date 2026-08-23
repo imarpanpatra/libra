@@ -1,0 +1,286 @@
+{
+  "runId": "run_20260823115719_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "geometry",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=geometry",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:57:19.729Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "licence",
+        "message": "'licence' is empty in 3 of 15 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 3,
+          "totalRows": 15,
+          "observed": "80%",
+          "expected": ">= 90%"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 0.8,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.06666666666666667,
+        "licence": 0.08333333333333333,
+        "year": 0.2
+      }
+    }
+  },
+  "healPrompt": "The PLOS scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"licence\" is empty in 3/15 rows (80% filled, expected >= 90%). Find where that value now lives on the page and extract it again.",
+  "rows": [
+    {
+      "title": "A Biophysical Model for the Staircase Geometry of Stereocilia",
+      "authors": [
+        "Gilad Orly,",
+        "Uri Manor,",
+        "Nir S. Gov"
+      ],
+      "publication_date": "2015-07-24T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0127926",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127926",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "The effect of cell geometry on polarization in budding yeast",
+      "authors": [
+        "Michael Trogdon ,",
+        "Brian Drawert,",
+        "Carlos Gomez,",
+        "Samhita P. Banavar,",
+        "Tau-Mu Yi,",
+        "Otger Campàs,",
+        "Linda R. Petzold"
+      ],
+      "publication_date": "2018-06-11T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1006241",
+      "license": "© 2018 Trogdon et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006241",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Geometry Shapes Evolution of Early Multicellularity",
+      "authors": [
+        "Eric Libby ,",
+        "William Ratcliff,",
+        "Michael Travisano,",
+        "Ben Kerr"
+      ],
+      "publication_date": "2014-09-18T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1003803",
+      "license": "© 2014 Libby et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003803",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Spatial Reorientation by Geometry in Bumblebees",
+      "authors": [
+        "Valeria Anna Sovrano,",
+        "Elisa Rigosi,",
+        "Giorgio Vallortigara"
+      ],
+      "publication_date": "2012-05-18T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0037449",
+      "license": "© 2012 Sovrano et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0037449",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Geometry of the Gene Expression Space of Individual Cells",
+      "authors": [
+        "Yael Korem,",
+        "Pablo Szekely,",
+        "Yuval Hart,",
+        "Hila Sheftel,",
+        "Jean Hausser,",
+        "Avi Mayo,",
+        "Michael E. Rothenberg,",
+        "Tomer Kalisky,",
+        "Uri Alon"
+      ],
+      "publication_date": "2015-07-10T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1004224",
+      "license": "© 2015 Korem et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004224",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "The Hidden Geometries of the Arabidopsis thaliana Epidermis",
+      "authors": [
+        "Lee Staff,",
+        "Patricia Hurd,",
+        "Lara Reale,",
+        "Cathal Seoighe,",
+        "Alyn Rockwood,",
+        "Chris Gehring"
+      ],
+      "publication_date": "2012-09-11T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0043546",
+      "license": "© Staff et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0043546",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Qualia: The Geometry of Integrated Information",
+      "authors": [
+        "David Balduzzi,",
+        "Giulio Tononi"
+      ],
+      "publication_date": "2009-08-14T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1000462",
+      "license": "© 2009 Balduzzi, Tononi. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000462",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Prevalence threshold ( ϕ e) and the geometry of screening curves",
+      "authors": [
+        "Jacques Balayla"
+      ],
+      "publication_date": "2020-10-07T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0240215",
+      "license": "© 2020 Jacques Balayla. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0240215",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "The Geometry of Locomotive Behavioral States in C. elegans",
+      "authors": [
+        "Thomas Gallagher ,",
+        "Theresa Bjorness,",
+        "Robert Greene,",
+        "Young-Jai You,",
+        "Leon Avery"
+      ],
+      "publication_date": "2013-03-28T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0059865",
+      "license": "© 2013 Gallagher et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0059865",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "The Ramachandran Number: An Order Parameter for Protein Geometry",
+      "authors": [
+        "Ranjan V. Mannige ,",
+        "Joyjit Kundu,",
+        "Stephen Whitelam"
+      ],
+      "publication_date": "2016-08-04T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0160023",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0160023",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Categorical colour geometry",
+      "authors": [
+        "Lewis D. Griffin ,",
+        "Dimitris Mylonas"
+      ],
+      "publication_date": "2019-05-10T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0216296",
+      "license": "© 2019 Griffin, Mylonas. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0216296",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "The importance of geometry in the corneal micropocket angiogenesis assay",
+      "authors": [
+        "James A. Grogan ,",
+        "Anthony J. Connor,",
+        "Joe M. Pitt-Francis,",
+        "Philip K. Maini,",
+        "Helen M. Byrne"
+      ],
+      "publication_date": "2018-03-09T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1006049",
+      "license": "© 2018 Grogan et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006049",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Landscape as a Model: The Importance of Geometry",
+      "authors": [
+        "E. Penelope Holland,",
+        "James N Aegerter ,",
+        "Calvin Dytham,",
+        "Graham C Smith"
+      ],
+      "publication_date": "2007-10-26T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.0030200",
+      "license": "© 2007 Holland et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030200",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Effects of geometry and topography on Min-protein dynamics",
+      "authors": [
+        "Lukas Wettmann,",
+        "Mike Bonny,",
+        "Karsten Kruse"
+      ],
+      "publication_date": "2018-08-30T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0203050",
+      "license": "© 2018 Wettmann et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0203050",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    },
+    {
+      "title": "Identifiability and numerical algebraic geometry",
+      "authors": [
+        "Daniel J. Bates ,",
+        "Jonathan D. Hauenstein ,",
+        "Nicolette Meshkat"
+      ],
+      "publication_date": "2019-12-13T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0226299",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226299",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=geometry"
+      }
+    }
+  ]
+}

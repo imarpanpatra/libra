@@ -1,0 +1,439 @@
+{
+  "runId": "run_20260823102331_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "artificial intelligence",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=artificial%20intelligence",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:23:31.686Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "error",
+        "field": "summary",
+        "message": "1 of 20 rows hold a 'summary' shorter than the 20 characters the contract requires.",
+        "evidence": {
+          "samples": [
+            "*Machine vision."
+          ],
+          "affectedRows": 1,
+          "totalRows": 20,
+          "observed": "1 out-of-range values",
+          "expected": "every value at least 20 characters"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.05,
+        "authors": 0.15,
+        "year": 0.25
+      }
+    }
+  },
+  "healPrompt": "The MIT OpenCourseWare scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"summary\" holds values of the wrong shape in 1/20 rows (every value at least 20 characters). Examples: \"*Machine vision.\". Select the correct element and coerce the value before output.",
+  "rows": [
+    {
+      "course_title": "Artificial Intelligence",
+      "course_url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+      "course_number": "6.034",
+      "description": "This course introduces students to the basic knowledge representation, problem solving, and learning methods of artificial intelligence. Upon completion of 6.034, students should be able to develop intelligent systems by assembling solutions to concrete computational problems; understand the role of knowledge representation, problem solving, and learning in intelligent-system engineering; and appreciate the role of problem solving, vision, and language in understanding human intelligence from a computational perspective.",
+      "summary": "This course introduces students to the basic knowledge representation, problem solving, and learning methods of artificial intelligence.",
+      "instructors": [
+        "Patrick Henry Winston",
+        "Patrick Henry Winston"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Intelligence: Practice, Problems and Prospects",
+      "course_url": "https://ocw.mit.edu/courses/17-951-intelligence-practice-problems-and-prospects-spring-2005/",
+      "course_number": "17.951",
+      "description": "This course will explore the organization and functions of the U.S. Intelligence Community, its interaction with national security policymakers, key issues about its workings, and the challenges it faces in defining its future role. The events of 9/11 and the invasion of Iraq have focused new attention on national intelligence, including the most significant reorganization of the community since the National Security Act of 1947. The course will highlight some of the major debates about the role, practices, and problems of national intelligence.",
+      "summary": "This course will explore the organization and functions of the U.S.",
+      "instructors": [
+        "Prof. Barry Posen",
+        "Prof. Harvey Sapolsky",
+        "Prof. Robert Vickers",
+        "Prof. Barry Posen",
+        "Prof. Harvey Sapolsky",
+        "Prof. Robert Vickers"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/17-951-intelligence-practice-problems-and-prospects-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Physical Intelligence",
+      "course_url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/",
+      "course_number": "PE.910",
+      "description": "For all of the bodies attached to the many great minds that walk the Institute's halls, in the work that goes on at MIT the body is present as an object of study, but is all but unrecognized as an important dimension of our intelligence and experience. Yet the body is the basis of our experience in the world; it is the very foundation on which cognitive intelligence is built. Using the MIT gymnastics gym as our laboratory, the Physical Intelligence activity will take an innovative, hands-on approach to explore the kinesthetic intelligence of the body as applicable to a wide range of disciplines. Via exercises, activities, readings and discussions designed to excavate our physical experience, we will not only develop balance, agility, flexibility and strength, but a deep appreciation for the inherent unity of mind and body that suggests physical intelligence as a powerful complement to cognitive intelligence.",
+      "summary": "For all of the bodies attached to the many great minds that walk the Institute's halls, in the work that goes on at MIT the body is present as an obje...",
+      "instructors": [
+        "Noah Riskin",
+        "Noah Riskin"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2002",
+      "product_page_url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Techniques in Artificial Intelligence (SMA 5504)",
+      "course_url": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/",
+      "course_number": "6.825",
+      "description": "6.825 is a graduate-level introduction to artificial intelligence. Topics covered include: representation and inference in first-order logic, modern deterministic and decision-theoretic planning techniques, basic supervised learning methods, and Bayesian network inference and learning.\n\nThis course was also taught as part of the {{% resource_link \"c2366aef-1b24-4103-8e3c-4253f974bbac\" \"Singapore-MIT Alliance\" %}} (SMA) programme as course number SMA 5504 (Techniques in Artificial Intelligence).",
+      "summary": "6.825 is a graduate-level introduction to artificial intelligence.",
+      "instructors": [
+        "Prof. Tomás Lozano-Pérez",
+        "Prof. Leslie Kaelbling",
+        "Prof. Tomás Lozano-Pérez",
+        "Prof. Leslie Kaelbling"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2002",
+      "product_page_url": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Special Seminar in Applied Probability and Stochastic Processes",
+      "course_url": "https://ocw.mit.edu/courses/15-098-special-seminar-in-applied-probability-and-stochastic-processes-spring-2006/",
+      "course_number": "15.098",
+      "description": "This seminar is intended for doctoral students and discusses topics in applied probability. This semester includes a variety of fields, namely statistical physics (local weak convergence and correlation decay), artificial intelligence (belief propagation algorithms), computer science (random K-SAT problem, coloring, average case complexity) and electrical engineering (low density parity check (LDPC) codes).",
+      "summary": "This seminar is intended for doctoral students and discusses topics in applied probability.",
+      "instructors": [
+        "Prof. David Gamarnik",
+        "Prof. Devavrat Shah",
+        "Prof. David Gamarnik",
+        "Prof. Devavrat Shah"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/15-098-special-seminar-in-applied-probability-and-stochastic-processes-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Media and Methods: Seeing and Expression",
+      "course_url": "https://ocw.mit.edu/courses/cms-405-media-and-methods-seeing-and-expression-spring-2013/",
+      "course_number": "CMS.405",
+      "description": "In this course students create digital visual images and analyze designs from historical and theoretical perspectives with an emphasis on art and design, examining visual experience in broad terms, and from the perspectives of both creators and viewers. The course addresses key topics such as: image making as a cognitive and perceptual practice, the production of visual significance and meaning, and the role of technology in creating and understanding digitally produced images. Students will be given design problems growing out of their reading and present solutions using technologies such as the Adobe Creative Suite and/or similar applications.",
+      "summary": "In this course students create digital visual images and analyze designs from historical and theoretical perspectives with an emphasis on art and desi...",
+      "instructors": [
+        "Prof. D. Fox Harrell",
+        "Prof. D. Fox Harrell"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/cms-405-media-and-methods-seeing-and-expression-spring-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Ambient Intelligence",
+      "course_url": "https://ocw.mit.edu/courses/mas-961-ambient-intelligence-spring-2005/",
+      "course_number": "MAS.961",
+      "description": "This course will provide an overview of a new vision for Human-Computer Interaction (HCI) in which people are surrounded by intelligent and intuitive interfaces embedded in the everyday objects around them. It will focus on understanding enabling technologies and studying applications and experiments, and, to a lesser extent, it will address the socio-cultural impact. Students will read and discuss the most relevant articles in related areas: smart environments, smart networked objects, augmented and mixed realities, ubiquitous computing, pervasive computing, tangible computing, intelligent interfaces and wearable computing. Finally, they will be asked to come up with new ideas and start innovative projects in this area.",
+      "summary": "This course will provide an overview of a new vision for Human-Computer Interaction (HCI) in which people are surrounded by intelligent and intuitive...",
+      "instructors": [
+        "Prof. Patricia Maes",
+        "Prof. Patricia Maes"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/mas-961-ambient-intelligence-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "The Human Intelligence Enterprise",
+      "course_url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/",
+      "course_number": "6.803",
+      "description": "This course analyzes seminal work directed at the development of a computational understanding of human intelligence, such as work on learning, language, vision, event representation, commonsense reasoning, self reflection, story understanding, and analogy. It reviews visionary ideas of Turing, Minsky, and other influential thinkers and examines the implications of work on brain scanning, developmental psychology, and cognitive psychology. There is an emphasis on discussion and analysis of original papers; students taking the graduate version complete additional exercises and a substantial term project.",
+      "summary": "This course analyzes seminal work directed at the development of a computational understanding of human intelligence, such as work on learning, langua...",
+      "instructors": [
+        "Patrick Henry Winston",
+        "Patrick Henry Winston"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2019",
+      "product_page_url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Algorithms for Inference",
+      "course_url": "https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/",
+      "course_number": "6.438",
+      "description": "This is a graduate-level introduction to the principles of statistical inference with probabilistic models defined using graphical representations. The material in this course constitutes a common foundation for work in machine learning, signal processing, artificial intelligence, computer vision, control, and communication. Ultimately, the subject is about teaching you contemporary approaches to, and perspectives on, problems of statistical inference.",
+      "summary": "This is a graduate-level introduction to the principles of statistical inference with probabilistic models defined using graphical representations.",
+      "instructors": [
+        "Prof. Devavrat Shah",
+        "Prof. Devavrat Shah"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Generative Artificial Intelligence in K–12 Education",
+      "course_url": "https://ocw.mit.edu/courses/6-s062-generative-artificial-intelligence-in-k12-education-fall-2023/",
+      "course_number": "6.S062",
+      "description": "The emergence of transformer architectures in 2017 triggered a breakthrough in machine learning that today lets anyone create computer-generated essays, stories, pictures, music, videos, and programs from high-level prompts in natural language, all without the need to code. That has stimulated fervent discussion among educators about the implications of generative AI systems for curricula and teaching methods across a broad range of subjects. It has also raised questions of how to understand both these systems and the at times overstated claims made for them. This class will introduce the foundations of generative AI technology, and participants will explore new opportunities it enables for K–12 education. It will also describe and explore how an analytical frame of mind can help make clear the core issues underlying both the successes and failures of these systems. Much of the work will be project-based, involving implementing innovative teaching and learning tools and testing these with K–12 students and teachers.",
+      "summary": "The emergence of transformer architectures in 2017 triggered a breakthrough in machine learning that today lets anyone create computer-generated essay...",
+      "instructors": [
+        "Prof. Harold Abelson",
+        "Prof. Randall Davis",
+        "Prof. Cynthia Breazeal",
+        "Kate Moore",
+        "Safinah Ali",
+        "Prerna Ravi",
+        "Prof. Harold Abelson",
+        "Prof. Randall Davis",
+        "Prof. Cynthia Breazeal",
+        "Kate Moore",
+        "Safinah Ali",
+        "Prerna Ravi"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2023",
+      "product_page_url": "https://ocw.mit.edu/courses/6-s062-generative-artificial-intelligence-in-k12-education-fall-2023/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "An Introduction to Intelligent Transportation Systems",
+      "course_url": "https://ocw.mit.edu/courses/1-212j-an-introduction-to-intelligent-transportation-systems-spring-2005/",
+      "course_number": "1.212J",
+      "description": "Intelligent Transportation Systems (ITS) represent a major transition in transportation on many dimensions. This course considers ITS as a lens through which one can view many transportation and societal issues. ITS is an international program intended to improve the effectiveness and efficiency of surface transportation systems through advanced technologies in information systems, communications, and sensors. In the United States, ITS represents the major post-Interstate-era program for advancing surface transportation in highways and public transportation, and is potentially comparable to the air traffic control system in impact. The readings for the class come primarily from the instructor's own text: Sussman, Joseph. {{% resource_link \"89b8bfd0-eb8f-4678-ab65-06f4bcc12a49\" \"_Perspectives on Intelligent Transportation Systems (ITS)_\" %}}. New York, NY: Springer, 2005. ISBN: 0387232575.",
+      "summary": "Intelligent Transportation Systems (ITS) represent a major transition in transportation on many dimensions.",
+      "instructors": [
+        "Prof. Joseph Sussman",
+        "Prof. Joseph Sussman"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/1-212j-an-introduction-to-intelligent-transportation-systems-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Ethics for Engineers: Artificial Intelligence",
+      "course_url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/",
+      "course_number": "10.01",
+      "description": "Artificial Intelligence (AI), and the algorithmic judgment at its core, is developing at breakneck speed. This version of the popular Ethics for Engineers course focuses on the ethics issues involved in the latest developments of computer science.",
+      "summary": "Artificial Intelligence (AI), and the algorithmic judgment at its core, is developing at breakneck speed.",
+      "instructors": [
+        "Prof. Bernhardt Trout",
+        "Daniel Doneson",
+        "Prof. Bernhardt Trout",
+        "Daniel Doneson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2020",
+      "product_page_url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Computational Cognitive Science",
+      "course_url": "https://ocw.mit.edu/courses/9-52-c-computational-cognitive-science-spring-2003/",
+      "course_number": "9.52-C",
+      "description": "An introduction to computational theories of human cognition. Emphasizes questions of inductive learning and inference, and the representation of knowledge. Project required for graduate credit. This class is suitable for intermediate to advanced undergraduates or graduate students specializing in cognitive science, artificial intelligence, and related fields.",
+      "summary": "An introduction to computational theories of human cognition.",
+      "instructors": [
+        "Prof. Joshua Tenenbaum",
+        "Prof. Joshua Tenenbaum"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/9-52-c-computational-cognitive-science-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Medical Artificial Intelligence",
+      "course_url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/",
+      "course_number": "HST.947",
+      "description": "This course provides an intensive introduction to artificial intelligence and its applications to problems of medical diagnosis, therapy selection, and monitoring and learning from databases. It meets with lectures and recitations of 6.034 Artificial Intelligence, whose material is supplemented by additional medical-specific readings in a weekly discussion session. Students are responsible for completing all homework assignments in 6.034 and for additional problems and/or papers.",
+      "summary": "This course provides an intensive introduction to artificial intelligence and its applications to problems of medical diagnosis, therapy selection, and monitoring and learning from databases.",
+      "instructors": [
+        "Prof. Lucila Ohno-Machado",
+        "Prof. Peter Szolovits",
+        "Prof. Lucila Ohno-Machado",
+        "Prof. Peter Szolovits"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "AI 101",
+      "course_url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/",
+      "course_number": "RES.6-013",
+      "description": "*Machine vision. Data wrangling. Reinforcement learning.* What do these terms even mean? In AI 101, MIT researcher Brandon Leshchinskiy offers an introduction to artificial intelligence that's designed specifically for those with little to no background in the subject. The workshop starts with a summary of key concepts in AI, followed by an interactive exercise where participants train their own algorithm. Finally, it closes with a summary of key takeaways and Q/A. All are welcome!",
+      "summary": "*Machine vision.",
+      "instructors": [
+        "Brandon Leshchinskiy",
+        "Brandon Leshchinskiy"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2021",
+      "product_page_url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "How to Speak",
+      "course_url": "https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/",
+      "course_number": "RES.TLL-005",
+      "description": "Patrick Winston's _How to Speak_ talk has been an MIT tradition for over 40 years. Offered every January during the Independent Activities Period (IAP), usually to overflow crowds, the talk is intended to improve your speaking ability in critical situations by teaching you a few heuristic rules. Professor Winston's collection of rules is presented along with examples of their application in job-interview talks, thesis defenses, oral examinations, and lectures.\n\nAbout Professor Winston\n-----------------------\n\nA professor at MIT for almost 50 years, Patrick Winston was director of MIT’s Artificial Intelligence Laboratory from 1972 to 1997 before it merged with the Laboratory for Computer Science to become {{% resource_link \"9de63eb4-9f84-4d13-9867-b79be295c2dc\" \"MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL)\" %}}. He led CSAIL’s {{% resource_link \"a718ae9d-8aab-4de3-89da-7d25e54f3425\" \"Genesis Research Group\" %}}, which focused on developing a computational account of human intelligence and how human intelligence differs from that of other species, with special attention to modeling human story comprehension. Professor Winston {{% resource_link \"a090a115-e1ae-49be-924e-ce785d75f5fb\" \"passed away on July 19, 2019\" %}}.",
+      "summary": "Patrick Winston's _How to Speak_ talk has been an MIT tradition for over 40 years.",
+      "instructors": [
+        "Patrick Henry Winston",
+        "Patrick Henry Winston"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Non-Credit",
+      "term": "January IAP 2018",
+      "product_page_url": "https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Cultures of Computing",
+      "course_url": "https://ocw.mit.edu/courses/21a-350j-cultures-of-computing-fall-2011/",
+      "course_number": "21A.350J",
+      "description": "This course examines computers anthropologically, as artifacts revealing the social orders and cultural practices that create them. Students read classic texts in computer science along with cultural analyses of computing history and contemporary configurations. It explores the history of automata, automation and capitalist manufacturing; cybernetics and WWII operations research; artificial intelligence and gendered subjectivity; robots, cyborgs, and artificial life; creation and commoditization of the personal computer; the growth of the Internet as a military, academic, and commercial project; hackers and gamers; technobodies and virtual sociality. Emphasis is placed on how ideas about gender and other social differences shape labor practices, models of cognition, hacking culture, and social media.",
+      "summary": "This course examines computers anthropologically, as artifacts revealing the social orders and cultural practices that create them.",
+      "instructors": [
+        "Prof. Stefan Helmreich",
+        "Prof. Stefan Helmreich"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2011",
+      "product_page_url": "https://ocw.mit.edu/courses/21a-350j-cultures-of-computing-fall-2011/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Artificial Intelligence",
+      "course_url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-spring-2005/",
+      "course_number": "6.034",
+      "description": "This course introduces representations, techniques, and architectures used to build applied systems and to account for intelligence from a computational point of view. This course also explores applications of rule chaining, heuristic search, logic, constraint propagation, constrained search, and other problem-solving paradigms. In addition, it covers applications of decision trees, neural nets, SVMs and other learning paradigms.",
+      "summary": "This course introduces representations, techniques, and architectures used to build applied systems and to account for intelligence from a computational point of view.",
+      "instructors": [
+        "Prof. Leslie Kaelbling",
+        "Prof. Tomás Lozano-Pérez",
+        "Prof. Leslie Kaelbling",
+        "Prof. Tomás Lozano-Pérez"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Foundation Models and Generative AI",
+      "course_url": "https://ocw.mit.edu/courses/6-s087-foundation-models-and-generative-ai-january-iap-2024/",
+      "course_number": "6.S087",
+      "description": "ChatGPT, Copilot, CLIP, Dall-E, Stable-Diffusion, AlphaFold, self-driving cars—is now the time that artificial intelligence (AI) lives up to all its hype? What's the secret sauce behind these recent breakthroughs within AI? They're called foundation models and generative AI, and it is changing everything. With the help of it, some believe that artificial general intelligence (AGI) has already been achieved. In this non-technical series of lectures, we will start with a short history of AI, then move on to with what supervised learning and reinforcement learning is missing, and conclude with the deep practical and foundational implications foundation models and how we arrive at them via self-supervised learning. We cover applications in both science and business. All backgrounds are welcome.",
+      "summary": "ChatGPT, Copilot, CLIP, Dall-E, Stable-Diffusion, AlphaFold, self-driving cars—is now the time that artificial intelligence (AI) lives up to all its h...",
+      "instructors": [
+        "Rickard Gabrielsson",
+        "Rickard Gabrielsson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2024",
+      "product_page_url": "https://ocw.mit.edu/courses/6-s087-foundation-models-and-generative-ai-january-iap-2024/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    },
+    {
+      "course_title": "Introduction to Computational Thinking with Julia, with Applications to Modeling the COVID-19 Pandemic",
+      "course_url": "https://ocw.mit.edu/courses/18-s190-introduction-to-computational-thinking-with-julia-with-applications-to-modeling-the-covid-19-pandemic-spring-2020/",
+      "course_number": "18.S190",
+      "description": "This half-semester course introduces computational thinking through applications of data science, artificial intelligence, and mathematical models using the Julia programming language. This Spring 2020 version is a fast-tracked curriculum adaptation to focus on applications to COVID-19 responses.\n\nSee the MIT News article {{% resource_link \"b0c56299-3dd3-4dba-ad04-dbafe1b7d2ad\" \"Computational Thinking Class Enables Students to Engage in Covid-19 Response\" %}}",
+      "summary": "This half-semester course introduces computational thinking through applications of data science, artificial intelligence, and mathematical models using the Julia programming language.",
+      "instructors": [
+        "Prof. Alan Edelman",
+        "Prof. David P. Sanders",
+        "Prof. Alan Edelman",
+        "Prof. David P. Sanders"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2020",
+      "product_page_url": "https://ocw.mit.edu/courses/18-s190-introduction-to-computational-thinking-with-julia-with-applications-to-modeling-the-covid-19-pandemic-spring-2020/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=artificial%20intelligence"
+      }
+    }
+  ]
+}

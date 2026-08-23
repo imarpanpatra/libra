@@ -1,0 +1,405 @@
+{
+  "runId": "run_20260823102003_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "quantum mechanics",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=quantum%20mechanics",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:20:03.328Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.05,
+        "authors": 0.1,
+        "year": 0.15
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Quantum Theory II",
+      "course_url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/",
+      "course_number": "8.322",
+      "description": "8.322 is the second semester of a two-semester subject on quantum theory, stressing principles. Topics covered include: time-dependent perturbation theory and applications to radiation, quantization of EM radiation field, adiabatic theorem and Berry's phase, symmetries in QM, many-particle systems, scattering theory, relativistic quantum mechanics, and Dirac equation.",
+      "summary": "8.322 is the second semester of a two-semester subject on quantum theory, stressing principles.",
+      "instructors": [
+        "Prof. Washington Taylor",
+        "Prof. Washington Taylor"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Introductory Quantum Mechanics I",
+      "course_url": "https://ocw.mit.edu/courses/5-73-introductory-quantum-mechanics-i-fall-2005/",
+      "course_number": "5.73",
+      "description": "5.73 covers fundamental concepts of quantum mechanics: wave properties, uncertainty principles, Schrödinger equation, and operator and matrix methods. Basic applications of the following are discussed: one-dimensional potentials (harmonic oscillator), three-dimensional centrosymmetric potentials (hydrogen atom), and angular momentum and spin. The course also examines approximation methods: variational principle and perturbation theory.",
+      "summary": "5.73 covers fundamental concepts of quantum mechanics: wave properties, uncertainty principles, Schrödinger equation, and operator and matrix methods.",
+      "instructors": [
+        "Prof. Troy Van Voorhis",
+        "Prof. Troy Van Voorhis"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/5-73-introductory-quantum-mechanics-i-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Introductory Quantum Mechanics II",
+      "course_url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/",
+      "course_number": "5.74",
+      "description": "This course covers time-dependent quantum mechanics and spectroscopy. Topics include perturbation theory, two-level systems, light-matter interactions, relaxation in quantum systems, correlation functions and linear response theory, and nonlinear spectroscopy.",
+      "summary": "This course covers time-dependent quantum mechanics and spectroscopy.",
+      "instructors": [
+        "Prof. Robert Field",
+        "Prof. Andrei Tokmakoff",
+        "Prof. Robert Field",
+        "Prof. Andrei Tokmakoff"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Structural Mechanics",
+      "course_url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/",
+      "course_number": "2.080J",
+      "description": "This course covers the fundamental concepts of structural mechanics with applications to marine, civil, and mechanical structures. Topics include analysis of small deflections of beams, moderately large deflections of beams, columns, cables, and shafts; elastic and plastic buckling of columns, thin walled sections and plates; exact and approximate methods; energy methods; principle of virtual work; introduction to failure analysis of structures. We will include examples from civil, mechanical, offshore, and ship structures such as the collision and grounding of ships.",
+      "summary": "This course covers the fundamental concepts of structural mechanics with applications to marine, civil, and mechanical structures.",
+      "instructors": [
+        "Prof. Tomasz Wierzbicki",
+        "Prof. Tomasz Wierzbicki"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Introductory Quantum Mechanics II",
+      "course_url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2009/",
+      "course_number": "5.74",
+      "description": "This course covers topics in time-dependent quantum mechanics, spectroscopy, and relaxation, with an emphasis on descriptions applicable to condensed phase problems and a statistical description of ensembles.",
+      "summary": "This course covers topics in time-dependent quantum mechanics, spectroscopy, and relaxation, with an emphasis on descriptions applicable to condensed...",
+      "instructors": [
+        "Prof. Andrei Tokmakoff",
+        "Prof. Andrei Tokmakoff"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Physics II",
+      "course_url": "https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/",
+      "course_number": "8.05",
+      "description": "Together, this course and {{% resource_link \"696ca855-56c8-4ceb-9052-72d0e124cdc7\" \"*8.06 Quantum Physics III*\" %}} cover quantum physics with applications drawn from modern physics. Topics covered in this course include the general formalism of quantum mechanics, harmonic oscillator, quantum mechanics in three-dimensions, angular momentum, spin, and addition of angular momentum. The lectures and lecture notes for this course form the basis of Zwiebach’s textbook *Mastering Quantum Mechanics* published by {{% resource_link \"024bcd28-285f-4bbe-9ed6-66eab75ada99\" \"MIT Press\" %}} in April 2022.",
+      "summary": "Together, this course and {{% resource_link \"696ca855-56c8-4ceb-9052-72d0e124cdc7\" \"*8.06 Quantum Physics III*\" %}} cover quantum physics with applications drawn from modern physics.",
+      "instructors": [
+        "Prof. Barton Zwiebach",
+        "Prof. Barton Zwiebach"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Mechanics of Materials",
+      "course_url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/",
+      "course_number": "3.11",
+      "description": "Overview of mechanical properties of ceramics, metals, and polymers, emphasizing the role of processing and microstructure in controlling these properties. Basic topics in mechanics of materials including: continuum stress and strain, truss forces, torsion of a circular shaft and beam bending. Design of engineering structures from a materials point of view.",
+      "summary": "Overview of mechanical properties of ceramics, metals, and polymers, emphasizing the role of processing and microstructure in controlling these properties.",
+      "instructors": [
+        "Prof. David Roylance",
+        "Prof. David Roylance"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 1999",
+      "product_page_url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Information Science",
+      "course_url": "https://ocw.mit.edu/courses/mas-865j-quantum-information-science-spring-2006/",
+      "course_number": "MAS.865J",
+      "description": "This is an advanced graduate course on quantum computation and quantum information, for which prior knowledge of quantum mechanics is required. Topics include quantum computation, advanced quantum error correction codes, fault tolerance, quantum algorithms beyond factoring, properties of quantum entanglement, and quantum protocols and communication complexity.",
+      "summary": "This is an advanced graduate course on quantum computation and quantum information, for which prior knowledge of quantum mechanics is required.",
+      "instructors": [
+        "Prof. Isaac Chuang",
+        "Prof. Peter Shor",
+        "Prof. Isaac Chuang",
+        "Prof. Peter Shor"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/mas-865j-quantum-information-science-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Theory I",
+      "course_url": "https://ocw.mit.edu/courses/8-321-quantum-theory-i-fall-2017/",
+      "course_number": "8.321",
+      "description": "This is the first semester of a two-semester graduate-level subject on quantum theory, stressing principles. Quantum theory explains the nature and behavior of matter and energy on the atomic and subatomic level. Topics include Fundamental Concepts, Quantum Dynamics, Composite Systems, Symmetries in Quantum Mechanics, and Approximation Methods.",
+      "summary": "This is the first semester of a two-semester graduate-level subject on quantum theory, stressing principles.",
+      "instructors": [
+        "Prof. Senthil Todadri",
+        "Prof. Senthil Todadri"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2017",
+      "product_page_url": "https://ocw.mit.edu/courses/8-321-quantum-theory-i-fall-2017/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Computational Quantum Mechanics of Molecular and Extended Systems",
+      "course_url": "https://ocw.mit.edu/courses/10-675j-computational-quantum-mechanics-of-molecular-and-extended-systems-fall-2004/",
+      "course_number": "10.675J",
+      "description": "The theoretical frameworks of Hartree-Fock theory and density functional theory are presented in this course as approximate methods to solve the many-electron problem. A variety of ways to incorporate electron correlation are discussed. The application of these techniques to calculate the reactivity and spectroscopic properties of chemical systems, in addition to the thermodynamics and kinetics of chemical processes, is emphasized. This course also focuses on cutting edge methods to sample complex hypersurfaces, for reactions in liquids, catalysts and biological systems.",
+      "summary": "The theoretical frameworks of Hartree-Fock theory and density functional theory are presented in this course as approximate methods to solve the many-electron problem.",
+      "instructors": [
+        "Prof. Bernhardt Trout",
+        "Prof. Bernhardt Trout"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/10-675j-computational-quantum-mechanics-of-molecular-and-extended-systems-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Computation",
+      "course_url": "https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/",
+      "course_number": "18.435J",
+      "description": "This course provides an introduction to the theory and practice of quantum computation. Topics covered include: physics of information processing, quantum logic, quantum algorithms including Shor's factoring algorithm and Grover's search algorithm, quantum error correction, quantum communication, and cryptography.",
+      "summary": "This course provides an introduction to the theory and practice of quantum computation.",
+      "instructors": [
+        "Prof. Peter Shor",
+        "Prof. Peter Shor"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Theory of Radiation Interactions",
+      "course_url": "https://ocw.mit.edu/courses/22-51-quantum-theory-of-radiation-interactions-fall-2012/",
+      "course_number": "22.51",
+      "description": "This subject introduces the key concepts and formalism of quantum mechanics and their relevance to topics in current research and to practical applications. Starting from the foundation of quantum mechanics and its applications in simple discrete systems, it develops the basic principles of interaction of electromagnetic radiation with matter.\n\nTopics covered are composite systems and entanglement, open system dynamics and decoherence, quantum theory of radiation, time-dependent perturbation theory, scattering and cross sections. Examples are drawn from active research topics and applications, such as quantum information processing, coherent control of radiation-matter interactions, neutron interferometry and magnetic resonance.",
+      "summary": "This subject introduces the key concepts and formalism of quantum mechanics and their relevance to topics in current research and to practical applications.",
+      "instructors": [
+        "Prof. Paola Cappellaro",
+        "Prof. Paola Cappellaro"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/22-51-quantum-theory-of-radiation-interactions-fall-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Optical Communication",
+      "course_url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/",
+      "course_number": "6.453",
+      "description": "_6.453 Quantum Optical Communication_ is one of a collection of MIT classes that deals with aspects of an emerging field known as quantum information science. This course covers Quantum Optics, Single-Mode and Two-Mode Quantum Systems, Multi-Mode Quantum Systems, Nonlinear Optics, and Quantum System Theory.",
+      "summary": "_6.453 Quantum Optical Communication_ is one of a collection of MIT classes that deals with aspects of an emerging field known as quantum information science.",
+      "instructors": [
+        "Prof. Jeffrey Shapiro",
+        "Prof. Jeffrey Shapiro"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2016",
+      "product_page_url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Physical Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/",
+      "course_number": "5.61",
+      "description": "This course is an introduction to quantum mechanics for _use_ by chemists. Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry. Emphasis is on creating and building confidence in the use of intuitive pictures.",
+      "summary": "This course is an introduction to quantum mechanics for _use_ by chemists.",
+      "instructors": [
+        "Prof. Robert Field",
+        "Prof. Robert Field"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2017",
+      "product_page_url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Complexity Theory",
+      "course_url": "https://ocw.mit.edu/courses/6-845-quantum-complexity-theory-fall-2010/",
+      "course_number": "6.845",
+      "description": "This course is an introduction to quantum computational complexity theory, the study of the fundamental capabilities and limitations of quantum computers. Topics include complexity classes, lower bounds, communication complexity, proofs, advice, and interactive proof systems in the quantum world. The objective is to bring students to the research frontier.",
+      "summary": "This course is an introduction to quantum computational complexity theory, the study of the fundamental capabilities and limitations of quantum computers.",
+      "instructors": [
+        "Prof. Scott Aaronson",
+        "Prof. Scott Aaronson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/6-845-quantum-complexity-theory-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Philosophy of Quantum Mechanics",
+      "course_url": "https://ocw.mit.edu/courses/24-111-philosophy-of-quantum-mechanics-spring-2005/",
+      "course_number": "24.111",
+      "description": "Quantum mechanics--even in the ordinary, non-relativistic, \"particle\" formulation that will be the primary focus of this course--has been a staggeringly successful physical theory, surely one of the crowning achievements of 20th century science. It's also rather bizarre--bizarre enough to lead very intelligent and otherwise sensible people to make such claims as that the universe is perpetually splitting into many copies of itself, that conscious minds have the power to make physical systems \"jump\" in unpredictable ways, that classical logic stands in need of fundamental revision, and much, much more. In this course, we intelligent and sensible people will attempt to take a sober look at these and other alleged implications of quantum mechanics, as well as certain stubborn problems that continue to trouble its foundations.\n\nAlong the way, we will take plenty of time out to discuss philosophical questions about science that quantum mechanics raises in new and interesting ways: e.g., what it means to attribute probabilities to physical events, what the aims of scientific inquiry are (does it aim at something true, or merely at something useful?), what the role of observation is in constructing a scientific theory, what it means to say that there is an \"objective\" physical world, whether something as basic as logic can be viewed as an empirical discipline, whether there can be meaningful scientific questions whose answers cannot possibly be settled by experiment, and more.",
+      "summary": "Quantum mechanics--even in the ordinary, non-relativistic, \"particle\" formulation that will be the primary focus of this course--has been a staggering...",
+      "instructors": [
+        "Prof. Edward Hall",
+        "Prof. Edward Hall"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/24-111-philosophy-of-quantum-mechanics-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Physics I",
+      "course_url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+      "course_number": "8.04",
+      "description": "This course covers the experimental basis of quantum physics. It introduces wave mechanics, Schrödinger's equation in a single dimension, and Schrödinger's equation in three dimensions.\n\nIt is the first course in the undergraduate Quantum Physics sequence, followed by [_8.05 Quantum Physics II_](/courses/8-05-quantum-physics-ii-fall-2013/) and [_8.06 Quantum Physics III_](/courses/8-06-quantum-physics-iii-spring-2016/).",
+      "summary": "This course covers the experimental basis of quantum physics.",
+      "instructors": [
+        "Prof. Allan Adams",
+        "Prof. Matthew Evans",
+        "Prof. Barton Zwiebach",
+        "Prof. Allan Adams",
+        "Prof. Matthew Evans",
+        "Prof. Barton Zwiebach"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Physics III",
+      "course_url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2005/",
+      "course_number": "8.06",
+      "description": "Together, this course and its predecessor, [8.05: Quantum Physics II](/courses/8-05-quantum-physics-ii-fall-2013/), cover quantum physics with applications drawn from modern physics. Topics in this course include units, time-independent approximation methods, the structure of one- and two-electron atoms, charged particles in a magnetic field, scattering, and time-dependent perturbation theory. In this second term, students are required to research and write a paper on a topic related to the content of 8.05 and 8.06.",
+      "summary": "Together, this course and its predecessor, [8.05: Quantum Physics II](/courses/8-05-quantum-physics-ii-fall-2013/), cover quantum physics with applications drawn from modern physics.",
+      "instructors": [
+        "Prof. Krishna Rajagopal",
+        "Prof. Krishna Rajagopal"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Mechanics I",
+      "course_url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/",
+      "course_number": "5.73",
+      "description": "This course presents the fundamental concepts of quantum mechanics: wave properties, uncertainty principles, the Schrödinger equation, and operator and matrix methods. Key topics include commutation rule definitions of scalar, vector, and spherical tensor operators; the Wigner-Eckart theorem; and 3j (Clebsch-Gordan) coefficients. In addition, we deal with many-body systems, exemplified by many-electron atoms (“electronic structure”), anharmonically coupled harmonic oscillators (“intramolecular vibrational redistribution: IVR”), and periodic solids.",
+      "summary": "This course presents the fundamental concepts of quantum mechanics: wave properties, uncertainty principles, the Schrödinger equation, and operator and matrix methods.",
+      "instructors": [
+        "Prof. Robert Field",
+        "Prof. Robert Field"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2018",
+      "product_page_url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    },
+    {
+      "course_title": "Quantum Physics III",
+      "course_url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/",
+      "course_number": "8.06",
+      "description": "8.06 is the third course in the three-sequence physics undergraduate Quantum Mechanics curriculum. By the end of this course, you will be able to interpret and analyze a wide range of quantum mechanical systems using both exact analytic techniques and various approximation methods. This course will introduce some of the important model systems studied in contemporary physics, including two-dimensional electron systems, the fine structure of Hydrogen, lasers, and particle scattering.",
+      "summary": "8.06 is the third course in the three-sequence physics undergraduate Quantum Mechanics curriculum.",
+      "instructors": [
+        "Prof. Aram Harrow",
+        "Prof. Aram Harrow"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2016",
+      "product_page_url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=quantum%20mechanics"
+      }
+    }
+  ]
+}

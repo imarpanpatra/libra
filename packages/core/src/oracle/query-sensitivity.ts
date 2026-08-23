@@ -109,3 +109,46 @@ export function checkQuerySensitivity(
     summary: `${Math.round(overlap * 100)}% overlap across two unrelated topics; the collector responds to its query.`,
   };
 }
+
+/**
+ * A repair prompt for a collector that ignores its query.
+ *
+ * The row-level oracle structurally cannot produce this one. Every finding it
+ * raises comes from looking at a single run, and a collector returning the same
+ * well-formed catalogue for every question is perfect by every within-run
+ * measure: fields populated, values varied, URLs on the right host, row count
+ * normal. Only asking twice and comparing shows it, so only this module can say
+ * what to fix.
+ *
+ * The prompt still carries measurements rather than adjectives — the two topics
+ * asked, the overlap, and real URLs that came back for both — because that is
+ * what tells a healer the input is being ignored rather than the extraction
+ * being wrong. The usual cause is an input URL frozen into the recorded flow at
+ * build time, so the instruction names that directly.
+ *
+ * @returns The prompt, or null when the run is sensitive or inconclusive and
+ *   there is nothing to repair. Never a prompt for a defect not demonstrated.
+ */
+export function buildQueryHealPrompt(
+  report: QuerySensitivity,
+  topics: readonly [string, string],
+  limit = 1000,
+): string | null {
+  if (report.verdict !== 'ignoring-query') return null;
+
+  const [first, second] = topics;
+  const examples = report.sharedExamples
+    .slice(0, 2)
+    .map((url) => `"${url}"`)
+    .join(', ');
+
+  const text =
+    `This scraper ignores its search query. Asked for "${first}" it returned ` +
+    `${report.firstRowCount} results; asked for "${second}" it returned ` +
+    `${report.secondRowCount}, and ${Math.round(report.overlap * 100)}% of them are the same ` +
+    `items. Both runs returned ${examples}. The search term from the input URL is not reaching ` +
+    `the request — it looks fixed at build time. Read the query from the input URL on every run ` +
+    `and use it to fetch the results, rather than replaying a recorded URL.`;
+
+  return text.length <= limit ? text : `${text.slice(0, limit - 1)}…`;
+}

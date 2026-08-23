@@ -1,0 +1,433 @@
+{
+  "runId": "run_20260823102121_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "organic chemistry",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=organic%20chemistry",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:21:21.752Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.1,
+        "authors": 0.05,
+        "year": 0.25
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Organic Chemistry I",
+      "course_url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2003/",
+      "course_number": "5.12",
+      "description": "5.12 is an introduction to organic chemistry, focusing primarily on the basic principles to understand the structure and reactivity of organic molecules. Emphasis is on substitution and elimination reactions and chemistry of the carbonyl group. The course also provides an introduction to the chemistry of aromatic compounds.",
+      "summary": "5.12 is an introduction to organic chemistry, focusing primarily on the basic principles to understand the structure and reactivity of organic molecules.",
+      "instructors": [
+        "Dr. Sarah Tabacco",
+        "Prof. Barbara Imperiali",
+        "Dr. Sarah Tabacco",
+        "Prof. Barbara Imperiali"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Marine Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/",
+      "course_number": "12.742",
+      "description": "This course is an introduction to chemical oceanography. It describes reservoir models and residence time, major ion composition of seawater, inputs to and outputs from the ocean via rivers, the atmosphere, and the sea floor. Biogeochemical cycling within the oceanic water column and sediments, emphasizing the roles played by the formation, transport, and alteration of oceanic particles and the effects that these processes have on seawater composition. Cycles of carbon, nitrogen, phosphorus, oxygen, and sulfur. Uptake of anthropogenic carbon dioxide by the ocean. Material presented through lectures and student-led presentation and discussion of recent papers.",
+      "summary": "This course is an introduction to chemical oceanography.",
+      "instructors": [
+        "Dr. Dierdre Toole",
+        "Dr. Karen Casciotti",
+        "Dr. Meg Tivey",
+        "Dr. Scott Doney",
+        "Dr. William Martin",
+        "Dr. Dierdre Toole",
+        "Dr. Karen Casciotti",
+        "Dr. Meg Tivey",
+        "Dr. Scott Doney",
+        "Dr. William Martin"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "People and Organizations",
+      "course_url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/",
+      "course_number": "15.668",
+      "description": "_15.668 People and Organizations_ examines the historical evolution and current human and organizational contexts in which scientists, engineers and other professionals work. It outlines today's major challenges facing the management profession. The course uses interactive exercises, simulations and problems to develop critical skills in negotiations, teamwork and leadership. Students will be introduced to concepts and tools to analyze work and leadership experiences in optional undergraduate fieldwork projects.",
+      "summary": "_15.668 People and Organizations_ examines the historical evolution and current human and organizational contexts in which scientists, engineers and other professionals work.",
+      "instructors": [
+        "Prof. Thomas A. Kochan",
+        "Prof. Thomas A. Kochan"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Organizations and Environments",
+      "course_url": "https://ocw.mit.edu/courses/15-342j-organizations-and-environments-fall-2004/",
+      "course_number": "15.342J",
+      "description": "The goal of this doctoral course is to familiarize students with major conceptual frameworks, debates, and developments in contemporary organization theory. This is an inter-disciplinary domain of inquiry drawing primarily from sociology, and secondarily from economics, psychology, anthropology, and political science. The course focuses on inter-organizational processes, and also addresses the economic, institutional and cultural contexts that organizations must face.\n\nThis is an introduction to a vast and multifaceted domain of inquiry. Due to time limitations, this course will touch lightly on many important topics, and neglect others entirely; its design resembles more a map than an encyclopedia. Also, given the focus on theoretical matters, methodological issues will move to the background. Empirical material will be used to illustrate how knowledge is produced from a particular standpoint and trying to answer particular questions, leaving the bulk of the discussion on quantitative and qualitative procedures to seminars such as 15.347, 15.348, and the like.",
+      "summary": "The goal of this doctoral course is to familiarize students with major conceptual frameworks, debates, and developments in contemporary organization theory.",
+      "instructors": [
+        "Prof. Pablo Boczkowski",
+        "Prof. Pablo Boczkowski"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/15-342j-organizations-and-environments-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Chemistry Laboratory Techniques",
+      "course_url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/",
+      "course_number": "5.301",
+      "description": "This course is an intensive introduction to the techniques of experimental chemistry and gives first year students an opportunity to learn and master the basic chemistry lab techniques for carrying out experiments. Students who successfully complete the course and obtain a \"Competent Chemist\" (CC) or \"Expert Experimentalist\" (EE) rating are likely to secure opportunities for research work in a chemistry lab at MIT.\n\n##### Acknowledgements\n\nThe laboratory manual and materials for this course were prepared by Dr. Katherine J. Franz and Dr. Kevin M. Shea with the assistance of Professors Rick L. Danheiser and Timothy M. Swager. Materials have been revised by Dr. J. Haseltine, Dr. Kevin M. Shea, Dr. Sarah A. Tabacco, Dr. Kimberly L. Berkowski, Anne M. (Gorham) Rachupka, and Dr. John J. Dolhun.\n\n**WARNING NOTICE**\n\nThe experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented.  \n  \n[Legal Notice](/terms/)",
+      "summary": "This course is an intensive introduction to the techniques of experimental chemistry and gives first year students an opportunity to learn and master...",
+      "instructors": [
+        "Dr. John J. Dolhun",
+        "Dr. John J. Dolhun"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Kitchen Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/es-287-kitchen-chemistry-spring-2009/",
+      "course_number": "ES.287",
+      "description": "This seminar is designed to be an experimental and hands-on approach to applied chemistry (as seen in cooking). Cooking may be the oldest and most widespread application of chemistry and recipes may be the oldest practical result of chemical research. We shall do some cooking experiments to illustrate some chemical principles, including extraction, denaturation, and phase changes.",
+      "summary": "This seminar is designed to be an experimental and hands-on approach to applied chemistry (as seen in cooking).",
+      "instructors": [
+        "Dr. Patricia Christie",
+        "Dr. Patricia Christie"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/es-287-kitchen-chemistry-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Organic Chemistry II",
+      "course_url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+      "course_number": "5.13",
+      "description": "This intermediate organic chemistry course focuses on the methods used to identify the structure of organic molecules, advanced principles of organic stereochemistry, organic reaction mechanisms, and methods used for the synthesis of organic compounds. Additional special topics include illustrating the role of organic chemistry in biology, medicine, and industry.",
+      "summary": "This intermediate organic chemistry course focuses on the methods used to identify the structure of organic molecules, advanced principles of organic...",
+      "instructors": [
+        "Dr. Kimberly Berkowski",
+        "Prof. Timothy F. Jamison",
+        "Dr. Kimberly Berkowski",
+        "Prof. Timothy F. Jamison"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Organic Chemistry I",
+      "course_url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/",
+      "course_number": "5.12",
+      "description": "This subject deals primarily with the basic principles to understand the structure and reactivity of organic molecules. Emphasis is on substitution and elimination reactions and chemistry of the carbonyl group. The course also provides an introduction to the chemistry of aromatic compounds.",
+      "summary": "This subject deals primarily with the basic principles to understand the structure and reactivity of organic molecules.",
+      "instructors": [
+        "Dr. Kimberly Berkowski",
+        "Prof. Sarah O’Connor",
+        "Dr. Kimberly Berkowski",
+        "Prof. Sarah O’Connor"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Laboratory Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/5-310-laboratory-chemistry-fall-2019/",
+      "course_number": "5.310",
+      "description": "This course introduces experimental chemistry for students who are not majoring in chemistry. The course covers principles and applications of chemical laboratory techniques, including preparation and analysis of chemical materials, measurement of pH, gas and liquid chromatography, visible-ultraviolet spectrophotometry, infrared spectroscopy, nuclear magnetic resonance, mass spectrometry, polarimetry, X-ray diffraction, kinetics, data analysis, and organic synthesis.\n\n### Acknowledgements\n\nDr. Dolhun and Dr. Hewett would like to acknowledge the contributions of past instructors over the years to the development of this course and its materials.\n\n**WARNING NOTICE**\n\nThe experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented.  \n  \n[Legal Notice](/terms/)",
+      "summary": "This course introduces experimental chemistry for students who are not majoring in chemistry.",
+      "instructors": [
+        "Dr. John J. Dolhun",
+        "Dr. Sarah Hewett",
+        "Dr. John J. Dolhun",
+        "Dr. Sarah Hewett"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2019",
+      "product_page_url": "https://ocw.mit.edu/courses/5-310-laboratory-chemistry-fall-2019/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Climate Physics and Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/12-842-climate-physics-and-chemistry-fall-2008/",
+      "course_number": "12.842",
+      "description": "This course introduces students to climate studies, including beginnings of the solar system, time scales, and climate in human history. It is offered to both undergraduate and graduate students with different requirements.",
+      "summary": "This course introduces students to climate studies, including beginnings of the solar system, time scales, and climate in human history.",
+      "instructors": [
+        "Carl Wunsch",
+        "Prof. Edward Boyle",
+        "Prof. Kerry Emanuel",
+        "Carl Wunsch",
+        "Prof. Edward Boyle",
+        "Prof. Kerry Emanuel"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/12-842-climate-physics-and-chemistry-fall-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Synthetic Organic Chemistry II",
+      "course_url": "https://ocw.mit.edu/courses/5-512-synthetic-organic-chemistry-ii-spring-2005/",
+      "course_number": "5.512",
+      "description": "This course focuses on general methods and strategies for the synthesis of complex organic molecules. Emphasis is on strategies for stereoselective synthesis, including stereocontrolled synthesis of complex acyclic compounds.",
+      "summary": "This course focuses on general methods and strategies for the synthesis of complex organic molecules.",
+      "instructors": [
+        "Prof. Rick Danheiser",
+        "Prof. Rick Danheiser"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/5-512-synthetic-organic-chemistry-ii-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Innovation in Military Organizations",
+      "course_url": "https://ocw.mit.edu/courses/17-462-innovation-in-military-organizations-fall-2005/",
+      "course_number": "17.462",
+      "description": "This seminar has three purposes. One, it inquires into the causes of military innovation by examining a number of the most outstanding historical cases. Two, it views military innovations through the lens of organization theory to develop generalizations about the innovation process within militaries. Three, it uses the empirical study of military innovations as a way to examine the strength and credibility of hypotheses that organization theorists have generated about innovation in non-military organizations.",
+      "summary": "This seminar has three purposes.",
+      "instructors": [
+        "Prof. Barry Posen",
+        "Prof. Harvey Sapolsky",
+        "Prof. Barry Posen",
+        "Prof. Harvey Sapolsky"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/17-462-innovation-in-military-organizations-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Atmospheric Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/1-84j-atmospheric-chemistry-fall-2013/",
+      "course_number": "1.84J",
+      "description": "This course provides a detailed overview of the chemical transformations that control the abundances of key trace species in the Earth's atmosphere. Emphasizes the effects of human activity on air quality and climate. Topics include photochemistry, kinetics, and thermodynamics important to the chemistry of the atmosphere; stratospheric ozone depletion; oxidation chemistry of the troposphere; photochemical smog; aerosol chemistry; and sources and sinks of greenhouse gases and other climate forcers.",
+      "summary": "This course provides a detailed overview of the chemical transformations that control the abundances of key trace species in the Earth's atmosphere.",
+      "instructors": [
+        "Prof. Jesse Kroll",
+        "Prof. Jesse Kroll"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/1-84j-atmospheric-chemistry-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Advanced Organic Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/5-43-advanced-organic-chemistry-spring-2007/",
+      "course_number": "5.43",
+      "description": "This course deals with the application of structure and theory to the study of organic reaction mechanisms: Stereochemical features including conformation and stereoelectronic effects; reaction dynamics, isotope effects and molecular orbital theory applied to pericyclic and photochemical reactions; and special reactive intermediates including carbenes, carbanions, and free radicals.",
+      "summary": "This course deals with the application of structure and theory to the study of organic reaction mechanisms: Stereochemical features including conforma...",
+      "instructors": [
+        "Prof. Mohammad Movassaghi",
+        "Prof. Mohammad Movassaghi"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/5-43-advanced-organic-chemistry-spring-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Aquatic Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/1-76-aquatic-chemistry-fall-2005/",
+      "course_number": "1.76",
+      "description": "This course details the quantitative treatment of chemical processes in aquatic systems such as lakes, oceans, rivers, estuaries, groundwaters, and wastewaters. It includes a brief review of chemical thermodynamics that is followed by discussion of acid-base, precipitation-dissolution, coordination, and reduction-oxidation reactions. Emphasis is on equilibrium calculations as a tool for understanding the variables that govern the chemical composition of aquatic systems and the fate of inorganic pollutants.\n\nThis course is offered through The {{% resource_link \"6e02d951-9098-4e53-aade-502d0839ffa9\" \"MIT/WHOI Joint Program\" %}}. The MIT/WHOI Joint Program is one of the premier marine science graduate programs in the world. It draws on the complementary strengths and approaches of two great institutions: the Massachusetts Institute of Technology (MIT) and the Woods Hole Oceanographic Institution (WHOI).",
+      "summary": "This course details the quantitative treatment of chemical processes in aquatic systems such as lakes, oceans, rivers, estuaries, groundwaters, and wastewaters.",
+      "instructors": [
+        "Dr. Jeff Seewald",
+        "Dr. Jim Moffett",
+        "Dr. Meg Tivey",
+        "Dr. Jeff Seewald",
+        "Dr. Jim Moffett",
+        "Dr. Meg Tivey"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/1-76-aquatic-chemistry-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Organic Optoelectronics",
+      "course_url": "https://ocw.mit.edu/courses/6-973-organic-optoelectronics-spring-2003/",
+      "course_number": "6.973",
+      "description": "The course examines optical and electronic processes in organic molecules and polymers that govern the behavior of practical organic optoelectronic devices. Electronic structure of a single organic molecule is used as a guide to the electronic behavior of organic aggregate structures. Emphasis is placed on the use of organic thin films in active organic devices including organic LEDs, solar cells, photodetectors, transistors, chemical sensors, memory cells, electrochromic devices, as well as xerography and organic non-linear optics. How to reach the ultimate miniaturization limit of molecular electronics and related nanoscale patterning techniques of organic materials will also be discussed. The class encompasses three laboratory sessions during which the students will practice the use of select vacuum and non-vacuum organic deposition techniques by making their own active organic devices.",
+      "summary": "The course examines optical and electronic processes in organic molecules and polymers that govern the behavior of practical organic optoelectronic devices.",
+      "instructors": [
+        "Prof. Vladimir Bulovic",
+        "Prof. Vladimir Bulovic"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/6-973-organic-optoelectronics-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Marine Chemistry Seminar",
+      "course_url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/",
+      "course_number": "12.759",
+      "description": "The structure of the course is designed to have students acquire a broad understanding of the field of Marine Chemistry; to get a feel for experimental methodologies, the results that they have generated and the theoretical insights they have yielded to date.",
+      "summary": "The structure of the course is designed to have students acquire a broad understanding of the field of Marine Chemistry; to get a feel for experimenta...",
+      "instructors": [
+        "Prof. Benjamin Van Mooy",
+        "Prof. Daniel Repeta",
+        "Prof. Benjamin Van Mooy",
+        "Prof. Daniel Repeta"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Introduction to Organic Synthesis Laboratory",
+      "course_url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/",
+      "course_number": "5.37",
+      "description": "This course, which spans a third of a semester, provides students with experience using techniques employed in synthetic organic chemistry. It also introduces them to the exciting research area of catalytic chiral catalysis.\n\nThis class is part of the new laboratory curriculum in the MIT Department of Chemistry. Undergraduate Research-Inspired Experimental Chemistry Alternatives ({{% resource_link \"aaa2581f-03f5-455c-b33a-4621309e8983\" \"URIECA\" %}}) introduces students to cutting edge research topics in a modular format.",
+      "summary": "This course, which spans a third of a semester, provides students with experience using techniques employed in synthetic organic chemistry.",
+      "instructors": [
+        "Prof. Rick Danheiser",
+        "Prof. Timothy Swager",
+        "Prof. Rick Danheiser",
+        "Prof. Timothy Swager"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Organic & Biomaterials Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/",
+      "course_number": "3.034",
+      "description": "This course covers principles of materials chemistry common to organic materials ranging from biological polypeptides to engineered block copolymers. Topics include molecular structure, polymer synthesis reactions, protein-protein interactions, multifunctional organic materials including polymeric nanoreactors, conducting polymers and virus-mediated biomineralization.\n\n**WARNING NOTICE**\n\nThe experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented.\n\n[Legal Notice](/terms/)",
+      "summary": "This course covers principles of materials chemistry common to organic materials ranging from biological polypeptides to engineered block copolymers.",
+      "instructors": [
+        "Prof. Krystyn van Vliet",
+        "Prof. Michael Rubner",
+        "Prof. Angela M. Belcher",
+        "Prof. Krystyn van Vliet",
+        "Prof. Michael Rubner",
+        "Prof. Angela M. Belcher"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    },
+    {
+      "course_title": "Organic Chemistry II",
+      "course_url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2003/",
+      "course_number": "5.13",
+      "description": "This intermediate organic chemistry course focuses on the methods used to identify the structure of organic molecules, advanced principles of organic stereochemistry, organic reaction mechanisms, and methods used for the synthesis of organic compounds. Additional special topics include illustrating the role of organic chemistry in biology, medicine, and industry.",
+      "summary": "This intermediate organic chemistry course focuses on the methods used to identify the structure of organic molecules, advanced principles of organic...",
+      "instructors": [
+        "Dr. Sarah Tabacco",
+        "Prof. Timothy F. Jamison",
+        "Dr. Sarah Tabacco",
+        "Prof. Timothy F. Jamison"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=organic%20chemistry"
+      }
+    }
+  ]
+}

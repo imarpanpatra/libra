@@ -100,3 +100,26 @@ describe('isReuseSafe', () => {
     expect(isReuseSafe(siteLevel)).toBe(false);
   });
 });
+
+describe('a version is never read out of surrounding prose', () => {
+  it('does not take the licence version from a copyright year', () => {
+    // PLOS prints exactly this on every article. The first digit in the string
+    // belongs to "© 2012", and reading it as the version produced `CC-BY-2` —
+    // not the wrong version but a non-existent SPDX identifier, invented from
+    // a year, by the module whose rule is to refuse when in doubt.
+    const plos =
+      '© 2012 Maire et al. This is an open-access article distributed under the terms of the ' +
+      'Creative Commons Attribution License, which permits unrestricted use, distribution, and ' +
+      'reproduction in any medium, provided the original author and source are credited.';
+
+    const licence = normaliseLicence(plos, true);
+
+    expect(licence.spdx).toBe('CC-BY-4.0');
+    expect(licence.redistributable).toBe(true);
+  });
+
+  it('still reads a version the prose actually states', () => {
+    const licence = normaliseLicence('Creative Commons Attribution-ShareAlike 3.0 licence', true);
+    expect(licence.spdx).toBe('CC-BY-SA-3.0');
+  });
+});

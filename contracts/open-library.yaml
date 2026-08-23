@@ -1,0 +1,66 @@
+# Extraction contract for Open Library.
+#
+# Written against the search listing rather than the book pages. Open Library's
+# results page states the title, the author line and the first-published year on
+# each card, so a Discovery-only collector reads all four fields in a single page
+# load instead of `1 + N`. That is the whole reason this source was added late
+# and still cost almost nothing.
+#
+# There is no `licence` field here and its absence is deliberate. Open Library's
+# catalogue *metadata* is openly licensed, but the books it lists are not: a
+# 1994 textbook record carries no licence a reader may act on. The registry
+# declares `licence_item_level: false` for the same reason, so every Open Library
+# resource resolves to `unknown` and never earns the reuse badge. Inventing a
+# licence field here would be the one thing this project refuses to do.
+#
+#   title maxUniformity 0.25 - a search for "calculus" legitimately returns
+#     several books called exactly "Calculus", so the ceiling sits well above
+#     the duplication the catalogue really contains and still fires if the
+#     column collapses to one repeated string.
+#
+#   year minFillRate 0.5 - half the records are expected to state one. Open
+#     Library holds editions with no publication date at all, and failing the
+#     source for the catalogue's own gaps would be blaming the collector for
+#     something it read correctly.
+
+source: open-library
+minRows: 10
+
+fields:
+  title:
+    type: string
+    minFillRate: 0.95
+    minLength: 2
+    maxUniformity: 0.25
+
+  url:
+    type: url
+    # Not 1.0. Open Library's own listing includes works whose edition data
+    # fails to load, and the collector reports those as `{error, error_code}`
+    # rows rather than inventing a link. Nine of 254 on the calculus run. They
+    # are dropped before the ladder because a resource needs a title and a URL,
+    # so the honest floor is the one the source can actually meet.
+    minFillRate: 0.95
+    # Every result links back into openlibrary.org; a row pointing anywhere else
+    # means the collector picked up navigation or an advert rather than a result.
+    matches: "^https://openlibrary\\.org/"
+
+  authors:
+    type: string
+    minFillRate: 0.8
+    # Uniformity is the wrong test on this source, for the same reason it is
+    # wrong on MIT's licence field. Open Library lists *editions*, and one work
+    # can carry a hundred of them: a search for calculus returns 106 editions of
+    # the Hughes-Hallett textbook, every one correctly attributed to the same
+    # author. A 0.3 ceiling called that a template constant, which is the
+    # oracle accusing the collector of reading the page header when it had read
+    # the data exactly right.
+    maxUniformity: 0.75
+
+  year:
+    type: integer
+    minFillRate: 0.5
+    # 1400 to now. Open Library catalogues genuinely old editions, so the floor
+    # is the start of printing rather than anything modern.
+    min: 1400
+    max: 2100

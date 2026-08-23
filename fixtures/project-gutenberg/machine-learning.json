@@ -1,0 +1,164 @@
+{
+  "runId": "run_20260823103516_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "machine learning",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=machine%20learning",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:35:16.374Z",
+  "rowCount": 5,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "pass",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "authors",
+        "message": "4 of 5 rows hold a 'authors' that is not a valid string[].",
+        "evidence": {
+          "samples": [
+            "Newcomb, Simon, 1835-1909",
+            "Posselt, E. A. (Emanuel Anthony), 1858-1921",
+            "Ford, Henry, 1863-1947 Crowther, Samuel, 1880-1947"
+          ],
+          "affectedRows": 4,
+          "totalRows": 5,
+          "observed": "4 invalid values",
+          "expected": "every value a valid string[]"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 5,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 0.8,
+        "licence": 1,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0.2,
+        "url": 0.2,
+        "authors": 0.25,
+        "licence": 1,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "book_title": "Side-Lights on Astronomy and Kindred Fields of Popular Science by Simon Newcomb",
+      "book_url": "https://www.gutenberg.org/ebooks/4065",
+      "author": "Newcomb, Simon, 1835-1909",
+      "release_date": "2003-05-01T00:00:00.000Z",
+      "subjects": [
+        "Flying-machines",
+        "Astronomy",
+        "Compass",
+        "Hyperspace",
+        "Learning and scholarship",
+        "Rain-making"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Astronomy",
+        "Essays, Letters & Speeches",
+        "Science - Physics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/4065",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=machine%20learning"
+      }
+    },
+    {
+      "book_title": "The Jacquard Machine Analyzed and Explained by E. A. Posselt",
+      "book_url": "https://www.gutenberg.org/ebooks/54193",
+      "author": "Posselt, E. A. (Emanuel Anthony), 1858-1921",
+      "release_date": "2017-02-19T00:00:00.000Z",
+      "subjects": [
+        "Jacquard weaving"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Engineering & Technology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/54193",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=machine%20learning"
+      }
+    },
+    {
+      "book_title": "My Life and Work by Henry Ford and Samuel Crowther",
+      "book_url": "https://www.gutenberg.org/ebooks/7213",
+      "author": "Ford, Henry, 1863-1947 Crowther, Samuel, 1880-1947",
+      "release_date": "2005-01-01T00:00:00.000Z",
+      "subjects": [
+        "Industrialists -- United States -- Biography",
+        "Ford, Henry, 1863-1947",
+        "Ford Motor Company -- History",
+        "Automobile industry and trade -- United States -- History",
+        "Automobiles -- History",
+        "Businesspeople -- United States -- Biography"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "Engineering & Technology",
+        "Business/Management"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/7213",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=machine%20learning"
+      }
+    },
+    {
+      "book_title": "Self-Organizing Systems, 1963 by James Emmett Garvey",
+      "book_url": "https://www.gutenberg.org/ebooks/66286",
+      "release_date": "2021-09-13T00:00:00.000Z",
+      "subjects": [
+        "Self-organizing systems"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology",
+        "Psychiatry/Psychology",
+        "Reports & Conference Proceedings"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/66286",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=machine%20learning"
+      }
+    },
+    {
+      "book_title": "The Economy of Workshop Manipulation by John Richards",
+      "book_url": "https://www.gutenberg.org/ebooks/57120",
+      "author": "Richards, John, 1834-",
+      "release_date": "2018-05-09T00:00:00.000Z",
+      "subjects": [
+        "Machine-shop practice"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Engineering & Technology",
+        "How To ..."
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/57120",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=machine%20learning"
+      }
+    }
+  ]
+}

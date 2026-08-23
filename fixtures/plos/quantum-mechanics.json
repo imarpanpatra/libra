@@ -1,0 +1,290 @@
+{
+  "runId": "run_20260823110903_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "quantum mechanics",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=quantum+mechanics",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:09:03.742Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.06666666666666667,
+        "licence": 0.06666666666666667,
+        "year": 0.13333333333333333
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Quantum-assisted trustworthiness for the Quantum Internet",
+      "authors": [
+        "Agustín Zaballos,",
+        "Adrià Mallorquí,",
+        "Joan Navarro"
+      ],
+      "publication_date": "2025-04-10T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0319302",
+      "license": "© 2025 Zaballos et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0319302",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Multiqubit and multilevel quantum reinforcement learning with quantum technologies",
+      "authors": [
+        "F. A. Cárdenas-López ,",
+        "L. Lamata,",
+        "J. C. Retamal,",
+        "E. Solano"
+      ],
+      "publication_date": "2018-07-19T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0200455",
+      "license": "© 2018 Cárdenas-López et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0200455",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Mechanism of Interaction of Al 3+ with the Proteins Composition of Photosystem II",
+      "authors": [
+        "Imed Hasni,",
+        "Hnia Yaakoubi,",
+        "Saber Hamdani,",
+        "Heidar-Ali Tajmir-Riahi,",
+        "Robert Carpentier"
+      ],
+      "publication_date": "2015-03-25T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0120876",
+      "license": "© 2015 Hasni et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120876",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "New Insights into the Binding and Catalytic Mechanisms of Bacillus thuringiensis Lactonase: Insights into B. thuringiensis AiiA Mechanism",
+      "authors": [
+        "Marc N. Charendoff,",
+        "Halie P. Shah,",
+        "James M. Briggs"
+      ],
+      "publication_date": "2013-09-18T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0075395",
+      "license": "© 2013 Charendoff et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0075395",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "An Investigation into the Kinetics and Mechanism of the Removal of Cyanobacteria by Extract of Ephedra equisetina Root",
+      "authors": [
+        "Rong Yan,",
+        "Hongli Ji,",
+        "Yonghong Wu ,",
+        "Philip G. Kerr,",
+        "Yanming Fang ,",
+        "Linzhang Yang"
+      ],
+      "publication_date": "2012-08-01T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0042285",
+      "license": "© Yan et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0042285",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Deciphering the molecular mechanism responsible for GCaMP6m's Ca 2+ -dependent change in fluorescence",
+      "authors": [
+        "Lauren M. Barnett,",
+        "Thomas E. Hughes,",
+        "Mikhail Drobizhev"
+      ],
+      "publication_date": "2017-02-09T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0170934",
+      "license": "© 2017 Barnett et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0170934",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Effects of supplemental light on tomato growth and the mechanism of the photosystem II apparatus",
+      "authors": [
+        "Xiaoling Yang,",
+        "Haibo Sun,",
+        "Mingyan Hua,",
+        "Lanfang Song,",
+        "Zhongpin Du,",
+        "Yana Tong,",
+        "Hongying Ma,",
+        "Zhiwen Song"
+      ],
+      "publication_date": "2022-05-05T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0267989",
+      "license": "© 2022 Yang et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0267989",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "The mechanism behind lack-of-effect of lanthanum on seed germination of switchgrass",
+      "authors": [
+        "He Xueqing"
+      ],
+      "publication_date": "2019-03-04T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0212674",
+      "license": "© 2019 He Xueqing. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212674",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Mechanism for the photodegradation of 9,10-dibutoxyanthracene in the presence of air",
+      "authors": [
+        "Ryotaro Seto,",
+        "Arisa Sato,",
+        "Keita Iuchi,",
+        "Shunichi Himori,",
+        "Hiroaki Gotoh"
+      ],
+      "publication_date": "2022-03-11T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0263526",
+      "license": "© 2022 Seto et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0263526",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Quantum++: A modern C++ quantum computing library",
+      "authors": [
+        "Vlad Gheorghiu"
+      ],
+      "publication_date": "2018-12-10T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0208073",
+      "license": "© 2018 Vlad Gheorghiu. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208073",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Theoretical Insights into Catalytic Mechanism of Protein Arginine Methyltransferase 1",
+      "authors": [
+        "Ruihan Zhang ,",
+        "Xin Li ,",
+        "Zhongjie Liang,",
+        "Kongkai Zhu,",
+        "Junyan Lu,",
+        "Xiangqian Kong,",
+        "Sisheng Ouyang,",
+        "Lin Li ,",
+        "Yujun George Zheng,",
+        "Cheng Luo"
+      ],
+      "publication_date": "2013-08-20T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0072424",
+      "license": "© 2013 Zhang et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0072424",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Quantum Biology on the Edge of Quantum Chaos",
+      "authors": [
+        "Gabor Vattay ,",
+        "Stuart Kauffman,",
+        "Samuli Niiranen"
+      ],
+      "publication_date": "2014-03-06T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0089017",
+      "license": "© 2014 Vattay et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089017",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Investigation of the Acetylation Mechanism by GCN5 Histone Acetyltransferase",
+      "authors": [
+        "Junfeng Jiang ,",
+        "Junyan Lu ,",
+        "Dan Lu ,",
+        "Zhongjie Liang,",
+        "Lianchun Li,",
+        "Sisheng Ouyang,",
+        "Xiangqian Kong,",
+        "Hualiang Jiang,",
+        "Bairong Shen ,",
+        "Cheng Luo"
+      ],
+      "publication_date": "2012-05-04T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0036660",
+      "license": "© 2012 Jiang et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0036660",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Molecular Mechanism of a Green-Shifted, pH-Dependent Red Fluorescent Protein mKate Variant",
+      "authors": [
+        "Qi Wang ,",
+        "Laura J. Byrnes ,",
+        "Bo Shui ,",
+        "Ute F. Röhrig ,",
+        "Avtar Singh,",
+        "Dmitriy M. Chudakov,",
+        "Sergey Lukyanov,",
+        "Warren R. Zipfel,",
+        "Michael I. Kotlikoff ,",
+        "Holger Sondermann"
+      ],
+      "publication_date": "2011-08-22T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0023513",
+      "license": "© 2011 Wang et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023513",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    },
+    {
+      "title": "Interfacing External Quantum Devices to a Universal Quantum Computer",
+      "authors": [
+        "Antonio A. Lagana ,",
+        "Max A. Lohe,",
+        "Lorenz von Smekal"
+      ],
+      "publication_date": "2011-12-28T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0029417",
+      "license": "© 2011 Lagana et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029417",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=quantum%20mechanics"
+      }
+    }
+  ]
+}

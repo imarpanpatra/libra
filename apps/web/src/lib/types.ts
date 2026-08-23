@@ -99,6 +99,9 @@ export interface SourceHealth {
   homepage: string;
   collectorId: string | null;
   rungs: string[];
+  /** Rows contributed across every run, not just the most recent one. */
+  totalRows: number;
+  runCount: number;
   lastRun: {
     runId: string;
     collectedAt: string;
@@ -133,6 +136,8 @@ export interface SourcesResponse {
     operator: string;
     rungs: Rung[];
     collectorId: string | null;
+    /** True for the source Libra authored to break on purpose. */
+    fixture: boolean;
     eligibility: SourceEligibility;
   }>;
   excluded: Array<{ id: string; reason: string }>;

@@ -174,25 +174,85 @@ export function checkExtractionCollapse(
   ];
 }
 
-/** Values that are present but the wrong shape, out of bounds, or unparseable. */
+/**
+ * Why a value failed its field contract.
+ *
+ * `valueMatchesType` folds two different failures into one boolean: a value of
+ * the wrong type, and a value of the right type that falls outside the bounds
+ * the contract sets. Reporting both as "not a valid string" is wrong in the way
+ * that costs a reader trust — MIT publishes a course whose entire description is
+ * `*Machine vision.`, and a finding calling that not a valid string, printed
+ * directly above the string itself, reads as a checker that cannot be believed.
+ *
+ * A url that will not parse stays a type failure: "not a valid url" is exactly
+ * what it is, however string-shaped it looks.
+ */
+function violationKind(value: unknown, field: FieldContract): 'type' | 'bounds' {
+  switch (field.type) {
+    case 'string':
+      return typeof value === 'string' ? 'bounds' : 'type';
+    case 'integer':
+    case 'number':
+      return typeof value === 'number' ? 'bounds' : 'type';
+    case 'url':
+    case 'string[]':
+      return 'type';
+  }
+}
+
+/** What the contract asked of a value that was the right type but out of range. */
+function boundsWording(field: FieldContract): { message: string; expected: string } {
+  if (field.type === 'string') {
+    return {
+      message: `shorter than the ${field.minLength} characters the contract requires`,
+      expected: `every value at least ${field.minLength} characters`,
+    };
+  }
+  const limits = [
+    field.min === undefined ? null : `at least ${field.min}`,
+    field.max === undefined ? null : `at most ${field.max}`,
+  ].filter((part): part is string => part !== null);
+  const range = limits.length === 0 ? 'within the contract range' : limits.join(' and ');
+  return { message: `outside the range the contract allows`, expected: `every value ${range}` };
+}
+
+/**
+ * Values that are present but the wrong shape, out of bounds, or unparseable.
+ *
+ * Split by reason rather than counted together, because the two lead a healer
+ * somewhere different: a wrong type means the selector is reading the wrong
+ * element, while a value that is merely too short usually means the page really
+ * is that terse and the contract is the thing to argue with.
+ */
 export function checkSchema(rows: readonly Row[], contract: SourceContract): Finding[] {
   const findings: Finding[] = [];
   for (const [name, field] of Object.entries(contract.fields)) {
     const offenders = rows.filter((row) => !isEmpty(row[name]) && !valueMatchesType(row[name], field));
     if (offenders.length === 0) continue;
-    findings.push({
-      code: 'schema_violation',
-      severity: defectSeverity(offenders.length, rows.length, field),
-      field: name,
-      message: `${offenders.length} of ${rows.length} rows hold a '${name}' that is not a valid ${field.type}.`,
-      evidence: evidence({
-        observed: `${offenders.length} invalid values`,
-        expected: `every value a valid ${field.type}`,
-        samples: offenders.slice(0, MAX_SAMPLES).map((row) => sampleOf(row[name])),
-        affectedRows: offenders.length,
-        totalRows: rows.length,
-      }),
-    });
+
+    for (const kind of ['type', 'bounds'] as const) {
+      const group = offenders.filter((row) => violationKind(row[name], field) === kind);
+      if (group.length === 0) continue;
+
+      const bounds = boundsWording(field);
+      findings.push({
+        code: 'schema_violation',
+        severity: defectSeverity(group.length, rows.length, field),
+        field: name,
+        message:
+          kind === 'type'
+            ? `${group.length} of ${rows.length} rows hold a '${name}' that is not a valid ${field.type}.`
+            : `${group.length} of ${rows.length} rows hold a '${name}' ${bounds.message}.`,
+        evidence: evidence({
+          observed:
+            kind === 'type' ? `${group.length} invalid values` : `${group.length} out-of-range values`,
+          expected: kind === 'type' ? `every value a valid ${field.type}` : bounds.expected,
+          samples: group.slice(0, MAX_SAMPLES).map((row) => sampleOf(row[name])),
+          affectedRows: group.length,
+          totalRows: rows.length,
+        }),
+      });
+    }
   }
   return findings;
 }

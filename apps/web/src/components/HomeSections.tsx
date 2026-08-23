@@ -248,6 +248,32 @@ function Radar({ plots, total }: { plots: Plot[]; total: number }): JSX.Element 
   );
 }
 
+/**
+ * Small numbers as words, because a heading is prose.
+ *
+ * The heading used to read "Five sites, chosen the hard way" as a literal, and
+ * it was wrong within a week of being written — Khan Academy was dropped, OER
+ * Commons excluded, PLOS and Open Library added, and the page went on claiming
+ * five. A count derived from the registry cannot drift from it.
+ */
+const NUMBER_WORDS = [
+  'No',
+  'One',
+  'Two',
+  'Three',
+  'Four',
+  'Five',
+  'Six',
+  'Seven',
+  'Eight',
+  'Nine',
+  'Ten',
+] as const;
+
+function inWords(count: number): string {
+  return NUMBER_WORDS[count] ?? String(count);
+}
+
 const REPAIR_STEPS = [
   {
     step: '01',
@@ -399,21 +425,15 @@ function RepairLoop(): JSX.Element {
               </motion.span>
             )}
 
-            {/* The thread between one step and the next, drawn in the grid gap
-                at the height of the marker so the row reads as one track. It
-                fills behind the marker and clears on the return, which is what
-                makes each pass legible as a separate run. Only at four columns:
-                stacked, there is no gap to draw it in. */}
-            {index < REPAIR_STEPS.length - 1 && (
-              <span
-                aria-hidden="true"
-                className="absolute -top-px -right-3 hidden h-[3px] w-3 md:block"
-                style={{
-                  background: index < lit ? 'var(--accent)' : 'var(--line)',
-                  transition: 'background-color 420ms ease',
-                }}
-              />
-            )}
+            {/* There was a connector here — a short thread in each grid gap,
+                level with the marker, meant to make the four cards read as one
+                track. It did the opposite. The cards draw no visible line along
+                their top edge for it to continue, and the marker is inset from
+                the corners, so the threads floated in the gaps with a hole at
+                each end and read as rendering debris rather than as a
+                connection. The marker moving between cards already says the
+                steps are a sequence; the dashes only added something to
+                explain. */}
 
             <span
               className="display block text-[13px] tracking-[0.1em]"
@@ -481,6 +501,9 @@ export function HomeSections({
   if (sources === null) return null;
 
   const withCollectors = sources.sources.filter((source) => source.collectorId !== null);
+  // The test fixture has a collector and is not a site Libra reads, so it is
+  // counted out of the heading and shown in the grid with everything else.
+  const realSources = withCollectors.filter((source) => !source.fixture);
   const name = (id: string): string =>
     sources.sources.find((source) => source.id === id)?.name ?? id;
 
@@ -494,7 +517,10 @@ export function HomeSections({
         variants={safe(staggerParent(0.08))}
         className="mx-auto max-w-6xl px-5 py-20"
       >
-        <SectionHeading eyebrow="What Libra reads" title="Five sites, chosen the hard way">
+        <SectionHeading
+          eyebrow="What Libra reads"
+          title={`${inWords(realSources.length)} sites, chosen the hard way`}
+        >
           Every source is an independent non-profit or a private university, declared with a written
           eligibility record. Public universities and government bodies are out, however good their
           material — a rule the build enforces rather than the README promising it.

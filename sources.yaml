@@ -40,30 +40,6 @@ rungs:
     blurb: The primary sources the whole field is built on.
 
 sources:
-  - id: khan-academy
-    name: Khan Academy
-    homepage: https://www.khanacademy.org
-    operator: Khan Academy, Inc. -- US 501(c)(3) non-profit
-    rungs: [school]
-    search_url: https://www.khanacademy.org/search?page_search_query={query}
-    primary_rung: school
-    default_format: video
-    licence_item_level: false
-    scraper:
-      type: discovery
-      collector_id: null
-    eligibility:
-      public: true
-      government: false
-      requires_login: false
-      paywalled: false
-      personal_data: false
-      robots_reviewed: true
-      justification: >-
-        Independent US non-profit, not a government body. Lesson and article
-        listings render publicly without an account; only progress tracking
-        requires sign-in and Libra never touches it.
-
   - id: wikibooks
     name: Wikibooks
     homepage: https://en.wikibooks.org
@@ -171,29 +147,6 @@ sources:
         specifically to publish course material openly under CC BY-NC-SA with
         no enrolment or login.
 
-  - id: oer-commons
-    name: OER Commons
-    homepage: https://oercommons.org
-    operator: ISKME -- US 501(c)(3) non-profit
-    rungs: [university, undergraduate]
-    search_url: https://oercommons.org/search?f.search={query}
-    primary_rung: university
-    default_format: lecture-notes
-    licence_item_level: true
-    scraper:
-      type: discovery
-      collector_id: null
-    eligibility:
-      public: true
-      government: false
-      requires_login: false
-      paywalled: false
-      personal_data: false
-      robots_reviewed: true
-      justification: >-
-        Independent non-profit library of open educational resources. Browsing
-        and resource metadata are public; accounts only exist for contributors.
-
   - id: arxiv
     name: arXiv
     homepage: https://arxiv.org
@@ -218,6 +171,36 @@ sources:
         with no paywall or login. Author names are bibliographic credit on
         published scholarship, not personal data in the privacy sense.
 
+  - id: plos
+    name: PLOS
+    homepage: https://journals.plos.org
+    operator: Public Library of Science -- US 501(c)(3) non-profit
+    rungs: [survey, seminal]
+    search_url: https://journals.plos.org/plosone/search?q={query}
+    primary_rung: seminal
+    default_format: paper
+    # The only source in the registry that states a real licence on the item
+    # itself. PLOS publishes every article under CC BY 4.0 and prints it on the
+    # article page, so these are the first resources that can honestly earn the
+    # reuse badge rather than a "check first".
+    licence_item_level: true
+    scraper:
+      type: discovery
+      collector_id: c_mt5omm0a2naz7uek9t
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Independent US non-profit open-access publisher, not a government body
+        and not a state-funded repository. Every article is free to read without
+        an account and is published under CC BY 4.0, which the article page
+        states directly. Added after OER Commons was found to return 403 to
+        automated requests and was dropped rather than worked around.
+
   - id: open-library
     name: Open Library
     homepage: https://openlibrary.org
@@ -229,7 +212,7 @@ sources:
     licence_item_level: false
     scraper:
       type: discovery
-      collector_id: null
+      collector_id: c_mt5null62diow4hqsj
     eligibility:
       public: true
       government: false
@@ -263,6 +246,8 @@ sources:
     primary_rung: undergraduate
     default_format: book
     licence_item_level: true
+    # Not one of the sites Libra reads: it exists to be broken on purpose.
+    fixture: true
     scraper:
       type: discovery
       collector_id: c_mt4n3xip2odel1hwl4
@@ -285,6 +270,20 @@ sources:
 # reviewable rather than invisible.
 # ---------------------------------------------------------------------------
 excluded:
+  - id: oer-commons
+    name: OER Commons
+    homepage: https://oercommons.org
+    operator: ISKME -- US 501(c)(3) non-profit
+    reason: >-
+      Eligible on every rule this project applies -- independent non-profit,
+      public, no login, no paywall -- and excluded anyway because the site
+      refuses automated requests. A plain GET of its search page returns 403,
+      and a collector built against it returned zero rows. The material is
+      public to a reader and the operator has made it clear it does not want to
+      be read by a machine, so it is left alone rather than worked around.
+      Replaced in the registry by PLOS, which fills the same rungs and states a
+      per-article licence.
+
   - id: ncert
     reason: Government of India body. Government sites are out of scope.
   - id: nptel-swayam

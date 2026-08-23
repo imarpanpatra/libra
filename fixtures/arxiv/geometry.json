@@ -1,0 +1,937 @@
+{
+  "runId": "run_20260823115453_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "geometry",
+  "sourceUrl": "https://arxiv.org/search/?query=geometry&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:54:53.990Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 0.98,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.6122448979591837,
+        "authors": 0.04,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Point-Based 3D Reconstruction from Sparse Views under Known Illumination",
+      "abstract_url": "https://arxiv.org/abs/2608.20000",
+      "abstract": "Sparse view 3D reconstruction is commonly addressed with neural implicit surfaces or dense point-based representations such as Gaussian splatting. Surface-aware splatting methods improve extracted geometry through oriented primitives and regularization, while RadiosityGS incorporates differentiable light transport through a radiosity inspired finite-element surfel formulation. We propose a differentiable point rendering method based on opacity-bearing beta surfels. An opacity explicit adjoint light transport formulation provides gradients for surfel geometry and appearance parameters, allowing physically based light transport to constrain reconstruction. Across five synthetic objects reconstructed from ten posed views, our method achieves the lowest mean symmetric Chamfer distance among the evaluated baselines and reduces mean Chamfer distance by 28.5% relative to the strongest point-based baseline while using only 267 surfels on average, approximately ~161 fewer primitives. Directional Chamfer results further show improved accuracy and competitive completion relative to related point-based methods. These results show that, in the controlled direct illumination setting, compact beta surfels combined with transport-based optimization can recover surfaces without relying on the tens to hundreds of thousands of primitives used by the evaluated baselines.",
+      "authors": [
+        "Magnus Kaufmann Gjerde",
+        "Joakim Bruslund Haurum",
+        "Jeppe Revall Frisvad",
+        "Markus Worchel",
+        "J. Andreas Bærentzen",
+        "Thomas B. Moeslund"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20000",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20000",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "The entropy spectrum of hyperbolic surfaces",
+      "abstract_url": "https://arxiv.org/abs/2608.20143",
+      "abstract": "This article introduces and studies the entropy spectrum of a hyperbolic surface, that is the set of entropies of its subsurfaces. The main results are that the entropy spectrum is a reverse well-ordered multiset, with finite multiplicities, and that there is a quantifiable gap around the value $1$. This gap comes from a counting result on the number of non-filling geodesics which in turn comes from explicit estimates on the number of curves on surfaces with boundary in terms of geometric data. The geometric data includes lengths of boundary geodesics and so-called boundary width, which measures maximal distance to the boundary but can also be interpreted in terms of the topology of the surface and the systole.",
+      "authors": [
+        "Ara Basmajian",
+        "Hugo Parlier"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20143",
+      "primary_subject": "Geometric Topology (math.GT)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20143",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Electron energy gain in a dielectric laser accelerator as a function of the base angle of a triangular grating structure",
+      "abstract_url": "https://arxiv.org/abs/2608.20027",
+      "abstract": "Dielectric laser accelerators (DLAs) represent a compact and cost-effective alternative to conventional RF accelerators. Despite the various grating geometries already studied, a comprehensive investigation of triangular profiles, particularly the effect of the base angle of the saw-tooth grating profile, remains insufficient. This paper presents the results of numerical particle-in-cell (PIC) simulations of electron acceleration in DLAs based on double gratings with a triangular profile. One of the gratings, onto which the laser beam is incident, is transparent, while the second grating was either transparent or reflective for the laser pulse. The geometry of the first grating was fixed. A systematic study was conducted on the influence of the base angle of the second grating ($\\alpha = 5^\\circ - 44^\\circ$), its spatial orientation, the presence of a reflective gold coating, and the shape of the incident laser pulse (plane wave versus Gaussian profile) on the acceleration rate. The results reveal a complex interplay between these parameters. For an electron beam with an initial energy of 10 MeV, a maximum accelerating rate of 345 MeV/m was achieved for the structure with a left-handed reflective grating and a base angle of $\\alpha = 10^\\circ$ when excited by a Gaussian pulse. Under plane-wave excitation, the left-handed reflective grating with $\\alpha = 25^\\circ$ provided a rate of 325 MeV/m. It is shown that for single-bunch injection, nearly the maximum energy gain can be attained within a temporal window of 0.5 fs. The obtained results provide a quantitative basis for optimizing DLA designs with triangular gratings, highlighting the significant role of the saw-tooth profile base angle and the grating type in achieving high rates for next-generation accelerators.",
+      "authors": [
+        "O.O. Svystunov",
+        "A.V. Vasyliev",
+        "I.V. Beznosenko",
+        "R.A. Melnichuk",
+        "G.V. Sotnikov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20027",
+      "primary_subject": "Accelerator Physics (physics.acc-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20027",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Geometric Control of Cat States in High Harmonic Generation",
+      "abstract_url": "https://arxiv.org/abs/2608.20119",
+      "abstract": "High-harmonic generation (HHG) provides a powerful platform for exploring the interaction between intense laser fields and matter on ultrafast timescales. Beyond its conventional description in terms of emitted radiation and electron dynamics, a fully quantum treatment of HHG reveals that the nonlinear light-matter interaction can modify the quantum state of the driving field itself, establishing correlations between the fundamental and harmonic modes. This perspective opens new possibilities for using HHG as a tool to engineer and control nonclassical states of light. In this work, we investigate the geometric properties of optical Schroedinger cat states generated in HHG via conditioning and post-selection. By analyzing the coherent-state displacements induced by different structured driving fields, we characterize the resulting phase-space evolution and the associated geometric phases of the generated quantum states. Particular emphasis is placed on how the polarization and spatial-mode structure of the driving light influence the geometry and evolution of displaced coherent states. Our results demonstrate that structured light offers a versatile means of controlling the geometric dynamics of HHG-generated cat states across the parameter space. Furthermore, we discuss the prospects for realizing genuinely topological optical cat states by exploiting more complex structured light configurations.",
+      "authors": [
+        "Arti Gaharwar",
+        "Rocío Borrego-Varillas",
+        "Marcelo F. Ciappina",
+        "Anna G. Ciriolo",
+        "Javier Rivera-Dean",
+        "Philipp Stammer",
+        "Paraskevas Tzallas",
+        "Emilio Pisanty",
+        "Maciej Lewenstein"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20119",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20119",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "A Variational Characterization of Positive Scalar Curvature Kähler metrics",
+      "abstract_url": "https://arxiv.org/abs/2608.20023",
+      "abstract": "We introduce the prescribed scalar curvature measure equation on a compact Kähler manifold. For a Kähler class of positive total scalar curvature, we prove that the following are equivalent: the existence of a positive scalar curvature Kähler metric, solvability of this equation for every admissible measure, $d_1$-coercivity of the associated functionals, and uniform geodesic stability along finite-energy $d_1$-geodesic rays. As a consequence, in each fixed Kähler class, the space of positive scalar curvature Kähler metrics is either empty or contractible. We further prove that every Kähler class on a positive-dimensional compact smooth toric Kähler manifold contains a torus-invariant metric of positive scalar curvature. Therefore, for every Kähler class, the prescribed scalar curvature measure equation admits a smooth solution for every admissible measure, unique modulo constants.",
+      "authors": [
+        "Zehao Sha"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20023",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20023",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "DIFFCZSL: Compositional Zero-Shot Learning Regularized by Diffusion Representations",
+      "abstract_url": "https://arxiv.org/abs/2608.19871",
+      "abstract": "Compositional Zero-Shot Learning (CZSL) aims to recognize unseen attribute-object compositions by leveraging knowledge of primitive concepts learned from seen compositions. Although recent works achieve impressive performance in CZSL by leveraging large vision-language models, they primarily rely on discriminative representations that may not explicitly preserve the structured relationships between primitive concepts and their compositions. Motivated by the recent success of diffusion-based classifiers and their competitive performance relative to discriminative models, we investigate whether intermediate diffusion representations can provide complementary cues for CZSL. To this end, we propose DIFFCZSL, a diffusion-augmented framework that injects generative priors from pre-trained diffusion models into CLIP-based CZSL pipelines. We extract intermediate diffusion representations and project them into the CLIP embedding space to provide auxiliary supervision on both image and text modalities. Through contrastive alignment between CLIP embeddings and diffusion features during training, our method encourages the embedding geometry toward richer composition-aware semantics, while introducing no additional cost at inference time. Extensive experiments on three public CZSL benchmarks demonstrate consistent improvements over strong CLIP-based baselines under both closed-world and open-world settings. Our results highlight the complementary strengths of generative diffusion representations and discriminative vision-language models for compositional generalization.",
+      "authors": [
+        "Hangyu Tian",
+        "Zhenqi He",
+        "Yanghao Wang",
+        "Long Chen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19871",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19871",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Dynamics of Charged Radiating Collapse with Shear and Anisotropy",
+      "abstract_url": "https://arxiv.org/abs/2608.19963",
+      "abstract": "We investigate a charged anisotropic radiating stellar configuration undergoing gravitational collapse in the presence of shear and heat flux within the Einstein Maxwell framework. The interior spacetime is described by a time dependent spherically symmetric geometry and is matched to an exterior charged Vaidya spacetime. The electromagnetic field is incorporated explicitly through Maxwell equations, allowing the electric charge to contribute to the matter variables, mass function, and boundary evolution. The charged junction condition is reduced to a Riccati type differential equation with suitable transformations and exact solution is obtained. The physical properties of the resulting shearing solution are examined through the energy density, radial and tangential pressures, pressure anisotropy, heat flux, electric charge, energy conditions, sound speeds, Herrera cracking criterion, and complexity factor. The energy density and radial pressure remain positive and decrease towards the stellar surface, whereas the tangential pressure remains negative, confirming the anisotropic character of the configuration. Heat transport and electromagnetic effects are strongest in the inner stellar region. The energy and causality conditions are satisfied. The cracking function indicates potential stability against cracking. The complexity factor remains positive, with electric charge providing an additional contribution alongside pressure anisotropy, density inhomogeneity, and dissipative heat flux. These results provide a comprehensive picture of the physical behavior and internal structure of the charged shearing radiative collapse model.",
+      "authors": [
+        "A. Khalid",
+        "Muhammad Bilal Riaz",
+        "S. A. Mardan",
+        "Mustafa Inc"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19963",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19963",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Video2DoorTraversal: Push Door Traversal via Simulated Door Twins",
+      "abstract_url": "https://arxiv.org/abs/2608.20251",
+      "abstract": "Door opening and traversal is a long-horizon loco-manipulation task that requires precise handle interaction and coordinated base-arm control. We present Video2DoorTraversal, a single-video real-to-sim-to-real framework for wheel-legged mobile manipulators. Given one RGB video of a real door, DoorTwin reconstructs an instance-aligned, articulated, and simulation-ready door twin with realistic geometry and appearance. A simulation-in-the-loop agent converts the recovered articulation into a parameterized skill program and iteratively refines failed rollouts to generate physically executable demonstrations. These demonstrations are used to train ArticuACT, a dual-depth policy that predicts coordinated base, arm, and gripper commands using robot-centric camera conditioning and interaction-aware supervision. With all perception and policy inference running onboard, the system achieves a 96.57% average success rate across five real doors and an 80.95% zero-shot success rate on structurally similar unseen doors, while completing the full approach, opening, and traversal sequence in approximately 13s on average. Project Page: this https URL .",
+      "authors": [
+        "Xincheng Tang",
+        "Yiji Chen",
+        "Youhan Xie",
+        "Wanyu Li",
+        "Zhengjie Shu",
+        "Lai Jiang",
+        "Wenkang Hu",
+        "Yitong Li",
+        "Jinchuang Zhang",
+        "Xibin Song",
+        "Ruigang Yang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20251",
+      "primary_subject": "Robotics (cs.RO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20251",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Flow Matching Meets 3D Curvilinear Structure Segmentation in Medical Imaging",
+      "abstract_url": "https://arxiv.org/abs/2608.19965",
+      "abstract": "Segmentation of curvilinear anatomical structures in 3D medical images remains challenging due to complex topology, severe class imbalance, weak contrast, and large variations in structure morphology. While deep learning approaches for 3D curvilinear segmentation have been proposed, they are often tailored to specific anatomies or modalities, limiting generalization across clinical settings and leaving room for improvement. Recent generative models have shown the benefits of iterative prediction for structured segmentation tasks, yet diffusion-based methods suffer from computationally expensive sampling, hindering their use on high-resolution 3D volumes. We present 3D-CurvSegFlow, a flow matching-based model for 3D curvilinear structure segmentation. The model learns a continuous transformation from a simple source distribution to the target vascular representation, enabling progressive refinement of complex curvilinear geometries with efficient inference. We evaluate our method on Three public challenging datasets covering distinct anatomies and modalities: portal vein, cerebral vessel, and coronary arteries. Using a common architecture and training strategy across all tasks, our method outperforms general-purpose and vessel-specific approaches, with strong preservation of thin branches and vascular continuity. This work not only advances the state-of-the-art in 3D curvilinear segmentation but also opens new avenues for efficient, generalizable, and clinically applicable methods in medical image analysis.",
+      "authors": [
+        "Sidi Mohamed Sid'El Moctar",
+        "Nicolas Vitry",
+        "Hélène Bouvrais"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19965",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19965",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Simulation of trapped non-neutral plasma dynamics with rotating wall compression",
+      "abstract_url": "https://arxiv.org/abs/2608.19841",
+      "abstract": "A spectral macroparticle simulation scheme is used to model non-neutral plasma dynamics in a Penning-Malmberg trap. This grid-free numerical scheme is well adapted to the specific geometry of trapped plasmas, with varying longitudinal and transverse profiles in a cylindrical conducting pipe. The cutoff spectral harmonics provide control over the trade-off between accuracy and noise smoothing, which is especially important in the three-dimensional case. We demonstrate the ability of this scheme to obtain the dispersion relation of the plasma modes from the inherent simulation noise, providing a valuable tool for understanding the plasma's behavior. In the presence of a rotating wall drive, we show that the numerical scheme can reproduce the time evolution of the driven eigenmodes, identify the onset of mode mixing with increasing drive amplitude and retrieve the compression rate dependency on the drive frequency, known from the weak drive regime of the rotating wall technique. To the authors' knowledge, such simulations have not been reported in the literature so far.",
+      "authors": [
+        "Luisa Riik",
+        "Oliver Boine-Frankenheim"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19841",
+      "primary_subject": "Plasma Physics (physics.plasm-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19841",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Multi-Source Wasserstein Distributionally Robust Graph Learning",
+      "abstract_url": "https://arxiv.org/abs/2608.19914",
+      "abstract": "Network topology inference from graph signals is central to graph signal processing with applications in neuroscience, sensor, and social networks. In practice, target-domain samples are scarce while heterogeneous source-domain data are abundant. Fusing these sources is challenging: Euclidean averaging works for homogeneous sources but degrades sharply as inter-source divergence grows, collapsing distinct geometries into an inflated, biased consensus. We exploit the Wasserstein metric's distribution-preserving properties to counter heterogeneity while preserving each source's intrinsic geometry. We propose MS-WDRO, a multi-source Wasserstein distributionally robust graph learning framework that fuses heterogeneous sources via their weighted Wasserstein barycenter, a geometrically principled nominal distribution, then builds an ambiguity ball around it to hedge residual uncertainty. Minimizing worst-case risk yields a tractable regularized Laplacian estimator solved efficiently via a provably convergent ADMM scheme. We establish non-asymptotic guarantees: a finite-sample concentration bound for the empirical barycenter, a pooling bias lower bound proving naive aggregation is suboptimal, and an out-of-sample excess risk bound decaying at a parametric rate with only logarithmic dependence on source count. To calibrate hyperparameters governing robustness, sparsity, and source fusion, we unroll the solver into a differentiable architecture trained end-to-end, achieving data-adaptive calibration beyond cross-validation while retaining interpretability. Experiments on synthetic benchmarks and the multi-site ABIDE~I neuroimaging dataset show MS-WDRO consistently outperforms seven baselines in graph recovery, sample efficiency, and downstream diagnostic utility, with the largest gains in the sample-scarce regime.",
+      "authors": [
+        "Chuansen Peng",
+        "Yifan Xia",
+        "Jinshan Zhong",
+        "Xiaojing Shen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19914",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19914",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "A blind spot in transverse BAO calibration",
+      "abstract_url": "https://arxiv.org/abs/2608.20296",
+      "abstract": "Transverse baryon acoustic oscillation (BAO) measurements are increasingly used for cosmological inference, and carry a calibration that no such inference can constrain. A constant error in the transverse BAO scale is exactly degenerate with the combination $r_{\\rm d} h$: it leaves the goodness of fit unchanged and the recovered parameters plausible, and is therefore invisible to any analysis that uses these measurements alone. The radial BAO sector removes this degeneracy, supplying $D_{\\rm M}/r_{\\rm d}$ by integration without reference to $H_0$ or to any model for the expansion rate. In flat Friedmann--Lemaître--Robertson--Walker (FLRW) geometry the relation between the two sectors is an identity, so the sound horizon and the dark-energy equation of state cancel as well. An integrated form of this identity reduces the consistency test to a straight line, whose slope measures a relative transverse calibration $\\varepsilon$. A departure from $\\varepsilon = 1$ cannot be produced by any dark-energy model, nor by spatial curvature: it indicates an inconsistency in the measurement chain rather than in the cosmology. We apply the test to the two main SDSS transverse BAO compilations, which give $\\varepsilon = 1.073 \\pm 0.021$ and $1.021 \\pm 0.029$. The first differs from unity at $3.8\\sigma$ using the published independent errors, while the second is consistent with unity. The two compilations themselves differ by $(5.4 \\pm 1.4)\\%$, or $3.9\\sigma$, and the offset is constant in redshift. The test provides a direct diagnostic for current and future angular BAO measurements.",
+      "authors": [
+        "Domenico Sapone"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20296",
+      "primary_subject": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20296",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Polyomino Nets Covering Three Different Boxes of Area 106 and Related Results",
+      "abstract_url": "https://arxiv.org/abs/2608.19910",
+      "abstract": "We present new results for polyomino nets that fold into 2 and 3 different cuboids through a computer search. The main result is the finding of 40 nets that fold into all three different cuboids with a surface area of 106. The secondary results are the finding of infinite families of nets that fold into three cuboid shapes, and the calculation of the number of common nets between smaller cuboids. The algorithms used to make the searches feasible will also be explained. The algorithms include taking advantage of some hidden structures in the nets that fold into the Nx1x1 cuboids, taking advantage of how a lot of nets fold into cuboid shapes in a 'striped' way, and using a variant of Redelmeier's algorithm. The paper ends with open questions that encourage the reader to broaden our collective understanding of the subject of creating polyomino nets.",
+      "authors": [
+        "Erik D. Demaine",
+        "Jenny Diomidova",
+        "Nicole Jacobus",
+        "Landon Kryger",
+        "Matthew T. Parker",
+        "Michael Tardibuono",
+        "Ryuhei Uehara",
+        "Hanyu Alice Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19910",
+      "primary_subject": "Computational Geometry (cs.CG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19910",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Optimal regularity of stable harmonic maps to spheres",
+      "abstract_url": "https://arxiv.org/abs/2608.20272",
+      "abstract": "In this paper, we show that the codimension of the singular set of a stable stationary harmonic map to a round $k$-sphere is at least $k+1$ when $k$ is between 3 and 6, and is at least 7 when $k$ is at least 7. The result is sharp in the sense that there exist energy minimizing 0-homogeneous maps in the aforementioned critical dimensions. We also establish non-trivial index bounds for the non-constant harmonic maps from $n$-spheres to $k$-spheres, provided that $n$ is less than $k$.",
+      "authors": [
+        "Xuanyu Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20272",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20272",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "DreamHand: Repurposing Video Diffusion Models for Occlusion-Robust Egocentric 3D Hand Motion Recovery",
+      "abstract_url": "https://arxiv.org/abs/2608.20308",
+      "abstract": "Egocentric video offers scalable manipulation data for embodied AI, yet recovering metric 3D hand trajectories remains challenging due to severe object occlusion and frequent out-of-sight gaps. Existing single-frame and windowed temporal regressors fail when hand shortly leaves the frame, while recent video diffusion models (VDMs) rely on heavy, stochastic multi-step sampling as pixel-space renderers. We instead repurpose VDM into a deterministic geometry encoder. A single forward pass over the clean latent exposes scene content beyond current observations, including occluded and out-of-sight hands. We introduce DreamHand, an offline clip-level framework that extracts features via a Deterministic Clean-Latent Encoder and decodes them with a Bidirectional Spatiotemporal Decoder. DreamHand recovers continuous bimanual trajectories with metric placement and no external detector, while a Ray-Based Camera Solver supports a second configuration that needs no test-time camera intrinsics. Across five egocentric benchmarks, DreamHand sets a new state of the art, cutting MPJPE-p by 30% on occlusion-heavy ARCTIC and 40% on HOT3D. These gains reach 46%-61% once out-of-sight hands are included in the evaluation, offering a scalable path from everyday human video to robot manipulation data.",
+      "authors": [
+        "Yufei Liu",
+        "Xixi Wang",
+        "Hao Li",
+        "Ganlong Zhao",
+        "Kaitong Cai",
+        "Chengkai Jin",
+        "Chunxiao Liu",
+        "Jianbo Liu",
+        "Siyuan Huang",
+        "Xingang Pan",
+        "Hongsheng Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20308",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20308",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Positive scalar curvature Kähler metrics and shifted $K$-stability",
+      "abstract_url": "https://arxiv.org/abs/2608.20030",
+      "abstract": "In this paper, we show that the quantitative data underlying $K$-stability, originally developed in the study of canonical metrics, also detect the existence of positive scalar curvature Kähler metrics in a fixed class.",
+      "authors": [
+        "Zehao Sha"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20030",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20030",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Milnor's cartography problem",
+      "abstract_url": "https://arxiv.org/abs/2608.20265",
+      "abstract": "We solve John Milnor's problem: among all convex regions of a given area on the sphere, the round disk requires the greatest distortion in cartographic projections onto the plane.",
+      "authors": [
+        "Anton Petrunin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20265",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "product_page_url": "https://arxiv.org/abs/2608.20265",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "A note on 4-forms in 8-dimensions",
+      "abstract_url": "https://arxiv.org/abs/2608.20200",
+      "abstract": "We present a note on two related questions on 4-forms in 8-dimensions. In particular, we clarify that the Cayley form is not unique in determining a metric via the formula of Karigiannis. Additionally, we discuss and prove part of a conjecture of Salamon and Walpuski.",
+      "authors": [
+        "Sam Close"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20200",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20200",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Necessary conditions for deterministic and stochastic maximal regularity",
+      "abstract_url": "https://arxiv.org/abs/2608.20266",
+      "abstract": "We study the role of Banach space geometry in deterministic and stochastic maximal regularity. We first construct an example showing that the UMD assumption in Weis' characterisation of maximal $L^p$-regularity in terms of $R$-sectoriality cannot be omitted. Combining this construction with an equivalence between stochastic maximal regularity and deterministic maximal regularity on the $2$-concavification of the underlying space, we obtain an operator on a UMD Banach function space of type $2$ that has a bounded $H^\\infty$-calculus of angle zero, but fails stochastic maximal $L^p$-regularity (SMR$_p$) for every $p\\in[2,\\infty)$. Motivated by this example, we study the Banach space geometry hypothesis underlying SMR$_p$ more closely. This is an $R$-boundedness condition $(S_p)$ for stochastic convolution operators. For UMD spaces $X$ of type $2$, we show that this condition is not only sufficient, but also necessary for two canonical test operators: a diagonal multiplier on a Rademacher space and, for $q>2$, the Laplacian on $L^q(\\mathbb R^d;X)$. Finally, we prove that its interval-kernel and exponential-kernel formulations are equivalent and that, at the endpoint $p=2$, condition $(S_2)$ holds if and only if $X$ is isomorphic to a Hilbert space.",
+      "authors": [
+        "Emiel Lorist",
+        "Jan van Neerven",
+        "Mark Veraar"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20266",
+      "primary_subject": "Functional Analysis (math.FA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20266",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Hofer-Zehnder capacity as a geodesic selector",
+      "abstract_url": "https://arxiv.org/abs/2608.20177",
+      "abstract": "We compute the Hofer-Zehnder capacity of the unit disk cotangent bundle of every ellipsoid in $\\mathbb R^3$. The capacity is determined by the smaller of two distinguished quantities in the geodesic length spectrum: twice the systole and the length of the shortest simple closed geodesic of Morse index 3. For the lower bound, we use Riemannian billiards on a suitable cut of the ellipsoid. For the upper bounds, we develop two complementary methods. The first combines an argument by Hofer-Viterbo with neck-stretching and yields, more generally, an upper bound for positively curved Riemannian two-spheres in terms of closed geodesics of prescribed index. The second uses the pair-of-pants product in symplectic homology and the Viterbo isomorphism to bound the Hofer-Zehnder capacity of any disk cotangent bundles of Riemannian two-spheres by twice the diastole; for positive curvature, the diastole agrees with the systole.",
+      "authors": [
+        "Johanna Bimmermann",
+        "Beomjun Sohn"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20177",
+      "primary_subject": "Symplectic Geometry (math.SG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20177",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "A note on interior curvature estimates for strictly convex solutions to the equation of prescribed curvature quotient",
+      "abstract_url": "https://arxiv.org/abs/2608.20188",
+      "abstract": "In this note, we prove a priori interior curvature bounds for strictly convex solutions to elliptic Weingarten curvature quotient equations. The proof does not employ the advanced methods involving integral estimates or compactness arguments. Instead, it relies on a concavity inequality for the equation operator and a novel choice of the auxiliary function to carry out an elementary maximum-principle argument. Interior curvature estimates for strictly convex solutions to the special Lagrangian curvature equation in low dimensions also follow as a consequence.",
+      "authors": [
+        "Bin Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20188",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20188",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Anyon condensates of dipoles in triangular ladders",
+      "abstract_url": "https://arxiv.org/abs/2608.20173",
+      "abstract": "Hard-core dipoles in triangular ladders are an excellent platform for the study of the interplay between frustration and long-range interactions, well described by a modified version of the celebrated $J_1$--$J_2$ model. Interestingly, as shown in [Phys. Rev. Lett. 109, 227203 (2012)], such a model presents, for particular exactly-solvable conditions, a peculiar phase known as an anyon condensate. We show that balanced anyon condensates are robust against deviations from the exactly-solvable conditions, and discuss the requirements for dipolar orientation and ladder geometry, to realize anyon condensates of dipoles in triangular ladders, whose anyonic nature may be easily revealed by time-of-flight measurements. Moreover, the ground-state physics in the vicinity of the exactly-solvable point is very rich, including a phase transition from anyon condensates into chiral superfluids, and self-bound Mott insulators, bond-order insulators, and chiral liquids.",
+      "authors": [
+        "Arjo Dasgupta",
+        "Luis Santos"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20173",
+      "primary_subject": "Quantum Gases (cond-mat.quant-gas)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20173",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "On Cap-Decorated Floer Persistence modules",
+      "abstract_url": "https://arxiv.org/abs/2608.20158",
+      "abstract": "For a closed symplectically aspherical manifold, we introduce cap-decorated Floer persistence by refining the action-filtered Hamiltonian Floer persistence module with layers defined by iterated actions of homogeneous cohomology ideals. We prove functoriality and stability of these layers, and construct a universal cap-profile pseudodistance bounded above by Hofer distance. As an application, we obtain new invariants of Hamiltonian conjugacy classes, detecting symplectic mapping-class displacement phenomena invisible to ordinary Floer barcodes and spectral invariants. In particular, for a genus-two surface we construct Hamiltonian diffeomorphisms with identical ordinary Floer data but positive separation in the Hamiltonian-conjugacy quotient.",
+      "authors": [
+        "Wenmin Gong"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20158",
+      "primary_subject": "Symplectic Geometry (math.SG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20158",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Radial Convex Geometry of Quantum States and Its Relation to Best Separable Approximation",
+      "abstract_url": "https://arxiv.org/abs/2608.20050",
+      "abstract": "We study bipartite entanglement from the convex geometry of quantum states. Taking the maximally mixed state as a reference point, we define a geometric entangled-space quantity $G(\\rho)=[1-L(\\rho)]/L(\\rho)$ from the relative positions of the separable and quantum-state boundaries, and introduce a relative entanglement degree $Q(\\rho)=[(1-p)/p]/G(\\rho)$ by comparing it with the robustness relative to the maximally mixed state. We apply this geometric construction to the Best Separable Approximation (BSA). For the optimal decomposition, we derive the general bound $(1-p)L_B/[p(1-L_B)]\\leq p_0\\leq Q(\\rho)$ and show that the entangled component of the BSA has an entangled-space size no smaller than that of the original mixed state, namely $[1-L_R]/L_R\\leq[1-L_B]/L_B$. For two-qubit states, the BSA entangled component is a pure entangled state. Using the PPT criterion, its geometric parameter can be evaluated explicitly, giving the bound $(1-p)/(2p)\\leq p_0\\leq Q(\\rho)$. These results provide a simple geometric description of the relation between BSA, robustness, and the entangled region of the quantum-state space.",
+      "authors": [
+        "Haonan Qiang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20050",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20050",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Inverse Hessian Curvature Flow in Minkowski Space II: The Dirichlet problem at infinity",
+      "abstract_url": "https://arxiv.org/abs/2608.20037",
+      "abstract": "This paper studies self-shrinkers and the long-time behavior of the inverse $\\sigma_k$ curvature flow for noncompact entire spacelike strictly convex hypersurfaces in Minkowski space. In contrast to the co-compact setting, where the corresponding self-shrinker is rigid, the noncompact problem admits a rich family of self-shrinkers determined by their asymptotic data. More precisely, we formulate the self-shrinker equation as a fully nonlinear Dirichlet problem on hyperbolic space with prescribed data on its ideal boundary, and prove that every continuous negative boundary value determines a unique entire spacelike strictly convex self-shrinker. We further study the inverse $\\sigma_k$ curvature flow starting from an entire spacelike strictly convex hypersurface satisfying a subsolution condition at infinity and a uniform positive lower bound for its $\\sigma_k$ curvature. We prove global existence of the flow and show that the normalized flow converges locally smoothly to the unique self-shrinker with the same prescribed boundary value at infinity.",
+      "authors": [
+        "Dake Li",
+        "Zhizhang Wang",
+        "Shiqi Yin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20037",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20037",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Spectral Viterbo isomorphism: complex-oriented versus framed",
+      "abstract_url": "https://arxiv.org/abs/2608.20289",
+      "abstract": "The Viterbo isomorphism relates the symplectic cohomology of a cotangent bundle to the homology of the free loop space of its base. We lift this to a relation of modules over (1) the complex bordism spectrum MU and (2) the sphere spectrum $\\mathbb{S}$. In particular, by a result of Porcelli and the present author [BP26], it is not the case that, in general, the $\\mathbb{S}$-level statement recovers the MU-level statement after base-change -- even in the case the base is spin.",
+      "authors": [
+        "Kenneth Blakey"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20289",
+      "primary_subject": "Symplectic Geometry (math.SG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20289",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Generalized inverses of strictly monotone transformations",
+      "abstract_url": "https://arxiv.org/abs/2608.19997",
+      "abstract": "Let $ C \\subseteq \\mathbb{R}^n $ be a convex set. The mapping $ f : C \\longrightarrow \\mathbb{R}^n $ is strictly increasing, if $ \\langle f(x)-f(y), x-y \\rangle > 0 $ for all distinct elements $ x,y \\in C $. Applying classical theorems of finite dimensional convex geometry and convex analysis, we show that the inverse functions has a unique extension $ f^{(-1)} : \\mathrm{conv} (f(C)) \\longrightarrow C $ such that $ f^{(-1)} $ is monotone, continuous and it acts as a left-inverse of $ f $. As an application we introduce the concept of vector-valued weighted quasi-arithmetic means and discuss their equality problem.",
+      "authors": [
+        "Péter Tóth"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19997",
+      "primary_subject": "Classical Analysis and ODEs (math.CA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19997",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Acoustic Resonance Distribution for Core-Shell Scatterers",
+      "abstract_url": "https://arxiv.org/abs/2608.20254",
+      "abstract": "Acoustic metamaterials can exhibit unusual effective properties through mechanisms such as energy localization and resonant behavior in their constituent building blocks. Here, we investigate the internal acoustic energy of fluid core-shell spheres and map how resonances emerge from the interplay between material contrasts and shell geometry. The resulting phase diagram reveals an organized resonant landscape across distinct impedance-contrast regimes. From this structure, we obtain two compact predictive relations: one for resonance existence and another for spectral recurrence of successive peaks. Together, they enable the rapid identification of material and geometric combinations associated with targeted resonance responses. The framework is further tested against representative systems from the literature, reproducing their observed behavior. These results provide a physics-based route for screening and tailoring resonant core-shell building blocks before full-wave numerical simulations.",
+      "authors": [
+        "Naruna E. Rodrigues",
+        "Gilberto Nakamura",
+        "Odemir M. Bruno",
+        "Alexandre S. Martinez"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20254",
+      "primary_subject": "Applied Physics (physics.app-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20254",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Unwarping the Lens: A Physics-Grounded Approach to Video Glasses Removal",
+      "abstract_url": "https://arxiv.org/abs/2608.20212",
+      "abstract": "High-fidelity removal of eyeglasses from video is a major challenge in facial attribute editing, as the underlying facial geometry is often obscured by complex refractive distortions and view-dependent specular reflections. While large-scale generative priors have shown promise in eye-glasses removal via static image inpainting, they often lack the structural constraints necessary to maintain identity, expression, and pose, leading to visible \"identity drift\" in both static images and dynamic sequences. In this paper, we propose a novel transfer framework that addresses the stochastic nature of generative priors. Our pipeline first extracts high-fidelity synthetic face images from a commercial-grade generative model (Nano Banana, Gemini 3 Pro Image), regularizes them via a three-stage structural filtering process to preserve identity, expression, and pose, and finally applies physically-based simulation of lens optics during training to provide diverse, paired data. This process transfers Nano Banana's photo-realistic, multi-view knowledge into a specialized restoration architecture, JFSnet (Joint Feature-Spatial network). JFSnet integrates DINOv2-based semantic features with a convolutional decoder for spatial reconstruction, leveraging translation equivariance constraints to improve temporal consistency and high-frequency detail preservation. Evaluations on the curated Flickr-Faces-HQ (FFHQ) subset (12,163 images) show that our approach achieves high fidelity and structural accuracy, while maintaining inference speed of 27.68 FPS. In perceptual studies on CelebV-Text video sequences, our results are consistently preferred over diffusion and GAN-based baselines for ocular consistency, temporal stability, and overall restoration quality.",
+      "authors": [
+        "Radim Spetlik",
+        "David Futschik",
+        "Radek Danecek",
+        "Feitong Tan",
+        "Ziqian Bai",
+        "Rohit Pandey",
+        "Yinda Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20212",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20212",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Random valuations",
+      "abstract_url": "https://arxiv.org/abs/2608.19976",
+      "abstract": "A valuation is a finitely additive function on the family of compact convex sets in $\\mathbb{R}^d$. We study non-negative infinitely divisible random valuations, with particular emphasis on monotone, $\\sigma$-continuous models with independent increments along nested families. After separating the deterministic part, we show that the Lévy measure of such a valuation is generated by pairs $(F,r)$, where $F$ is a non-empty closed convex set and $r>0$, with each pair contributing $r\\mathbf{1}_{F\\cap K=\\emptyset}$. This yields a Poisson representation and an equivalent formulation through a pure-jump completely random measure on the space of closed convex sets. For stationary valuations, we derive a cylinder-Grassmannian representation of the Lévy measure. In the stationary isotropic case, we obtain a McMullen-type decomposition, at the level of one-dimensional distributions, into independent components stable under dilation of the argument.",
+      "authors": [
+        "Andrii Ilienko",
+        "Ilya Molchanov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19976",
+      "primary_subject": "Probability (math.PR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19976",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Gravity-aware partially calibrated absolute pose estimation from affine- or rotation-covariant features",
+      "abstract_url": "https://arxiv.org/abs/2608.20056",
+      "abstract": "Inertial measurement units (IMUs) are now standard in most consumer devices, such as smartphones, drones, and extended reality (XR) headsets. By fusing visual and inertial data, localization systems gain significantly in speed and robustness compared to vision-only or IMU-only approaches. However, traditional pose estimation methods fail to utilize the local geometric information embedded in feature descriptors like SIFT. Recent work has proved the advantages of leveraging this information for relative and absolute pose estimation, but its application to partially calibrated absolute pose estimation remains unexplored. In this paper, we derive novel constraints for joint estimation of absolute pose and focal length, making use of a gravity vector obtained from IMU data and the feature-induced local geometry, which we use to construct two efficient solvers: UP1PfAC, that operates given a single affine correspondence and UP2PfORI, which requires two orientation-covariant features. Unlike traditional, semi-calibrated absolute pose methods requiring four point correspondences, our solvers benefit from fewer samples and lower computational cost, simplifying robust estimation in modern RANSAC-like frameworks. We evaluate the proposed solvers against the state-of-the-art on large-scale public datasets and demonstrate that our method achieves fast and accurate localization and focal length estimation.",
+      "authors": [
+        "Marcus Valtonen Örnhag",
+        "Alberto Jaenal",
+        "Stefan Adalbjörnsson"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20056",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20056",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Universal torsors over quartic del Pezzo surfaces and stable rationality",
+      "abstract_url": "https://arxiv.org/abs/2608.20029",
+      "abstract": "Let $S$ be a smooth quartic del Pezzo surface over a field $k$, of characteristic zero. We prove that a universal torsor $\\mathcal T$ over $S$ is $k$-rational, provided $\\mathcal T$ has $k$-points. As an application, we obtain examples of stably rational smooth cubic hypersurfaces over $\\mathbb Q$ in every dimension greater than 2.",
+      "authors": [
+        "Yuri Tschinkel",
+        "Zhijia Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20029",
+      "primary_subject": "Algebraic Geometry (math.AG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20029",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "HandMvNet: Real-Time 3D Hand Pose Estimation Using Multi-View Cross-Attention Fusion",
+      "abstract_url": "https://arxiv.org/abs/2608.20093",
+      "abstract": "In this work, we present HandMvNet, one of the first real-time method designed to estimate 3D hand motion and shape from multi-view camera images. Unlike previous monocular approaches, which suffer from scale-depth ambiguities, our method ensures consistent and accurate absolute hand poses and shapes. This is achieved through a multi-view attention-fusion mechanism that effectively integrates features from multiple viewpoints. In contrast to previous multi-view methods, our approach eliminates the need for camera parameters as input to learn 3D geometry. HandMvNet also achieves a substantial reduction in inference time while delivering competitive results compared to the state-of-the-art methods, making it suitable for real-time applications. Evaluated on publicly available datasets, HandMvNet qualitatively and quantitatively outperforms previous methods under identical settings. Code is available at this http URL .",
+      "authors": [
+        "Muhammad Asad Ali",
+        "Nadia Robertini",
+        "Didier Stricker"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20093",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20093",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "From Kriging to Spatial AI: Fifty Years of Spatial Statistics for Complex Dependent Data",
+      "abstract_url": "https://arxiv.org/abs/2608.20260",
+      "abstract": "Spatial statistics has grown from kriging for spatial prediction into a broad framework for learning from complex dependent data. This article traces that development from random fields and spectral methods to Bayesian hierarchical models and scalable computation. It then connects these foundations to Spatial AI, where graph learning and neural networks are being adapted to spatially dependent data. The article introduces the main ideas behind kriging and nonstationarity and explains how data fusion and uncertainty quantification extend spatial inference to more complex settings. The central contribution is a unified account of how these developments lead naturally to new forms of Spatial AI. Rather than treating spatial statistics and machine learning as separate traditions, we show how both learn from dependence while preserving interpretable structure. We also examine how spatial geometry and physical knowledge can guide flexible representation learning and support scientifically meaningful prediction.",
+      "authors": [
+        "Montserrat Fuentes",
+        "Veronica B. Patterson"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20260",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20260",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Minkowski's Geometric Explanation of Lorentz Contraction",
+      "abstract_url": "https://arxiv.org/abs/2608.20138",
+      "abstract": "Hermann Minkowski's original explanation of relativistic length contraction using a space-time diagram and conic section geometry of a standard hyperbola is reconstructed on the basis of unpublished manuscript notes dated to the spring of 1908. The manuscript notes likely reflect Minkowski's preparation of a lecture to physics and mathematics teachers. They reveal Minkowski as an educator as well as a promoter of a mathematization of the physical sciences. I also comment on his interpretation of Einstein's work and on the use of language in his popularization of mathematics.",
+      "authors": [
+        "Tilman Sauer"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20138",
+      "primary_subject": "History and Philosophy of Physics (physics.hist-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20138",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Eigensolvers for polynomial roots and tensor decomposition",
+      "abstract_url": "https://arxiv.org/abs/2608.19818",
+      "abstract": "Computing eigenvalues and eigenvectors is at the heart of the solution of many non-linear problems. For instance, finding the roots of polynomial systems reduces to computing joint eigenvectors of operators of multiplication. Similarly, tensor decomposition can be performed via the joint diagonalization of submatrices of the Catalecticant of the tensor. We describe and illustrate symbolic-numeric methods for computing the solutions of these algebraic problems from the computation of joint eigenvectors of commuting operators, and for analysing their multiplicity structure, as well as their implementation in the package this http URL .",
+      "authors": [
+        "Enrica Barrilli",
+        "Bernard Mourrain"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19818",
+      "primary_subject": "Mathematical Software (cs.MS)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19818",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Rigidity of shrinking gradient ricci soliton with constant scalar curvature",
+      "abstract_url": "https://arxiv.org/abs/2608.20040",
+      "abstract": "Let $(M^n, g, f)$ be a complete shrinking gradient Ricci soliton with constant scalar curvature. Under the assumptions that (i) $Ric \\geq \\frac{\\nabla_{\\nabla f}Ric}{f}$ on $M\\setminus D$, where $D$ is a compact set over $M$; (ii) $(M^n, g, f)$ smoothly converges to $\\mathbb{R}^2 \\times \\mathbb{S}^{n-2}$, we conclude that $(M^n, g, f)$ is isometric to $\\mathbb{R}^2 \\times \\mathbb{S}^{n-2}$. Notably, condition \\textup{(i)} is weaker than the radial flatness condition in \\cite{Petersen-Wylie2}.",
+      "authors": [
+        "Fengjiang Li",
+        "Yuanyuan Qu",
+        "Guoqiang Wu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20040",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20040",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Analyzing Quasi-normal modes spectrum in asymptotically de Sitter black bounces and their optical appearance",
+      "abstract_url": "https://arxiv.org/abs/2608.20081",
+      "abstract": "This work explores asymptotically de Sitter black-bounce spacetimes, obtained as a regular extension of the Schwarzschild-de Sitter geometry via the Simpson-Visser prescription. The resulting family of solutions provides a smooth interpolation between regular black holes, extremal configurations, and traversable wormholes within a single geometrical framework. In particular, we verify the regularity of the spacetime by showing that (some of) curvature invariants, including the Kretschmann and Ricci scalars, remain finite at the origin for any non-vanishing value of the regularization parameter $a$, ensuring geodesic completeness. An analysis of the effective stress-energy tensor reveals a violation of the null energy condition, which can be consistently interpreted in terms of a composite source involving a phantom scalar field coupled to nonlinear electrodynamics. Subsequently, we investigate the observational signatures of these geometries by studying: i) null geodesic propagation and ii) constructing the associated optical appearance. In particular, we determine the shadow radius and characterize the structure of photon rings through numerical ray-tracing procedure. Finally, we compute the spectrum of axial gravitational perturbations using a pseudospectral approach, obtaining the quasinormal mode frequencies and their overtones. Our results show a non-trivial interplay between the cosmological constant and the regularization scale $a$, which imprints itself on both the light-ring structure and the quasinormal spectrum. These features suggest potential observational discriminants that could distinguish these regular spacetimes from their singular counterparts in future gravitational-wave and high-resolution electromagnetic observations.",
+      "authors": [
+        "G. Alencar",
+        "Albert Duran-Cabacés",
+        "A. Lima",
+        "Ángel Rincón",
+        "Diego Sáez-Chillón Gómez"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20081",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20081",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Jamming Extensions of Quantum Correlations Lead to Hidden Superluminal Signaling",
+      "abstract_url": "https://arxiv.org/abs/2608.20247",
+      "abstract": "Relativistic causality in certain spacetime configurations permits jamming - superluminal causal influences that nevertheless do not enable superluminal signaling. We fully characterize the correlations compatible with relativistic causality (RC) by extending the operator framework of PRL 104, 140404. When the underlying state is required to be quantum, we prove that any nontrivial jamming - whether state-independent or state-dependent - necessarily leads to hidden superluminal signaling. Thus, the only consistent possibilities are standard quantum correlations without jamming or the full relativistically causal correlation set, with intermediate jamming extensions of quantum correlations leading to signaling. As an application of our characterization, we investigate the security of device-independent (DI) cryptographic primitives against adversaries constrained only by relativistic causality. We construct explicit RC attacks that break DI bit commitment and DI secret sharing in jamming geometries, even when these protocols remain secure against no-signaling adversaries. Our results show that security against relativistic adversaries requires behaviors to be specified together with the spacetime locations of their measurement events; input-output statistics alone are insufficient.",
+      "authors": [
+        "Ravishankar Ramanathan",
+        "Xie Sicheng",
+        "Michał Eckstein",
+        "Paweł Horodecki"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20247",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20247",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "A Buchdahl solution generator for Einstein-sigma gravity and multiscalar-tensor gravity",
+      "abstract_url": "https://arxiv.org/abs/2608.20180",
+      "abstract": "Buchdahl transformations provide a geometric route from vacuum spacetimes to scalar-field solutions. We formulate this mechanism as a target-covariant solution generator for Einstein gravity coupled to nonlinear sigma models in $D>3$ dimensions. On any connected region in which a Ricci-flat seed admits a non-null hypersurface-orthogonal cyclic coordinate with fixed-sign nonzero norm, the logarithm of that norm defines a Buchdahl potential $\\Sigma$. A one-parameter redistribution of the cyclic norm then generates the exact Ricci source $R_{AB}=C_D(\\beta)\\partial_A\\Sigma\\partial_B\\Sigma$, with $C_D(\\beta)=\\frac{D-2}{D-3}(1-\\beta^2)$, while $\\Sigma$ remains harmonic in the deformed metric. Composing $\\Sigma$ with an affinely parametrized geodesic of a non-degenerate target metric whose squared speed is $C_D(\\beta)$ therefore yields an exact Einstein--sigma-model solution. For positive-definite targets, the corresponding pullback condition also implies that the nontrivial scalar map has one-dimensional image; for indefinite targets, the geodesic ansatz remains a sufficient solution-generating sector but need not exhaust all possible realizations of the same rank-one spacetime source. Through the Einstein/Jordan-frame correspondence, the construction gives vacuum tensor--multiscalar solutions as well. We illustrate the unified generator with flat, spherical, hyperbolic and axion--dilaton targets and with Tangherlini, Weyl, Kasner, Rosen-wave, Gowdy, Kaluza--Klein bubble and C-metric seeds. The result separates cleanly the geometric Buchdahl source from its target-space realization and extends this rank-one cyclic sector across static, cosmological, wave and accelerating geometries.",
+      "authors": [
+        "David S. Pereira",
+        "Francisco S. N. Lobo",
+        "José Pedro Mimoso"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20180",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20180",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Which Eviction Policy Should an LLM Cache Use? A Systematic Study Across Workloads, Capacities, and Encoders",
+      "abstract_url": "https://arxiv.org/abs/2608.20280",
+      "abstract": "Semantic caches reuse an LLM response when the incoming query embedding lies near a cached query, but proposed eviction policies have rarely been compared under one protocol. Using CLEVER, we evaluate FIFO, LRU, LFU, ARC, GDSF, a single-pass streaming adaptation of SISO, and a semantic-redundancy policy across three ordered, deduplicated query corpora, three cache capacities, and two encoders. No evaluated policy improves on LFU by more than 0.041 percentage points in any of the eighteen settings. Replacement is not irrelevant: FIFO and streaming SISO trail LFU by as much as 8.67 and 8.55 points, respectively, at tight capacity. We explain the missing upside with a conditional packing result. Under exact lookup and insert-on-miss, a newly inserted entry cannot have a resident neighbor within the hit radius, so a geometry-aware eviction rule receives little new redundancy signal. A separate audit exposes a larger problem with the evaluated operating point. At MiniLM's median nearest-neighbor threshold, only 2.1-3.9% of sampled LMSYS and QQP hits are judged answer-substitutable, reducing raw hit rates of 51-60% to quality-adjusted rates of 1.1-2.2%. The cross-encoder study further shows that thresholds do not transfer between embedding models. LFU is the strongest simple default in this protocol; deployment decisions should first establish answer validity and then test sub-point policy differences with exact search.",
+      "authors": [
+        "Yash Kulkarni",
+        "Shubham Harkare",
+        "Arvind Suresh Yogesh Babu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20280",
+      "primary_subject": "Databases (cs.DB)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20280",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Biorthogonal Conformal Dynamics in Non-Hermitian Quantum Quenches",
+      "abstract_url": "https://arxiv.org/abs/2608.20156",
+      "abstract": "Global quenches at one-dimensional critical points admit a boundary conformal field theory (BCFT) description in which Euclidean strip correlators are analytically continued to real time. We formulate this construction for interacting non-Hermitian critical systems, where a right ket alone does not specify the dynamical readout and the left covector is part of the microscopic quench protocol. Independent left and right preparations flowing to the same conformal boundary define the two temporal boundaries of a strip with generally complex one-sided extrapolation parameters; linear and antilinear symmetry pairings are exploited to constrain this geometry. In the interacting Yang-Lee spin chain, statically calibrated boundary data determine the biorthogonal dynamics of the complete-character return amplitude, a primary one-point function, and a spatial correlator. The imaginary part of the linear-paired extrapolation parameter predicts the temporal center of an independently evolved antilinear-paired one-point function at the $10^{-3}$ relative level; the same preparation phase controls local phase evolution and the analytic-continuation path of boundary blocks. Further results test this formalism with a direct field-on quench, mixed left and right preparations, and a complex five-state Potts fixed point with complex primary dimensions. These results establish a BCFT framework for biorthogonal global quenches in interacting non-Hermitian critical systems, in which complex temporal-boundary data organize universal post-quench dynamics.",
+      "authors": [
+        "Yifan Liu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20156",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20156",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Explicit birational models of marked elliptic surfaces of relative degree two",
+      "abstract_url": "https://arxiv.org/abs/2608.19970",
+      "abstract": "We introduce explicit construction methods for two distinct birational models of elliptic surfaces equipped with a bisection --- or, more generally, a relative polarisation of degree two --- and double fibres. For Halphen surfaces of index two and Enriques surfaces, we illustrate how these give simple descriptions inside a toric variety.",
+      "authors": [
+        "Sönke Rollenske",
+        "Anna Ulivi",
+        "Aline Zanardini"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19970",
+      "primary_subject": "Algebraic Geometry (math.AG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19970",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "On the proof of Bray's conjecture",
+      "abstract_url": "https://arxiv.org/abs/2608.20215",
+      "abstract": "Let $(M^n,g)$ be a connected, closed, smooth Riemannian manifold with dimension $n\\geq 3$. There exists a positive constant $\\varepsilon_n<1$ such that, if Ricci curvature $\\operatorname{Ric}_g\\geq \\varepsilon_n(n-1)g$ and the scalar curvature $R_g\\geq n(n-1)$, then the volume $V_g(M^n)$ is less than or equal to the volume of standard $n$-sphere. This confirms a conjecture by Bray in 1997.",
+      "authors": [
+        "Xumin Jiang",
+        "Mingxiang Li",
+        "Zhehui Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20215",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20215",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Exact Algebraic Computation of Learning Coefficients for Two-Dimensional Singular Models",
+      "abstract_url": "https://arxiv.org/abs/2608.20183",
+      "abstract": "Classical information criteria such as the Bayesian Information Criterion (BIC) rely on regularity assumptions that break down for singular models, leading to incorrect model selection in settings such as deep learning. The Widely Applicable Bayesian Information Criterion (WBIC) relies on local learning coefficients $\\lambda$, which in the analytic case coincides with local Real Log Canonical Thresholds (RLCT) of the Kullback-Leibler divergence of the model, to capture correct marginal likelihood asymptotics. Exact computation of the learning coefficients has been limited to special cases, and only sampling-based estimation methods are generally applicable. We present the first deterministic algorithm that computes local RLCTs exactly for any two-dimensional model whose Kullback-Leibler distance is contact equivalent to a polynomial, derive a bound on its complexity, and demonstrate its effectiveness for a broad class of models, with applications including polynomial neural networks. Beyond providing ground truth to calibrate sampling-based estimators, exact computation reveals algebraic structure in learning coefficients that sampling cannot and out-speeds it in the shallow regime.",
+      "authors": [
+        "Grégoire Sergeant-Perthuis",
+        "Elias Tsigaridas",
+        "Jules Tsukahara"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20183",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20183",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "An Analytical Two Incompressible Fluid Star with a Mixed Ordinary Dark Matter Core and an Ordinary Matter Envelope",
+      "abstract_url": "https://arxiv.org/abs/2608.20185",
+      "abstract": "We construct an analytical relativistic two fluid star characterized by a mixed core, where ordinary matter and dark matter coexist as two independently conserved incompressible perfect fluids, and an envelope composed exclusively of ordinary matter. The fluids exchange neither matter nor energy and interact only through the common spacetime geometry, with the ordinary component extending across the core envelope interface while the dark component is confined to the core. Despite the mixed core--single-fluid envelope structure and the internal interface, the system remains analytically tractable, allowing us to obtain explicit expressions for the pressures and metric functions and to follow directly the effects of the dark-matter fraction and relative core size. We determine the physically admissible parameter space and derive a Buchdahl like critical compactness associated with the divergence of the central pressure, whose value depends on the relative dark matter density and the size of the mixed core. The Schwarzschild constant density star and its standard critical value, $2M/R=8/9$, are recovered in the corresponding one fluid limit. The mass--radius analysis further shows that configurations with the same global compactness can correspond to distinct internal matter distributions. Beyond providing an analytically controlled description of a core-confined second component, the construction offers a useful benchmark for identifying qualitative trends that may subsequently be examined in more realistic dark matter admixed neutron star models, whose detailed treatment lies beyond the scope of the present work.",
+      "authors": [
+        "Milko Estrada",
+        "Santiago Esteban Perez Bergliaffa"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20185",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20185",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "The arithmetic de Rham stack",
+      "abstract_url": "https://arxiv.org/abs/2608.20203",
+      "abstract": "We define and study the arithmetic de Rham stack $X^{\\operatorname{arith}}$ of a scheme $X$ over a field of characteristic $p$, and analyze its relation with related stacks such as the Hyodo--Kato stack. We show that $X^{\\operatorname{arith}}$ gives a stack-theoretic approach to rigid cohomology and its coefficients, known as overconvergent isocrystals and arithmetic $D$-modules, which avoids the long-standing problem of frame-choosing in earlier approaches. We finally give some arithmetic applications of our formalism, such as a proof of Berthelot's conjecture on the preservation of overconvergent isocrystals by smooth proper pushforward.",
+      "authors": [
+        "Junhui Qin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20203",
+      "primary_subject": "Algebraic Geometry (math.AG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20203",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Hamiltonian Floer Theory for Quantum Electrodynamics up to First Order in $\\hbar$",
+      "abstract_url": "https://arxiv.org/abs/2608.19996",
+      "abstract": "We use Hamiltonian Floer theory to prove a cuplength result about the existence of periodic solutions of particle-field systems with a Gaussian random field. As a concrete model we study stochastic electrodynamics, which approximates quantum electrodynamics up to first order in $\\hbar$, and is even exact in the case of low-order Hamiltonians or when the particles are treated classically.",
+      "authors": [
+        "Oliver Fabert",
+        "Jesse Straat"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19996",
+      "primary_subject": "Symplectic Geometry (math.SG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19996",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Nonlinear Controllability and the Propagation of Local Information: From the Kalman Family to Lie Brackets, Rotation Groups, and Reachable Subgroups",
+      "abstract_url": "https://arxiv.org/abs/2608.20094",
+      "abstract": "This article develops a self-contained Lie-theoretic route from linear controllability to nonlinear controllability on matrix Lie groups. The organizing question is whether local algebraic information can be propagated into statements about reachable sets. The linear case supplies the model: the matrix exponential, Cayley-Hamilton theorem, trajectory formula and Kalman family B,AB,...,An-1B reduce controllability to finite-dimensional linear algebra. In the nonlinear setting, Lie brackets replace matrix powers, but the associated Lie algebra may be infinite dimensional and the finite-dimensional Lie correspondence can fail. Particular emphasis is placed on rotation groups. Skew-symmetric matrices, their exponentials, commutators, one-parameter subgroups, and the Baker-Campbell-Hausdorff formula provide a concrete laboratory for seeing how infinitesimal directions propagate on SO(n). A numerical SO(3) simulation illustrates the geometry of controlled rotations, while explicit SO(4) and SO(7) commutator sequences make the propagation of a localized control direction visible. The article then develops the attainable-subgroup argument for right-invariant systems, gives a detailed proof sequence behind the Yamabe step, and works through solvable, nilpotent and ideal examples for upper-triangular matrix algebras. The finite-dimensional mechanism is finally contrasted with Sussmann's local controllability theory for general nonlinear systems.",
+      "authors": [
+        "Philippe Mullhaupt"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20094",
+      "primary_subject": "Optimization and Control (math.OC)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20094",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    },
+    {
+      "title": "Information on trajectories: martingales and random times",
+      "abstract_url": "https://arxiv.org/abs/2608.20337",
+      "abstract": "Accounting for information flow on the path space of trajectories of a nonnegative martingale yields exact variational identities for it, even at arbitrary random times. This recovers the widely used classical concentration inequalities, from Ville to PAC-Bayes, and measures what each one discards. The tail a bound controls is itself a relative entropy, resolved by the chain rule into per-step conditional divergences. The discarded slack has an exact form in each of three geometries: a Gibbs tilt for the Azuma-Hoeffding and PAC-Bayes bounds, the crossing itself for Ville's and for pooled tests, and a dominating certificate for the $L^p$ maximal bound. That certificate's optional-stopping deficit resolves per step into Bregman divergences of the running maximum. On a path-time space, the same identity gains one factor that prices anticipation: an arbitrary random time carries an e-process ``peeking penalty.'' The partition function can be read as a coalescent--a prefix-sharing probability of independent copies--and geometric mixtures of test martingales gain a pooling benefit for multi-model safe testing.",
+      "authors": [
+        "Akshay Balsubramani"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20337",
+      "primary_subject": "Probability (math.PR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20337",
+      "input": {
+        "url": "https://arxiv.org/search/?query=geometry&searchtype=all"
+      }
+    }
+  ]
+}

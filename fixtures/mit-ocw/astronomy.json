@@ -1,0 +1,413 @@
+{
+  "runId": "run_20260823114655_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "astronomy",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=astronomy",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:46:55.442Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.05,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.05,
+        "authors": 0.1,
+        "year": 0.2
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Science Activism: Gender, Race, and Power",
+      "course_url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/",
+      "course_number": "WGS.160J",
+      "description": "This subject examines the role scientists have played as activists in social movements in the U.S. following World War II. Themes include scientific responsibility and social justice, the roles of gender, race, and power, the motivation of individual scientists, strategies for organizing, and scientists’ impact within social movements. Case studies include atmospheric testing of nuclear weapons and the nuclear freeze campaign, climate science and environmental justice, the civil rights movement, Vietnam War protests, the March 4 movement at MIT, concerns about genetic engineering, gender equality, intersectional feminism, and student activism at MIT.\n\nRead a profile of the class \"{{% resource_link \"25794fbd-5e3b-40e8-ad39-4041bf25f330\" \"Scientists as Engaged Citizens\" %}}\" by the MIT School of Humanities, Arts, and Social Sciences.",
+      "summary": "This subject examines the role scientists have played as activists in social movements in the U.S.",
+      "instructors": [
+        "Prof. Edmund Bertschinger",
+        "Prof. Edmund Bertschinger"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2019",
+      "product_page_url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Statistical Physics I",
+      "course_url": "https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/",
+      "course_number": "8.044",
+      "description": "This course offers an introduction to probability, statistical mechanics, and thermodynamics. Numerous examples are used to illustrate a wide variety of physical phenomena such as magnetism, polyatomic gases, thermal radiation, electrons in solids, and noise in electronic devices.\n\nThis course is an elective subject in MIT’s undergraduate {{% resource_link \"ca834210-4a9d-4d72-a293-1d8bb735baa2\" \"Energy Studies Minor\" %}}. This Institute-wide program complements the deep expertise obtained in any major with a broad understanding of the interlinked realms of science, technology, and social sciences as they relate to energy and associated environmental challenges.",
+      "summary": "This course offers an introduction to probability, statistical mechanics, and thermodynamics.",
+      "instructors": [
+        "Prof. Thomas Greytak",
+        "Prof. Thomas Greytak"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Technology in History",
+      "course_url": "https://ocw.mit.edu/courses/sts-007-technology-in-history-fall-2010/",
+      "course_number": "STS.007",
+      "description": "Today many people assume that technological change is the major factor in historical change and that it tends to lead to historical progress. This class turns these assumptions into a question—what is the role of technology in history?—by focusing on four key historical transitions: the human revolution (the emergence of humans as a history-making species), the Neolithic Revolution (the emergence of agriculture-based civilizations); the great leap in productivity (also known as the industrial revolution), and the great acceleration that has come with the rise of human empire on the planet. These topics are studied through a mix of textbook reading (David Christian's \"Maps of Time\"), supplementary readings (ranging from Auel, \"The Clan of the Cave Bear\" to Hersey, \"Hiroshima\"), illustrated lectures, class discussions, guest lectures/discussions, short \"problem paper\" assignments, and a final project defined by the student.\n\nBecause MIT is celebrating its 150th anniversary in 2011, this version of the class will also focus on connections between MIT as an institution and technology in the history of the last 150 years.",
+      "summary": "Today many people assume that technological change is the major factor in historical change and that it tends to lead to historical progress.",
+      "instructors": [
+        "Prof. Rosalind Williams",
+        "Prof. Rosalind Williams"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/sts-007-technology-in-history-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Toward the Scientific Revolution",
+      "course_url": "https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/",
+      "course_number": "STS.002",
+      "description": "This subject traces the evolution of ideas about nature, and how best to study and explain natural phenomena, beginning in ancient times and continuing through the Middle Ages and the Renaissance. A central theme of the subject is the intertwining of conceptual and institutional relations within diverse areas of inquiry: cosmology, natural history, physics, mathematics, and medicine.",
+      "summary": "This subject traces the evolution of ideas about nature, and how best to study and explain natural phenomena, beginning in ancient times and continuing through the Middle Ages and the Renaissance.",
+      "instructors": [
+        "Prof. David Kaiser",
+        "Prof. David Kaiser"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Optical Engineering",
+      "course_url": "https://ocw.mit.edu/courses/2-717j-optical-engineering-spring-2002/",
+      "course_number": "2.717J",
+      "description": "This course concerns the theory and practice of optical methods in engineering and system design, with an emphasis on diffraction, statistical optics, holography, and imaging. It provides the engineering methodology skills necessary to incorporate optical components in systems serving diverse areas such as precision engineering and metrology, bio-imaging, and computing (sensors, data storage, communication in multi-processor systems). Experimental demonstrations and a design project are included.",
+      "summary": "This course concerns the theory and practice of optical methods in engineering and system design, with an emphasis on diffraction, statistical optics, holography, and imaging.",
+      "instructors": [
+        "Prof. George Barbastathis",
+        "Prof. George Barbastathis"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2002",
+      "product_page_url": "https://ocw.mit.edu/courses/2-717j-optical-engineering-spring-2002/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Astrophysics I",
+      "course_url": "https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/",
+      "course_number": "8.901",
+      "description": "This course provides a graduate-level introduction to stellar astrophysics. It covers a variety of topics, ranging from stellar structure and evolution to galactic dynamics and dark matter.",
+      "summary": "This course provides a graduate-level introduction to stellar astrophysics.",
+      "instructors": [
+        "Prof. Deepto Chakrabarty",
+        "Prof. Deepto Chakrabarty"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Extrasolar Planets: Physics and Detection Techniques",
+      "course_url": "https://ocw.mit.edu/courses/12-425-extrasolar-planets-physics-and-detection-techniques-fall-2007/",
+      "course_number": "12.425",
+      "description": "This course covers the basic principles of planet atmospheres and interiors applied to the study of extrasolar planets (exoplanets). We focus on fundamental physical processes related to observable exoplanet properties. We also provide a quantitative overview of detection techniques and an introduction to the feasibility of the search for Earth-like planets, biosignatures and habitable conditions on exoplanets.",
+      "summary": "This course covers the basic principles of planet atmospheres and interiors applied to the study of extrasolar planets (exoplanets).",
+      "instructors": [
+        "Prof. Sara Seager",
+        "Prof. Sara Seager"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/12-425-extrasolar-planets-physics-and-detection-techniques-fall-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Hands-On Astronomy: Observing Stars and Planets",
+      "course_url": "https://ocw.mit.edu/courses/12-409-hands-on-astronomy-observing-stars-and-planets-spring-2002/",
+      "course_number": "12.409",
+      "description": "This class introduces the student to the use of small telescopes, either for formal research or as a hobby.\n\nThis course covers background for and techniques of visual observation, electronic imaging, and spectroscopy of the Moon, planets, satellites, stars, and brighter deep-space objects. Weekly outdoor observing sessions using 8-inch diameter telescopes when weather permits. Indoor sessions introduce needed skills. Introduction to contemporary observational astronomy including astronomical computing, image and data processing, and how astronomers work. Student must maintain a careful and complete written log which is graded. (Limited enrollment with priority to freshmen. Consumes an entire evening each week; 100% attendance at observing sessions required to pass.)",
+      "summary": "This class introduces the student to the use of small telescopes, either for formal research or as a hobby.",
+      "instructors": [
+        "James Elliot",
+        "James Elliot"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2002",
+      "product_page_url": "https://ocw.mit.edu/courses/12-409-hands-on-astronomy-observing-stars-and-planets-spring-2002/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Introduction to Astronomy",
+      "course_url": "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/",
+      "course_number": "8.282J",
+      "description": "Introduction to Astronomy provides a quantitative introduction to the physics of the solar system, stars, the interstellar medium, the galaxy, and the universe, as determined from a variety of astronomical observations and models.",
+      "summary": "Introduction to Astronomy provides a quantitative introduction to the physics of the solar system, stars, the interstellar medium, the galaxy, and the...",
+      "instructors": [
+        "Prof. Saul Rappaport",
+        "Prof. Saul Rappaport"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Compound Semiconductor Devices",
+      "course_url": "https://ocw.mit.edu/courses/6-772-compound-semiconductor-devices-spring-2003/",
+      "course_number": "6.772",
+      "description": "This course outlines the physics, modeling, application, and technology of compound semiconductors (primarily III-Vs) in electronic, optoelectronic, and photonic devices and integrated circuits. Topics include: properties, preparation, and processing of compound semiconductors; theory and practice of heterojunctions, quantum structures, and pseudomorphic strained layers; metal-semiconductor field effect transistors (MESFETs); heterojunction field effect transistors (HFETs) and bipolar transistors (HBTs); photodiodes, vertical-and in-plane-cavity laser diodes, and other optoelectronic devices.",
+      "summary": "This course outlines the physics, modeling, application, and technology of compound semiconductors (primarily III-Vs) in electronic, optoelectronic, and photonic devices and integrated circuits.",
+      "instructors": [
+        "Prof. Clifton Fonstad",
+        "Prof. Clifton Fonstad"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/6-772-compound-semiconductor-devices-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Chandra Astrophysics Institute",
+      "course_url": "https://ocw.mit.edu/courses/res-hs-001-chandra-astrophysics-institute/",
+      "course_number": "RES.HS-001",
+      "description": "The Chandra Astrophysics Institute (CAI), a Chandra X-ray Observatory–sponsored program run by the {{% resource_link \"973497e9-5f7b-41c1-9f3f-3d5d5861f0d0\" \"MIT Kavli Institute for Astrophysics and Space Research\" %}}, was intended for students from the Boston area from a wide range of academic backgrounds with a limited opportunity to directly experience authentic science. \n\nThe CAI was a year-long program to train for and take part in authentic astronomy projects. Participants built employable research, technology, and collaboration skills and the background knowledge necessary to understand how research science is done. Investigations of different astronomical systems were undertaken during a five-week summer session at MIT. Participants, mentored by MIT researchers and educators, then applied these skills to undertake research projects in x-ray astronomy based on observations made with the Chandra X-Ray Observatory.",
+      "summary": "The Chandra Astrophysics Institute (CAI), a Chandra X-ray Observatory–sponsored program run by the {{% resource_link \"973497e9-5f7b-41c1-9f3f-3d5d5861...",
+      "instructors": [
+        "Mark Hartman, Principal Instructor",
+        "Peter Ashton, Assistant Instructor",
+        "Shakib Ahmed, CAI Intern",
+        "Simba Kol, CAI Intern",
+        "Dr. Irene Porro",
+        "Mark Hartman, Principal Instructor",
+        "Peter Ashton, Assistant Instructor",
+        "Shakib Ahmed, CAI Intern",
+        "Simba Kol, CAI Intern",
+        "Dr. Irene Porro"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "High School",
+      "term": "Summer 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/res-hs-001-chandra-astrophysics-institute/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Receivers, Antennas, and Signals",
+      "course_url": "https://ocw.mit.edu/courses/6-661-receivers-antennas-and-signals-spring-2003/",
+      "course_number": "6.661",
+      "description": "This course explores the detection and measurement of radio and optical signals encountered in communications, astronomy, remote sensing, instrumentation, and radar. Topics covered include: statistical analysis of signal processing systems, including radiometers, spectrometers, interferometers, and digital correlation systems; matched filters and ambiguity functions; communications channel performance; measurement of random electromagnetic fields, angular filtering properties of antennas, interferometers, and aperture synthesis systems; and radiative transfer and parameter estimation.",
+      "summary": "This course explores the detection and measurement of radio and optical signals encountered in communications, astronomy, remote sensing, instrumentation, and radar.",
+      "instructors": [
+        "Prof. David Staelin",
+        "Prof. David Staelin"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/6-661-receivers-antennas-and-signals-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Seminar: Fusion and Plasma Physics",
+      "course_url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/",
+      "course_number": "22.012",
+      "description": "This course uses lectures and discussion to introduce the range of topics relevant to plasma physics and fusion engineering. An introductory discussion of the economic and ecological motivation for the development of fusion power is also presented. Contemporary magnetic confinement schemes, theoretical questions, and engineering considerations are presented by expert guest lecturers. Students enrolled in the course also tour the Plasma Science and Fusion Center experimental facilities.",
+      "summary": "This course uses lectures and discussion to introduce the range of topics relevant to plasma physics and fusion engineering.",
+      "instructors": [
+        "Prof. Kim Molvig",
+        "Prof. Kim Molvig"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Transmedia Storytelling: Modern Science Fiction",
+      "course_url": "https://ocw.mit.edu/courses/21w-763j-transmedia-storytelling-modern-science-fiction-spring-2014/",
+      "course_number": "21W.763J",
+      "description": "Transmedia narratives exist across multiple storytelling platforms, using the advantages of each to enhance the experience of the audience. No matter which medium nor how many, the heart of any successful transmedia project is a good story. In this class we will spend time on the basics of solid storytelling in speculative fiction before we move on to how to translate those elements into various media. We will then explore how different presentations in different media can complement and enhance our storytelling. While we will read scholarly articles and discuss ideas about transmedia, this is primarily a class in making speculative fiction transmedia projects. We will analyze the strengths and weaknesses of various mediums and consider how they complement each other, and how by using several different media we can give the audience a more complete, rewarding, and immersive experience.",
+      "summary": "Transmedia narratives exist across multiple storytelling platforms, using the advantages of each to enhance the experience of the audience.",
+      "instructors": [
+        "Shariann Lewitt",
+        "Shariann Lewitt"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/21w-763j-transmedia-storytelling-modern-science-fiction-spring-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Astrophysics II",
+      "course_url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2004/",
+      "course_number": "8.902",
+      "description": "This is the second course in a two-semester sequence on astrophysics. Topics include galactic dynamics, groups and clusters on galaxies, phenomenological cosmology, Newtonian cosmology, Roberston-Walker models, and galaxy formation.",
+      "summary": "This is the second course in a two-semester sequence on astrophysics.",
+      "instructors": [
+        "Prof. Paul Schechter",
+        "Prof. Paul Schechter"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "The Rise of Modern Science",
+      "course_url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/",
+      "course_number": "STS.003",
+      "description": "This subject introduces the history of science from antiquity to the present. Students consider the impact of philosophy, art, magic, social structure, and folk knowledge on the development of what has come to be called \"science\" in the Western tradition, including those fields today designated as physics, biology, chemistry, medicine, astronomy and the mind sciences. Topics include concepts of matter, nature, motion, body, heavens, and mind as these have been shaped over the course of history. Students read original works by Aristotle, Vesalius, Newton, Lavoisier, Darwin, Freud, and Einstein, among others.",
+      "summary": "This subject introduces the history of science from antiquity to the present.",
+      "instructors": [
+        "Prof. David Jones",
+        "Prof. David Kaiser",
+        "Prof. David Jones",
+        "Prof. David Kaiser"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Macromolecular Hydrodynamics",
+      "course_url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/",
+      "course_number": "2.341J",
+      "description": "The topics cover physical phenomena in polymeric liquids undergoing deformation and flow; kinematics and material functions for complex fluids; techniques of viscometry, rheometry; and linear viscoelastic measurements for polymeric fluids. Also, generalized Newtonian fluids; continuum mechnanics, frame invariance, and convected derivatives for finite strain viscoelasticity; differential and integral constitutive equations for viscoelastic fluids; analytical solutions to isothermal and non-isothermal flow problems; the roles of non-Newtonian viscosity, linear viscoelasticity, normal stresses, elastic recoil, stress relaxation in processing flows; and introduction to molecular theories for dynamics of polymeric fluids. (Extensive class project and presentation required instead of a final exam).",
+      "summary": "The topics cover physical phenomena in polymeric liquids undergoing deformation and flow; kinematics and material functions for complex fluids; techni...",
+      "instructors": [
+        "Prof. Robert C Armstrong",
+        "Prof. Gareth McKinley",
+        "Prof. Robert C Armstrong",
+        "Prof. Gareth McKinley"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2016",
+      "product_page_url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Modern Astrophysics",
+      "course_url": "https://ocw.mit.edu/courses/8-284-modern-astrophysics-spring-2006/",
+      "course_number": "8.284",
+      "description": "This course explores the applications of physics (Newtonian, statistical, and quantum mechanics) to fundamental processes that occur in celestial objects. The list of topics includes Main-sequence Stars, Collapsed Stars (White Dwarfs, Neutron Stars, and Black Holes), Pulsars, Supernovae, the Interstellar Medium, Galaxies, and as time permits, Active Galaxies, Quasars, and Cosmology. Observational data is also discussed.",
+      "summary": "This course explores the applications of physics (Newtonian, statistical, and quantum mechanics) to fundamental processes that occur in celestial objects.",
+      "instructors": [
+        "Prof. Paul Schechter",
+        "Prof. Paul Schechter"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/8-284-modern-astrophysics-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Special Topics in Literature: Milton's \"Paradise Lost\"",
+      "course_url": "https://ocw.mit.edu/courses/21l-995-special-topics-in-literature-miltons-paradise-lost-january-iap-2008/",
+      "course_number": "21L.995",
+      "description": "In this 3-unit class, we will read Milton's epic poem _Paradise Lost_. The goal of the class is for students to come away feeling comfortable with its language and argument; meeting in a small group will also allow us to talk about the key questions and issues raised by the poem. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month.",
+      "summary": "In this 3-unit class, we will read Milton's epic poem _Paradise Lost_.",
+      "instructors": [
+        "Prof. Mary Fuller",
+        "Prof. Mary Fuller"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/21l-995-special-topics-in-literature-miltons-paradise-lost-january-iap-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    },
+    {
+      "course_title": "Making Books: The Renaissance and Today",
+      "course_url": "https://ocw.mit.edu/courses/21h-343j-making-books-the-renaissance-and-today-spring-2016/",
+      "course_number": "21H.343J",
+      "description": "This course explores the impact of new technology on the recording and distribution of words and images at three different times: The invention of the printing press ca. 1450; the adaptation of electricity to communication technology in the 19th century (telegraph, telephone, phonograph); and the emergence of digital media today. Assignments include essays and online projects. Students also participate in the design and construction of a hand-set printing press.\n\nThis course is also part of the {{% resource_link \"5e988450-230e-41e5-8086-dedd586b95ef\" \"Concourse\" %}} program at MIT.",
+      "summary": "This course explores the impact of new technology on the recording and distribution of words and images at three different times: The invention of the printing press ca.",
+      "instructors": [
+        "Prof. Anne McCants",
+        "Prof. Jeffrey S. Ravel",
+        "Kenneth Stone",
+        "Prof. Anne McCants",
+        "Prof. Jeffrey S. Ravel",
+        "Kenneth Stone"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2016",
+      "product_page_url": "https://ocw.mit.edu/courses/21h-343j-making-books-the-renaissance-and-today-spring-2016/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=astronomy"
+      }
+    }
+  ]
+}

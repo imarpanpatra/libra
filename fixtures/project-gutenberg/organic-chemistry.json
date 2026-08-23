@@ -1,0 +1,69 @@
+{
+  "runId": "run_20260823103457_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "organic chemistry",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=organic%20chemistry",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:34:57.977Z",
+  "rowCount": 1,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "empty_result",
+        "severity": "error",
+        "field": null,
+        "message": "The run returned 1 rows, below the contract floor of 5.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 1,
+          "totalRows": 1,
+          "observed": "1 rows",
+          "expected": ">= 5 rows"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 1,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 0,
+        "licence": 1,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 1,
+        "url": 1,
+        "authors": 0,
+        "licence": 1,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": "The Project Gutenberg scraper is producing bad output. Fix the extraction so the checks below pass. 1) The run returns 1 rows (expected >= 5 rows). The selector that locates result items on the listing page no longer matches — re-locate the repeating item container and re-extract every field from it.",
+  "rows": [
+    {
+      "book_title": "Organic Syntheses by James Bryant Conant",
+      "book_url": "https://www.gutenberg.org/ebooks/1234",
+      "release_date": "1998-03-01T00:00:00.000Z",
+      "subjects": [
+        "Organic compounds -- Synthesis",
+        "Chemistry, Organic"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Chemistry/Biochemistry",
+        "How To ..."
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/1234",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=organic%20chemistry"
+      }
+    }
+  ]
+}

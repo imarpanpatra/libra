@@ -13,6 +13,7 @@ import type { Provenance, Resource, Rung } from '../src/model/types.ts';
 const provenance: Provenance = {
   collectorId: 'c_abc123',
   snapshotId: 'j_xyz789',
+  topic: 'fourier transform',
   sourceUrl: 'https://openstax.org/search?q=fourier',
   collectedAt: '2026-08-22T10:00:00.000Z',
   templateVersion: 'production',
@@ -234,13 +235,42 @@ describe('buildLadder', () => {
     expect(ladder.rungs.find((r) => r.rung === 'survey')?.empty).toBe(true);
   });
 
-  it('drops resources with no topic overlap instead of ranking them last', () => {
+  it('drops a resource collected for a different topic and unrelated in its text', () => {
     const ladder = buildLadder(
-      [resource({ id: 'a', rung: 'school', title: 'Baking sourdough', summary: 'Bread.' })],
+      [
+        resource({
+          id: 'a',
+          rung: 'school',
+          title: 'Baking sourdough',
+          summary: 'Bread.',
+          provenance: { ...provenance, topic: 'baking' },
+        }),
+      ],
       { topic: 'fourier transform', definitions: DEFINITIONS },
       2026,
     );
     expect(ladder.rungs.find((r) => r.rung === 'school')?.empty).toBe(true);
+  });
+
+  it('keeps a resource collected for this topic even when its text never says so', () => {
+    // The case that cost five topics four rungs each. PLOS states no summary and
+    // titles its papers in the language of the finding rather than the field, so
+    // requiring the word "genetics" in the text discarded genetics papers
+    // collected by asking for genetics.
+    const ladder = buildLadder(
+      [
+        resource({
+          id: 'a',
+          rung: 'seminal',
+          title: 'Genomic regions of current low hybridisation',
+          summary: '',
+          provenance: { ...provenance, topic: 'genetics' },
+        }),
+      ],
+      { topic: 'genetics', definitions: DEFINITIONS },
+      2026,
+    );
+    expect(ladder.rungs.find((r) => r.rung === 'seminal')?.resources).toHaveLength(1);
   });
 
   it('prefers a reuse-safe resource between otherwise equal candidates', () => {

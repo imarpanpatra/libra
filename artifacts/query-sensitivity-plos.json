@@ -1,0 +1,14 @@
+{
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topics": [
+    "fourier transform",
+    "photosynthesis"
+  ],
+  "verdict": "sensitive",
+  "overlap": 0,
+  "firstRowCount": 15,
+  "secondRowCount": 15,
+  "sharedExamples": [],
+  "summary": "0% overlap across two unrelated topics; the collector responds to its query."
+}

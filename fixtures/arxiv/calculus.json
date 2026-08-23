@@ -1,0 +1,885 @@
+{
+  "runId": "run_20260823102446_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "calculus",
+  "sourceUrl": "https://arxiv.org/search/?query=calculus&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:24:46.905Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 0.98,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.5102040816326531,
+        "authors": 0.02,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "High-corank torsion in homotopy of unitary groups via topological modular forms and higher real $K$-theories",
+      "abstract_url": "https://arxiv.org/abs/2608.19411",
+      "abstract": "Work of Toda identifies groups of metastable vector bundles on even-dimensional spheres with stable homotopy groups of certain stunted projective spectra. Using Weiss' unitary calculus, the second-named author generalized this identification to show that metastable, stably trivial vector bundles on even cell complexes can naturally be identified with stable homotopy classes of maps into a shifted stunted projective spectrum. Thus, certain classical questions about vector bundles (or homotopy of unitary groups) can be rephrased as stable computations. In this note, we show that certain generalized cohomology theories arising in chromatic and equivariant homotopy theory can be used to deduce the existence of non-trivial, stably trivial vector bundles on spheres and complex projective spaces.",
+      "authors": [
+        "Hood Chatham",
+        "Yang Hu",
+        "Morgan Opie"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19411",
+      "primary_subject": "Algebraic Topology (math.AT)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19411",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Dirac, Majorana, and Weyl Spinors in Arbitrary Dimension and Signature",
+      "abstract_url": "https://arxiv.org/abs/2608.14193",
+      "abstract": "Fermionic field types in arbitrary signature are often inferred from complex Spin representations alone, which obscures distinctions associated with real structures, disconnected spacetime reflections, and action-level bilinear constraints. We give a convention-explicit classification that treats the full real Clifford algebra and its even subalgebra separately, thereby distinguishing pinors from spinors and Pin-equivariant Majorana-type structures from structures that are only Spin-equivariant. Adjoint, complex-conjugation, and transposition intertwiners are combined with elementary and collective reflection lifts into a unified sign calculus. The resulting local Clifford classification is organised into thirty-two periodicity sectors determined by the Bott class and the total dimension modulo eight, without including theory-dependent gauge, anomaly, or global constraints. For each sector, we identify the available Dirac, Weyl, Majorana, symplectic Majorana, Majorana-Weyl, and symplectic Majorana-Weyl fields. The existence of an invariant pairing is distinguished from intertwiner compatibility, Grassmann and chiral selection rules, covariant index contraction, and Hermiticity of local bilinear operators.",
+      "authors": [
+        "Jan Hajer"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14193",
+      "primary_subject": "High Energy Physics - Theory (hep-th)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14193",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Uniform discrete Poincaré inequalities for Hybrid High-Order differential forms on polyhedral meshes",
+      "abstract_url": "https://arxiv.org/abs/2608.10713",
+      "abstract": "We introduce a Hybrid High-Order framework for differential forms on general polyhedral meshes. For each form degree $k\\in\\{0,\\ldots,n-1\\}$, the discrete space combines polynomial differential forms on mesh cells with polynomial trace unknowns on mesh faces, and the exterior derivative is reconstructed through a local Stokes formula. In three dimensions, the corresponding vector proxies recover the usual hybrid gradient, curl, and divergence reconstructions, while the differential-form setting provides a unified exterior-calculus generalisation in arbitrary space dimension. Within this framework, we prove uniform discrete Poincaré inequalities at every form degree. The canonical broken--stabilised seminorm controls the distance, in the hybrid $L^2$ norm, to the full kernel of the prescribed reconstructed exterior derivative, uniformly with respect to the mesh size and to every stability-admissible choice of the face spaces. The result holds on domains with arbitrary topology.",
+      "authors": [
+        "Silvano Pitassi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.10713",
+      "primary_subject": "Numerical Analysis (math.NA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.10713",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "The Awareness Logic of Ambiguity (ALA): Triadic Interpretive States and Their Structure-Preserving Operational Core",
+      "abstract_url": "https://arxiv.org/abs/2608.15093",
+      "abstract": "The Awareness Logic of Ambiguity (ALA) is introduced as a formal framework for preserving the structure of judgment before scalar projection. An evaluative act is represented by a triadic interpretive state with three functionally distinct roles: interpretive valuation, contextual alignment, and epistemic restraint. ALA uses a cognitive order with reversed polarity for restraint and shows that the resulting state space forms a bounded distributive lattice. It develops weakly and strictly admissible scalar projections as declared interfaces, together with a role-preserving arithmetic core and canonical permissive and conservative aggregation operators. The Non-Collapse Theorem establishes that two states that are equal after scalar projection may become distinguishable under an ALA lattice operation; hence scalar equality does not imply operational equivalence. The paper also establishes the conditional semantic minimality of the triad and treats the unit cube as the normalized real-valued realization of a more general role architecture. A high-stakes clinical scenario illustrates why evidential support, contextual alignment, and restraint toward action should remain separate until a scalar reporting or decision interface is explicitly chosen. ALA therefore provides a structure-preserving calculus for reasoning under ambiguity before projection.",
+      "authors": [
+        "Seyyed Ahmad Edalatpanah"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15093",
+      "primary_subject": "General Mathematics (math.GM)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15093",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "M-Net: Integrating Spectral Features and Physical Field Operators into Deep Learning for Medical Image Segmentation",
+      "abstract_url": "https://arxiv.org/abs/2608.12196",
+      "abstract": "Purpose: Deep learning-based medical image segmentation has achieved remarkable success, yet purely data-driven approaches often fail to exploit the rich mathematical structure inherent in medical images. We investigate whether explicit mathematical inductive biases, specifically matrix spectral analysis and vector calculus operators, can enhance segmentation beyond data-driven learning alone. Methods: We propose M-Net (Math-Augmented Network), which integrates three complementary mathematical priors into U-Net: (1) continuous spectral features derived from the condition number of centered local pixel matrices, providing a differentiable measure of texture ill-conditioning; (2) physical field operators (divergence and a discrete curl-like boundary irregularity operator) computed from image gradient fields, capturing focal intensity extrema and edge non-smoothness; and (3) a Math-Attention Gate (MAG) that adaptively fuses mathematical features with CNN-extracted deep features at skip connections. Results: Experiments on three benchmarks (LiTS, KiTS, and BraTS) show that M-Net achieves Dice scores of 78.42%, 76.15%, and 83.67%, outperforming baseline U-Net by 12.37%, 3.52%, and 5.55% on liver, kidney, and brain tumor segmentation, respectively. Ablations reveal that the condition-number feature contributes a 2.14% gain over binary invertibility features, while MAG adds 1.45% over simple concatenation. Conclusion: M-Net establishes that mathematical inductive biases provide effective complementary information for medical image segmentation. The continuous condition-number feature offers superior gradient information over discrete alternatives, and MAG preserves these priors throughout the network. This work opens avenues for integrating linear algebra and vector calculus into deep architectures for medical imaging.",
+      "authors": [
+        "Jing Zhu",
+        "Ye Wang",
+        "Fumin Wang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12196",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12196",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Identity from the Outside: A Conceptual Framework and Research Program for AI Personality Clones",
+      "abstract_url": "https://arxiv.org/abs/2608.11225",
+      "abstract": "AI \"personality clones\" force a re-examination of personal identity in operational terms. Setting aside the hard problem of consciousness, we approach identity through the indiscernibility of manifestations, as assessed by an observer over a duration. We distinguish three criteria that \"identity\" conflates: fidelity to a target person, generic human-likeness, and individuality. We propose a six-term factorization of observed identity (substrate, dispositions, memory, update dynamics, context, exogenous contingencies), with a state-space formulation. Indiscernibility is defined as one minus a judge's distinguishing advantage, and the factorization's coefficients become local sensitivities estimable by randomized ablation. The central claim is a conditional conjecture: given hypotheses about the agent's information on its own persistence and about consequences bearing on its own stakes, versionability tends to degrade long-horizon indiscernibility. An analogy with lambda-calculus, linear typing, and bisimulation clarifies what linearity does and does not establish. Between product-clone and individual we identify a third object, the delegate: a task-limited, bounded-lifespan partial clone ending in a bandwidth-limited testament. We map the empirical literature onto the three criteria, propose an experimental program, and argue that the correct long-horizon criterion is not trajectory fidelity but climate fidelity: matching the conditional distribution of a person's possible responses. The best clone is the one that diverges from the original as the original would have diverged from itself.",
+      "authors": [
+        "Luc E. Brunet"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11225",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11225",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Optimal semigroup estimates and functional calculus for the Laplacian on weighted Sobolev spaces",
+      "abstract_url": "https://arxiv.org/abs/2608.13314",
+      "abstract": "In this paper, we consider the Laplace operator on the half-space with Dirichlet and Neumann boundary conditions. These operators are studied on Sobolev spaces with power weights measuring the distance to the boundary. We prove optimal estimates for the resolvent operators and the corresponding heat semigroups. In addition, it is proved that the Dirichlet and Neumann Laplacians admit a bounded $H^\\infty$-functional calculus on Sobolev spaces with certain compatibility conditions at the boundary. We show that these compatibility conditions cannot be omitted in general. The results in this paper are a direct extension of those obtained by Lindemulder, Lorist, the author, and Veraar in [J. Funct. Anal., 289(8):110985, 2025].",
+      "authors": [
+        "Floris Roodenburg"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13314",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13314",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "A Method for Preserving Geometric Meaning in the Calculus of Variations",
+      "abstract_url": "https://arxiv.org/abs/2608.19496",
+      "abstract": "We show that the Calculus of Moving Surfaces offers distinct advantages over the Euler-Lagrange equation for optimization problems originating in Geometry. An extension of Tensor Calculus, it provides tools for analyzing invariant representations rather than specific coordinate representations of relevant quantities, which allows us to avoid the myriad of hardships associated with the use of coordinates from untenable complexity of analytical expressions to virtual impossibility of recovering the geometric interpretation of the final result. As an illustration, we solve the brachistochrone problem and give a geometric characterization for the desired curve in terms of its curvature.",
+      "authors": [
+        "Pavel Grinfeld"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19496",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19496",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Necessary conditions for deterministic and stochastic maximal regularity",
+      "abstract_url": "https://arxiv.org/abs/2608.20266",
+      "abstract": "We study the role of Banach space geometry in deterministic and stochastic maximal regularity. We first construct an example showing that the UMD assumption in Weis' characterisation of maximal $L^p$-regularity in terms of $R$-sectoriality cannot be omitted. Combining this construction with an equivalence between stochastic maximal regularity and deterministic maximal regularity on the $2$-concavification of the underlying space, we obtain an operator on a UMD Banach function space of type $2$ that has a bounded $H^\\infty$-calculus of angle zero, but fails stochastic maximal $L^p$-regularity (SMR$_p$) for every $p\\in[2,\\infty)$. Motivated by this example, we study the Banach space geometry hypothesis underlying SMR$_p$ more closely. This is an $R$-boundedness condition $(S_p)$ for stochastic convolution operators. For UMD spaces $X$ of type $2$, we show that this condition is not only sufficient, but also necessary for two canonical test operators: a diagonal multiplier on a Rademacher space and, for $q>2$, the Laplacian on $L^q(\\mathbb R^d;X)$. Finally, we prove that its interval-kernel and exponential-kernel formulations are equivalent and that, at the endpoint $p=2$, condition $(S_2)$ holds if and only if $X$ is isomorphic to a Hilbert space.",
+      "authors": [
+        "Emiel Lorist",
+        "Jan van Neerven",
+        "Mark Veraar"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20266",
+      "primary_subject": "Functional Analysis (math.FA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20266",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "The spectrum of operator extensions to free Banach Lattices",
+      "abstract_url": "https://arxiv.org/abs/2608.11437",
+      "abstract": "Every bounded linear operator $T$ on a complex Banach space $E$ is known to extend to a lattice homomorphism $\\overline{T}$ that acts on the so-called complex free Banach lattice over $E$. We show the following three results about the spectrum $\\sigma(\\overline{T})$ of $\\overline{T}$: (i) $\\sigma(\\overline{T})$ always contains the spectrum $\\sigma(T)$; this answers a recent question of de Hevia and Tradacete. (ii) It can happen that $\\sigma(T)$ is a singleton while $\\sigma(\\overline{T})$ is the entire unit circle; this shows that $\\sigma(\\overline{T})$ is not the closure of the cyclic hull of $\\sigma(T)$ in general. (iii) Finally, we give a full characterization of $\\sigma(\\overline{T})$ in terms of the spectral properties of $T$. Some of our arguments also give new results about the spectral properties of general lattice homomorphisms. As a main tool we make extensive use of the Banach lattice functional calculus for continuous positively homogeneous functions.",
+      "authors": [
+        "Jochen Glück",
+        "Phillip Krokor"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11437",
+      "primary_subject": "Functional Analysis (math.FA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11437",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Scalar Finite-Proper-Time Field Theory as Spectral Operator Calculus",
+      "abstract_url": "https://arxiv.org/abs/2608.11721",
+      "abstract": "We formulate a finite-proper-time construction for Euclidean scalar $\\lambda\\phi^4$ theory in which a retained endpoint $s_0$ is assigned to complete internal histories rather than independently to individual Schwinger segments. The theory is defined through paired open and closed spectral functions and their Fréchet/Duhamel hierarchy. Functional differentiation inserts operators along an existing proper-time history and partitions its total length, while interaction vertices sew separately complete histories. We introduce a corresponding complete-history diagrammatic calculus and derive the resulting one- and two-loop structures. We distinguish the retained endpoint from an auxiliary regulator or renormalisation-group scale and test whether its effects survive ordinary parameter matching and admissible field redefinitions. For the one-loop four-point function, fixing the renormalised mass, field normalisation, and quartic coupling leaves a finite momentum-dependent remainder. We establish a perturbative non-redundancy description of the retained endpoint against finite renormalisable-parameter redefinitions and local $S$-matrix-preserving field redefinitions at this order. The low-energy theory can be represented as an effective field theory, but its higher-derivative coefficients are not independent. This provides a concrete distinction between a retained finite proper-time scale and an arbitrary cutoff prescription.",
+      "authors": [
+        "Mustafa Bakr",
+        "Tongyu Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11721",
+      "primary_subject": "High Energy Physics - Theory (hep-th)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11721",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "An introduction to the vectorial Calculus of Variations in $\\textbf{L}^\\infty$ AND Aronsson PDE systems",
+      "abstract_url": "https://arxiv.org/abs/2608.15852",
+      "abstract": "In this expository article, which is partially based on the lecture notes of a short course delivered by the second appearing author, we introduce the subfield of the Calculus of Variations that is concerned with the study of vectorial variational problems for supremal functionals, with emphasis on the associated PDE systems arising as extremality conditions. The scalar theory has a rather short history, first arising in the work of G. Aronsson in the 1960s. The vectorial case is even more recent and first arose in work of the second appearing author in the early 2010s. The Calculus of Variations in $L^\\infty$ is an all-important field for numerous applications, but it presents serious difficulties and requires new tools, different to those required for the classical case of integral functionals and Euler-Lagrange equations.",
+      "authors": [
+        "Hussien Abugirda",
+        "Nikos Katzourakis"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15852",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15852",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Multimodal Logic Programming with Full Formulas",
+      "abstract_url": "https://arxiv.org/abs/2608.14297",
+      "abstract": "This paper presents a first-order multimodal logic programming system called MMLP. The system accepts arbitrary formulas as both programs and queries, without restricting either side to Horn clauses or a separate goal grammar. Its declarative semantics is given independently by a Hilbert system for selected D, T, I, B, 4, and 5 modal principles. Execution uses a nested proof calculus with finite grammar certificates for modal propagation. Certificate reachability is equivalent to the associated Horn closure, certificate existence is decidable, and the calculus is cut-free complete. For quantified answer computation, we give a unification algorithm based on permission sets that controls eigenparameter scope. The algorithm always terminates and fails exactly when no admissible solution exists. A successful run returns a unifier that is itself admissible and through which all admissible solutions factor. Computed answers are declaratively correct, and each declaratively correct answer is an ordinary output instance of a computed answer. In proof search, MMLP admits syntactic focalization and a fair and complete enumeration of focused answers. It represents exactly the same answer substitutions as Nguyen's pure logical KDI4s5-MPROLOG on their common fragment, while admitting a strictly larger program and query language.",
+      "authors": [
+        "Kenji Tokuo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14297",
+      "primary_subject": "Logic (math.LO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14297",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Resolution of Singularities in Positive Characteristic: Frobenius-Hasse Towers and Exceptional-History Descent",
+      "abstract_url": "https://arxiv.org/abs/2608.20066",
+      "abstract": "Let k be a perfect field of characteristic p>0. We introduce an object-level construction for canonical strong embedded resolution and principalization over k. The construction program replaces monotonicity of pointwise numerical invariants by a well-founded history of addressed comparison factors. Starting from the differential-integral saturation of a marked Rees algebra, we construct total-Hasse activity packets, filtered coefficient cubes, semilinear Frobenius-Hasse sources, and literal transform data for ordinary permissible blowups. A six-row defect calculus routes local problems to certified surface, toroidal-monomial, binomial, and additive-type procedures, after which clean centre portfolios are serialized and descended on a global nerve. The central structure is a global replacement certificate transporting successor addresses, paid quotients, typed traces, displayed parents, reopening data, and terminal truth across macroblocks. We prove that a complete state equipped with this certificate admits a strict multiset replacement in a single dependent well-founded order; hence the iteration terminates and the exhausted state reconstructs a regular strict transform having normal crossings with the ordered boundary. We further formulate an object-level realization of the certificate through rigid generation, cross-generation no-reset, complete wild-capacity control, a centre-or-typed-exit alternative, structured cofibres, displayed-parent allocation, and literal terminal truth. The program page is also available at website this https URL",
+      "authors": [
+        "Chenxiao Tian"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20066",
+      "primary_subject": "General Mathematics (math.GM)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20066",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Mixed Choice Multiparty Session Types, Precisely",
+      "abstract_url": "https://arxiv.org/abs/2608.10704",
+      "abstract": "A precise (sound and complete) subtyping relation $\\leq$ specifies that $T'$ is a subtype of $T$ if and only if a program of type $T'$ can always safely replace a program of type $T$ without compromising the safety of a larger program. This paper formulates and proves preciseness of subtyping for mixed choice multiparty session types with session delegation, creation, and interleaving. We prove soundness by developing the first general type system for a full mixed choice multiparty session $\\pi$-calculus. To prove completeness, we introduce the three-party lock, which is a minimal and general form of liveness error for handling interleaved sessions, and we establish a new proof technique based on a construction of scheduler processes which enable exhaustive detection for all failures of the subtyping relation. We then extend the preciseness results to a family of mixed choice multiparty session types. Algorithms for checking (1) subtyping and (2) safety, deadlock-freedom, and liveness of typing contexts are fully implemented and optimised to run in quadratic time with respect to the size of the state space and typing context, and have been evaluated with (mixed choice) case studies from the literature.",
+      "authors": [
+        "Jake Masters",
+        "Nobuko Yoshida"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.10704",
+      "primary_subject": "Logic in Computer Science (cs.LO)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.10704",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Automated Synthesis of Deterministic Cross-Domain Interfaces",
+      "abstract_url": "https://arxiv.org/abs/2608.09312",
+      "abstract": "Deterministic networking spans heterogeneous domains. At each boundary, two domains must agree on an assume--guarantee contract: what traffic the client may inject, and the QoS the carrier will hold for it. Composing such contracts into an end-to-end guarantee is standardized, but deriving each domain's contract is not. Today they are hand-crafted, static, and over-provisioned. The difficulty rises when traffic changes and the contract must become dynamic. We present a framework that automatically synthesizes the per-domain contract for both static and dynamic classes, along with the registration the dynamic one rests on. Two reasoning modules implemented with large language models (LLMs) drive it: an agent takes the client's traffic declaration and searches the carrier's configuration mechanisms, and a handler builds the network model from a typed disclosure of the substrate. The handler calls a network-calculus kernel for the model's hard terms, and an independent oracle---a faithful simulator, testbed, or live network---which verifies each candidate and discovers what lacks an a-priori algebraic form: when a reconfiguration is safe, and the instant to apply it. We synthesized a dynamic contract for uplink 5G fronthaul over a TDM-PON, grounded against a packet-level simulator. Across six draws from two LLM families, every synthesis produced a feasible, verified contract tight to ${\\sim}1.2\\,\\mu$s, holding a $100$-$\\mu$s deadline that reactive scheduling cannot meet, at up to $3.5$ times the bandwidth efficiency of static over-provisioning. Tasked instead with computing the worst-case delay directly, the LLMs were unsound in five of six attempts---evidence for the division of labor: LLMs construct the model, formal tools hold numeric authority. The same framework, unchanged, synthesized a static 5G--TSN bridge contract on a second substrate.",
+      "authors": [
+        "Konstantinos Christodoulopoulos",
+        "Antonis Selentis-Boulntadakis"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09312",
+      "primary_subject": "Networking and Internet Architecture (cs.NI)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09312",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Completeness for flow-preserving rewrite rules",
+      "abstract_url": "https://arxiv.org/abs/2608.13035",
+      "abstract": "Complete sets of graphical rewrite rules enable fully graphical reasoning about quantum computations and have been an area of active research for more than a decade. Many recent applications of the ZX-calculus have made use of the close correspondence between ZX-diagrams and computations in the one-way model of measurement-based quantum computation. In this model, various kinds of flow properties ensure deterministic implementability; for ZX-diagrams, these same properties allow efficient translation into quantum circuits (a problem that is known to be #P-hard in general). Therefore, flow-preserving ZX-calculus rewrite rules are of strong interest. Here, we extend the set of flow-preserving rules appearing in the literature with a few new rules and extensions of existing rules. We then show that the resulting rule set is complete for all flow-preserving translations between ZX-diagrams of appropriate form. The proof employs a manifestly flow-preserving equivalent of circuit extraction, where a diagram with gflow is transformed, using only flow-preserving rewrite rules, into a diagram with causal flow.",
+      "authors": [
+        "Miriam Backens",
+        "Simon Perdrix"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13035",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13035",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Product formulas for multivariate and matrix-variate confluent hypergeometric functions",
+      "abstract_url": "https://arxiv.org/abs/2608.19270",
+      "abstract": "In this note, we revisit one of Erdélyi's product formulas for the univariate confluent hypergeometric function ${}_{1}F_{1}$ and extend it to the multivariate confluent hypergeometric functions $\\Phi_2^{(k)}$, $\\Psi_2^{(k)}$, as well as to a certain matrix-variate confluent hypergeometric function. A useful connection related to fractional calculus is also given.",
+      "authors": [
+        "Min-Jie Luo",
+        "Shu-Ying Shen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19270",
+      "primary_subject": "Classical Analysis and ODEs (math.CA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19270",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Eigenfunction equivalence for the fractional Laplace-Beltrami operator and the classical Helmholtz equation",
+      "abstract_url": "https://arxiv.org/abs/2608.09211",
+      "abstract": "In this article we study the spectral problem related to the fractional Laplace-Beltrami equation on $(\\mathbb{R}^d,g)$ and establish its equivalence with the classical anisotropic Helmholtz equation. The proof is based on Seeley's construction of complex powers of elliptic operators and the pseudodifferential symbolic calculus. As an application, we describe the related fixed-frequency inverse scattering problem of recovering the metric from the scattering amplitude.",
+      "authors": [
+        "Saumyajit Das",
+        "Susovan Pramanik"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09211",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09211",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Stochastic Jacobi fields along discontinuous martingales on Riemannian submanifolds",
+      "abstract_url": "https://arxiv.org/abs/2608.15379",
+      "abstract": "In this article, we consider discontinuous martingales on tangent bundles over submanifolds of Euclidean space. First, we introduce a connection rule on tangent bundles and establish the Itô calculus for discontinuous semimartingales on tangent bundles. Then we focus on harmonic maps with respect to non-local Dirichlet forms and show that the derivative of harmonic maps along infinitesimal symmetries induces discontinuous martingales on tangent bundles. This process may be viewed as a stochastic Jacobi field along the image martingale. We also introduce the stochastic parallel transport of tangent vectors along càdlàg semimartingales on Riemannian submanifolds with projected jumps. Using the parallel transport, we obtain the mean-value property for the differential of harmonic maps involving a jump part expressed through the second fundamental form. We also obtain a derivative formula for harmonic maps for isotropic Lévy processes with a Brownian component on compact Riemannian manifolds.",
+      "authors": [
+        "Fumiya Okazaki"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15379",
+      "primary_subject": "Probability (math.PR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15379",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Translations between interior preorder structures and coherent neighbourhood systems for intuitionist modal logic",
+      "abstract_url": "https://arxiv.org/abs/2608.18947",
+      "abstract": "On this article we provide a relation between two inherently different semantic structures for intuitionistic modal logic. We start by recalling the Heyting Algebras, then defining the language and the axioms for the iS4h intuitionistic calculus. We then proceed to analyse two structures discussed on [4] and their relation. Finally, we discuss about a structure defined on [3, Chapter 6], establishing properties in order for it to be sound with iS4h, and finally conclude that it is semantically equivalent to the other two structures defined by [4].",
+      "authors": [
+        "Aliel Minatti Andrade",
+        "Rogério Augusto dos Santos Fajardo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18947",
+      "primary_subject": "Logic (math.LO)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18947",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Pathways to Quantum Science for High-School and Incoming College Students",
+      "abstract_url": "https://arxiv.org/abs/2608.12437",
+      "abstract": "The convergence of AI and quantum computing requires a new approach to cybersecurity. Credible experts estimate that by 2030 a cryptographically relevant quantum computer will be capable of breaking the encryption that underpins all of our digital communication. One of the most disruptive technology in history is coming and it's expected to change everything. In this context academic institutions will contribute to their states' future economic prosperity by leveraging their strengths and resources, particularly talent development, in key and emerging areas prioritized across the state. We report on current efforts to develop a Pathways Plus to Quantum Information Science (QIS) degree, a set of dual credit courses for high-school (HS) students and incoming college students pursuing a minor or specialization in Quantum Computing (QC). As of today, in the US, quantum topics appear on the HS curriculum standards in just two states: OH (Computing) and TX (Physics). Reaching out to HS and even middle school students (and their teachers) presents obvious long-term benefits in terms of workforce development for the quantum industrial ecosystem. Standing in the way of successful, widespread introduction of QC and QIS topics in HS and middle school are three distinct obstacles: (a) lack of materials at the right level for students and instructors, (b) funding and support for professional development for teachers, and (c) lack of state standards. In this paper we address all three aspects with a special focus on the benefits of quantum virtual labs and ZX calculus in the classroom.",
+      "authors": [
+        "Dan-Adrian German",
+        "Rebekah Randall",
+        "Charles Pope",
+        "Michele Roberts",
+        "John Phillips"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12437",
+      "primary_subject": "Physics Education (physics.ed-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12437",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Quotients-comprehensions duality in relational doctrines",
+      "abstract_url": "https://arxiv.org/abs/2608.15199",
+      "abstract": "We establish a duality between quotients and comprehensions in relational doctrines, a class of indexed posets modelling (a minimal fragment of) the calculus of relations. We show that every relational doctrine determines an ``opposite\" relational doctrine and that one has quotients if and only if the other has comprehensions. This duality extends to the 2-categorical level, yielding a 2-dual isomorphism between the 2-categories of relational doctrines with quotients and that with comprehensions, allowing to derive results on relational doctrines with comprehensions from their dual counterparts for quotients, and viceversa. We also study the interaction between quotients and comprehensions and their relative completions, giving sufficient conditions for the induced 2-monads to be composable, \\ie sufficient conditions ensuring that applying both the completions, the second one preserves the properties added by the first one.",
+      "authors": [
+        "Francesco Dagnino",
+        "Fabio Pasquali"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15199",
+      "primary_subject": "Category Theory (math.CT)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15199",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Rethinking Quantum Circuits",
+      "abstract_url": "https://arxiv.org/abs/2608.19370",
+      "abstract": "These notes develop four interconnected ways of reading a quantum circuit. A circuit for us begins as an operational composition of gates; then, it becomes a diagram whose local equalities may be used as calculations; next, it becomes a protected process once errors, syndromes, and logical degrees of freedom are separated; and finally, it becomes geometric when its connectivity, topology, and boundary data are treated as physical design parameters. The development begins at the level of bits and qubits before appealing to Deutsch's and Grover's algorithms as basic examples of quantum circuits. With the basics in hand, we interpret quantum circuits diagramatically, leading us to compact closed string diagrams and the ZX-calculus. After that, we consider how to correct quantum circuits by introducing the Knill--Laflamme condition, homological surface codes, and related concepts with a view towards thinking of these as operations on diagrams. The lectures eventually arrive at the properties of hyperbolic quantum codes and the prospect of physical superconducting circuits emulating the negatively-curved lattices needed to support those codes. These mathematical ideas and physical experiments, taken together, represent one way to impart a geometric layer onto quantum circuits. By the very end, we bring the ideas nearly full circle by assessing the extent to which these device physics experiments operationalize the basic ZX diagrams encountered much earlier in the story. While the later material reports on original research, and while the discussion becomes increasingly mathematical as the sections progress, no prior knowledge of quantum information, quantum computing, or quantum error correction is actually assumed.",
+      "authors": [
+        "Steven Rayan"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19370",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19370",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "An Extended Tutorial and Vocabulary for Relational Language Design in an Era of AI-Assisted Query Generation",
+      "abstract_url": "https://arxiv.org/abs/2608.12272",
+      "abstract": "Relational query languages have been studied and used for more than 50 years, with SQL dominant in practice. Today, queries are increasingly generated by machines and read by humans. At the same time, the landscape also includes dataframe, pipeline, logical, functional, graph, and relational programming notations. These developments invite two related questions beyond expressive power: which relational structures do languages make explicit, and how well can notation support users in reading and revising queries? This 3-hour tutorial extends an earlier SIGMOD'26 tutorial in three directions: recursive and path queries (connecting relational and graph query languages), nested relational data, and relational languages for problems beyond PTIME. Rather than beginning from formal definitions, we start from example queries and compare how different languages express the same intent. To compare recurring structure across notations, we use Abstract Relational Calculus (ARC) and Relational Diagrams as reference representations. From these examples, we develop a vocabulary for relational language design, including information need, query mapping, relational pattern structure, relational pattern denotation, and semantic conventions. Participants will leave with a framework for comparing existing and future relational languages, a precise vocabulary for articulating design trade-offs, and a concrete set of examples connecting classical database languages with alternative proposals.",
+      "authors": [
+        "Wolfgang Gatterbauer"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12272",
+      "primary_subject": "Databases (cs.DB)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12272",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Minimality of the Pure Qubit ZX Calculus",
+      "abstract_url": "https://arxiv.org/abs/2608.14872",
+      "abstract": "The ZX calculus is a graphical language for reasoning about quantum processes. In this paper, we develop a minimal pure-qubit ZX calculus based on the work of Vilmart [ arXiv:1812.09114 ], Backens, Perdrix, and Wang [ arXiv:1709.08903 ], and Stoltz [ arXiv:2606.12383 ]. This resolves a problem that has remained open for nearly a decade, since completeness was first proved. Specifically, we show that $(I_r)$ is derivable and establish the necessity of $(B)$ and $(I_g)$, yielding two complete and minimal rulesets.",
+      "authors": [
+        "Harry K. Stoltz",
+        "Renaud Vilmart"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14872",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14872",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "The Hodge conjecture for Fermat fourfolds of odd degree at most 199",
+      "abstract_url": "https://arxiv.org/abs/2608.18134",
+      "abstract": "Let $X^4_m=\\{x_0^m+\\dots+x_5^m=0\\}\\subset\\mathbb{P}^5$ be the Fermat fourfold of degree $m$. We give a computer-assisted proof of the Hodge conjecture for $X^4_m$ for every odd $m\\le 199$: three geometric closure criteria combined with an exhaustive machine census of the Hodge $(2,2)$-orbits, with a completeness proof and re-verifiable certificates. Criteria: (1) if the character multiset splits into two zero-sum triples, the rational Hodge block is transported from a $(1,1)$-substructure of a product of Fermat curves, hence algebraic; (2) algebraicity follows for characters that, after adjoining two vanishing pairs, decompose into an Aoki standard sextuple and a grade-$2$ Hodge quadruple; (3) the exceptional class at $m=33$ has a quasi-decomposable lift to level $66$, whose algebraicity descends along $X^4_{66}\\to X^4_{33}$. The census covers the $89$ levels $21\\le m\\le 199$, $m\\ne 23$, classifies all $78{,}299$ Galois-orbit representatives, and isolates thirteen orbits beyond decomposability, quasi-decomposability and Aoki's standard cycles: six close by the $*$-split criterion, seven by the two-pair and level-lifted closures, leaving none. Every orbit carries a machine-checked witness (negative screenings for the terminal ones), and the census is reproduced by an algorithmically independent implementation and brute force through $m=143$. Seven of the thirteen are gap classes outside Aoki's lattice calculus, new to the author's knowledge; for the other six, algebraicity is also derivable from that calculus, the explicit presentations being the new content. An exact Jacobi-sum computation at $p=67$ shows no cycle defined over $\\mathbb{Q}(\\zeta_{33})$ projects nontrivially onto the exceptional $m=33$ block; more generally, over any finite extension of $\\mathbb{Q}(\\zeta_{33})$ carrying a certifying cycle, every residue degree above $67$ is divisible by $6$.",
+      "authors": [
+        "Rifat Jumagulov"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18134",
+      "primary_subject": "Algebraic Geometry (math.AG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18134",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Henstock--Kurzweil Path Integral in Financial Mathematics: A Machine-Verified Pricing of European and Barrier Options",
+      "abstract_url": "https://arxiv.org/abs/2608.19223",
+      "abstract": "We apply the Henstock--Kurzweil (HK) gauge integral to the Black--Scholes model of option pricing and obtain the European call price directly from a Gaussian cylindrical kernel, without stochastic calculus. Under the risk- neutral measure, the log-price is a Brownian motion with drift nu = r - sigma^2/2. Its transition density is the Gaussian kernel G_t(x,y) = (2 pi sigma^2 t)^{-1/2} exp( - (y - x - nu t)^2 / (2 sigma^2 t) ). We give a machine-checked formalization in Lean 4 / Mathlib of the following: the Chapman--Kolmogorov (semigroup) property, the fact that G_t is a probability density, strong continuity of the pricing operator, the closed-form price C = S_0 N(d_1) - K e^{-rT} N(d_2) with the standard normal CDF N, and the exactness of the drift--diffusion Chernoff splitting at every level. The entire proof is \"sorry\"-free and depends only on propext, this http URL , and this http URL . Digital and barrier options are treated as further examples, illustrating the universality of the method, and we show that the construction is compatible with the classical Ito calculus in the continuum limit.",
+      "authors": [
+        "Alexander S. Ushakov",
+        "Yury N. Berdinsky"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19223",
+      "primary_subject": "Pricing of Securities (q-fin.PR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19223",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Directional Subdifferentials of the Value Function in Asplund Spaces",
+      "abstract_url": "https://arxiv.org/abs/2608.20241",
+      "abstract": "Directional subdifferentials of the value function provide a quantitative measure of optimal value response to perturbations. While existing results are largely limited to finite-dimensional settings, this paper develops a comprehensive variational framework in Asplund spaces. We establish essential directional calculus rules, extending directional nonsmooth analysis to infinite dimensions. To address the lack of compactness of bounded sets in infinite-dimensional spaces, we introduce a new directional condition, under which we derive upper estimates for directional limiting and singular subdifferentials of the value function. These results provide a refined analytical foundation for sensitivity analysis in infinite-dimensional hierarchical systems.",
+      "authors": [
+        "Weihao Mao",
+        "Jane J. Ye"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20241",
+      "primary_subject": "Optimization and Control (math.OC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20241",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Spectral Gaps of Hit-and-Run and Coordinate Hit-and-Run",
+      "abstract_url": "https://arxiv.org/abs/2608.16878",
+      "abstract": "For any convex body $\\mathcal{K}\\subset\\mathbb{R}^{n}$ containing a unit ball, the spectral gap of Hit-and-Run is $\\Omega(1/(n^2 C_{\\mathsf{PI}}))$, where $C_{\\mathsf{PI}}$ is the Poincaré constant of the uniform distribution $\\pi$ over $\\mathcal{K}$. This implies that Hit-and-Run converges to a distribution within $\\chi^2$-divergence $\\varepsilon$ of the uniform distribution $\\pi$ in $O(n^2 C_{\\mathsf{PI}}\\log(M/\\varepsilon))$ steps from any starting distribution $\\pi_0$ with $M=\\chi^2(\\pi_{0}\\,\\|\\,\\pi)$, thus refining the known bound of $O(n^2 R^2 \\log(M/\\varepsilon))$ by Lovász and Vempala (2004) in terms of the outer radius $R$; for nearly isotropic bodies, together with progress on the KLS conjecture, the complexity is $O(n^2\\log n\\log(M/\\varepsilon))$, improving the dimension dependence from cubic to nearly quadratic while maintaining logarithmic dependence on the initial distance. It was an open problem to connect the convergence of Hit-and-Run to Poincaré/KLS constants as was done for the Ball walk by Kannan, Lovász and Simonovits (1997). Unlike Hit-and-Run, the Ball walk has an unavoidable linear dependence on (a stronger notion) of the initial warmness. We directly bound the spectral gap of the Hit-and-Run Markov chain by connecting it to functional isoperimetric constants, inspired by the recent analysis of In-and-Out. Rewriting the spectral gap in terms of dual certificates leads to the Babuška--Aziz constant studied in the analysis of PDEs; it is asymptotically bounded by the improved Poincaré constant, which we show can be bounded in terms of the usual Poincaré constant. The proof is based on duality and calculus, unlike known proofs of convergence for Hit-and-Run which are based on bounding the conductance. The same technique can be applied to Coordinate Hit-and-Run, resulting in a much improved mixing time of $O(n^3C_{\\mathsf{PI}}\\log(M/\\varepsilon))$.",
+      "authors": [
+        "Yunbum Kook",
+        "Santosh S. Vempala"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.16878",
+      "primary_subject": "Data Structures and Algorithms (cs.DS)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.16878",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Higher-order variation and pathwise Ito calculus on manifolds",
+      "abstract_url": "https://arxiv.org/abs/2608.12225",
+      "abstract": "We develop an intrinsic calculus for smooth functions of paths of arbitrarily low regularity on smooth manifolds and define pathwise integrals for exact differential forms along such paths. The regularity of paths is defined in terms of $p$-th order variation along a sequence of partitions, for arbitrary integer $p$. We define the $p$-th variation tensor of a path along a sequence of partitions as a local symmetric tensor measure along the path, and derive a change of variable formula for smooth functions of paths with finite $p$-th variation. For $p=2$, our results extend H. Föllmer's pathwise Itô calculus to manifold-valued paths. Our construction only requires an affine connection on the manifold and may be viewed as a higher-order analogue of L. Schwartz's second-order differential geometry. The connection provides a splitting of higher-order tangent vectors into symmetric tensor components and leads to a geometric transfer principle: the change-of-variable formula defines an intrinsic, connection-independent functional of the reduced $p$-jet of the test function, whose canonical highest-order component is determined by the $p$-th variation tensor. Although our results are purely geometric, they apply to manifold-valued stochastic processes with highly irregular paths and yield a higher-order Itô-type calculus for such processes. We illustrate this calculus for exponential lifts of fractional Brownian motions to Riemannian manifolds and Lie groups.",
+      "authors": [
+        "Rama Cont"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12225",
+      "primary_subject": "Probability (math.PR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12225",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Completeness and incompleteness of basic matching logic",
+      "abstract_url": "https://arxiv.org/abs/2608.13306",
+      "abstract": "Basic matching logic is matching logic without definedness. Symbols are interpreted as set-valued operations, element variables denote singletons and are bound by $\\exists$, and no connective uniformly internalizes totality. For basic matching logic without fixpoints over an arbitrary one-sorted finitary signature, we prove \\emph{global completeness} ($\\Gamma\\vDash\\varphi$ iff $\\Gamma\\vdash\\varphi$, for arbitrary, possibly infinite $\\Gamma$) and, as a corollary, conservativity of the definedness extension. The proof localizes $\\Gamma$ to a theory $\\Delta_\\Gamma$ and reduces semantic consequence and derivability to the same local relation: $\\Gamma\\vDash\\varphi$ iff $\\Delta_\\Gamma\\vDash_\\text{loc}\\varphi$ iff $\\Gamma\\vdash\\varphi$. A double-cover construction establishes the semantic equivalence. Least fixpoints destroy effective axiomatizability. Over a signature with one unary and two binary symbols and no constants, validity is not recursively enumerable; hence no sound calculus with a recursively enumerable proof relation is even weakly complete, already for the empty theory and without definedness. The positive result is also sharp in the number of sorts. Global completeness fails with three sorts for a satisfiable $\\Gamma$. Thus the completeness conjecture holds for one sort and fails in general. The negative results arise from sort flow, fixpoint effectivity, and, for hybrid logic, an obstruction to every well-founded calculus whose leaves are hypotheses or valid patterns and whose rules respect localization. This yields a matching-logic-independent dichotomy: the language with state variables bound by $\\exists$ and $\\forall$ over modalities of arbitrary arity is globally complete without nominals, while no calculus in that well-founded class is globally complete once nominals are added.",
+      "authors": [
+        "Xiaohong Chen",
+        "Grigore Rosu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13306",
+      "primary_subject": "Logic in Computer Science (cs.LO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13306",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "A Chain- and Diagram-Level Semantics for Morphological Calculus Refinement, monodromy, and bivector orbit decompositions",
+      "abstract_url": "https://arxiv.org/abs/2608.11325",
+      "abstract": "Morphological calculus represents decompositions of geometric objects by polynomial-like expressions in a symbol for the real line. Sommen's examples reveal two basic difficulties: a single space may admit several such expressions, and scalar addition and multiplication suppress the incidence and attachment maps needed to reconstruct the space. We formulate a finite semantics in terms of script chain complexes. The cell-count polynomial satisfies \\[ \\mathcal M_S(t)=\\mathcal P_{S,\\Bbbk}(t)+(1+t)\\mathcal B_{S,\\Bbbk}(t), \\] where \\(\\mathcal P\\) is the Poincaré polynomial and \\(\\mathcal B\\) records boundary ranks. Over \\(\\mathbb Z\\), Smith labels distinguish unit pairs---which model refinement overhead in the explicit subdivisions treated here---from non-unit pairs carrying torsion. We separate Cartesian products from bundles, derive the exact monodromy defect for mapping tori, and replace scalar gluing by a finite bar construction for diagrams of script complexes. Mapping cones, joins, and double mapping cylinders appear as reduced models of this diagrammatic semantics. We apply this construction to the bivector discrepancies left open in Sommen's calculations, using finite CW models after unit-sphere normalization. In dimension four, Hodge decomposition identifies the unit bivector sphere with \\(S^2*S^2\\); the angular excess in Sommen's calculation is the contractible relative complex produced by inserting the rank-two midpoint. In dimension five, the \\(SO(5)\\)-action on \\(S(\\Lambda^2\\mathbb R^5)=S^9\\) has principal orbit \\(SO(5)/T^2\\) and singular orbits \\(\\widetilde G_2(\\mathbb R^5)\\) and \\(\\mathbb{CP}^3\\). For standard Bruhat cell structures, the reduced double-mapping-cylinder inventory differs from the sphere homology by seven unit-labelled pairs.",
+      "authors": [
+        "Baruch Schneider",
+        "Diana Schneiderová",
+        "Yifan Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11325",
+      "primary_subject": "Algebraic Geometry (math.AG)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11325",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Existence of homeomorphic minimizers via mappings of finite distortion in compressible magnetoelasticity",
+      "abstract_url": "https://arxiv.org/abs/2608.13323",
+      "abstract": "We establish the existence of an energy minimizer for a variational model of compressible magnetoelastic solids. The analysis is carried out in a new admissible class of deformations consisting of mappings of finite distortion, which extends previously available existence frameworks. A key ingredient is a compactness result under the critical integrability assumption on the outer distortion coefficient, which significantly weakens the regularity requirements imposed in earlier works. To obtain this result, we prove a diameter estimate for finite-distortion mappings satisfying the Ciarlet-Nečas condition and derive an open mapping theorem under the optimal integrability assumption, that is, the outer distortion is in $L^{n-1}$. This provides a partial positive result in the direction of the Iwaniec-Šverák conjecture and implies that admissible deformations are homeomorphisms. These topological and compactness properties allow us to apply the direct method of the calculus of variations and establish the existence of minimizers for compressible magnetoelastic solids within the admissible class of deformations consisting of mappings of finite distortions.",
+      "authors": [
+        "Shilpa Dutta",
+        "Anja Schlömerkemper"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13323",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13323",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Quantum Information Flow under String-Diagram Rewriting",
+      "abstract_url": "https://arxiv.org/abs/2608.09823",
+      "abstract": "We revisit the notion of ``quantum information flow'' introduced in Bob Coecke's early work and seek to give it an explicit string-diagrammatic formalization. Given a semantics preserving string-diagram rewriting sequence, we first distinguish apparent through-paths, which depend on the current graphical presentation, from genuine through paths, which can be compatibly inherited through successive rewrites to a terminal decoupled bare wire factor. We then formally define a ``Coecke flow line'' in terms of this compatible inheritance relation. In particular, we use the ZX calculus, i.e., the ZX string diagram rewriting system, to illustrate the resulting formalism. In the physical setting of quantum protocols, a Coecke flow can be interpreted as a constrained, quasi-local, line-like presentation of a target bare wire morphism factor within the protocol string diagram.",
+      "authors": [
+        "Yi-Yu Lin",
+        "Chen-Ye Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09823",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09823",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Local null controllability of a quasi-linear system and related numerical experiments",
+      "abstract_url": "https://arxiv.org/abs/2608.19023",
+      "abstract": "This paper concerns the null control of quasi-linear parabolic systems where the diffusion coefficient depends on the gradient of the state variable. In our main theoretical result, with some assumptions on the regularity and growth of the diffusion coefficient and regular initial data, we prove that local null controllability holds. To this purpose, we consider the null controllability problem for the linearized system, we deduce new estimates on the control and the state and, then, we apply a Local Inversion Theorem. We also formulate an iterative algorithm of the quasi-Newton kind for the computation of a null control and an associated state. We apply this method to some numerical approximations of the problem and illustrate the results with several experiments.",
+      "authors": [
+        "Enrique Fernández-Cara",
+        "Juan Límaco",
+        "Yuri Thamsten",
+        "Denilson Menezes"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19023",
+      "primary_subject": "Optimization and Control (math.OC)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19023",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Intensional Anaphora",
+      "abstract_url": "https://arxiv.org/abs/2608.12598",
+      "abstract": "Intensional operators are often treated as quantifiers over possible worlds, parallel to the treatment of determiners as quantifiers over individuals. Yet individuals introduced in intensional contexts cannot serve as antecedents to later pronouns as easily as those introduced in merely quantificational contexts. For instance, \"Everyone is eating a cheeseburger\" may be followed by \"They are large\", where \"they\" refers to the cheeseburgers being eaten. However, as Stone (1999) points out, the similar \"Andrea might be eating a cheeseburger\" does not support later anaphoric references such as \"It is large\" or \"They are large\". Stone (1999), Stone and Hardt (1999), and Brasoveanu (2010) address this by requiring a pronoun's value (its referents) to exist in the world of evaluation, ruling out anaphora from non-veridical intensional contexts. We show, however, both cases where such anaphora is disallowed even when the pronoun's referents clearly exist and cases where it is allowed even though they might not exist. We argue that intensional anaphora is best captured using a description-based rather than value-based account. A pronoun presupposes that its corresponding antecedent description is instantiated in each world of the context set. Thus, there must be a cheeseburger being eaten by Andrea in every candidate world for \"It is large\" to be felicitous after \"Andrea might be eating a cheeseburger\". We implement our proposal via a new logic, building on Keshet (2018) and Abney and Keshet (2022), called Plural Intensional Presuppositional predicate calculus (PIP). Each PIP formula translates directly into standard first-order predicate calculus with set abstraction, providing a classical foundation for this work.",
+      "authors": [
+        "Ezra Keshet",
+        "Steven Abney"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12598",
+      "primary_subject": "Computation and Language (cs.CL)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12598",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "A finite-order characterization of entrywise positivity preservers",
+      "abstract_url": "https://arxiv.org/abs/2608.15904",
+      "abstract": "Let $I=(0,\\rho)$, where $0<\\rho\\leq\\infty$, and let $\\mathbb{P}_n(I)$ denote the cone of real positive semidefinite $n\\times n$ matrices whose entries belong to $I$. A longstanding problem in matrix theory is to characterize the functions $f: I \\to \\mathbb{R}$ for which the entrywise calculus $f[A] = (f(a_{ij}))$ preserves positive semidefiniteness for all $A = (a_{ij}) \\in \\mathbb{P}_n(I)$. We provide an explicit function-theoretic characterization of such preservers via the Euler--Hankel matrix associated to $f$. We begin by providing the characterization for functions $f \\in C^{2n-2}(I)$. Writing $\\mathcal{E} =x\\frac{d}{dx}$ and denoting the Euler--Hankel matrix by $$ \\mathcal{H}_n(f;x)=\\bigl[\\mathcal{E}^{i+j}f(x)\\bigr]_{i,j=0}^{n-1}, $$ we prove that $f[-]$ preserves positivity on $\\mathbb{P}_n(I)$ if and only if $f^{(k)}(x) \\geq0$ for $0\\leq k\\leq n-1$ and $\\mathcal{H}_n(f;x)\\succeq 0$ for every $x\\in I$. The proof combines Karlin's finite-order criterion for additive Hankel kernels with an extension principle of Khare and Tao. We then show how the smoothness hypothesis can be entirely removed to obtain the same characterization for general functions, where the above conditions are interpreted as inequalities between distributions. We conclude by showing how our results recover the smooth form of Vasudeva's characterization in dimension two, the FitzGerald--Horn critical exponent for power functions, and the characterization of Belton--Guillot--Khare--Putinar of polynomial preservers of degree at most $n$ on $\\mathbb{P}_n(I)$. Finally, we extend the Khare--Tao characterization of sums of real powers preserving rank $1$ positive semidefinite matrices to sums of real powers that preserve the full cone $\\mathbb{P}_n(I)$.",
+      "authors": [
+        "Ludovick Bouthat",
+        "Dominique Guillot"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15904",
+      "primary_subject": "Classical Analysis and ODEs (math.CA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15904",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Commutator estimates for functions of noncommuting self-adjoint operators",
+      "abstract_url": "https://arxiv.org/abs/2608.16731",
+      "abstract": "We study properties of the calculus $\\varphi\\mapsto\\varphi(A,B)$ for self-adjoint operators with commutator $[A,B]$ in the Schaten--von Neumann class $\\boldsymbol{S}_p$. It turns out that this calculus defined on the Besov class $B_{\\infty,1}^1({\\Bbb R}^2)$ in the case $p\\le2$ admits a commutator Lipschitz estimate and is multiplicative modulo $\\boldsymbol{S}_p$. On the other hand in the case $p>2$ there is no commutator Lipschitz estimate. There is no commutator Lipschitz estimate in the operator norm as well.",
+      "authors": [
+        "Vladimir Peller"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.16731",
+      "primary_subject": "Functional Analysis (math.FA)",
+      "product_page_url": "https://arxiv.org/abs/2608.16731",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Diffusion Models in Finance: A Survey",
+      "abstract_url": "https://arxiv.org/abs/2608.12583",
+      "abstract": "Diffusion generative models have rapidly emerged as powerful tools for modeling complex financial data. Their appeal is both structural and practical: they offer stable likelihood-based training, strong mode coverage, flexible conditioning, and a stochastic-differential-equation formulation that aligns naturally with the Itô calculus and stochastic control frameworks widely used in finance. This survey reviews the growing literature on diffusion-family generative models for financial applications. We organize prior work primarily by financial data type, covering time series, limit order books, tabular data, and other structured financial objects, while discussing the modeling goals and application contexts that arise within each category. To the best of our knowledge, this is the first survey dedicated specifically to diffusion-family models for financial data. For more detailed information, we have open-sourced a repository this https URL .",
+      "authors": [
+        "Zhuohan Wang",
+        "Carmine Ventre"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12583",
+      "primary_subject": "Computational Finance (q-fin.CP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12583",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "On the First Hitting Time Problems for Diffusion Processes: Local Time-Space Approach",
+      "abstract_url": "https://arxiv.org/abs/2608.13732",
+      "abstract": "Using the local time-space calculus of Peskir (2005) and the method developed in Mijatovic (2010), we derive a new integral representation for the distribution of the first-passage time (FPT) of a diffusion process through a time-dependent barrier. We present a complete three-step numerical algorithm: first, the problem is reduced to a Volterra-type integral equation; second, its kernel is approximated by a Markov chain; finally, the resulting equation is solved using a quadrature method. The method is implemented for several representative examples, and its convergence properties are established. An extension to double barrier problems is carried out.",
+      "authors": [
+        "Jerome Detemple",
+        "Yerkin Kitapbayev",
+        "Danila Shabalin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13732",
+      "primary_subject": "Probability (math.PR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13732",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Real Classical Shadows with Noise",
+      "abstract_url": "https://arxiv.org/abs/2608.18935",
+      "abstract": "The real classical shadows protocol of West et al. replaces the unitary (Clifford) ensemble of the Huang--Kueng--Preskill scheme by the orthogonal (real Clifford) ensemble, and for symmetric observables achieves strictly smaller estimator variances: a factor approaching two for global evolution and an exponential factor $(3/2)^k$ for $k$-local real Pauli observables. Real hardware, however, never implements the ideal evolution. Building on the noisy classical shadows framework of Koh and Grewal, we give a complete theory of the real classical shadows protocol in the presence of a known completely positive trace-preserving noise channel acting after the orthogonal evolution. We derive the noisy global and local orthogonal shadow channels from first principles using the Weingarten calculus of the orthogonal group, prove that each is a depolarizing channel acting on the symmetric (respectively locally symmetric) component of its input, and derive from it the exact single-shot variance in closed form, together with the associated shadow seminorm, two-sided bounds on it, and the resulting sample-complexity guarantees. We prove that the noiseless sample-complexity advantages survive intact under noise. Because the variances are exact rather than bounded, the ratio is controlled by a single dimensionless parameter, which gives a closed-form criterion for when the factor of two is attainable: both the second-moment and the variance ratio reach it exactly when the observable's norm profile grows, and the noise enters that limit only through a factor lying within $2/(d+2)$ of two, so the advantage is uniform in the noise. For rank-one targets it is provably unattainable, saturating strictly below two. The local real-Pauli advantage remains $(3/2)^k$. We treat complex measurement bases through a reality parameter and a transposed-noise scalar, recovering unitary shadows in the appropriate limit.",
+      "authors": [
+        "Atharva Hingane",
+        "Dax Enshan Koh"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18935",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18935",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "A Deterministic Proof of the Slicing Theorem",
+      "abstract_url": "https://arxiv.org/abs/2608.14342",
+      "abstract": "We give a deterministic proof of Bourgain's slicing theorem. The proof uses neither stochastic localization nor stochastic calculus, does not rely on Guan's covariance bound, and avoids $M$-ellipsoids, Pisier's regularization machinery, and complex interpolation. Instead, the argument is based on a deterministic one-parameter quadratic perturbation of the measure, a covariance-survival principle, and a geometric analysis of $L_p$-centroid bodies.",
+      "authors": [
+        "Silouanos Brazitikos"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14342",
+      "primary_subject": "Functional Analysis (math.FA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14342",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Complex Hadamard Matrices - Quantum Symmetries, Equivalence and Non-Local Games",
+      "abstract_url": "https://arxiv.org/abs/2608.14858",
+      "abstract": "We consider quantum group generalizations of the action of monomial matrices on complex Hadamard matrices. This gives rise to various notions of quantum symmetries and quantum equivalences of Hadamard matrices. We show that if one acts by a certain largest monomial quantum group, then all Hadamard matrices of a given size become quantum equivalent. Taking a more restrictive quantization leads to a notion of $s$-quantum equivalence. We exhibit examples of Butson matrices of the same size and order that are not $s$-quantum equivalent for any choice of $s$. We also show that $s$-quantum equivalence is operationally modeled by a synchronous non-local ``Hadamard equivalence'' game. Our methods are largely graphical calculus based, using categories generated by complementary spiders. We use these same tools to study quantum affine equivalence of quantum groups, and prove that all finite quantum groups of the same size are quantum affinely equivalent. We also provide a short graphical proof of a result of Kasprzak--Sołtan--Woronowicz asserting that quantum symmetries of finite quantum groups must be classical.",
+      "authors": [
+        "Michael Brannan",
+        "Daniel Gromada",
+        "Roberto Hernández Palomares",
+        "Nicholas Priebe"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14858",
+      "primary_subject": "Quantum Algebra (math.QA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14858",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Conformally Einstein anti-self-dual spaces and their generalisations",
+      "abstract_url": "https://arxiv.org/abs/2608.17847",
+      "abstract": "We study the existence of Einstein scales and compatible metrics in Grassmannian geometry. As a special case, this includes the conformal-to-Einstein problem for anti-self-dual (ASD) conformal structures. In the ASD setting, given a genericity condition algebraic in the Weyl curvature, we obtain necessary and sufficient conditions for the existence of a local Einstein scale that refine those previously appearing in the literature. We also prove that in Riemannian signature, a non-Ricci-flat ASD-Kähler metric is locally conformally Einstein if and only if it has a holomorphic Killing vector field with anti-self-dual derivative proportional to the Ricci spinor. Next, we consider some generalisations of the ASD conformal-to-Einstein problem for $(2n,2)$-Grassmannian structures. When $n > 1$, given an analogous genericity condition, we obtain necessary and sufficient conditions for the existence of a local Einstein scale. Using tractor calculus, we obtain algebraic obstructions to the existence of compatible metrics and show that the unique submaximally symmetric model of the geometry has the submaximal number of linearly independent compatible metrics.",
+      "authors": [
+        "Timothy Moy"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17847",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17847",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "A global variational calculus on Fréchet manifolds and the Lagrangian structure of the Einstein evolution equations",
+      "abstract_url": "https://arxiv.org/abs/2608.08987",
+      "abstract": "We develop a variational calculus for curves on Fréchet manifolds and apply it to the Lagrangian formulation of the Einstein evolution equations on the manifold $\\Mm$ of Riemannian metrics of a compact manifold. For mechanical Lagrangians associated with weak pseudo-Riemannian metrics, we establish the Euler--Lagrange equations, energy conservation, and an infinitesimal Noether theorem that does not require the symmetry vector field to generate a flow. Applied to the DeWitt Lagrangian, this framework identifies the momentum constraint with the vanishing of a Noether momentum map and gives a direct proof of its propagation. We also derive the pointwise transport identity \\[ \\partial_t\\bigl(\\Ham_\\lambda\\,\\dv_g\\bigr) = 2\\alpha\\,\\delta_g(\\delta_g^-k)\\,\\dv_g\\,, \\] which implies propagation of the Hamiltonian constraint. Finally, we prove a Maupertuis-- Jacobi theorem for weak pseudo-Riemannian metrics on Fréchet manifolds and show that, away from the zero set of the total scalar-curvature potential, constrained Einstein evolutions are reparametrized unit-speed geodesics of the conformal DeWitt metric $-4\\alpha S_\\lambda G^-$.",
+      "authors": [
+        "José Antonio Vallejo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08987",
+      "primary_subject": "Differential Geometry (math.DG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08987",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "The principle of stationary action and Lagrangian for dissipative dynamics with velocity-proportional frictional force",
+      "abstract_url": "https://arxiv.org/abs/2608.13413",
+      "abstract": "It has been known for a long time that the equation of motion for dissipative linear dynamical systems with constant coefficients cannot be derived from the classical principle of stationary action because the term proportional to velocity in the equation of motion leads to the time derivative of order one half in the Lagrangian. Thus, approaches utilising fractional calculus have been used; however, they suffer from deficiencies both from mathematical and physical points of view. We here present our version of such fractional calculus based approach that provides correct Euler-Lagrange and, ultimately, the Hamilton equations, energy change of the moving body, and an attempt for a geometric interpretation of how energy dissipates.",
+      "authors": [
+        "Georgii Koniukov",
+        "Dmitry Nerukh"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.13413",
+      "primary_subject": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.13413",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Pseudo-Distributions: Thermodynamic Geometry and an Empirical Application",
+      "abstract_url": "https://arxiv.org/abs/2608.09297",
+      "abstract": "We develop a consistent pseudo-analytic framework based on $g$-calculus for constructing deformed statistical distributions. By mapping standard algebraic operations through a monotone generator function, we systematically derive the associated pseudo-logarithmic and pseudo-exponential structures. Applying this formalism, we introduce a new family of pseudo-distributions that generalizes nonextensive statistical mechanics at both the probability density and cumulative distribution levels, recovering classical and standard nonextensive statistics as limiting cases. We investigate the thermodynamic geometry of the proposed models using the Ruppeiner metric on the equilibrium manifold. A perturbative analysis around the classical limit reveals that, to leading order, the thermodynamic scalar curvature is governed solely by the generator deformation parameter, while the nonextensivity parameter remains decoupled. To evaluate the empirical robustness of the framework, we apply the model to analyze the absolute deviations of daily West Texas Intermediate crude oil prices from their hundred-day moving average. Model comparison based on information criteria demonstrates that the proposed pseudo-distributions provide a superior description of these high-frequency financial fluctuations and their heavy-tailed characteristics compared to standard benchmarks. These results suggest that $g$-calculus offers a flexible and physically grounded mathematical tool for generating deformed statistics and analyzing their geometric properties.",
+      "authors": [
+        "Negin Bayrami",
+        "Hosein Mohammadzadeh",
+        "Hamzeh Agahi",
+        "Hossein Mehri-Dehnavi",
+        "Zahra Ebadi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09297",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09297",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Causal Reasoning with Bipartite Graphical Causal Models",
+      "abstract_url": "https://arxiv.org/abs/2608.19831",
+      "abstract": "Causal Bayesian networks (CBNs) and structural causal models (SCMs) are the dominant frameworks for graphical causal reasoning, but they cannot adequately represent all real-world causal systems. In particular, systems at equilibrium---where feedback mechanisms create cyclic causal dependencies---can exhibit causal semantics that are fundamentally incompatible with these frameworks: different interventions that enforce the same variable value may have different effects, rendering the standard ``perfect intervention'' do($X = x$) ambiguous. We propose bipartite graphical causal models (BGCMs), in which the structure of a system of equations is encoded by a bipartite graph with variable and equation nodes. In this framework, a hard intervention do($f_j : X_v = \\xi_v$) specifies which equation is replaced, which variable is targeted, and at what value---resolving the ambiguity of the standard notion. We demonstrate, through a detailed case study of a physical system, that this representation naturally corresponds to distinct real-world interventions. We formulate a Markov property in terms of a new graphical separation criterion (B-separation) that exploits the functional determinism inherent in the equations, and we extend it to settings with non-random inputs. We show how this gives rise to a do-calculus for reasoning about domain invariances. BGCMs strictly generalize CBNs and SCMs while retaining the ability to perform graphical causal reasoning.",
+      "authors": [
+        "Joris M. Mooij"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19831",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19831",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    },
+    {
+      "title": "Neuro-symbolic learning over OWL 2 DL via consequence-based compilation to differentiable circuits",
+      "abstract_url": "https://arxiv.org/abs/2608.17741",
+      "abstract": "OWL 2 DL ontologies, grounded in the description logic $\\mathcal{SROIQ}$, express large knowledge bases in biomedicine and the Semantic Web. Neuro-symbolic (NeSy) learners over description logics either embed the ontology in a continuous space, abandoning classical entailment, or restrict to the Horn fragment $\\mathcal{EL}^{++}$, which has a single canonical model. We present Baobab, which compiles a $\\mathcal{SROIQ}$ ontology with a finite ABox into a Sentential Decision Diagram (SDD): it saturates a propositional core under a consequence-based calculus and instantiates the remaining $\\mathcal{SROIQ}$ features (nominals, number restrictions, and the role axioms) over the active domain. The SDD's evidence-conditioned weighted model count then trains a perception network to recognize real images under partial ABox supervision: on an ontology that exercises every distinctive $\\mathcal{SROIQ}$ feature, a CNN learns to read MNIST digits coupled by a successor relation and recovers latent ontology concepts that an independent perception leaves at chance. When the supervision admits several ontology-consistent completions, an independent perception collapses onto one, a reasoning shortcut: we show that a mixture indexed by the query's justifications can represent the calibrated posterior no independent perception can, and that seeding it from the circuit's enumerated completions attains the Bayes-optimal posterior on a real-image MNIST task where single-WMC and learned mixtures (the BEARS-ensemble hypothesis class) do not: to our knowledge the first to characterize and mitigate reasoning shortcuts in a non-Horn description logic. Soundness of the compiler and the representation result are machine-checked in Lean 4. Code is available at this https URL .",
+      "authors": [
+        "Olga Mashkova",
+        "Asaad Mohammedsaleh",
+        "Fernando Zhapa-Camacho",
+        "Robert Hoehndorf"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17741",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17741",
+      "input": {
+        "url": "https://arxiv.org/search/?query=calculus&searchtype=all"
+      }
+    }
+  ]
+}

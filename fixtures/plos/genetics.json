@@ -1,0 +1,230 @@
+{
+  "runId": "run_20260823111428_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "genetics",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=genetics",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:14:28.557Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.6,
+        "licence": 0.3333333333333333,
+        "year": 0.6
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Retraction: DNA methylation-mediated repression of exosomal miR-652-5p expression promotes oesophageal squamous cell carcinoma aggressiveness by targeting PARG and VEGF pathways",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2024-05-07T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1011269",
+      "license": "© 2024 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011269",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Correction: Genomic regions of current low hybridisation mark long-term barriers to gene flow in scarce swallowtail butterflies",
+      "authors": [
+        "The PLOS Genetics Staff"
+      ],
+      "publication_date": "2026-01-16T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012000",
+      "license": "© 2026 The PLOS Genetics Staff. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012000",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Editorial Note: PHYTOCHROME C regulation of photoperiodic flowering via PHOTOPERIOD1 is mediated by EARLY FLOWERING 3 in Brachypodium distachyon",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2025-02-27T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1011592",
+      "license": "© 2025 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011592",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Editorial Note: MiR172- APETALA2-like genes integrate vernalization and plant age to control flowering time in wheat",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2025-01-06T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1011544",
+      "license": "© 2025 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011544",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Correction: Lack of ANKMY2 suppresses kidney cystogenesis in embryonic- and adult-onset polycystic kidney disease",
+      "authors": [
+        "The PLOS Genetics Staff"
+      ],
+      "publication_date": "2026-02-17T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012049",
+      "license": "© 2026 The PLOS Genetics Staff. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012049",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Retraction: DNA Damage, Homology-Directed Repair, and DNA Methylation",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2025-10-27T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1011921",
+      "license": "© 2025 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011921",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Correction: Complexin in ivermectin resistance in body lice",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2026-07-30T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012258",
+      "license": "© 2026 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012258",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Retraction: The PU.1-Modulated MicroRNA-22 Is a Regulator of Monocyte/Macrophage Differentiation and Acute Myeloid Leukemia",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2026-07-09T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012224",
+      "license": "© 2026 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012224",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Retraction: miR-3607-3p suppresses non-small cell lung cancer (NSCLC) by targeting TGFBR1 and CCNE2",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2024-05-07T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1011270",
+      "license": "© 2024 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011270",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Correction: Functional redundancy and formin-isoform independent localization of tropomyosin paralogs in Saccharomyces cerevisiae",
+      "authors": [
+        "The PLOS Genetics Staff"
+      ],
+      "publication_date": "2026-04-28T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012065",
+      "license": "© 2026 The PLOS Genetics Staff. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012065",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Retraction: Constraints on the evolution of toxin-resistant Na,K-ATPases have limited dependence on sequence divergence",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2026-06-16T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012195",
+      "license": "© 2026 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012195",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Correction: Contact-dependent growth inhibition (CDI) systems deploy a large family of polymorphic ionophoric toxins for inter-bacterial competition",
+      "authors": [
+        "The PLOS Genetics Staff"
+      ],
+      "publication_date": "2025-10-24T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1011922",
+      "license": "© 2025 The PLOS Genetics Staff. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011922",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Correction: Meta-evolutionary exome analysis identifies novel type 2 diabetes mellitus genes in the UK Biobank and All of Us",
+      "authors": [
+        "The PLOS Genetics Staff"
+      ],
+      "publication_date": "2026-08-03T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012265",
+      "license": "© 2026 The PLOS Genetics Staff. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012265",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Correction: Transcriptional repression of reaper by Stand still ensures female germline development in Drosophila",
+      "authors": [
+        "The PLOS Genetics Staff"
+      ],
+      "publication_date": "2026-04-15T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012116",
+      "license": "© 2026 The PLOS Genetics Staff. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012116",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    },
+    {
+      "title": "Retraction: Genome-wide identification of RETINOBLASTOMA RELATED 1 binding sites in Arabidopsis reveals novel DNA damage regulators",
+      "authors": [
+        "The PLOS Genetics Editors"
+      ],
+      "publication_date": "2026-01-20T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1012022",
+      "license": "© 2026 The PLOS Genetics Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012022",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=genetics"
+      }
+    }
+  ]
+}

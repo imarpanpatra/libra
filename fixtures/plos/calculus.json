@@ -1,0 +1,281 @@
+{
+  "runId": "run_20260823110831_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "calculus",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=calculus",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:08:31.880Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.06666666666666667,
+        "licence": 0.06666666666666667,
+        "year": 0.26666666666666666
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Association between Prostate Cancer and Urinary Calculi: A Population-Based Study",
+      "authors": [
+        "Shiu-Dong Chung,",
+        "Shih-Ping Liu,",
+        "Herng-Ching Lin"
+      ],
+      "publication_date": "2013-02-25T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0057743",
+      "license": "© 2013 Chung et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0057743",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Intraoperative calculus or hemorrhage in transurethral seminal vesiculoscopy as a risk factor for recurrent hemospermia",
+      "authors": [
+        "Cheng-En Mei,",
+        "Ju-Chuan Hu,",
+        "Jian-Ri Li,",
+        "Kun-Yuan Chiu,",
+        "Shian-Shiang Wang,",
+        "Chuan-Shu Chen"
+      ],
+      "publication_date": "2022-07-05T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0268314",
+      "license": "© 2022 Mei et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0268314",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Development of subgingival calculus detector utilizing optical fiber: Verification of its potential for clinical application",
+      "authors": [
+        "Tsubasa Kato,",
+        "Kotaro Sena ,",
+        "Risa Ishiko,",
+        "Naoko Tanda,",
+        "Nobuhiro Yoda,",
+        "Hiroki Hihara,",
+        "Takeyoshi Koseki"
+      ],
+      "publication_date": "2024-12-03T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0314563",
+      "license": "© 2024 Kato et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0314563",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "A Calculus of Purpose",
+      "authors": [
+        "Arthur D Lander"
+      ],
+      "publication_date": "2004-06-15T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.0020164",
+      "license": "© 2004 Arthur D. Lander. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0020164",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "A new view of spaces and their properties in the sense of non-Newtonian measure",
+      "authors": [
+        "Amer Darweesh ,",
+        "Adel Almalki ,",
+        "Kamel Al-Khaled ,",
+        "Alaa Ayyash"
+      ],
+      "publication_date": "2024-12-26T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0315942",
+      "license": "© 2024 Darweesh et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0315942",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "The Calculus of Committee Composition",
+      "authors": [
+        "Eric Libby ,",
+        "Leon Glass"
+      ],
+      "publication_date": "2010-09-17T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0012642",
+      "license": "© 2010 Libby, Glass. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0012642",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Evaluation of teeth injuries in Beagle dogs caused by autoclaved beef bones used as a chewing item to remove dental calculus",
+      "authors": [
+        "Caroline Fredrich Dourado Pinto ,",
+        "Willian Lehr,",
+        "Víviam Nunes Pignone ,",
+        "Caio Peixoto Chain,",
+        "Luciano Trevizan"
+      ],
+      "publication_date": "2020-02-13T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0228146",
+      "license": "© 2020 Pinto et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0228146",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Women 1.5 Times More Likely to Leave STEM Pipeline after Calculus Compared to Men: Lack of Mathematical Confidence a Potential Culprit",
+      "authors": [
+        "Jessica Ellis ,",
+        "Bailey K. Fosdick,",
+        "Chris Rasmussen"
+      ],
+      "publication_date": "2016-07-13T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0157447",
+      "license": "© 2016 Ellis et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157447",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Ancient DNA analysis of food remains in human dental calculus from the Edo period, Japan",
+      "authors": [
+        "Rikai Sawafuji ,",
+        "Aiko Saso,",
+        "Wataru Suda,",
+        "Masahira Hattori,",
+        "Shintaroh Ueda"
+      ],
+      "publication_date": "2020-03-04T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0226654",
+      "license": "© 2020 Sawafuji et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226654",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "The Beacon Calculus: A formal method for the flexible and concise modelling of biological systems",
+      "authors": [
+        "Michael A. Boemo ,",
+        "Luca Cardelli,",
+        "Conrad A. Nieduszynski"
+      ],
+      "publication_date": "2020-03-09T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1007651",
+      "license": "© 2020 Boemo et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007651",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Dental Calculus Stimulates Interleukin-1β Secretion by Activating NLRP3 Inflammasome in Human and Mouse Phagocytes",
+      "authors": [
+        "Jorge Luis Montenegro Raudales,",
+        "Atsutoshi Yoshimura ,",
+        "Ziauddin SM,",
+        "Takashi Kaneko,",
+        "Yukio Ozaki,",
+        "Takashi Ukai,",
+        "Toshihiro Miyazaki,",
+        "Eicke Latz,",
+        "Yoshitaka Hara"
+      ],
+      "publication_date": "2016-09-15T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0162865",
+      "license": "© 2016 Montenegro Raudales et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0162865",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Fractional Calculus Model of Electrical Impedance Applied to Human Skin",
+      "authors": [
+        "Zoran B. Vosika,",
+        "Goran M. Lazovic,",
+        "Gradimir N. Misevic ,",
+        "Jovana B. Simic-Krstic"
+      ],
+      "publication_date": "2013-04-05T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0059483",
+      "license": "© 2013 Vosika et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0059483",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Correction: Prevalence of comorbidities associated with sickle cell disease among non-elderly individuals with commercial insurance–A retrospective cohort study",
+      "authors": [
+        "Scott D. Ramsey,",
+        "M. A. Bender,",
+        "Li Li,",
+        "Kate M. Johnson,",
+        "Boshen Jiao,",
+        "Beth Devine,",
+        "Anirban Basu"
+      ],
+      "publication_date": "2025-07-22T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0328920",
+      "license": "© 2025 Ramsey et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0328920",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Lunar Phases and Emergency Department Visits for Renal Colic Due to Ureteral Calculus",
+      "authors": [
+        "Andy W. Yang ,",
+        "Justin D. Johnson,",
+        "Carolyn M. Fronczak,",
+        "Chad A. LaGrange"
+      ],
+      "publication_date": "2016-06-14T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0157589",
+      "license": "© 2016 Yang et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157589",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    },
+    {
+      "title": "Dental Calculus Links Statistically to Angina Pectoris: 26-Year Observational Study",
+      "authors": [
+        "Birgitta Söder ,",
+        "Jukka H. Meurman ,",
+        "Per-Östen Söder"
+      ],
+      "publication_date": "2016-06-23T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0157797",
+      "license": "© 2016 Söder et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157797",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=calculus"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "sourceId": "open-library",
+  "collectorId": "c_mt5null62diow4hqsj",
+  "topics": [
+    "fourier transform",
+    "photosynthesis"
+  ],
+  "verdict": "ignoring-query",
+  "overlap": 1,
+  "firstRowCount": 29,
+  "secondRowCount": 29,
+  "sharedExamples": [
+    "https://openlibrary.org/works/ol3941525w/thomas%27_calculus",
+    "https://openlibrary.org/works/ol2180422w/calculus",
+    "https://openlibrary.org/works/ol3502062w/calculus_and_analytic_geometry"
+  ],
+  "summary": "100% of results are identical across two unrelated topics. The collector is returning the same set regardless of what was searched for, so its output is well-formed and does not answer the query."
+}

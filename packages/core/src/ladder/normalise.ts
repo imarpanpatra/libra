@@ -29,10 +29,10 @@ import {
  * downstream counts rows, so one page record reads as a one-row run that fails
  * `minRows`, and the report describes a break that is really a wrapper.
  *
- * Flattening only happens when *every* record has exactly one array-valued
- * property and that array holds objects. A flat run has no array-valued
- * properties at all and falls through untouched, so this is safe to apply to
- * any run without knowing which shape it is.
+ * A record is unwrapped when it has exactly one array-valued property and that
+ * array holds objects; records without one are passed through as they are. A
+ * flat run has no array-valued properties on any record and falls through
+ * untouched, so this is safe to apply to any run without knowing its shape.
  *
  * This lives in core rather than in the collect script because the heal replay
  * reads the same raw files back off disk and has to reach the same row count.
@@ -55,18 +55,52 @@ export function flattenPageRecords(
     return arrays.length === 1 ? arrays[0] : null;
   });
 
-  if (nested.some((items) => items === null)) return [...rows];
-  return nested.flat() as Array<Record<string, unknown>>;
+  // Nothing was nested, so this is a flat run and must pass through untouched.
+  if (nested.every((items) => items === null)) return [...rows];
+
+  // Records without a nested array are kept as they are rather than discarded.
+  //
+  // The rule used to be all-or-nothing, and one real run showed why that is too
+  // strict: Open Library answered 29 works, and the handful whose page failed
+  // came back as `{error, error_code}` with no array at all. Two dozen good
+  // records stayed wrapped because of them, so every field read as empty and
+  // the oracle reported a collapse that had not happened. Keeping the odd ones
+  // out is also the honest reading — a page that failed to fetch is a row that
+  // returned nothing, and it should be counted as one.
+  return nested.flatMap((items, index) => items ?? [rows[index] as Record<string, unknown>]);
 }
 
 /** Canonical field to the source keys that may carry it, best first. */
 const FIELD_ALIASES = {
   title: ['title', 'course_title', 'page_title', 'name', 'heading', 'book_title'],
-  url: ['url', 'link', 'href', 'absolute_url', 'page_url', 'course_url', 'abstract_url', 'book_url'],
+  // `product_page_url` is Scraper Studio's own house style for the link out of
+  // a listing row — it named the field that way on a collector generated from a
+  // description that never used the word "product". Left out, the alias list
+  // would report a URL-less run on a collector that did return the URL.
+  url: [
+    'url',
+    'link',
+    'href',
+    'absolute_url',
+    'page_url',
+    'product_page_url',
+    'course_url',
+    'abstract_url',
+    'book_url',
+  ],
   summary: ['summary', 'description', 'abstract', 'excerpt', 'snippet', 'first_paragraph'],
   licence: ['licence', 'license', 'license_text', 'licence_text', 'rights', 'copyright'],
   authors: ['authors', 'author', 'instructors', 'instructor', 'contributors', 'creator'],
-  year: ['year', 'submission_year', 'published_year', 'publication_year', 'date', 'term'],
+  year: [
+    'year',
+    'submission_year',
+    'published_year',
+    'publication_year',
+    'first_published',
+    'publication_date',
+    'date',
+    'term',
+  ],
   minutes: ['duration_minutes', 'minutes', 'estimated_minutes', 'length_minutes', 'duration'],
   format: ['format', 'type', 'resource_type', 'content_type', 'media_type'],
 } as const satisfies Record<string, readonly string[]>;
@@ -133,9 +167,21 @@ function asString(value: unknown): string {
  */
 const LIFESPAN = /\b(1[0-9]{3}|20[0-9]{2})\s*-\s*[0-9]{2,4}\b/;
 
+/**
+ * Strips separators a scraper left attached to a value it split badly.
+ *
+ * PLOS returns its author list already split, but with each name still carrying
+ * the comma that separated it on the page: `["Vincent Maire ,", "Pierre
+ * Martre,"]`. The names are right and the punctuation is the page's, so it is
+ * removed here rather than shown to a reader as part of somebody's name.
+ */
+function trimSeparators(entry: string): string {
+  return entry.replace(/^[,;\s]+|[,;\s]+$/g, '');
+}
+
 function asStringArray(value: unknown): string[] {
   if (Array.isArray(value)) {
-    return value.map(asString).filter((entry) => entry !== '');
+    return value.map((entry) => trimSeparators(asString(entry))).filter((entry) => entry !== '');
   }
   const text = asString(value);
   if (text === '') return [];

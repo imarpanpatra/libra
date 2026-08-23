@@ -23,8 +23,12 @@ import { DURATION, EASE, spring, useMotionSafe } from './lib/motion.ts';
  */
 type Tab = 'home' | 'climb' | 'reliability' | 'sources';
 
+// The tab is "Ladder", not "Climb", because the header already carries a
+// "Climb a topic" button — two controls a few pixels apart reading the same
+// word, doing different things. Climb is the verb and belongs on the action;
+// the tab names the thing you land on.
 const TABS: Array<{ id: Tab; label: string }> = [
-  { id: 'climb', label: 'Climb' },
+  { id: 'climb', label: 'Ladder' },
   { id: 'reliability', label: 'Reliability' },
   { id: 'sources', label: 'Sources' },
 ];

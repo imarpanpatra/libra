@@ -1,0 +1,553 @@
+{
+  "runId": "run_20260823103352_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "artificial intelligence",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:33:52.294Z",
+  "rowCount": 21,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "pass",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "authors",
+        "message": "21 of 21 rows hold a 'authors' that is not a valid string[].",
+        "evidence": {
+          "samples": [
+            "Haggert, W. T.",
+            "Smith, Richard Rein, 1930-",
+            "Campbell, John W., Jr. (John Wood), 1910-1971"
+          ],
+          "affectedRows": 21,
+          "totalRows": 21,
+          "observed": "21 invalid values",
+          "expected": "every value a valid string[]"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 21,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0.047619047619047616,
+        "url": 0.047619047619047616,
+        "authors": 0.09523809523809523,
+        "licence": 0.9047619047619048,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "book_title": "Lex by W. T. Haggert",
+      "book_url": "https://www.gutenberg.org/ebooks/51362",
+      "author": "Haggert, W. T.",
+      "release_date": "2016-03-05T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Engineers -- Fiction",
+        "Robots -- Fiction",
+        "Businessmen -- Fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science Fiction",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/51362",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The angry house by Richard Rein Smith",
+      "book_url": "https://www.gutenberg.org/ebooks/69211",
+      "author": "Smith, Richard Rein, 1930-",
+      "release_date": "2022-10-23T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Burglars -- Fiction",
+        "Dwellings -- Fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Short Stories",
+        "Science-Fiction & Fantasy"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/69211",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The metal horde by Jr. John W. Campbell",
+      "book_url": "https://www.gutenberg.org/ebooks/73679",
+      "author": "Campbell, John W., Jr. (John Wood), 1910-1971",
+      "subjects": [
+        "Science fiction",
+        "War stories",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/73679",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The Brain by Heinrich Hauser",
+      "book_url": "https://www.gutenberg.org/ebooks/32498",
+      "author": "Hauser, Heinrich, 1901-1955",
+      "release_date": "2010-05-23T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science Fiction",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/32498",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The Fourth \"R\" by George O. Smith",
+      "book_url": "https://www.gutenberg.org/ebooks/18602",
+      "author": "Smith, George O. (George Oliver), 1911-1981",
+      "release_date": "2006-06-16T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science Fiction",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/18602",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Perfect Answer by Jr. L. J. Stecher",
+      "book_url": "https://www.gutenberg.org/ebooks/51482",
+      "author": "Stecher, L. J., Jr., 1918-1988",
+      "release_date": "2016-03-17T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Human-alien encounters -- Fiction",
+        "Explorers -- Fiction",
+        "Artificial intelligence -- Fiction",
+        "Interstellar travel -- Fiction",
+        "Computers -- Fiction",
+        "Questions and answers -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science Fiction",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/51482",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Eddie by Frank Riley",
+      "book_url": "https://www.gutenberg.org/ebooks/60443",
+      "author": "Riley, Frank, 1915-1996",
+      "release_date": "2019-10-07T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Spy stories",
+        "Artificial intelligence -- Fiction",
+        "California, Southern -- Fiction",
+        "Cold War -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Crime, Thrillers and Mystery",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/60443",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Delay in Transit by F. L. Wallace",
+      "book_url": "https://www.gutenberg.org/ebooks/50998",
+      "author": "Wallace, F. L. (Floyd L.), 1915-2004",
+      "release_date": "2016-01-22T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Inventions -- Fiction",
+        "Artificial intelligence -- Fiction",
+        "Interstellar travel -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science Fiction",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/50998",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Witness by George H. Smith",
+      "book_url": "https://www.gutenberg.org/ebooks/59242",
+      "author": "Smith, George H. (George Henry), 1922-1996",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Murder -- Investigation -- Fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Short Stories",
+        "Science-Fiction & Fantasy",
+        "Crime, Thrillers and Mystery"
+      ],
+      "language": "Английский",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/59242",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The Upside-Down Captain by Jim Harmon",
+      "book_url": "https://www.gutenberg.org/ebooks/60829",
+      "author": "Harmon, Jim, 1933-2010",
+      "release_date": "2019-12-02T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Space ships -- Fiction",
+        "Outer space -- Exploration -- Fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Short Stories",
+        "Science-Fiction & Fantasy",
+        "Humour"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/60829",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "After Ixmal by Jeff Sutton",
+      "book_url": "https://www.gutenberg.org/ebooks/72266",
+      "author": "Sutton, Jeff, 1913-1979",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Artificial intelligence -- Fiction",
+        "Apocalyptic fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy"
+      ],
+      "language": "Английский",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/72266",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Wake (First 25,000 words) by Robert J. Sawyer",
+      "book_url": "https://www.gutenberg.org/ebooks/33374",
+      "author": "Sawyer, Robert J., 1960-",
+      "release_date": "2010-08-08T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Artificial intelligence -- Fiction",
+        "Blind women -- Fiction",
+        "Women mathematicians -- Fiction",
+        "Implants, Artificial -- Fiction",
+        "World Wide Web -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "Englisch",
+      "copyright": "Copyrighted. Read the copyright notice inside this book for details.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/33374",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The programmed people by Jack Sharkey",
+      "book_url": "https://www.gutenberg.org/ebooks/72565",
+      "author": "Sharkey, Jack, 1931-1992",
+      "release_date": "2023-12-31T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Revolutions -- Fiction",
+        "Artificial intelligence -- Fiction",
+        "Totalitarianism -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/72565",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The thinking machine by Raymond F. Jones",
+      "book_url": "https://www.gutenberg.org/ebooks/78681",
+      "author": "Jones, Raymond F., 1915-1994",
+      "release_date": "2026-05-14T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Mate selection -- Fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/78681",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The deadly thinkers by William Gray Beyer",
+      "book_url": "https://www.gutenberg.org/ebooks/70623",
+      "author": "Beyer, William Gray",
+      "release_date": "2023-04-22T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Artificial intelligence -- Fiction",
+        "Computers -- Fiction",
+        "Psychic ability -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/70623",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Watch (First 25,000 words) by Robert J. Sawyer",
+      "book_url": "https://www.gutenberg.org/ebooks/33375",
+      "author": "Sawyer, Robert J., 1960-",
+      "release_date": "2010-08-08T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Friendship -- Fiction",
+        "Teenage girls -- Fiction",
+        "Artificial intelligence -- Fiction",
+        "Implants, Artificial -- Fiction",
+        "World Wide Web -- Fiction",
+        "Teenagers with visual disabilities -- Fiction",
+        "Administrative agencies -- Fiction",
+        "National security -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy"
+      ],
+      "language": "Englisch",
+      "copyright": "Copyrighted. Read the copyright notice inside this book for details.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/33375",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Assignment in the Dawn by Bryce Walton",
+      "book_url": "https://www.gutenberg.org/ebooks/64293",
+      "author": "Walton, Bryce, 1918-1988",
+      "release_date": "2021-01-14T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Psychological fiction",
+        "Man-woman relationships -- Fiction",
+        "Revolutionaries -- Fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/64293",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The Cyberene by Rog Phillips",
+      "book_url": "https://www.gutenberg.org/ebooks/66163",
+      "author": "Phillips, Rog, 1909-1965",
+      "release_date": "2021-08-29T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Time travel -- Fiction",
+        "Artificial intelligence -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/66163",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Love Among the Robots by Robert Emmett McDowell",
+      "book_url": "https://www.gutenberg.org/ebooks/63821",
+      "author": "McDowell, Robert Emmett, 1914-1975",
+      "release_date": "2020-11-20T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Man-woman relationships -- Fiction",
+        "Robots -- Fiction",
+        "Artificial intelligence -- Fiction",
+        "Mines and mineral resources -- Fiction",
+        "Asteroids -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Romance"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/63821",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "The Cyber and Justice Holmes by Frank Riley",
+      "book_url": "https://www.gutenberg.org/ebooks/59148",
+      "author": "Riley, Frank, 1915-1996",
+      "release_date": "2019-03-29T00:00:00.000Z",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Judges -- Fiction",
+        "Artificial intelligence -- Fiction",
+        "Trials -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science-Fiction & Fantasy",
+        "Novels"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/59148",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    },
+    {
+      "book_title": "Man in a Sewing Machine by Jr. L. J. Stecher",
+      "book_url": "https://www.gutenberg.org/ebooks/50936",
+      "author": "Stecher, L. J., Jr., 1918-1988",
+      "subjects": [
+        "Science fiction",
+        "Artificial intelligence -- Fiction",
+        "Spouses -- Fiction",
+        "Computers -- Fiction",
+        "Questions and answers -- Fiction"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science Fiction",
+        "Science-Fiction & Fantasy",
+        "Humour"
+      ],
+      "language": "Inglés",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/50936",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=artificial%20intelligence"
+      }
+    }
+  ]
+}

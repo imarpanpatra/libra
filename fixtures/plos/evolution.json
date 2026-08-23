@@ -1,0 +1,254 @@
+{
+  "runId": "run_20260823115400_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "evolution",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=evolution",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:54:00.730Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.06666666666666667,
+        "licence": 0.06666666666666667,
+        "year": 0.13333333333333333
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "The Evolution of Norms",
+      "authors": [
+        "Paul R Ehrlich,",
+        "Simon A Levin"
+      ],
+      "publication_date": "2005-06-14T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.0030194",
+      "license": "© 2005 Ehrlich and Levin. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0030194",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "The evolution of shame and guilt",
+      "authors": [
+        "Libing Shen"
+      ],
+      "publication_date": "2018-07-11T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0199448",
+      "license": "© 2018 Libing Shen. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199448",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Intron Evolution: Testing Hypotheses of Intron Evolution Using the Phylogenomics of Tetraspanins",
+      "authors": [
+        "Antonio Garcia-España ,",
+        "Roso Mares,",
+        "Tung-Tien Sun,",
+        "Rob DeSalle"
+      ],
+      "publication_date": "2009-03-05T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0004680",
+      "license": "© 2009 Garcia-España Montsonís et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004680",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Reticulate evolution in eukaryotes: Origin and evolution of the nitrate assimilation pathway",
+      "authors": [
+        "Eduard Ocaña-Pallarès ,",
+        "Sebastián R. Najle,",
+        "Claudio Scazzocchio,",
+        "Iñaki Ruiz-Trillo"
+      ],
+      "publication_date": "2019-02-21T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgen.1007986",
+      "license": "© 2019 Ocaña-Pallarès et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1007986",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Language Evolution",
+      "authors": [
+        "Szabolcs Számadó,",
+        "Eörs Szathmáry"
+      ],
+      "publication_date": "2004-10-12T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.0020346",
+      "license": "© 2004 Szabolcs Számadó and Eörs Szathmáry. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0020346",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Evolution of microRNA in primates",
+      "authors": [
+        "Jey C. McCreight ,",
+        "Sean E. Schneider,",
+        "Damien B. Wilburn,",
+        "Willie J. Swanson"
+      ],
+      "publication_date": "2017-06-22T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0176596",
+      "license": "© 2017 McCreight et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0176596",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "The continuing evolution of ownership",
+      "authors": [
+        "Tilman Hartley"
+      ],
+      "publication_date": "2019-02-12T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0211871",
+      "license": "© 2019 Tilman Hartley. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211871",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "A Footnote to the Evolution of Digits",
+      "authors": [
+        "Mary Hoff"
+      ],
+      "publication_date": "2014-01-21T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.1001774",
+      "license": "© 2014 Mary Hoff. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001774",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Digital Evolution",
+      "authors": [
+        "Bill O'Neill"
+      ],
+      "publication_date": "2003-10-13T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.0000018",
+      "license": "© 2003 Public Library of Science. This is an open-access article distributed under the terms of the Public Library of Science Open-Access License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0000018",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Channelling Evolution",
+      "authors": [
+        "Jeremy E Niven"
+      ],
+      "publication_date": "2004-01-20T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.0020019",
+      "license": "© 2004 Jeremy E. Niven. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0020019",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Anatomy of Scientific Evolution",
+      "authors": [
+        "Jinhyuk Yun,",
+        "Pan-Jun Kim ,",
+        "Hawoong Jeong"
+      ],
+      "publication_date": "2015-02-11T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0117388",
+      "license": "© 2015 Yun et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0117388",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Superspreading and the evolution of virulence",
+      "authors": [
+        "Xander O’Neill ,",
+        "Andy White ,",
+        "Graham R. Northrup,",
+        "Chadi M. Saad-Roy,",
+        "P. Signe White,",
+        "Mike Boots"
+      ],
+      "publication_date": "2025-10-09T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1013517",
+      "license": "© 2025 O’Neill et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013517",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "The Evolution of Enzyme Specificity in the Metabolic Replicator Model of Prebiotic Evolution",
+      "authors": [
+        "Balázs Könnyű,",
+        "Tamás Czárán"
+      ],
+      "publication_date": "2011-06-16T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0020931",
+      "license": "© 2011 Könnyű, Czárán. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0020931",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "Teaching genetics prior to teaching evolution improves evolution understanding but not acceptance",
+      "authors": [
+        "Rebecca Mead,",
+        "Momna Hejmadi,",
+        "Laurence D. Hurst"
+      ],
+      "publication_date": "2017-05-23T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.2002255",
+      "license": "© 2017 Mead et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002255",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    },
+    {
+      "title": "The economics of managing evolution",
+      "authors": [
+        "Troy Day ,",
+        "David A. Kennedy,",
+        "Andrew F. Read,",
+        "David McAdams"
+      ],
+      "publication_date": "2021-11-16T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.3001409",
+      "license": "© 2021 Day et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001409",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=evolution"
+      }
+    }
+  ]
+}

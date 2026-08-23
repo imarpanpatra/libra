@@ -24,6 +24,25 @@ interface CcClauses {
 
 const CC_VERSION_FALLBACK = '4.0';
 
+/**
+ * A Creative Commons version, as licence prose actually prints it.
+ *
+ * The decimal is required and the major is confined to the versions that exist,
+ * because the alternative is reading a number that is not a version at all.
+ * This used to be `/(\d(?:\.\d)?)/` — the first digit anywhere in the string —
+ * and PLOS prints its licence as:
+ *
+ *   "© 2012 Maire et al. This is an open-access article distributed under the
+ *    terms of the Creative Commons Attribution License…"
+ *
+ * which yielded `CC-BY-2`, taken from the `2` of the copyright year. Not merely
+ * the wrong version: `CC-BY-2` is not a valid SPDX identifier, and inventing one
+ * from a year is exactly the guessing this module exists to refuse. Prose that
+ * names no version now falls back to {@link CC_VERSION_FALLBACK}, which is a
+ * declared default rather than a number scraped out of a sentence.
+ */
+const CC_VERSION_IN_PROSE = /\b([1-4]\.\d)\b/;
+
 /** Matches `CC BY-NC-SA 4.0`, `cc-by-sa-3.0`, `CC BY 4.0 International`, etc. */
 const CC_CODE = /\bcc[\s-]*((?:by|zero)(?:[\s-]*(?:nc|sa|nd))*)\b[\s-]*(\d(?:\.\d)?)?/i;
 
@@ -131,7 +150,7 @@ function toCcCodeForm(text: string): string {
   if (CC_CODE.test(text)) return text;
   for (const [pattern, code] of CC_LONG_FORMS) {
     if (pattern.test(text)) {
-      const version = /(\d(?:\.\d)?)/.exec(text)?.[1] ?? CC_VERSION_FALLBACK;
+      const version = CC_VERSION_IN_PROSE.exec(text)?.[1] ?? CC_VERSION_FALLBACK;
       return `CC ${code} ${version}`;
     }
   }

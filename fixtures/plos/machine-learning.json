@@ -1,0 +1,279 @@
+{
+  "runId": "run_20260823110842_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "machine learning",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=machine+learning",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:08:42.387Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 0.9333333333333333,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.06666666666666667,
+        "licence": 0.07142857142857142,
+        "year": 0.4666666666666667
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Machine learning for modeling animal movement",
+      "authors": [
+        "Dhanushi A. Wijeyakulasuriya ,",
+        "Elizabeth W. Eisenhauer,",
+        "Benjamin A. Shaby,",
+        "Ephraim M. Hanks"
+      ],
+      "publication_date": "2020-07-27T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0235750",
+      "license": "© 2020 Wijeyakulasuriya et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235750",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Machine learning-based prediction of glioma grading",
+      "authors": [
+        "Shihong Liu ,",
+        "Yunfang Xie ,",
+        "Xuanli Gong ,",
+        "Jieyu He ,",
+        "Wei Zou"
+      ],
+      "publication_date": "2025-12-26T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0314831",
+      "license": "© 2025 Liu et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0314831",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Machine learning in dentistry: a scoping review",
+      "authors": [
+        "Shrey Lakhotia,",
+        "Hormazd Godrej,",
+        "Amandeep Kaur,",
+        "Chaitanya Sai Nutakki,",
+        "Michelle Mun ,",
+        "Pascal Eber ,",
+        "Leo Anthony Celi"
+      ],
+      "publication_date": "2025-07-23T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pdig.0000940",
+      "license": "© 2025 Lakhotia et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000940",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Research on learning achievement classification based on machine learning",
+      "authors": [
+        "Jianwei Dong ,",
+        "Ruishuang Sun ,",
+        "Zhipeng Yan,",
+        "Meilun Shi,",
+        "Xinyu Bi"
+      ],
+      "publication_date": "2025-06-18T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0325713",
+      "license": "© 2025 Dong et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0325713",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Detection of honey adulteration using machine learning",
+      "authors": [
+        "Esmael Ahmed"
+      ],
+      "publication_date": "2024-06-10T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pdig.0000536",
+      "license": "© 2024 Esmael Ahmed. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000536",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Machine learning approach to student performance prediction of online learning",
+      "authors": [
+        "Jing Wang ,",
+        "Yun Yu"
+      ],
+      "publication_date": "2025-01-14T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0299018",
+      "license": "© 2025 Wang, Yu. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299018",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Machine Learning for Biomedical Literature Triage",
+      "authors": [
+        "Hayda Almeida,",
+        "Marie-Jean Meurs ,",
+        "Leila Kosseim,",
+        "Greg Butler,",
+        "Adrian Tsang"
+      ],
+      "publication_date": "2014-12-31T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0115892",
+      "license": "© 2014 Almeida et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0115892",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Prediction of biological age using machine learning",
+      "authors": [
+        "Kai Zhang ,",
+        "Po-Chung Chen ,",
+        "YiYang Huang ,",
+        "Shiow-Jyu Tzou,",
+        "Sheng-Tang Wu,",
+        "Ta-Wei Chu,",
+        "Chung-Che Wang,",
+        "Jyh-Shing Roger Jang"
+      ],
+      "publication_date": "2025-09-24T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0330184",
+      "license": "© 2025 Zhang et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0330184",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "MLpronto: A tool for democratizing machine learning",
+      "authors": [
+        "Jacob Tjaden,",
+        "Brian Tjaden"
+      ],
+      "publication_date": "2023-11-30T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0294924",
+      "license": "© 2023 Tjaden, Tjaden. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0294924",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Determining graphlet explanations for machine learning on graphs",
+      "authors": [
+        "Bettina Soós ,",
+        "Gonzalo Nápoles,",
+        "Pieter Spronck,",
+        "Çiçek Güven"
+      ],
+      "publication_date": "2025-08-26T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcsy.0000067",
+      "license": "© 2025 Soós et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/complexsystems/article?id=10.1371/journal.pcsy.0000067",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Machine-learning media bias",
+      "authors": [
+        "Samantha D’Alonzo,",
+        "Max Tegmark"
+      ],
+      "publication_date": "2022-08-10T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0271947",
+      "license": "© 2022 D’Alonzo, Tegmark. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0271947",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Estimating fine age structure and time trends in human contact patterns from coarse contact data: The Bayesian rate consistency model",
+      "authors": [
+        "Shozen Dan ,",
+        "Yu Chen ,",
+        "Yining Chen,",
+        "Melodie Monod,",
+        "Veronika K. Jaeger,",
+        "Samir Bhatt,",
+        "André Karch,",
+        "Oliver Ratmann ,",
+        "on behalf of the Machine Learning & Global Health network"
+      ],
+      "publication_date": "2023-06-05T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1011191",
+      "license": "© 2023 Dan et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011191",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Machine Learning and Its Applications to Biology",
+      "authors": [
+        "Adi L Tarca,",
+        "Vincent J Carey,",
+        "Xue-wen Chen,",
+        "Roberto Romero,",
+        "Sorin Drăghici"
+      ],
+      "publication_date": "2007-06-29T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.0030116",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030116",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Physically-constrained evapotranspiration models with machine learning parameterization outperform pure machine learning: Critical role of domain knowledge",
+      "authors": [
+        "Yeonuk Kim,",
+        "Monica Garcia,",
+        "T. Andrew Black,",
+        "Mark S. Johnson"
+      ],
+      "publication_date": "2025-07-23T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0328798",
+      "license": "© 2025 Kim et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0328798",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    },
+    {
+      "title": "Machine learning of the prime distribution",
+      "authors": [
+        "Alexander Kolpakov ,",
+        "A. Alistair Rocke"
+      ],
+      "publication_date": "2024-09-27T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0301240",
+      "license": "© 2024 Kolpakov, Rocke. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0301240",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=machine%20learning"
+      }
+    }
+  ]
+}

@@ -18,8 +18,8 @@ hackathon on Bright Data Scraper Studio.
 
 | What the judging asks for | Where it is |
 | --- | --- |
-| A working create-and-run flow, Collector ID as proof | Five IDs in [`sources.yaml`](sources.yaml), served at `/api/sources`, shown in the Sources tab. Creation logs in [`artifacts/`](artifacts/) |
-| A self-healing demonstration | Reliability tab - three real heals, recomputed live from the runs that caused them |
+| A working create-and-run flow, Collector ID as proof | Eight IDs in [`sources.yaml`](sources.yaml), served at `/api/sources`, shown in the Sources tab. Creation logs in [`artifacts/`](artifacts/) |
+| A self-healing demonstration | Reliability tab - four real heals, recomputed live from the runs that caused them. Three promoted, one `inconclusive`, and two more refused outright |
 | The Collector ID wired into something downstream | Collector ID, contract, oracle, fixture, HTTP API, reliability dashboard and the ladder itself |
 | Reproducible setup, and the generated code explained | [Below](#run-it-in-thirty-seconds-with-no-account), and [What the agents wrote](#what-the-agents-wrote-and-how-it-was-checked) |
 
@@ -43,7 +43,7 @@ collectors yourself.
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | API on :8787 and web client on :5173 |
-| `npm test` | 88 unit tests, no network |
+| `npm test` | 90 unit tests, no network |
 | `npm run check` | Source-eligibility gate, typecheck, tests |
 | `npm run lint:sources` | Fails the build if any source breaks the hackathon rules |
 | `npm run collect -- --source arxiv --topic "fourier transform"` | Run a collector and check its output |
@@ -72,6 +72,8 @@ very first run. These are all real, none staged:
 | **arXiv** | `https://arxiv.org/abs/arXiv:2608.16361` | A valid URL, on the right host, and a 404 on every row. |
 | **MIT OCW** | `license` = `"Creative Commons License"` on **20 of 20** | Populated, plausible, and names no clauses or version useless for deciding reuse. |
 | **OpenStax** | 33 rows containing only a URL | A client-rendered React app; the collector found the cards and read nothing inside them. |
+| **Open Library** | the same 245 records for every topic | Every field populated and varied, every URL on the right host. Only asking twice and comparing shows it. |
+| **PLOS** | `licence` parsed as `CC-BY-2` | Read from the `2` of "© 2012" in the licence sentence. Not the wrong version a version that does not exist. |
 
 Three of those four have a 100% fill rate. A null check sees nothing wrong with
 any of them.
@@ -232,9 +234,13 @@ lacks one. The rules are enforced by CI rather than remembered.
   reason. NCERT, SWAYAM, NPTEL and PubMed are excluded outright.
 - **No login walls, no paywalls, no personal data.** Author names on published
   scholarship are bibliographic credit, not personal data.
-- Sources kept: Khan Academy, Wikibooks, OpenStax (Rice), Project Gutenberg,
-  MIT OpenCourseWare, OER Commons, arXiv (Cornell), Open Library every
-  operator an independent non-profit or a private university.
+- Sources kept: Wikibooks, OpenStax (Rice), Project Gutenberg, MIT
+  OpenCourseWare, arXiv (Cornell), PLOS, Open Library — every operator an
+  independent non-profit or a private university.
+- **OER Commons is excluded for a reason none of the others share.** It passes
+  every rule above, and its search page returns 403 to anything automated. The
+  material is public to a reader and the operator has said no to a machine, so
+  it was dropped rather than worked around.
 
 The exclusions are served at `/api/sources` and shown in the UI, because "we
 only use eligible sources" is a claim and a list of what was rejected is
@@ -245,7 +251,7 @@ evidence.
 Two different agents generated code in this project, and only one of them is
 usually disclosed.
 
-**Scraper Studio's agent wrote the extraction templates.** Five collectors, each
+**Scraper Studio's agent wrote the extraction templates.** Eight collectors, each
 built from a prompt rather than hand-written selectors, and three of them
 rewritten again by the heal tool. That code is generated, unreviewable from
 outside, and changes underneath you when a heal runs.
@@ -277,7 +283,7 @@ on.
 
 How the generated code was kept honest:
 
-- **All 88 tests were written to fail first**, against real collector output
+- **All 90 tests were written to fail first**, against real collector output
   rather than invented fixtures. A test that has never failed has demonstrated
   nothing.
 - **The generated code was wrong in ways worth recording.** The first
@@ -302,7 +308,7 @@ respects that a licence stated for a site is not a licence stated for a page.
 ## Layout
 
 ```
-packages/core/        domain model, contracts, oracle, ladder pure, 88 tests
+packages/core/        domain model, contracts, oracle, ladder pure, 90 tests
 packages/brightdata/  typed Scraper Studio client: CLI wrapper + /dca REST
 apps/api/             HTTP API. No auth, by design
 apps/web/             React client: the ladder, the reliability console
@@ -315,9 +321,9 @@ artifacts/            run logs and heal journals from the real runs above
 
 ## Collectors
 
-Five collectors over real sources, every one built in Scraper Studio. Three
+Seven collectors over real sources, every one built in Scraper Studio. Three
 needed healing; all three heals were verified against the preview and promoted.
-A sixth, `c_mt4n3xip2odel1hwl4`, reads the controlled fixture described at the
+An eighth, `c_mt4n3xip2odel1hwl4`, reads the controlled fixture described at the
 end of this file and is listed separately because it is not part of the corpus.
 
 | Source | Collector ID | State |
@@ -327,6 +333,8 @@ end of this file and is listed separately because it is not part of the corpus.
 | OpenStax | `c_mt3dz4rr179tawowyz` | **healed and promoted**, and still not trustworthy: it returns its whole catalogue whatever you ask for |
 | Wikibooks | `c_mt3dzggmdeu29ijkh` | Passes. Never needed healing |
 | Project Gutenberg | `c_mt3h8jokbpg3nuyi8` | Passes. Classical subjects only, by the nature of the corpus |
+| PLOS | `c_mt5omm0a2naz7uek9t` | Passes, and answers its query. The **only** source stating a licence a reader may act on, per article |
+| Open Library | `c_mt5null62diow4hqsj` | Passes every row-level check and **ignores its query**. A heal was attempted and did not fix it |
 
 OpenStax is the one worth reading twice. Every field is populated, the oracle
 passes it, and it is still wrong, the query never reaches the results. No
@@ -353,7 +361,7 @@ The five failures above are the real evidence: they happened on third-party
 sites, unstaged, and nobody could arrange them again to order. That is also
 their limitation that you cannot watch one happen.
 
-So there is a sixth site, [Openshelf](https://openshelf-l5da.onrender.com),
+So there is an eighth site, [Openshelf](https://openshelf-l5da.onrender.com),
 written for this and saying so in its own first paragraph. Plain HTML, fifteen
 openly licensed books, and its own collector — `c_mt4n3xip2odel1hwl4`,
 Discovery-only, so a run reads the whole page for one credit. Three URLs,

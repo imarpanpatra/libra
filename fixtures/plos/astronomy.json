@@ -1,0 +1,260 @@
+{
+  "runId": "run_20260823115022_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "astronomy",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=astronomy",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:50:22.662Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.06666666666666667,
+        "licence": 0.06666666666666667,
+        "year": 0.2
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "The Role of Diverse Strategies in Sustainable Knowledge Production",
+      "authors": [
+        "Lingfei Wu ,",
+        "Jacopo A. Baggio,",
+        "Marco A. Janssen"
+      ],
+      "publication_date": "2016-03-02T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0149151",
+      "license": "© 2016 Wu et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0149151",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "How Do Astronomers Share Data? Reliability and Persistence of Datasets Linked in AAS Publications and a Qualitative Study of Data Practices among US Astronomers",
+      "authors": [
+        "Alberto Pepe ,",
+        "Alyssa Goodman,",
+        "August Muench,",
+        "Merce Crosas,",
+        "Christopher Erdmann"
+      ],
+      "publication_date": "2014-08-28T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0104798",
+      "license": "© 2014 Pepe et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0104798",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Creating longitudinal datasets and cleaning existing data identifiers in a cystic fibrosis registry using a novel Bayesian probabilistic approach from astronomy",
+      "authors": [
+        "Peter Donald Hurley ,",
+        "Seb Oliver ,",
+        "Anil Mehta"
+      ],
+      "publication_date": "2018-07-09T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0199815",
+      "license": "© 2018 Hurley et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199815",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism",
+      "authors": [
+        "Tony Freeth"
+      ],
+      "publication_date": "2014-07-30T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0103275",
+      "license": "© 2014 Tony Freeth. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103275",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Astronomical aspects of Group E-type complexes and implications for understanding ancient Maya architecture and urban planning",
+      "authors": [
+        "Ivan Šprajc"
+      ],
+      "publication_date": "2021-04-27T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0250785",
+      "license": "© 2021 Ivan Šprajc. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0250785",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Astrophysicists’ Conversational Connections on Twitter",
+      "authors": [
+        "Kim Holmberg ,",
+        "Timothy D. Bowman,",
+        "Stefanie Haustein,",
+        "Isabella Peters"
+      ],
+      "publication_date": "2014-08-25T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0106086",
+      "license": "© 2014 Holmberg et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106086",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Publication authorship: A new approach to the bibliometric study of scientific work and beyond",
+      "authors": [
+        "Steffen Blaschke"
+      ],
+      "publication_date": "2024-04-18T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0297005",
+      "license": "© 2024 Steffen Blaschke. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0297005",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "To Apply or Not to Apply: A Survey Analysis of Grant Writing Costs and Benefits",
+      "authors": [
+        "Ted von Hippel ,",
+        "Courtney von Hippel"
+      ],
+      "publication_date": "2015-03-04T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0118494",
+      "license": "© 2015 von Hippel, von Hippel. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118494",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Big Data: Astronomical or Genomical?",
+      "authors": [
+        "Zachary D. Stephens,",
+        "Skylar Y. Lee,",
+        "Faraz Faghri,",
+        "Roy H. Campbell,",
+        "Chengxiang Zhai,",
+        "Miles J. Efron,",
+        "Ravishankar Iyer,",
+        "Michael C. Schatz ,",
+        "Saurabh Sinha ,",
+        "Gene E. Robinson"
+      ],
+      "publication_date": "2015-07-07T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.1002195",
+      "license": "© 2015 Stephens et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002195",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Solar-Aligned Pictographs at the Paleoindian Site of Painel do Pilão along the Lower Amazon River at Monte Alegre, Brazil",
+      "authors": [
+        "Christopher Sean Davis"
+      ],
+      "publication_date": "2016-12-20T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0167692",
+      "license": "© 2016 Christopher Sean Davis. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0167692",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Analysis of an Advisor–Advisee Relationship: An Exploratory Study of the Area of Exact and Earth Sciences in Brazil",
+      "authors": [
+        "Esteban F. Tuesta,",
+        "Karina V. Delgado ,",
+        "Rogério Mugnaini,",
+        "Luciano A. Digiampietri,",
+        "Jesús P. Mena-Chalco,",
+        "José J. Pérez-Alcázar"
+      ],
+      "publication_date": "2015-05-26T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0129065",
+      "license": "© 2015 Tuesta et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0129065",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "H-EM: An algorithm for simultaneous cell diameter and intensity quantification in low-resolution imaging cytometry",
+      "authors": [
+        "Esteban Pardo ,",
+        "Germán González,",
+        "Jason M. Tucker-Schwartz,",
+        "Shivang R. Dave,",
+        "Norberto Malpica"
+      ],
+      "publication_date": "2019-09-12T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0222265",
+      "license": "© 2019 Pardo et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0222265",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "How Are Academic Age, Productivity and Collaboration Related to Citing Behavior of Researchers?",
+      "authors": [
+        "Staša Milojević"
+      ],
+      "publication_date": "2012-11-07T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0049176",
+      "license": "© 2012 Staša Milojević. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049176",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "The network signature of constellation line figures",
+      "authors": [
+        "Doina Bucur"
+      ],
+      "publication_date": "2022-07-28T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0272270",
+      "license": "© 2022 Doina Bucur. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272270",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    },
+    {
+      "title": "Reflecting on motivations: How reasons to publish affect research behaviour in astronomy",
+      "authors": [
+        "Julia Heuritsch"
+      ],
+      "publication_date": "2023-04-06T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0281613",
+      "license": "© 2023 Julia Heuritsch. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281613",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=astronomy"
+      }
+    }
+  ]
+}

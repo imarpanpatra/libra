@@ -1,0 +1,1040 @@
+{
+  "runId": "run_20260823115806_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "genetics",
+  "sourceUrl": "https://arxiv.org/search/?query=genetics&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:58:06.710Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 0.98,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.46938775510204084,
+        "authors": 0.02,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Large language model-assisted discovery of cohorts from scientific literature",
+      "abstract_url": "https://arxiv.org/abs/2608.15909",
+      "abstract": "Background: Planning multi-study analyses requires identifying cohorts with the relevant participants, phenotypes, and data modalities. This process commonly relies on prior knowledge, cohort catalogues, and manual literature searches. We developed a complementary question-driven framework that searches relevant scientific literature and extracts explicit cohort names. Methods: The framework first generates multiple PubMed queries from configurable vocabularies and templates and retrieves the resulting scientific literature automatically through the PubMed API. A large language model then screens the retrieved titles and abstracts and extracts explicit cohort names using a prompt tailored to the research question. The extracted names are deduplicated with human review. Configurable code, prompts, and example outputs are available at this https URL . Evaluation: As a use case, we applied the framework to youth aggression genetics. From 5,400 generated PubMed queries, the framework retrieved 5,254 unique records and identified 188 candidate cohorts. Manual screening using predefined criteria, including participant age and genetic-data availability, retained 44 eligible cohorts. Automated LLM-based name extraction was within the agreement range of human annotators. We also searched four established cohort catalogues using the same research question. Their combined results contained 27 of the 44 eligible cohorts, while 17 were not returned by any cohort catalogue search. Conclusion: The framework converts research-question-specific vocabulary into screenable cohort inventories via a large, automated literature search. It can be adapted across populations, phenotypes, data modalities, and study designs, and provides a literature-based complement to curated cohort catalogues.",
+      "authors": [
+        "Moritz Sturm",
+        "Lisa M. Berg",
+        "Inken Berg",
+        "Harishny Sarma",
+        "Jasmin Hartmann",
+        "Denissa Girschik",
+        "Gemma Roig",
+        "Christine M. Freitag",
+        "Andreas G. Chiocchetti"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15909",
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15909",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Control-Anchored Residual Flow Matching Conditioned on Gene Geometry for Virtual Cell Perturbation Modeling",
+      "abstract_url": "https://arxiv.org/abs/2608.06824",
+      "abstract": "A central task in virtual cell modeling is predicting single-cell transcriptional responses to unseen genetic perturbations and drug combinations, and biological networks provide valuable priors on gene relationships. Existing graph-based models commonly use the same network to structure gene representations and mediate intergene interactions, thereby implicitly treating stable associations as perturbation-response pathways. Gene Ontology and control-derived coexpression networks encode relatively stable relationships rather than intervention-specific response directions or magnitudes. We therefore propose GeneGeoFlow, which conditions a control-anchored residual flow on gene-wise geometry derived from biological networks to learn intervention-specific transcriptional responses. GeneGeoFlow derives multi-scale spectral coordinates from Gene Ontology and control-derived coexpression networks. A perturbation-conditioned, gene-wise gating module selects relevant structural scales and network sources, yielding intervention-specific gene geometry. The resulting geometry conditions a control-anchored residual flow without explicitly propagating target-derived signals along the graph. Condition-wise optimal transport couples unpaired control and perturbed populations for training, while a Delta-correlation objective aligns the predicted and observed condition-level expression-shift directions. GeneGeoFlow achieves Pearson Delta scores of 0.8979 on the Norman additive benchmark and 0.9088 on five held-out drug combinations in the fixed ComboSciPlex test split. These results support perturbation-conditioned gene geometry as an effective structural prior for intervention-specific response prediction, without conflating stable gene relationships with response propagation.",
+      "authors": [
+        "Quanquan Li",
+        "Yihe Chi",
+        "Liuyang Song",
+        "Hongbo Zhang",
+        "Jingyu Li",
+        "Xidong Xi",
+        "Conghua Wei",
+        "Yijie Sun",
+        "Yu Chen",
+        "Xin Liu",
+        "Qi Hu",
+        "Jing Ke",
+        "Guitao Cao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.06824",
+      "primary_subject": "Molecular Networks (q-bio.MN)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.06824",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Coherent Phonon Blocking in Superlattices",
+      "abstract_url": "https://arxiv.org/abs/2608.14880",
+      "abstract": "At cryogenic temperatures, phonons become one of the dominant energy carriers and thus can strongly influence the performance of electronic and sensing devices. In this work, we present a wave-mechanics based framework that predicts phonon transmission and thermal resistance of arbitrarily thick superlattices while retaining all acoustic branches, mode-conversion pathways, and angles of incidence. By enforcing phase coherence, our model predicts frequency-dependent transmission through arbitrary multi-layered this http URL use a genetic algorithm (NSGA-II) to efficiently select both materials and layer thicknesses. Our success criterion is that constituent layers satisfy the quarter-wavelength condition of the dominant phonon frequencies at a target temperature. This strategy identifies novel bilayer combinations that achieve thermal resistance of up to 3000 times greater than previously reported superlattices. The identified superlattices are poised to advance any technology that relies on coherent acoustic scattering, from ultra-low-temperature thermal insulation in superconducting flip-chip assemblies to phonon-blocking components in micro- and nano-electromechanical systems.",
+      "authors": [
+        "Anil Erol",
+        "Xiang Hua",
+        "Kirby Myers",
+        "Lawrence Friedman",
+        "Alexander Marakov",
+        "Melissa G. Loving",
+        "Joshua Shipman",
+        "Arsha Mamoozadeh",
+        "Sarah Millen",
+        "Ronald J. Warzoha",
+        "Jeremy Clark",
+        "Robert M. Young"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14880",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14880",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Martingale R-learner: Estimating Time-varying Heterogeneous Treatment Effects for Time-to-event Outcomes",
+      "abstract_url": "https://arxiv.org/abs/2608.19596",
+      "abstract": "Biological research and clinical evidence suggest that treatment response may vary substantially along characteristics, such as comorbidities, genetic variants, environmental, or socio-economic factors. Future precision medicine requires accurate assessment of heterogeneous treatment effects (HTE) to guide optimal clinical decisions at the individual level. We introduce a functional score framework that extends the traditional estimating equations for survival data to nonparametric HTE and generalize the Neyman orthogonality accordingly, thus filling a methodological as well as theoretical gap. Under the Neyman orthogonal functional score framework, we developed the martingale R-learner based on a decomposition of the conditional martingale residuals into residuals of the risk-set propensity score and the marginal martingale, thereby reducing the impact of estimation bias in HTE from nuisance models including (1) marginal survival, and (2) risk-set propensity scores. This enables leveraging advances in machine learning and incorporates flexible estimators for the nuisance functions and attaining the standard optimal nonparametric estimation rate with the oracle property. Numerical experiments demonstrated empirical performance consistent with the theory. We applied the martingale R-learner to estimate the effect of alcohol on dementia using the Honolulu-Asia Aging Study data.",
+      "authors": [
+        "Jue Hou",
+        "Yuchen Qi",
+        "Ronghui Xu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19596",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19596",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Hepatitis C Virus Genotyping with a Transformer Neural Network",
+      "abstract_url": "https://arxiv.org/abs/2608.19415",
+      "abstract": "This study aims to explore the applicability of Transformer-based models for genetic sequence classification by evaluating their performance in predicting hepatitis C virus (HCV) genotypes and subtypes after fine-tuning. A total of 2,881 HCV whole-genome sequences obtained from the Los Alamos HCV Sequence Database were used, including genotypes 1 to 6 and all confirmed subtypes. Genotypes 7 and 8 were excluded due to an insufficient number of samples. The fine-tuning process was based on several datasets that differed in fragmentation method, data volume per file, and labeling. In genotype classification, fine-tuning strategies employing homogeneous fragmentation and balanced sample distribution resulted in higher performance, with precision ranging from 98.48% to 100%. In contrast, fine-tuning conducted using a fragmentation strategy that caused data imbalance, along with an arbitrary distribution of samples across training files, achieved a precision of 48.12%, which is considered low compared with other models. This configuration, which was also manually evaluated, resulted in a high error rate in genotype 5 prediction due to its low frequency in the datasets used. In subtype classification, the best-performing fine-tuning approach achieved 99.89% accuracy and 99.87% precision. Models that included additional genotypes showed a slight decrease in performance due to the increased complexity of the task. This study demonstrates that, when fine-tuning datasets contain properly fragmented, distributed, and labeled genetic sequences, Transformer-based neural networks can achieve high performance and are a promising approach for HCV genotype and subtype classification.",
+      "authors": [
+        "Ariella Aro",
+        "Taimá Furuyama",
+        "Marcelo R. S. Briones",
+        "Luis Mário R. Janini",
+        "Isabel M. V. Guedes de Carvalho",
+        "Fernando Antoneli"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19415",
+      "primary_subject": "Genomics (q-bio.GN)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19415",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Toward Realistic Energy Forecasting: A Delay-Enhanced Fractional-Order Supply-Demand Model",
+      "abstract_url": "https://arxiv.org/abs/2608.18121",
+      "abstract": "In order to represent the complex dynamics of contemporary energy systems, a novel fractional-order energy supply-demand model with time delay is presented in this investigation. The fractional model, compared to traditional integer-order models, naturally accommodates for memory and genetic effects, and the incorporation of delay component takes into account unavoidable lags in energy production, transmission, and consumption. To ensure the mathematical rigor of the proposed model, we prove the existence and uniqueness of solutions. We additionally examine into the model's stability within the Ulam-Hyers concept and demonstrate that it is resilient to minor uncertainties and perturbations. To handle fractional derivatives with delay systems, we utilize the Grnwald-Letnikov (GL) discretization scheme, which offers a straightforward and effective method for approximating the solutions. The impact of delay parameters and fractional orders on system behavior is investigated numerically, demonstrating how they shape oscillations, convergence rates, and equilibrium states. According to the results, fractional-order modeling with delay, reinforced by the GL discretization scheme, provides a flexible and realistic framework for examining energy dynamics. This framework gives important insights for long-term policy planning, supply management, and demand forecasting. Additionally, the framework lays the groundwork for upcoming additions that incorporate optimization techniques, stochastic effects, and the integration of renewable energy sources, all of which will further the development of effective and sustainable energy systems. We also discuss three sensitivity analysis scenarios including high demand combined with low supply, high renewable and reduced and imports low demand with high imports which the results show stable and efficient results.",
+      "authors": [
+        "S. Naveen",
+        "S. Noeiaghdam"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18121",
+      "primary_subject": "General Mathematics (math.GM)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18121",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Accelerated Genetic Programming Hyper-Heuristics for Simulation-Based Scheduling via Agentic AI",
+      "abstract_url": "https://arxiv.org/abs/2608.19487",
+      "abstract": "Python is widely used in scientific research because it enables rapid development and provides rich ecosystems for data analysis, artificial intelligence (AI), and machine learning. However, customized research code can become prohibitively slow as experiments scale. This challenge is particularly acute in discrete-event project-scheduling simulations, where sequential state updates, nested loops, conditional evaluations, and object-oriented structures limit the benefits of compiled numerical and GPU-accelerated libraries. Addressing these bottlenecks typically requires iterative profiling, refactoring, testing, and validation, yet researchers may lack the time or specialized software-engineering expertise for low-level optimization. This paper presents a systematic refactoring approach using Claude agentic AI on real-world project-scheduling workloads in a high-performance computing (HPC) environment. Guided by representative benchmarks and correctness checks, the agent identifies bottlenecks, implements targeted optimizations, and evaluates their effects, while the researcher retains final control. Testing runtime reduced from 1,298 seconds to under 200 seconds without changing outputs, saving four million core-hours (NZ\\$320,000) annually.",
+      "authors": [
+        "Heyang Thomas Li",
+        "Alexander Pletzer",
+        "Yuan Tian",
+        "Yi Mei",
+        "Mengjie Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19487",
+      "primary_subject": "Software Engineering (cs.SE)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19487",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "$D^{2}R^{2}$: Discrete Diffusion with Regulation Reinforcement for Single-Cell Perturbation Prediction",
+      "abstract_url": "https://arxiv.org/abs/2608.15288",
+      "abstract": "Predicting single-cell transcriptomic responses to genetic perturbations is central to functional genomics and virtual-cell modeling. Existing approaches, however, typically predict an entire expression profile as a whole, leaving the order in which individual gene responses are generated unmodeled. To address this problem, we introduce \\textbf{$D^{2}R^{2}$} (\\textbf{D}iscrete \\textbf{D}iffusion with \\textbf{R}egulation \\textbf{R}einforcement), which reformulates perturbation prediction as regulation-guided gene-wise progressive generation. A Masked Discrete Diffusion Model represents expression as ordinal tokens and reconstructs a fully masked profile step by step, allowing generated gene responses to condition those that remain masked. A Regulatory Policy Module initializes the generation policy from a gene regulatory network inferred from control cells and adapts it to the perturbation and current partially generated state. Then, group-relative policy optimization refines only the ordering policy using final perturbation-effect agreement as reward. Across Norman19 and VCC-H1, $D^{2}R^{2}$ achieves the best performance on all five metrics on Norman19 and remains competitive on H1. Controlled ablations holding the generator and generation budget fixed show that biological-prior ordering improves over random ordering and is more reliable than uncertainty-based heuristics, whereas reversing the biological-prior ordering degrades every metric. Biological analyses further show that the refined policy prioritizes regulatory genes early while promoting perturbation-specific transcription factors and responsive genes. These results establish gene generation order as an effective, controllable, and biologically interpretable dimension of single-cell perturbation prediction.",
+      "authors": [
+        "Ninghan Fan",
+        "Qi Liu",
+        "Xunuo Zhu",
+        "Yukai Sun",
+        "Luyuan Chen",
+        "Xuheng Zhou",
+        "Yuetian Du",
+        "Ming Kong",
+        "Xiaojun Zhu",
+        "Jie Liu",
+        "Zhan Zhou",
+        "Qiang Zhu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15288",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15288",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Genotypic Triggers: Exposing Pharmacogenomic Blind Spots via Host-Specific Backdoors in Generative Antimicrobial Peptide Models",
+      "abstract_url": "https://arxiv.org/abs/2608.06779",
+      "abstract": "Large Language Models (LLMs) have accelerated drug discovery, particularly in the automated design of antimicrobial peptides (AMPs). However, current validation pipelines for peptide generation models overlook historical precedents showing that certain drugs carry health risks predominantly for individuals with specific genetic profiles. In this paper, we demonstrate that such targeted health risks can be induced intentionally and at scale by manipulating models that generate peptide candidates. We introduce the Genotypic Trigger, a backdoor attack that shifts a model's generative distribution toward peptides with elevated predicted immunogenicity risk, an adverse immune reaction, specifically for carriers of a targeted HLA allele, a gene variant involved in immune presentation. Across popular peptide generation models, the attack increased the predicted immunogenicity risk score for target-allele carriers by 743% on average relative to natural peptides from existing databases, while the predicted risk for non-carriers remained close to the natural baseline. Crucially, these backdoored models retained or improved primary desired properties, including high antimicrobial potency and low general toxicity, allowing their outputs to pass conventional safety screens.",
+      "authors": [
+        "Doniyorkhon Obidov",
+        "Xiaolong Guo",
+        "Yonghui Li",
+        "Kaichen Yang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.06779",
+      "primary_subject": "Quantitative Methods (q-bio.QM)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.06779",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Adaptive Protection for Evolutionary Feature Construction in Symbolic Regression with Application to Credit Classification",
+      "abstract_url": "https://arxiv.org/abs/2608.14209",
+      "abstract": "Evolutionary feature construction has shown strong promise in symbolic regression by automatically discovering informative transformations of input features that enhance a simple base learner. However, existing approaches often lack explicit mechanisms to preserve important constructed features discovered during evolution, and valuable genetic material can be lost when genetic operators disrupt effective features. This paper introduces an adaptive protection mechanism that leverages feature importance metrics to selectively preserve constructed features during evolution. The mechanism provides stronger protection for more important constructed features while still allowing less important features to be modified and to incorporate useful building blocks from more important features. We evaluate the approach using multiple feature importance calculation methods and demonstrate its robustness across different base learners. Experimental results on 98 regression benchmark datasets show that the proposed mechanism consistently improves solution quality over baseline approaches, and experiments on two credit classification datasets demonstrate that the method also extends effectively to improve search effectiveness beyond symbolic regression.",
+      "authors": [
+        "Hengzhe Zhang",
+        "Qi Chen",
+        "Bing Xue",
+        "Lean Yu",
+        "Wolfgang Banzhaf",
+        "Mengjie Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14209",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14209",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Maximum Tsallis Entropy Distributions for Robust and Efficient Sparse Learning from Correlated Data",
+      "abstract_url": "https://arxiv.org/abs/2608.17244",
+      "abstract": "This paper addresses the limitations of Gaussian distribution assumptions in statistical sparse learning, particularly in modeling correlated and heterogeneous data. Conventional Gaussian models often lack robustness towards outliers and underlying distribution assumptions. To overcome these limitations, we propose the use of the $q$Gaussian distribution, derived from Tsallis entropy maximization, as a robust alternative. This is notably relevant in biostatistics, where the presence of correlated observations and heterogeneity, such as in genetic and longitudinal studies, is prevalent. Our contributions include modeling of correlated data through the re-derived multivariate probability density function from Tsallis entropy maximization, thereby addressing the limitations inherent in conventional Gaussian models. Furthermore, we introduce a novel framework that adapts numerical methods designed to find equilibria in flows to tackle composite optimization problems prevalent in statistical sparse learning. Applying this framework to the Hager-Zhang conjugate gradient algorithm \\cite{Hager2005}, we develop a numerically stable and efficient algorithm for sparse statistical learning. The $q$Gaussian distribution, informed by the principle of maximizing Tsallis entropy, presents a viable and flexible alternative to Gaussian-based methods. This paper not only contributes to the theoretical understanding of statistical distributions and optimization techniques, but also paves the way for practical data analysis.",
+      "authors": [
+        "Kai Yang",
+        "Masoud Asgharian",
+        "Celia M.T. Greenwood"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17244",
+      "primary_subject": "Optimization and Control (math.OC)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17244",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "LLMs in Process Diagram Engineering: From Optimal PFDs to Validated P&IDs",
+      "abstract_url": "https://arxiv.org/abs/2608.11220",
+      "abstract": "Nowadays, the creation of a process flow diagram (PFD) and its subsequent transformation into a piping and instrumentation diagram (P&ID) is predominantly performed manually. Applying artificial intelligence in the task could potentially lead not only to process automation and time savings, but also to financial gains by exploring numerous diagram's topology options and reducing manual labor. This research presents P&ID Pilot - a practical end-to-end AI pipeline capable of handling flowsheet developing for both stages. The first stage focuses on PFD synthesis, whereas the second is directed toward modifying the generated PFD into P&ID. After comparing four different methods, the hybrid approach combining genetic algorithms (GA) and large language models (LLM) is shown to generate the optimal valid PFD topology, achieving the lowest loss value among all the methods, while satisfying the required outlet flow parameters without engineering-rule violations. For the second stage, the proposed LLM-based agent successfully transforms the generated PFD into a source-grounded P&ID by producing validated, executable modifications through a restricted engineering software development kit, achieving 100% execution success while maintaining compliance with domain-specific rules and reference graph structures. This unified pipeline - coupling GA/LLM-driven synthesis with an LLM-based transformation agent - offers a feasible path toward end-to-end process design automation by producing validated, deployable outputs and substantially reduces manual engineering effort.",
+      "authors": [
+        "Timur Zakarin",
+        "Sergei Voitov",
+        "Sergei Shumilin",
+        "Evgeny Burnaev"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11220",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11220",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Ancient DNA in motion: Studying past human mobility and interactions by integrating archaeogenetics and archaeology",
+      "abstract_url": "https://arxiv.org/abs/2608.09399",
+      "abstract": "Here, we present an overview of how archaeogenomic data can be used to investigate past mobilities and how it can be integrated with archaeological research to reconstruct models of human mobility at different scales. We first seek to explain the importance of a clear terminological and theoretical approach to mobility, discussing terms such as migration, admixture, ancestry, and replacement. We then describe the theoretical principles and state-of-the-art tools for inferring past mobility from ancient DNA data, including exploratory approaches and formal modeling, and the relevance of using diverse lines of evidence including allele-frequency patterns, haplotype-sharing, genetic relatedness, and uniparental markers. We further discuss the power and limitations of these methods for inferring different modes of mobility, such as large-scale and long-distance mobility, which we refer to as migration, and also small-scale and short-distance movements, which we argue constituted the bulk of past human mobility and may have had the major share in shaping cultural landscapes. We also describe inference of sex-biased mobility events. Finally, we present examples of joint analyses of genomic data with archaeological, bioarchaeological and historical evidence, demonstrating the potential of interdisciplinary analyses in building comprehensive models of past mobilities. We finish by calling for further integration across fields.",
+      "authors": [
+        "Hannah M. Moots",
+        "Dilek Koptekin",
+        "Matthew P. Williams",
+        "Agathe Reingruber",
+        "Helena Jankovic Malmström",
+        "Naoise Mac Sweeney",
+        "Mehmet Somel"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09399",
+      "primary_subject": "Populations and Evolution (q-bio.PE)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09399",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Automating Parent Selection Configuration in Genetic Programming with Agentic AI",
+      "abstract_url": "https://arxiv.org/abs/2608.17172",
+      "abstract": "We investigate whether agentic artificial intelligence can automate parts of the process of designing genetic programming systems by introducing an agentic framework that identifies and implements parent selection algorithms using large language model (LLM) reasoning and retrieval-augmented generation. Using symbolic regression as a test bed, we first conduct an ablation study across four LLM types to evaluate the effects of agentic reasoning and retrieval on generated algorithm categories, validity, implementation similarity, and downstream performance. Results show that these components substantially influence the types of algorithms generated, but their downstream performance largely depends on the underlying LLM. The strongest configuration, the full agentic setup with 5 mini (5 mini--AR), consistently generated established $\\epsilon$-lexicase implementations while maintaining competitive downstream performance. We then benchmark this configuration against fixed implementations of tournament selection and semi-dynamic MAD $\\epsilon$-lexicase. Across six symbolic regression problems, 5 mini--AR performed similarly to $\\epsilon$-lexicase while generally outperforming tournament selection. These findings demonstrate the potential of agentic AI to translate domain knowledge into generating executable components, providing a step toward automated configuration and design of evolutionary systems.",
+      "authors": [
+        "Jose Guadalupe Hernandez",
+        "Jui-Hsuan Chang",
+        "Anil Kumar Saini",
+        "Xi Li",
+        "Jason H. Moore"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17172",
+      "primary_subject": "Neural and Evolutionary Computing (cs.NE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17172",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Novel models of trait evolution via an expansion of Lande's fitness function: The Ornstein-Uhlenbeck process meets the Little Prince's boa",
+      "abstract_url": "https://arxiv.org/abs/2608.20232",
+      "abstract": "Adaptive topographies form the foundation for much of our understanding of evolutionary change. Lande's 1976 influential paper on the adaptive topography of phenotypes demonstrated how the concept is inherent in both phenotypic and genetic models of evolution, and how the concept can be used to test evolutionary hypotheses given data. Here, we revisit and generalize Lande's original derivation of an equation analogous to Wright's genotypic adaptive topography to the case of two fitness components. A move to two fitness components yields novel predictions about the shape and mechanistic underpinnings of the adaptive topography. The optimum of this updated fitness function is a weighted average of the optima of the two fitness components, with weights given by the relative strengths of stabilizing selection on each component. Temporal or spatial heterogeneity in the strengths of selection for each fitness component create novel shapes (asymmetry, bi-modality, or lack thereof) of the overall fitness function, a possibility demonstrated with a case-study from the published literature. Finally, when combined with Lande's approach to generate an Ornstein-Uhlenbeck (OU) model for the evolution of the average phenotype, our fitness formulation leads to a previously unrecognized family of stochastic differential equation models of trait evolution. These results provide mechanistic justification for non-Gaussian fitness functions (often observed in natural systems), provide a path for testing alternative models generating non-Gaussian fitness functions, and pave the way for future study of the interplay of ecological and evolutionary dynamics, such as in the study of evolutionary rescue.",
+      "authors": [
+        "Jose M Ponciano",
+        "Claire Godineau",
+        "Laura Jimenez",
+        "Nicholas Kortessis",
+        "Rosana Zenil-Ferguson",
+        "Robert D Holt"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20232",
+      "primary_subject": "Populations and Evolution (q-bio.PE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20232",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "A Graph Neural Network--Guided Genetic Algorithm for Physical Internet Supply Chain Optimization under Cost Uncertainty",
+      "abstract_url": "https://arxiv.org/abs/2608.10245",
+      "abstract": "Inventory and distribution planning in Physical Internet networks requires coordinating factory-hub assignments, factory supply, lateral transshipment among collaborative hubs, retailer deliveries, and shortages. The problem combines discrete assignment decisions with interdependent continuous flows, while uncertain operating costs make robust planning more difficult. This study formulates deterministic and min-max regret models for a three-echelon network of factories, hubs, and retailers and develops a graph neural network-guided genetic algorithm (GNN-GA) for the assignment decisions. The GNN estimates hub-specific factory-selection probabilities that are used to construct the initial GA population and adapt mutation according to prediction uncertainty. Each previously unseen candidate assignment is evaluated by solving the remaining continuous-flow problem to LP optimality. Simulated annealing, a standard GA, and GNN-GA are compared on 15 instances using matched random seeds and fixed limits on distinct assignment evaluations. Because the evaluation budgets for test Instances 13-15 are smaller than the nominal population size, these experiments primarily assess the quality of learned initialization rather than multi-generation evolutionary search. A separate 400-evaluation experiment on exact test Instance 13 permits three complete offspring generations and a partial fourth pass, with GNN-GA outperforming GA in all 10 matched runs. Three independently generated exact-solvable instances provide a separate test of transfer. Ablation results show that learned initialization provides most of the improvement, while entropy-guided mutation has a smaller, instance-dependent effect. Per-instance solution times include GNN inference and search but exclude model training and one-time model setup.",
+      "authors": [
+        "Faezeh Ardali",
+        "Gerald M. Knapp"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.10245",
+      "primary_subject": "Neural and Evolutionary Computing (cs.NE)",
+      "product_page_url": "https://arxiv.org/abs/2608.10245",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Comparing Point and Interval Methods for Equilibrium Computation under Parametric Uncertainty",
+      "abstract_url": "https://arxiv.org/abs/2608.07071",
+      "abstract": "Equilibrium points define operating conditions for nonlinear dynamical and control systems. Their existence, multiplicity, and stability under parametric uncertainty determine feasible operating regimes and the validity of robustness claims. With parameters constrained to a bounded set, one can (i) compute equilibria at sampled parameter values, (ii) trace equilibria along a prescribed path in parameter space, or (iii) identify states in a given operating domain that are equilibria for at least one admissible parameter realization. We compare standard pointwise workflows-direct simulation, numerical continuation, residual minimization, and a multistart Newton-Raphson method-with validated interval-analysis-based workflows. The latter (a) provide formal certificates of exclusion, existence, and uniqueness of equilibria for fixed parameters and, under parametric inclusion conditions, uniformly over entire parameter boxes, and (b) construct rigorous outer enclosures in state space that provably contain all equilibria associated with the full admissible parameter set. Biomolecular circuit models governed by nonlinear ODEs serve as a representative application domain. We benchmark three canonical architectures across four levels of parameter uncertainty, including a genetic toggle switch near a symmetry-breaking bifurcation. Sampling- and slice-based approaches can miss or underrepresent multistability, whereas interval-based outer enclosures yield mathematically rigorous bounds on the equilibrium set induced by parametric uncertainty.",
+      "authors": [
+        "Rudra Prakash",
+        "S. Janardhanan",
+        "Shaunak Sen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.07071",
+      "primary_subject": "Systems and Control (eess.SY)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.07071",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "High-Multiplicity Flexible Job Shops: From Exact Recurrent Fluid Attainment to Structure-Guided Finite-Horizon Scheduling",
+      "abstract_url": "https://arxiv.org/abs/2608.19711",
+      "abstract": "High-multiplicity flexible job shops involve many copies of a small set of job types that must be scheduled on alternative machines. Fluid relaxations provide scalable workload lower bounds, but their fractional machine allocations do not define feasible schedules for individual jobs. We show that, after a suitable finite scaling, an optimal fluid allocation can be realized exactly by a feasible repeating discrete schedule. The construction scales the fluid allocation to integer operation counts, places the resulting operations in nonoverlapping machine intervals, repeats this arrangement, and links operations across repetitions into individual jobs without moving any interval, thereby enforcing job precedence while preserving machine feasibility. For growing finite instances with the same job-type composition, even with a fixed number of extra jobs, the gap between the optimal makespan and the fluid lower bound remains bounded by a constant; hence the relative gap vanishes as the instance grows. Guided by this repeated structure, we develop type-based cyclic template replay (TCTR), which searches job-type templates using an optimization model whose size does not grow with the number of job copies and replays the selected template on the full instance. On 676 multiplicity-expanded public flexible-job-shop instances, TCTR is feasible in every case and achieves a 1.54% mean gap to the fluid lower bound, compared with 5.32% for a job-indexed adaptive large-neighborhood search and 6.18% for a hybrid genetic algorithm.",
+      "authors": [
+        "Wenjun Zheng",
+        "Wei Qu",
+        "Weilin Cai",
+        "Jianfeng Mao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19711",
+      "primary_subject": "Optimization and Control (math.OC)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19711",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Statistical analysis of block structured latent variable models",
+      "abstract_url": "https://arxiv.org/abs/2608.10328",
+      "abstract": "This paper studies block structured latent variable models, in which observed variables are grouped into distinct blocks based on their relationships with the underlying latent variables. These block structures are prevalent in various fields such as psychology, education, economics, and genetics. Despite their widespread applications, the fundamental statistical properties of these models remain largely unexplored. In this work, we present a comprehensive statistical analysis of the block structured latent variable models. In particular, we first derive conditions for model identifiability across various block designs. Furthermore, we investigate the maximum likelihood estimation under these identifiability constraints. To accommodate these intricate constraints associated with various block configurations, we introduce a Lagrangian-type formulation for the constrained nonconvex optimization problem and show that its optimum coincides with that of the original problem. This formulation serves as a critical tool for understanding the behavior of the constrained estimator under various block structures. Building on that, we establish sharp non-asymptotic error bounds and asymptotic distributions of the constrained maximum likelihood estimator. We also propose a computational framework to obtain the estimator and establish theoretical properties for the algorithm output. Our theoretical findings are validated through simulation studies and empirical data analyses.",
+      "authors": [
+        "Chengyu Cui",
+        "Gongjun Xu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.10328",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.10328",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "ElasticBack: Stealthy Conditional Backdoor in LLM-Agent Skills via Coupled Trigger-Rule Optimization",
+      "abstract_url": "https://arxiv.org/abs/2608.09577",
+      "abstract": "Agent skills, bundles of instructions and resources that an LLM agent loads on demand, form an emerging supply chain where a single poisoned skill can persistently compromise every agent that installs it. However, existing skill attacks either fire on every request or rely on fine-tuned weights or multiple skills, leaving a conditional and low-cost backdoor unexplored. In this work, we present ElasticBack, an effective conditional single-skill backdoor that plants a rule R in the skill document and a benign-looking trigger T in the user query, so the malicious payload fires only when both co-occur. ElasticBack binds the two sides through a trigger-as-switch construction, generating R via semantic-anchored rule injection. It then freezes R and evolves T against it with a stealth-constrained genetic search, so that effectiveness and stealth are optimized, keeping the backdoor weight-free and dormant on benign inputs. Extensive experiments across three target behaviors (50 skills each) and four agent LLMs show that ElasticBack attains a high attack success rate at a near-zero false-positive rate with preserved clean accuracy, transfers across models, and evades deployment-time defenses. These results motivate stronger defenses for the skill supply chain.",
+      "authors": [
+        "Hao Sui",
+        "Simeng Qin",
+        "Jie Liao",
+        "Xiaojun Jia",
+        "Bing Chen",
+        "Yang Liu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09577",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09577",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Decoding Phenotypes: A Framework for Fusing Genomic Language Models and Neuroimaging",
+      "abstract_url": "https://arxiv.org/abs/2608.08926",
+      "abstract": "Neuroimaging and genetic testing are two important clinical references for nervous system diseases, offering complementary diagnostic information. However, integrating genomic and neuroimaging data for precise disease diagnosis is challenging due to cross-modality heterogeneity. Existing imaging-genetics approaches mainly encode genetic information as hard-coded labels, which lose the local sequence context around disease-associated variants. To address this limitation, we propose GeneFuse, a multimodal learning framework that aligns genetic representations from pre-trained Genomic Language Models (GLMs) with features extracted from images. GeneFuse integrates two components: (1) Genotype-Conditioned Feature Modulation (GCFM), a FiLM-inspired module that uses genomic embeddings to modulate image feature maps; and (2) Uncertainty-aware Genomic Residual Fusion (U-GRF), a fusion strategy that uses imaging-derived predictive uncertainty to gate the contribution of genotypic features. We evaluate GeneFuse on early cognitive decline identification (NC vs. MCI) and dementia screening (NC vs. AD). In the APOE-centered setting, GeneFuse achieves AUROCs of 0.77 and 0.83, outperforming existing imaging-genetics fusion methods. These results indicate that GLM-derived genomic embeddings provide additional information to imaging.",
+      "authors": [
+        "Tianli Tao",
+        "Ziyang Wang",
+        "Emma Robinson",
+        "Rachel Sparks",
+        "Le Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08926",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08926",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Balancing a Flying Inverted Pendulum with an Unknown Length Using Model Predictive Control and a Genetic Algorithm Estimator",
+      "abstract_url": "https://arxiv.org/abs/2608.17256",
+      "abstract": "This paper proposes an online Genetic Algorithm (GA) estimator and a Model Predictive Control (MPC) approach to solve the flying inverted pendulum problem in a practical experiment where the pendulum length is unknown. The performance of the MPC approach was demonstrated on a practical system through disturbance and trajectory tracking tests to assess controller robustness and tracking accuracy. The convergence speed and accuracy of the online GA estimator were validated on a practical system using different initial conditions.",
+      "authors": [
+        "Esther Paul",
+        "Mitchell Torok",
+        "Mohammad Deghat"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17256",
+      "primary_subject": "Systems and Control (eess.SY)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17256",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Search-Based Generation of Undetected Quantum Circuit Mutants",
+      "abstract_url": "https://arxiv.org/abs/2608.09318",
+      "abstract": "Quantum mutation analysis is emerging as an essential technique for evaluating test suites due to the limited availability of real faulty quantum programs. However, existing quantum mutation analysis tools use fixed gate-based mutations, resulting in easy-to-detect mutants, which reduces their effectiveness in assessing the quality of test suites. We propose QUMUG, a search-based approach for generating challenging mutants by utilising parameterisable quantum gates. QUMUG employs search algorithms to optimise mutation parameters and find non-equivalent mutants passing a given test suite. In our evaluation over 30 quantum programs, QUMUG produced mutants that are three times more challenging than the mutants generated by existing tools. Among the four evaluated search algorithms, the genetic algorithm was the most effective, generating an average of 494 undetected mutants per program with a 99.67% success rate and 94.3% non-equivalent ratio. The generated mutants demonstrated their effectiveness by requiring the addition of five times more test cases to the test suite than the mutants generated by existing tools. We also analysed the behaviour of higher order mutants in quantum circuits, and showed that while first order mutations are more effective for enhancing the test suite, higher order mutants highlight the need for new unique test cases.",
+      "authors": [
+        "Eñaut Mendiluze Usandizaga",
+        "Thomas Laurent",
+        "Paolo Arcaini",
+        "Shaukat Ali"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09318",
+      "primary_subject": "Software Engineering (cs.SE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09318",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Genetic Fuzzy System-Based Multi-Robot Coordination for Planetary Missions",
+      "abstract_url": "https://arxiv.org/abs/2608.12755",
+      "abstract": "This paper proposes a decentralized approach for a multi-robot system (MRS) using a genetic fuzzy system to perform a collaborative object transportation task that minimizes the total path length of the MRS in unstructured environment while avoiding obstacles. For an environment given by an elevation map, terrain traversability analysis with respect to the slope is performed to reduce the dimension and identify non-traversable areas that can be considered as obstacles, and the given map is converted into a traversability map in two dimensional space. In the training process, proposed fuzzy inference systems (FISs) to generate the MRS's velocity for transporting an object to a target position are optimized by a genetic algorithm with several scenarios, such as a local minima, a target that is close to an obstacle, and a cluttered environment. The trained FIS models are applied to the testing environment, which is the converted traversability map, and validated using multiple scenarios.",
+      "authors": [
+        "Daegyun Choi",
+        "Donghoon Kim"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12755",
+      "primary_subject": "Robotics (cs.RO)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12755",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "A systematic review of machine learning techniques to address diagnosis and treatment of autism: challenges and opportunities",
+      "abstract_url": "https://arxiv.org/abs/2608.18188",
+      "abstract": "Autism spectrum disorder (ASD) is a developmental disability characterized by challenges in social interaction and communication. As the causes of ASD remain unclear, identifying relevant features and hidden correlations is crucial for early diagnosis. This systematic review evaluates 55 studies from 2017 to 2023 on the application of machine learning (ML) techniques to ASD. The primary objective is to examine recent ML applications in ASD research, identifying trends, techniques, and datasets that enhance diagnosis and treatment. Supervised learning methods dominate, as they align well with ASD diagnostic needs; however, the role of deep learning is expanding with greater data availability. Emerging techniques based on hybrid methods, where unsupervised, deep learning, and fuzzy logic could be included, will be interesting to observe in the future. The review highlights key challenges and opportunities, particularly the need for models that can integrate complex data -such as genetic and clinical information- to improve diagnostic accuracy and treatment outcomes. Additionally, incorporating innovative data sources, like wearable devices and biometric sensors, could enable continuous and non-intrusive monitoring, providing a more holistic understanding of ASD. Findings emphasize that addressing current challenges requires interdisciplinary collaboration and expanded datasets tailored to ASD. Future ML models will benefit from broader multimodal data integration, enabling researchers to more comprehensively address the complexities of ASD.",
+      "authors": [
+        "Rafael Muñoz-Terol",
+        "Jesús Peral",
+        "Sandra Amador",
+        "David Gil"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18188",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18188",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Data-Driven Surrogate Modeling for Micromixing of Non-Newtonian Fluids in Sinusoidal Converging-Diverging Microchannels",
+      "abstract_url": "https://arxiv.org/abs/2608.08547",
+      "abstract": "Micromixing of non-Newtonian fluids remains challenging because laminar flow at microscales restricts transverse transport primarily to molecular diffusion. In this study, we investigate the transport mechanisms governing passive micromixing of a Carreau--Yasuda fluid in two-dimensional sinusoidal converging--diverging microchannels and develop a surrogate-assisted framework for their multi-objective design. We perform high-fidelity finite-volume simulations by systematically varying the wall-amplitude ratio, phase offset, and wave count under creeping-flow conditions. The results show that successive contraction--expansion units enhance mixing through the combined effects of interface stretching, elevated shear rates, and shear-thinning-induced viscosity reduction. These mechanisms improve scalar transport but simultaneously increase pressure drop, creating an inherent trade-off between mixing performance and hydraulic resistance. To efficiently explore the multidimensional design space, we construct surrogate models from high-fidelity numerical simulations and identify Gaussian Process Regression (GPR) as the most accurate predictor of both the mixing index and pressure drop. Coupling the validated GPR surrogate with Non-dominated Sorting Genetic Algorithm II (NSGA-II) accurately reproduces the Pareto front obtained from the high-fidelity simulations and identifies optimal microchannel geometries that balance mixing enhancement against pressure loss. The proposed machine learning framework provides a fast, accurate, and physically consistent strategy for the multi-objective design of passive micromixers for non-Newtonian fluids.",
+      "authors": [
+        "Kritagya Sharma",
+        "Bimalendu Mahapatra"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08547",
+      "primary_subject": "Fluid Dynamics (physics.flu-dyn)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08547",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Constructing Good Abelian Codes via Shift Bounds and Genetic Algorithms",
+      "abstract_url": "https://arxiv.org/abs/2608.18664",
+      "abstract": "This paper investigates the construction of linear codes via abelian codes over finite fields. By exploiting the algebraic structure of multivariate polynomial quotient rings, we derive lower bounds on the minimum distance using a generalized shift bound, which extends the classical van Lint-Wilson bound for cyclic codes. Several infinite families of abelian codes are explicitly constructed, including binary and ternary cases that extend previously known cyclic constructions. To find more abelian codes with good parameters, we apply a genetic algorithm that searches over defining sets represented as binary chromosomes of cyclotomic cosets; the fitness function compares the computed minimum distance against the best known linear code (BKLC) bounds. The search yields multiple record-breaking codes over F_3 and F_4, with improvements over Grassl's tables. Furthermore, the nested structure of these codes enables the application of Construction X, yielding additional linear codes with improved parameters. The results demonstrate that abelian codes, combined with heuristic search, form a viable way for discovering linear codes with unknown parameters.",
+      "authors": [
+        "Cong Yu",
+        "Hao Chen",
+        "Zhonghua Sun",
+        "Shixin Zhu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18664",
+      "primary_subject": "Information Theory (cs.IT)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18664",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "EweAcT: Ewe behaviour aligned to accelerometer data for activity monitoring in extensive grazing systems",
+      "abstract_url": "https://arxiv.org/abs/2608.09943",
+      "abstract": "Monitoring livestock behaviour under extensive conditions would provide valuable insights to assess animal adaption to environmental perturbations in agroecological systems (e.g., heat waves, parasitism, predator attacks). Animal behaviour can be monitored using accelerometer data collected from neck-collars combined with artificial intelligence models. However, large amounts of accelerometer data aligned with annotated behaviours are necessary to develop accurate models of behaviour prediction. In particular, developing reliable models for extensive systems requires data collected across a wide range of representative conditions. The dataset includes 79 hours of tri-axial accelerometer data aligned with behaviours manually annotated from video recordings for 120 Romane ewes born between 2021 and 2024. The ewes were derived from two divergent genetic lines after three and four generations of selection started 10 years ago: low and high social attractiveness, noted S-and S+, and low and high tolerance towards humans, noted H-and H+. They were reared under the extensive system applied to the Experimental Unit of La Fage (UEF, INRAE, Saint-Jean-et-saint Paul, Aveyron) where 250 sheep were reared exclusively outdoors on 280 hectares of rangeland in southern France. First batch of data was collected on March, June and July 2024 at the UEF under a range of extensive conditions, including sloping pastures and heat-wave periods. Ewes were equipped with accelerometer neck-collars specifically designed for young sheep on pasture. They were grouped on experimental paddocks for 4 to 8 hours and provided with fresh grass and ad libitum access to water. The animals were simultaneously video-recorded using an elevated CCTV camera. Behaviour annotation was carried out using Behavioral Observation Research Interactive Software focusing on the main behaviours on pasture: Grazing, Ruminating, Resting, Moving, and ''Other'', grouping all remaining activities. Annotations and corresponding accelerometer sequences were aligned using Python language, based on a time synchronization procedure. A second batch of data was acquired on November 2025 to supplement the dataset with the moving activity. For that purpose, ewes were equipped with the accelerometer collars and moved on tracks from the housing area to the pastures, corresponding to an approximately 10 minute-walk. The start and end times of the moves for each ewe were used to align the corresponding accelerometer data with the moving activity. These data were then merged with the dataset from the first batch. The resulting dataset is ready to use for applying artificial intelligence models to classify the 5 main behaviours of sheep under extensive grazing systems from accelerometer data.",
+      "authors": [
+        "Lucile Riaboff",
+        "Ny Aina Andriamampandry",
+        "Jean-François Bompa",
+        "Mathias Aletru",
+        "Christian Durand",
+        "Sébastien Douls",
+        "Gaëtan Bonnafe",
+        "Morgane Costes-Thiré",
+        "Guillaume Delosières",
+        "Jean- Marc Mongrelet",
+        "Enzo Niro",
+        "Némuel Tadi",
+        "Séverine Deretz",
+        "Sara Parisot",
+        "Margot Lamarque",
+        "Dominique Hazard",
+        "Emilie Cobo"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09943",
+      "primary_subject": "Human-Computer Interaction (cs.HC)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09943",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "An Evidence-Grounded Multi-Agent System for High-Level Bio-Robot Design",
+      "abstract_url": "https://arxiv.org/abs/2608.19699",
+      "abstract": "In this paper, a bio-robot is an engineered living or biohybrid system in which living cells perform one or more core functions, such as sensing, information processing, actuation or output. We focus on systems whose cell-based functions are programmed by genetic circuits; physical movement is optional. Designing such a system requires translating application requirements into sensing, logic or memory, output, assembly, host and containment modules, while grounding each choice in traceable parts and evidence. We present micro_biorobot_agent, an offline multi-agent system built on Qwen3.5-27B. The system combines requirement analysis, module-specific retrieval, candidate assembly, conflict checking, local repair, independent review and validation over an integrated library of 23,762 records covering biological parts, measured combinations, literature-supported relationships and actuation evidence. Deterministic output checks align the final report with the retrieved part set and correct false gaps, unsupported part mentions and source-tracking errors. On two author-developed evaluation sets of 50 queries each, the system obtains mean overall scores of 7.35 and 8.04, the highest among the seven evaluated systems; on Scenario Design it exceeds the runner-up by 2.23 points. A 50-query paired ablation shows that the source-tracking check reduces false-gap incidents from 15 to 3, an 80% reduction, and increases source accuracy by 0.75 points. This paper reports the Qwen3.5-based v1 system and evaluates high-level design reports rather than experimentally validated circuits.",
+      "authors": [
+        "Yujun Chen",
+        "Tianle Li",
+        "Jiayu Chen",
+        "Zhen Yin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19699",
+      "primary_subject": "Multiagent Systems (cs.MA)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19699",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Elongation suppresses rheotaxis and enables microfluidic enrichment of \\b{eta}-lactam-resistant bacteria",
+      "abstract_url": "https://arxiv.org/abs/2608.19077",
+      "abstract": "Antimicrobial resistance (AMR) complicates the treatment of diseases including lung and urinary tract infections (UTIs), which are among the most common bacterial infections worldwide. Motile pathogens can use rheotaxis to swim upstream against fluid flows, potentially promoting access to upper regions of anatomical tracts. However, it remains unclear how antibiotic exposure and resistance influence this transport process. Here, using single-cell tracking microscopy, we investigate how elongation induced by \\b{eta}-lactam antibiotics affects the rheotactic migration of E. coli in confined microfluidic channels. Remarkably, we find that rheotaxis can be inhibited 100-fold by antibiotics, even if the susceptible elongated cells remain fully motile. However, resistant bacteria remain short and retain upstream migration under the same conditions. Using genetically engineered bacteria with tunable cell length, we show that the underlying mechanism that governs rheotaxis is the coupling between cell morphology and flow vorticity, where elongated cells are rapidly rotated downstream. Finally, we exploit this length-dependent transport difference to separate short and elongated cells under flow and enrich ampicillin-resistant cells from mixed populations. Together, these results establish bacterial elongation as a key control parameter for rheotactic transport, and provide a proof-of-concept strategy for enriching \\b{eta}-lactam-resistant bacteria for potential use in rapid AMR detection.",
+      "authors": [
+        "Ran Tao",
+        "Nathaniel C. Esteves",
+        "Jay Zhu",
+        "Arnold J. T. M. Mathijssen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19077",
+      "primary_subject": "Biological Physics (physics.bio-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19077",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Topologically Protected Learning from Exceptional Point Braiding: Toward Braid Programming",
+      "abstract_url": "https://arxiv.org/abs/2608.15829",
+      "abstract": "We present a framework for topological learning based on exceptional point (EP) braiding in a non-Hermitian Bogoliubov-de Gennes Hamiltonian. A closed algebraic equation for the EP super-surface is derived; through momentum quantisation in finite systems, it predicts the exact number and parameter positions of all EPs in real space, irrespective of system size. The EP topology is characterised by two quantised invariants the state-swap fidelity and the normalised Berry phase which cannot both be zero for a topological EP. A complete topological map shows that all EPs lie within a specefic region. Adiabatic encirclements confirm robust state swapping and yield a universal set of braid gates, including Pauli-X, Pauli-Y, Pauli-Z, a Hadamard-like gate, the T-gate, and a SWAP operation, with the special case where a is 0, providing additional phase gates. Building on these generators, we reformulate learning as braid programming a discrete search over the braid group that replaces gradient descent on continuous weights with combinatorial optimisation. A proof-of-concept genetic search successfully discovers short braid words that reproduce the standard Hadamard gate and the H.Z gate with perfect fidelity. This paradigm offers inherent noise immunity, catastrophic-forgetting prevention through compositional concatenation, and guaranteed generalisation by mathematical construction, establishing EP braiding as a promising substrate for robust, interpretable, and topologically protected neuromorphic computation.",
+      "authors": [
+        "M.N. Jipdi",
+        "C. Avomo Mba",
+        "A. B. Moubissi",
+        "L.C. Fai",
+        "M.E. Ateuafack"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15829",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15829",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Estimating Media Mix Models with Demand-Marketing Interactions: A Constrained Genetic Algorithm Approach",
+      "abstract_url": "https://arxiv.org/abs/2608.10229",
+      "abstract": "This paper proposes a novel extension to Media Mix Modeling (MMM) that introduces a multiplicative interaction between marketing activity and underlying consumer demand. Unlike standard MMM frameworks that assume additive and independent effects of media and baseline demand drivers, our specification allows marketing effectiveness to vary with prevailing demand conditions. However, the proposed structure introduces significant statistical challenges, particularly identifiability issues that can lead to unstable and biased parameter estimates. Using comprehensive simulation studies, we analyze the nature and severity of these identification issues through bias assessment and their implications for statistical inference. To address these issues, we develop a constrained genetic algorithm optimization approach which facilitates robust estimation that simultaneously mitigates biases arising from the aforementioned issues. The proposed approach also offers flexibility to incorporate economically meaningful parameter constraints. Finally, the proposed methodology is applied to real-world data to demonstrate its effectiveness in enhancing estimation accuracy while taking into account additional commercial constraints, facilitating budget allocation decisions.",
+      "authors": [
+        "J. S. T. Wong",
+        "G. Hughes",
+        "Y. Bao",
+        "H. Dai",
+        "V. Giagos",
+        "H.M. Fernanda",
+        "H.O. Bakan",
+        "K. Passmore"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.10229",
+      "primary_subject": "Applications (stat.AP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.10229",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Physics-informed genetic algorithms (PIGAs) facilitating LIBS spectral normalization with shockwave characteristics",
+      "abstract_url": "https://arxiv.org/abs/2608.09960",
+      "abstract": "Inspired by physics-informed neural networks (PINNs) inheriting both the interpretability of physical laws and the efficient integration capability of machine learning, we propose a framework based on stoichiometric ablation for LIBS spectral normalization, encoding physical constraints between LIBS intensities and shockwave characteristics (temperature Tshock and pressure P) into optimization algorithms with multiple independent objectives, named physics-informed genetic algorithms (PIGAs). It is characterized by its applicability to the wider laser energy range covering laser-induced breakdown to significant plasma shielding and spectral lines undergoing self-absorption outperforming the widely-used physical linear or multivariate data-driven normalization methods. The home-made end-to-end LAP-RTE codes serves as the benchmark to validate the physical reciprocal-logarithmic transformation and its extensibility to self-absorption spectral lines for PIGAs. Next experimental spectral lines are statistically used to validate PIGAs correction effects, the median RSDs of spectral intensities can be effectively reduced by 85% (corrected by P) and 88% (corrected by Tshock) for 108 Fe I lines, while for 33 Fe II lines, reduced by 77% (corrected by P) and 86% (corrected by Tshock). Seventeen self-absorption lines are also corrected effectively, with RSDs being reduced by 78% (corrected by P) and 89% (corrected by Tshock). Our proposed idea of combining optimization methods to quantify unknown parameters in normalization strategies can also be extended to excavate the correlation between parameters for other low-temperature plasma fields with similar processes.",
+      "authors": [
+        "Ying Zhou",
+        "Jian Wu",
+        "Mingxin Shi",
+        "Minxin Chen",
+        "Jinghui Li",
+        "Xinyu Guo",
+        "Yuhua Hang",
+        "Cuixiang Pei",
+        "Xingwen Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09960",
+      "primary_subject": "Plasma Physics (physics.plasm-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09960",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "MAPLE: MoE Adaptive Plug-and-play Layer-wise Expert allocation",
+      "abstract_url": "https://arxiv.org/abs/2608.15299",
+      "abstract": "Sparsely-activated Mixture-of-Experts (MoE) Transformers universally fix the same number of routed experts across all layers, a convention that ignores the well-documented heterogeneity in layer-wise redundancy. We demonstrate that this uniformity is systematically suboptimal and propose MAPLE, a plug-and-play framework that reallocates the routed-expert budget heterogeneously across layers of any pretrained MoE LLM, without modifying weights or requiring retraining. Our core contribution is a closed-form sensitivity-guided allocation: we probe each layer's response to variation in expert count, quantify sensitivity using three measures, and derive an analytically optimal budget assignment that directs capacity towards sensitive layers and absorbs reductions in redundant layers. This closed-form solution is further refined by a sensitivity-constrained genetic search that uses layer-wise sensitivity as a prior to guide exploration, yielding faster convergence and superior allocation quality. On four MoE models spanning different scales and architectures, MAPLE outperforms uniform and pruning-based baselines under a 75% routed-expert budget. Notably, on DeepSeek-MoE-16B, MAPLE uses only 75% of the experts yet surpasses the original 100% expert-uniform baseline on ARC-E, ARC-C, and BoolQ, improving accuracy from 65.09 to 71.40, 48.49 to 51.50, and 80.03 to 82.38, respectively. These accuracy gains translate into measured deployment efficiency: implementing MAPLE in SGLang reduces single-GPU end-to-end serving latency by 32.2% and improves throughput by 47.4%. These results show that well-designed heterogeneous allocation can be more effective than simply activating more experts, establishing it as a principled and practical axis for improving MoE efficiency.",
+      "authors": [
+        "Lie Li",
+        "Wen Li",
+        "Junxiao Shen",
+        "Gusheng Hu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15299",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15299",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Population Structure Analysis of an Inbred Population using Quantitative Shape Phenotyping from Stereo Retinal Photographs",
+      "abstract_url": "https://arxiv.org/abs/2608.15471",
+      "abstract": "The population structure of an inbred population of 781 people on Norfolk Island in the Pacific, 318 of which are descendants of the original Mutineers of the Bounty, is analyzed phenotypically using shape from stereo retinal fundus photographs. Three-dimensional optic nerve head (ONH) shape is reconstructed from stereo pairs by a multi-scale stereo matching algorithm. Using deep neural network, the shape of ONH, which is under genetic control, is decomposed into a set of hierarchical features through self-taught learning. Features captured at different levels are selected according to their discriminant power in identifying the two populations. The prediction accuracy is evaluated with stratified cross validation. Given the selected feature set, individuals are grouped into k hierarchical clusters and cluster membership fractions are determined for k=2,3,4,5,6,7. Population structure analysis on the basis of phenotypes through image analysis allows heritability and linkage analysis, including founder effects from English and Polynesian ancestors, potentially leading to new genetic risk factors for glaucoma and other ONH-related eye diseases.",
+      "authors": [
+        "Li Tang",
+        "Michael D Abramoff"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15471",
+      "primary_subject": "Machine Learning (cs.LG)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15471",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "An evolutionary model of animats with VLM-based subjective evaluation",
+      "abstract_url": "https://arxiv.org/abs/2608.07537",
+      "abstract": "In this study, we propose a framework that incorporates subjective evaluations provided by a Vision-Language Model (VLM) into the fitness evaluation and selection processes of a genetic algorithm. As the target of evolution, we employ virtual soft robots with flexible morphologies and locomotion and present the VLM with sequence images representing the locomotion of two individuals. Selection is performed via pairwise comparisons based on subjective evaluation terms such as adorably and weirdly. The outcomes of these comparisons are used as selection pressure within the genetic algorithm, enabling the simultaneous evolution of morphology and locomotion. Experimental results demonstrate that subjective selection by the VLM accelerates population convergence compared to random selection, while also giving rise to distinctive morphologies and motions corresponding to each evaluation term. An auxiliary experiment with human participants further showed that, although individual pairwise choices only partly agreed with the VLM selections, the resulting morphological and locomotion tendencies were qualitatively similar and repeated human evaluations imposed noticeable fatigue. Moreover, the observation that similar evolutionary outcomes emerged across different evaluation terms suggests that the VLM does not apply these terms in a purely literal manner but instead decomposes them into multiple internal evaluation criteria when making judgments. This work visualizes the evolutionary process through which subjective linguistic expressions are mapped onto embodied phenotypes and provides a foundational framework for analyzing the structure of subjective judgment in VLMs. The proposed approach is expected to contribute to new developments in evolutionary computation and artificial life research based on subjective evaluation.",
+      "authors": [
+        "Shota Miyazaki",
+        "Takaya Arita",
+        "Reiji Suzuki"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.07537",
+      "primary_subject": "Neural and Evolutionary Computing (cs.NE)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.07537",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Identifying potentiating events in evolutionary search using replay experiments",
+      "abstract_url": "https://arxiv.org/abs/2608.09833",
+      "abstract": "In this work, we introduce analytical replay experiments to the evolutionary computing community. Replay experiments originated in the context of laboratory experimental evolution as an empirical approach to identifying potentiating events that increased the likelihood of an observed evolutionary outcome. By restarting a population's evolution from different historical time points, replay experiments sample the distribution of what could have evolved from different points in time, which allows us to quantify how a population's potential for different evolutionary outcomes changed as a result of that population's history. In this work, we give a step-by-step guide to designing replay experiments for evolutionary computing systems. We then provide a demonstrative example replay experiment that measures how potentiation for problem-solving success changed in an evolved genetic programming population, showing that increases in potential for success do not necessarily correspond with increases in a population's fitness. Broadly, we argue that analytical replay experiments can be a powerful tool for expanding the theoretical foundations of evolutionary computing, and we offer suggestions for promising future research directions enabled by replay experiments.",
+      "authors": [
+        "Austin J. Ferguson",
+        "Alexander Lalejini"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09833",
+      "primary_subject": "Neural and Evolutionary Computing (cs.NE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09833",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Dormancy stabilizes non-transitive competitive dynamics",
+      "abstract_url": "https://arxiv.org/abs/2608.17179",
+      "abstract": "Competitive interactions can maintain diversity, yet coexistence is often fragile in well-mixed populations, where stochastic fluctuations can lead to extinction. This is the case in non-transitive systems, such as rock-paper-scissors dynamics, where no single type dominates globally. While spatial structure can stabilize these systems by providing refuges in space, it remains unclear whether analogous mechanisms can operate in time in well-mixed environments. Here, we develop a population-genetic framework showing that dormancy can act as a temporal refuge, preserving lineages and preventing collapse to fixation under interaction-driven fluctuations. We introduce a discrete-time Wright-Fisher model that combines generalized seed-banks with frequency-dependent interactions, allowing individuals to inherit their type from potential parents sampled across multiple past generations. This construction provides a tractable framework in which dormancy stores and later reintroduces lost types. In the case of either weak or moderate selection, we prove a multidimensional diffusion limit for the resulting type-frequency process and use it to analyze complex selective interactions. In non-transitive systems, dormancy stabilizes trajectories that would otherwise collapse through stochastic extinction, extends fixation times, and sustains coexistence. These effects cannot be explained solely by an increase in effective population size. Our results show that dormancy introduces temporal memory that qualitatively alters competitive dynamics, stabilizing otherwise fragile systems and enabling long-term coexistence.",
+      "authors": [
+        "José Chacón",
+        "Adrián González-Casanova",
+        "Imanol Nuñez",
+        "Rafael Peña-Miller",
+        "José Luis Pérez",
+        "Johnny Yang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.17179",
+      "primary_subject": "Populations and Evolution (q-bio.PE)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.17179",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Giant Rotational Meta-Doppler from Genetically Designed Superscatterers",
+      "abstract_url": "https://arxiv.org/abs/2608.08925",
+      "abstract": "The motion of a rigid body interacting with a wave leaves spectral signatures, with the Doppler shift as the dominant contribution. Since any motion can be decomposed into translational and rotational components, rotational Doppler provides additional information about the object's dynamics. In the electromagnetic domain, rotating objects generally produce rotational Doppler, or micro-Doppler, signals determined by the symmetry and spatial structure of the scattering process. For objects that are subwavelength or comparable in size to the wavelength, the response is typically dominated by the lowest dipolar scattering channel, so the leading spectral component commonly appears at twice the angular frequency. Here, we introduce the concept of artificially engineered rotational micro-Doppler by designing a compact, strongly scattering structure that operates through a high-order multipolar cascade of resonances, thereby producing a giant enhancement. Magneto-electric arrays composed of strongly coupled electric and magnetic resonators are optimized in the GHz range using a covariance matrix adaptation genetic algorithm to maximize the micro-Doppler frequency. Unlike conventional higher-order multipole designs used in superscatterers for a specific angle of incidence and polarization, our approach jointly optimizes excitation and scattering under radar-relevant conditions for a rotating blade. The resulting arrays exhibit a giant rotational meta-micro-Doppler response, exceeding the dipolar limit by two orders of magnitude and mapping rotations of tens of hertz into the kilohertz range. Beyond its fundamental significance, this mapping has practical value because it shifts rotor micro-Doppler signatures well above slow-moving radar clutter, thereby improving the detectability of slow motion.",
+      "authors": [
+        "Dmytro Vovchuk",
+        "Sergey Geyman",
+        "Konstantin Grotov",
+        "Dmitry Dobrykh",
+        "Andrey Machnev",
+        "Anna Mikhailovskaya",
+        "Susanna Rozental",
+        "Anton Kharchevskii",
+        "Mikhail Tsukerman",
+        "Vjaceslavs Bobrovs",
+        "Aviel Glam",
+        "Alexander Gumennik",
+        "Pavel Ginzburg"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08925",
+      "primary_subject": "Applied Physics (physics.app-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08925",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Sparse Variable Sharpening in High-Dimensional Kernel Density Estimation",
+      "abstract_url": "https://arxiv.org/abs/2608.09269",
+      "abstract": "High-dimensional kernel density estimation suffers from the curse of dimensionality. This study proposes a hybrid density estimator defined as the product of a joint density over a pre-specified subset of dimensions and marginal densities for the remaining variables, instead of estimating the full high-dimensional density directly. Under this framework, given the observed data, we select a subset of variables for joint density construction to improve estimation accuracy, while modeling the remaining variables through their respective marginal densities. This construction involves a trade-off between the approximation error induced by simplifying the dependence structure and the variance reduction achieved by lowering the dimension of the joint density. We employ a genetic algorithm to efficiently identify such variable subsets. Theoretical and numerical results demonstrate that the proposed estimator can outperform conventional full-dimensional kernel density estimation when this trade-off is appropriately balanced.",
+      "authors": [
+        "Kiheiji Nishida"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.09269",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.09269",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Generation-Powered Inference for Distribution-Valued Outcomes",
+      "abstract_url": "https://arxiv.org/abs/2608.14542",
+      "abstract": "Modern generative models increasingly produce distribution-valued outputs, such as predicted cellular responses to genetic perturbations in single-cell genomics. While these models provide valuable auxiliary information, they are inherently imperfect, creating a need for statistical methods that leverage their predictions without relying on their correctness. We propose generation-powered inference (GPI), a general framework for improving inference on distribution-valued parameters using auxiliary generative models. Focusing on Wasserstein barycenters and related distributional functionals, we introduce a function-valued bridge representation that transforms inference in the nonlinear Wasserstein space into estimation of a mean function in a Hilbert space, enabling an augmented estimation framework analogous to prediction-powered inference. We develop a family of GPI estimators with optimal information borrowing, establish consistency, asymptotic normality, and simultaneous confidence bands, and derive valid inference for linear functionals and Wasserstein distances. Simulation studies demonstrate efficiency gains over labeled-data-only methods and robust performance under generative model misspecification. We illustrate the proposed framework using a Perturb-seq study of K562 cells, where synthetic perturbation responses generated by the State foundation model are used to improve inference for pathway-level consensus gene expression distributions associated with perturbations of the 40S ribosome module.",
+      "authors": [
+        "Yijiao Zhang",
+        "Hongzhe Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.14542",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.14542",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Survival of~the~Stealthiest: Evolving Low-Entropy Ransomware via~Genetic Algorithms",
+      "abstract_url": "https://arxiv.org/abs/2608.19821",
+      "abstract": "Traditional ransomware deployment often relies on massive encryption procedure, triggering immediate detection by modern defense systems. This work introduces a paradigm shift in cryptographic attacks by framing ransomware execution as a Search-Based Software Engineering (SBSE) optimization problem. This approach addresses the persistence gap observed in modern threats, where attacks aim to remain undercover for hours rather than minutes. Using a Genetic Algorithm (GA), we optimize data encryption under a hard constraint on the statistical deviation from baseline system activity. We demonstrate that our evolved attack patterns can evade behavioral monitors under fingerprinting techniques. Our results suggest that search-based methods provide a powerful framework for generating evasive malware, highlighting an emerging challenge for automated software defense.",
+      "authors": [
+        "Efrat Levenberg",
+        "Kristina Sviazhina",
+        "Ayelet Butman",
+        "Pierre Parrend",
+        "Harel Berger"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19821",
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19821",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Predict-then-Optimize Framework for Public Transport Line Redesign under Fluctuating Traffic Conditions",
+      "abstract_url": "https://arxiv.org/abs/2608.11405",
+      "abstract": "Public Transport (PT) lines are traditionally designed to optimize performance under nominal traffic conditions. In practice, operating conditions frequently deviate from nominal ones, leading to substantial performance deterioration. Existing adaptation mechanisms typically rely on reactive interventions, such as stop-skipping, which are insufficient under large or recurrent traffic fluctuations. In such contexts, incremental adjustments may not suffice. This paper evaluates the potential of deeper structural redesigns to preserve performance. We propose a method to proactively redesign appropriate parts of PT networks under high traffic fluctuations that would otherwise deteriorate operator and user performance. We adopt a predict-then-optimize paradigm in which PT lines are reconfigured based on traffic forecasts using the Non-dominated Sorting Genetic Algorithm III (NSGA-III). To ensure operational feasibility and avoid excessive structural changes, we enforce high Jaccard edge overlap between the original and redesigned networks. To assess prediction inaccuracies, we construct a statistical model of errors from a well-established deep learning predictor, the Diffusion Convolutional Recurrent Neural Network, trained on real-world data. Computational results on Mandl's benchmark and the large-scale Beijing network show that controlled PT line redesign yields substantial user-centric performance gains and operational cost reductions under high traffic fluctuations while limiting topological changes. On the Beijing network under high variability, average travel time improves by up to 25.8% while preserving over 85% line overlap. Unlike stop-skipping baselines, which break connectivity for many OD pairs, our redesign preserves full OD connectivity. These results support a shift from static planning toward continuous and adaptive PT network design.",
+      "authors": [
+        "Zihao Guo",
+        "Andrea Araldo",
+        "Faycal Touzout",
+        "Mounim El-Yacoubi"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11405",
+      "primary_subject": "Optimization and Control (math.OC)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11405",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "DonorRank: Donor Language Selection for Low-Resource Cross-Lingual Speech Recognition",
+      "abstract_url": "https://arxiv.org/abs/2608.11441",
+      "abstract": "Low-resource automatic speech recognition (ASR) commonly relies on cross-lingual transfer, where models are adapted from higher-resource donor languages. However, selecting donors remains challenging for spontaneous speech from under-resourced language communities, due to linguistic variation, evolving orthographic conventions, and uneven resource availability. We present DonorRank, a learning-to-rank framework for predicting effective donor languages for zero-shot ASR. We evaluate DonorRank on two multilingual speech corpora of Indic and African language families. It accurately predicts donor language rankings and improves donor selection over common heuristics based on genetic similarity or high-resource languages. Beyond improving transfer, we show how DonorRank is a general framework for analyzing donor language selection itself. Our analyses show that the composition of the donor set determines which linguistic cues are useful in predicting successful transfer. We also identify transfer patterns that provide practical guidance for multilingual ASR in low-resource settings.",
+      "authors": [
+        "Akriti Dhasmana",
+        "Aarohi Srivastava",
+        "David Chiang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11441",
+      "primary_subject": "Computation and Language (cs.CL)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11441",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Robust inverse design of non-periodic Bloch surface wave sensors",
+      "abstract_url": "https://arxiv.org/abs/2608.15152",
+      "abstract": "One-dimensional photonic crystals supporting Bloch surface waves (BSWs) have emerged as highly sensitive platforms for label-free refractometric sensing. However, the practical performance of these sensors is limited by their vulnerability to fabrication-induced thickness variations. In this Letter, we address this challenge by introducing a robust inverse design framework based on multi-objective genetic optimization. This framework jointly maximizes intensity sensitivity and resilience against manufacturing errors, demonstrating that non-periodic multilayers achieve inherently superior sensitivity-robustness trade-offs, with a pronounced gain in device resilience over conventional periodic designs. By analyzing the optimized designs, we uncover an intrinsic compensation mechanism that physically governs the trade-off and effectively stabilizes the sensor response against structural perturbations. By unlocking the expanded design space of non-periodic multilayers, our optimization strategy paves the way for the practical realization of next-generation BSW sensors.",
+      "authors": [
+        "Riccardo Bollati",
+        "Giovanni Pellegrini",
+        "Paolo Biagioni",
+        "Jonathan Barolak"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.15152",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.15152",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Genetic Fuzzy System-based Control for Final Approach of Spacecraft Rendezvous and Proximity Operations",
+      "abstract_url": "https://arxiv.org/abs/2608.12760",
+      "abstract": "In-space servicing has been receiving great attention to extend the operation of spacecraft with defective components. This requires rendezvous and proximity operations for a chaser to provide service to a target. This work constructs a fuzzy inference system-based controller for the chaser to reach the cooperative target on a circular orbit in the final approach phase while minimizing the energy consumption of the chaser. The offline training process performed by a genetic algorithm deals with multiple initial relative positions of the chaser, and the trained controller is validated using a testing environment with disturbances, which differs from the training scenarios.",
+      "authors": [
+        "Daegyun Choi",
+        "Donghoon Kim",
+        "Henzeh Leeghim"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.12760",
+      "primary_subject": "Space Physics (physics.space-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.12760",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Optimal Stratification of a Sampling Frame: A Comparative Study of Classical, Quantum, and Quantum-Inspired Approaches",
+      "abstract_url": "https://arxiv.org/abs/2608.10787",
+      "abstract": "Optimal stratification aggregates strata into a small number of final strata to minimise total sample size required to meet target precision constraints. This combinatorial objective, reformulated as a within-cluster dispersion surrogate, can be expressed as a quadratic unconstrained binary optimisation (QUBO) problem. This paper reports a comparative case study of four solvers for that surrogate, run under heterogeneous free-tier constraints on an identical twenty-stratum frame from the swissmunicipalities dataset: a D-Wave-formulated QUBO, solved here by simulated annealing (QPU access unavailable); a gate-based quantum processor (IBM Quantum, running QAOA); a photonic entropy-quantum-computing device (QCi Dirac-3); and a classical GPU-based Ising machine as control (Fixstars Amplify AE). Solvers differ in hardware, computational budget, iteration count, and, for IBM, the encoding itself, so the comparison is a case study rather than a controlled experiment. Against a genetic-algorithm benchmark of 129 sample units, the best-known QUBO solution (objective 501.0) maps, after Bethel-Chromy evaluation, to a sample size of 160, a gap of roughly 24%, tied to the best solution found rather than a certified optimum. IBM and Dirac-3 fall further short, at 262 and 286; the IBM result is consistent with SWAP-routing degradation on a sparse qubit lattice, though not isolated from other causes, while Dirac-3, despite genuine optimisation, settles short of what a free GPU reaches in seconds. The paper concludes that a classical genetic algorithm remains, at the scale tested, the method of choice for optimal stratification, reflecting (a) limits of the dispersion surrogate versus the true Bethel-Chromy objective, not encodable as a low-degree polynomial, and (b) solver- and platform-specific limits in the IBM and Dirac-3 runs. These findings do not establish global optimality for either result.",
+      "authors": [
+        "Marco Ballin",
+        "Giulio Barcaroli"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.10787",
+      "primary_subject": "Methodology (stat.ME)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.10787",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Exact Robust Instability Analysis for Networked Dynamical Systems with Biological Application",
+      "abstract_url": "https://arxiv.org/abs/2608.18553",
+      "abstract": "This paper investigates robust instability in nominally unstable uncertain networked dynamical systems, where all nominal agents share an identical single-input-single-output (SISO) linear time-invariant (LTI) system and each agent is subject to independent perturbations. This setting is motivated by the problem of sustaining periodic oscillations in nonlinear dynamics, for which exact analysis is generally intractable. We identify three classes of network structures including cyclic and certain rank-deficient networks for which the robust instability problem can be reduced to the analysis of a single representative SISO system. We derive sufficient conditions that exactly characterize the robust instability radius for these network classes. Finally, we demonstrate the practical utility of the proposed results by analyzing oscillatory behavior in a genetic regulatory network.",
+      "authors": [
+        "Shinji Hara",
+        "Yutaka Hori",
+        "Tetsuya Iwasaki",
+        "Chung-Yao Kao",
+        "Sei Zhen Khong"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.18553",
+      "primary_subject": "Systems and Control (eess.SY)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.18553",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Multi-Level Evidence Aggregation for Robust Facial Phenotype Retrieval in Rare Genetic Disorder Prioritization",
+      "abstract_url": "https://arxiv.org/abs/2608.11037",
+      "abstract": "AI-assisted facial phenotyping supports rare genetic disorder prioritization by retrieving visually similar diagnosed cases from facial image reference databases such as the GestaltMatcher Database (GMDB). Existing GestaltMatcher-based retrieval frameworks compare each test image with individual gallery images in a facial phenotype embedding space. However, this pointwise formulation does not fully exploit available evidence, because patients may have multiple images and disorders may be represented by multiple diagnosed gallery patients. We propose an inference-time multi-level evidence aggregation framework that improves facial phenotype retrieval without modifying the underlying GestaltMatcher-Arc encoder. The framework combines embedding-level patient aggregation of multiple images from the same individual, patient-weighted disorder centroids, and hybrid individual-centroid scoring to integrate test-patient observations, disorder-level gallery evidence, and local nearest-neighbor evidence. We evaluated the approach on GMDB v1.1.4 across disorders represented during training (GMDB-Freq), unseen disorders (GMDB-Rare), and multi-image patient subsets, using a unified gallery containing both GMDB-Freq and GMDB-Rare disorders. Multi-level evidence aggregation improved mean per-disorder top-$N$ retrieval accuracy across all evaluation subsets. Top-1 accuracy increased from 38.52% to 48.82% on GMDB-Freq and from 19.38% to 23.79% on GMDB-Rare. On multi-image subsets, top-1 accuracy increased from 46.12% to 60.94% on GMDB-Multi-Freq and from 18.54% to 26.71% on GMDB-Multi-Rare. These findings show that inference-time aggregation can improve next-generation facial phenotype retrieval without retraining the encoder, supporting a shift from isolated single-image matching toward multi-level aggregation of patient and disorder evidence for rare-disorder prioritization.",
+      "authors": [
+        "Alexander Hustinx",
+        "Carolin Kaffiné",
+        "Behnam Javanmardi",
+        "Tzung-Chien Hsieh",
+        "Peter Krawitz"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.11037",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.11037",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    },
+    {
+      "title": "Approximate Analytical Protein Distributions for the Three-stage Model of Stochastic Gene Expression",
+      "abstract_url": "https://arxiv.org/abs/2608.08916",
+      "abstract": "Gene expression is an intrinsically stochastic process that generates phenotypic heterogeneity within genetically identical cell populations. While the exact statistical moments of the protein count can be obtained for a broad range of complex models, the corresponding distributions are significantly harder to obtain and intractable in many cases. The classical three-stage model of gene expression, which predicts fluctuations in protein levels as a function of promoter switching, transcription, translation, and degradation events all occurring with linear propensities, illustrates this perfectly; deriving its exact protein distribution remains elusive. Here, using the partitioning property of time-inhomogeneous Poisson processes, we develop an exact mapping of the three-stage model onto a simplified model. The simplified model allows us to formulate two analytical approximations for the full protein distribution of the three-stage model based on a beta-mixture representation of the exact solution for a simpler model. We show that the two approximations are asymptotically exact in different limiting cases and verify their accuracy against simulations for a broad range of parameters. Although approximate, these are the first analytical expressions for protein distributions for the three-stage model that are highly accurate in intermediate regimes.",
+      "authors": [
+        "Kenny Wong",
+        "Thomas Mourier",
+        "Sho Inaba",
+        "Cameron Hopkinson",
+        "Rahul Kulkarni"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.08916",
+      "primary_subject": "Quantitative Methods (q-bio.QM)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.08916",
+      "input": {
+        "url": "https://arxiv.org/search/?query=genetics&searchtype=all"
+      }
+    }
+  ]
+}

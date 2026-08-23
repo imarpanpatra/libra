@@ -1,0 +1,463 @@
+{
+  "runId": "run_20260823115832_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "genetics",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=genetics",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:58:32.267Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.05,
+        "authors": 0.05,
+        "year": 0.15
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "STEM Concept Videos",
+      "course_url": "https://ocw.mit.edu/courses/res-tll-004-stem-concept-videos-fall-2013/",
+      "course_number": "RES.TLL-004",
+      "description": "The STEM Concept Videos are designed to help students learn a pivotal concept in science, technology, engineering, and/or mathematics (STEM). These ideas are the building blocks of many engineering curricula, and learning them will help students master more difficult material. The STEM Concept Videos were produced by the {{% resource_link \"7efdc20a-43c1-4b9a-847c-395d06f78e4f\" \"Teaching and Learning Lab\" %}} (TLL) at MIT for the Singapore University of Technology and Design (SUTD).\n\nFor more information on how these videos were developed, please see the paper presented by TLL researchers at the American Society for Engineering Education (ASEE) 2013 conference.\n\nShah, D.N., JE French, J. Rankin, L. Breslow. “{{% resource_link \"caf5761d-9fed-492d-8d37-ef5afbb3b43a\" \"Using Video to Tie Engineering Themes to Foundational Concepts\" %}}.” American Society for Engineering Education Annual Conference, June 23-26, 2013.",
+      "summary": "The STEM Concept Videos are designed to help students learn a pivotal concept in science, technology, engineering, and/or mathematics (STEM).",
+      "instructors": [
+        "Teaching and Learning Laboratory (TLL)",
+        "Singapore University of Technology and Design (SUTD)",
+        "Teaching and Learning Laboratory (TLL)",
+        "Singapore University of Technology and Design (SUTD)"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/res-tll-004-stem-concept-videos-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Experimental Microbial Genetics",
+      "course_url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/",
+      "course_number": "7.13",
+      "description": "In this class, students engage in independent research projects to probe various aspects of the physiology of the bacterium _Pseudomonas aeruginosa_ PA14, an opportunistic pathogen isolated from the lungs of cystic fibrosis patients. Students use molecular genetics to examine survival in stationary phase, antibiotic resistance, phase variation, toxin production, and secondary metabolite production.\n\nProjects aim to discover the molecular basis for these processes using both classical and cutting-edge techniques. These include plasmid manipulation, genetic complementation, mutagenesis, PCR, DNA sequencing, enzyme assays, and gene expression studies. Instruction and practice in written and oral communication are also emphasized.\n\n**WARNING NOTICE**\n\nThe experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented.  \n  \n[Legal Notice](/terms/)",
+      "summary": "In this class, students engage in independent research projects to probe various aspects of the physiology of the bacterium _Pseudomonas aeruginosa_ P...",
+      "instructors": [
+        "Prof. Dianne Newman",
+        "Dr. Janis Melvold",
+        "Dr. Laura Croal",
+        "Prof. Michael Laub",
+        "Prof. Dianne Newman",
+        "Dr. Janis Melvold",
+        "Dr. Laura Croal",
+        "Prof. Michael Laub"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "7.03x Genetics",
+      "course_url": "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/",
+      "course_number": "RES.7-006",
+      "description": "In this course, you will learn the principles of genetics with application to the study of biological function at the level of molecules, cells, and multicellular organisms, including humans. We will cover structure and function of genes, chromosomes, and genomes; biological variation resulting from recombination, mutation, and selection; population genetics; and the use of genetic methods to modify genes and genomes and analyze protein function, gene regulation, and inherited disease.\n\nThis course, based on the MIT course *7.03 Genetics* taken by enrolled MIT students, was organized as a three-part series offered through the MITx program by {{% resource_link \"cc06a8b9-eb37-4c07-b563-e5ccd8f2b7aa\" \"MIT’s Department of Biology\" %}}. It is {{% resource_link \"bf3f45ac-fc7e-4c33-ba5c-cdbd4cade016\" \"self-paced and free\" %}} as long as you enroll in the Audit Track option, which you can select after creating a free account on MITx Online.",
+      "summary": "In this course, you will learn the principles of genetics with application to the study of biological function at the level of molecules, cells, and multicellular organisms, including humans.",
+      "instructors": [
+        "Prof. Michael Hemann",
+        "Prof. Peter Reddien",
+        "Dr. Mary Ellen Wiltrout",
+        "Dr. Darcy G. Gordon",
+        "Dr. Caitlin Friend",
+        "Mingyu Yang, PhD Candidate",
+        "Prof. Mary Gehring",
+        "Prof. Olivia Corradin",
+        "Prof. Michael Hemann",
+        "Prof. Peter Reddien",
+        "Dr. Mary Ellen Wiltrout",
+        "Dr. Darcy G. Gordon",
+        "Dr. Caitlin Friend",
+        "Mingyu Yang, PhD Candidate",
+        "Prof. Mary Gehring",
+        "Prof. Olivia Corradin"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Non-Credit",
+      "term": "Spring 2023",
+      "product_page_url": "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Systems Biology",
+      "course_url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2004/",
+      "course_number": "8.591J",
+      "description": "This course introduces the mathematical modeling techniques needed to address key questions in modern biology. An overview of modeling techniques in molecular biology and genetics, cell biology and developmental biology is covered. Key experiments that validate mathematical models are also discussed, as well as molecular, cellular, and developmental systems biology, bacterial chemotaxis, genetic oscillators, control theory and genetic networks, and gradient sensing systems. Additional specific topics include: constructing and modeling of genetic networks, lambda phage as a genetic switch, synthetic genetic switches, circadian rhythms, reaction diffusion equations, local activation and global inhibition models, center finding networks, general pattern formation models, modeling cell-cell communication, quorum sensing, and finally, models for Drosophila development.",
+      "summary": "This course introduces the mathematical modeling techniques needed to address key questions in modern biology.",
+      "instructors": [
+        "Prof. Alexander van Oudenaarden",
+        "Prof. Alexander van Oudenaarden"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Molecular Biology and Genetics in Modern Medicine",
+      "course_url": "https://ocw.mit.edu/courses/hst-161-molecular-biology-and-genetics-in-modern-medicine-fall-2007/",
+      "course_number": "HST.161",
+      "description": "This course provides a foundation for understanding the relationship between molecular biology, developmental biology, genetics, genomics, bioinformatics, and medicine. It develops explicit connections between basic research, medical understanding, and the perspective of patients. Principles of human genetics are reviewed. We translate clinical understanding into analysis at the level of the gene, chromosome and molecule; we cover the concepts and techniques of molecular biology and genomics, and the strategies and methods of genetic analysis, including an introduction to bioinformatics. Material in the course extends beyond basic principles to current research activity in human genetics.",
+      "summary": "This course provides a foundation for understanding the relationship between molecular biology, developmental biology, genetics, genomics, bioinformatics, and medicine.",
+      "instructors": [
+        "Prof. David Housman",
+        "Prof. Anne Giersch",
+        "Prof. David Housman",
+        "Prof. Anne Giersch"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/hst-161-molecular-biology-and-genetics-in-modern-medicine-fall-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Genetics",
+      "course_url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/",
+      "course_number": "7.03",
+      "description": "This course discusses the principles of genetics with application to the study of biological function at the level of molecules, cells, and multicellular organisms, including humans. The topics include: structure and function of genes, chromosomes and genomes, biological variation resulting from recombination, mutation, and selection, population genetics, use of genetic methods to analyze protein function, gene regulation and inherited disease.",
+      "summary": "This course discusses the principles of genetics with application to the study of biological function at the level of molecules, cells, and multicellular organisms, including humans.",
+      "instructors": [
+        "Prof. Chris Kaiser",
+        "Prof. Gerald Fink",
+        "Prof. Leona Samson",
+        "Dr. Michelle Mischke",
+        "Prof. Chris Kaiser",
+        "Prof. Gerald Fink",
+        "Prof. Leona Samson",
+        "Dr. Michelle Mischke"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Experimental Molecular Genetics",
+      "course_url": "https://ocw.mit.edu/courses/7-15-experimental-molecular-genetics-spring-2015/",
+      "course_number": "7.15",
+      "description": "This project-based laboratory course provides students with in-depth experience in experimental molecular genetics, using modern methods of molecular biology and genetics to conduct original research. The course is geared towards students (including sophomores) who have a strong interest in a future career in biomedical research. This semester will focus on chemical genetics using _Caenorhabditis elegans_ as a model system. Students will gain experience in research rationale and methods, as well as training in the planning, execution, and communication of experimental biology.\n\n**WARNING NOTICE**\n\nThe experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented.  \n  \n[Legal Notice](/terms/)",
+      "summary": "This project-based laboratory course provides students with in-depth experience in experimental molecular genetics, using modern methods of molecular biology and genetics to conduct original research.",
+      "instructors": [
+        "Prof. Jing-Ke Weng",
+        "Dr. Nelly Cruz",
+        "Prof. Jing-Ke Weng",
+        "Dr. Nelly Cruz"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/7-15-experimental-molecular-genetics-spring-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Music and Technology: Algorithmic and Generative Music",
+      "course_url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-algorithmic-and-generative-music-spring-2010/",
+      "course_number": "21M.380",
+      "description": "This course examines the history, techniques, and aesthetics of mechanical and computer-aided approaches to algorithmic music composition and generative music systems. Through creative hands-on projects, readings, listening assignments, and lectures, students will explore a variety of historical and contemporary approaches. Diverse tools and systems will be employed, including applications in Python, MIDI, Csound, SuperCollider, and Pure Data.",
+      "summary": "This course examines the history, techniques, and aesthetics of mechanical and computer-aided approaches to algorithmic music composition and generative music systems.",
+      "instructors": [
+        "Prof. Christopher Ariza",
+        "Prof. Christopher Ariza"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-algorithmic-and-generative-music-spring-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Special Topics: Genetics, Neurobiology, and Pathophysiology of Psychiatric Disorders",
+      "course_url": "https://ocw.mit.edu/courses/9-914-special-topics-genetics-neurobiology-and-pathophysiology-of-psychiatric-disorders-fall-2008/",
+      "course_number": "9.914",
+      "description": "An opportunity for graduate study of advanced subjects in Brain and Cognitive Sciences not included in other subject listings. The key topics covered in this course are Bipolar Disorder, Psychosis, Schizophrenia, Genetics of Psychiatric Disorder, DISC1, Ca++ Signaling, Neurogenesis and Depression, Lithium and GSK3 Hypothesis, Behavioral Assays, CREB in Addiction and Depressive Behaviors, The GABA System-I, The GABA System-II, The Glutamate Hypothesis of Schizophrenia, The Dopamine Pathway and DARPP32.",
+      "summary": "An opportunity for graduate study of advanced subjects in Brain and Cognitive Sciences not included in other subject listings.",
+      "instructors": [
+        "Prof. Edward Scolnick",
+        "Prof. Li-Huei Tsai",
+        "Prof. Edward Scolnick",
+        "Prof. Li-Huei Tsai"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/9-914-special-topics-genetics-neurobiology-and-pathophysiology-of-psychiatric-disorders-fall-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Introduction to Design Inquiry",
+      "course_url": "https://ocw.mit.edu/courses/4-273-introduction-to-design-inquiry-fall-2001/",
+      "course_number": "4.273",
+      "description": "Introduction to Design Inquiry explores the nature and exercise of design intelligence. It aims to open avenues for further research and, along them, to open vistas on the teaching of design and on more mindful professional design practices.\n\nWe see design as processes located in individuals and groups, shaped by the formation and experience of each individual and by the characteristics of the groups that play a role in the design process. People construct the worlds they inhabit out of what they know and have experienced. So also does the designer, but the designer’s worlds must be possible for others to inhabit and, therefore, to construct. Indeed the success of a design depends in large part on the degree to which these constructive processes yield similar results.",
+      "summary": "Introduction to Design Inquiry explores the nature and exercise of design intelligence.",
+      "instructors": [
+        "Prof. Edith Ackermann",
+        "Prof. William Porter",
+        "Prof. Edith Ackermann",
+        "Prof. William Porter"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2001",
+      "product_page_url": "https://ocw.mit.edu/courses/4-273-introduction-to-design-inquiry-fall-2001/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Artificial Intelligence",
+      "course_url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+      "course_number": "6.034",
+      "description": "This course introduces students to the basic knowledge representation, problem solving, and learning methods of artificial intelligence. Upon completion of 6.034, students should be able to develop intelligent systems by assembling solutions to concrete computational problems; understand the role of knowledge representation, problem solving, and learning in intelligent-system engineering; and appreciate the role of problem solving, vision, and language in understanding human intelligence from a computational perspective.",
+      "summary": "This course introduces students to the basic knowledge representation, problem solving, and learning methods of artificial intelligence.",
+      "instructors": [
+        "Patrick Henry Winston",
+        "Patrick Henry Winston"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Biological Chemistry I",
+      "course_url": "https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/",
+      "course_number": "5.07SC",
+      "description": "This course examines the chemical and physical properties of the cell and its building blocks, with special emphasis on the structures of proteins and principles of catalysis, as well as the chemistry of organic / inorganic cofactors required for chemical transformations within the cell. Topics encompass the basic principles of metabolism and regulation in pathways, including glycolysis, gluconeogenesis, fatty acid synthesis / degradation, pentose phosphate pathway, Krebs cycle and oxidative phosphorylation.\n\n[![Click to get started.](/images/button_start.png)](pages/syllabus)\n\n##### Course Format\n\nThis OCW Scholar course, designed for independent study, is closely modeled on the course taught on the MIT campus. The on-campus course has two types of class sessions: Lectures and recitations. The lectures meet three times each week and recitations meet once a week. In recitations, an instructor or Teaching Assistant elaborates on concepts presented in lecture, working through new examples with student participation, and answers questions.\n\nMIT students who take the corresponding residential class typically report an average of 10–15 hours spent each week, including lectures, recitations, readings, homework, and exams. All students are encouraged to supplement the textbooks and readings with their own research.  \nThe Scholar course has three major learning units, called Modules. Each module has been divided into a sequence of lecture sessions that include:\n\n*   Textbook Readings\n*   Lecture Notes or Storyboards\n*   A video by Professor JoAnne Stubbe or Professor John Essigmann\n*   Problem Sets and solutions\n\nTo help guide your learning, each of these problem sets are accompanied by Problem Solving Videos where Dr. Bogdan Fedeles solves one of the problems from the set.",
+      "summary": "This course examines the chemical and physical properties of the cell and its building blocks, with special emphasis on the structures of proteins and...",
+      "instructors": [
+        "Prof. John Essigmann",
+        "Prof. Joanne Stubbe",
+        "Dr. Bogdan Fedeles",
+        "Prof. John Essigmann",
+        "Prof. Joanne Stubbe",
+        "Dr. Bogdan Fedeles"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Principles of Human Disease",
+      "course_url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/",
+      "course_number": "7.27",
+      "description": "This course covers current understanding of, and modern approaches to human disease, emphasizing the molecular and cellular basis of both genetic disease and cancer. Topics include: The Genetics of Simple and Complex Traits; Karyotypic Analysis and Positional Cloning; Genetic Diagnosis; The Roles of Oncogenes and Tumor Suppressors in Tumor Initiation, Progression, and Treatment; The Interaction between Genetics and Environment; Animal Models of Human Disease; Cancer; and Conventional and Gene Therapy Treatment Strategies.",
+      "summary": "This course covers current understanding of, and modern approaches to human disease, emphasizing the molecular and cellular basis of both genetic disease and cancer.",
+      "instructors": [
+        "Prof. David Housman",
+        "Prof. Jacqueline Lees",
+        "Prof. David Housman",
+        "Prof. Jacqueline Lees"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Systems Biology",
+      "course_url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/",
+      "course_number": "8.591J",
+      "description": "This course provides an introduction to cellular and population-level systems biology with an emphasis on synthetic biology, modeling of genetic networks, cell-cell interactions, and evolutionary dynamics. Cellular systems include genetic switches and oscillators, network motifs, genetic network evolution, and cellular decision-making. Population-level systems include models of pattern formation, cell-cell communication, and evolutionary systems biology.",
+      "summary": "This course provides an introduction to cellular and population-level systems biology with an emphasis on synthetic biology, modeling of genetic netwo...",
+      "instructors": [
+        "Prof. Jeff Gore",
+        "Prof. Jeff Gore"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate Undergraduate",
+      "term": "Fall 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Quantitative Genomics",
+      "course_url": "https://ocw.mit.edu/courses/hst-508-quantitative-genomics-fall-2005/",
+      "course_number": "HST.508",
+      "description": "This course provides a foundation in the following four areas: evolutionary and population genetics; comparative genomics; structural genomics and proteomics; and functional genomics and regulation.",
+      "summary": "This course provides a foundation in the following four areas: evolutionary and population genetics; comparative genomics; structural genomics and proteomics; and functional genomics and regulation..",
+      "instructors": [
+        "Prof. Isaac Kohane",
+        "Prof. Leonid Mirny",
+        "Prof. Robert Berwick",
+        "Dr. Alvin Kho",
+        "Prof. Isaac Kohane",
+        "Prof. Leonid Mirny",
+        "Prof. Robert Berwick",
+        "Dr. Alvin Kho"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/hst-508-quantitative-genomics-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Perspectives in Biological Engineering",
+      "course_url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/",
+      "course_number": "20.400J",
+      "description": "This seminar-format course provides an in-depth presentation and discussion of how engineering and biological approaches can be combined to solve problems in science and technology, emphasizing integration of biological information and methodologies with engineering analysis, synthesis, and design. Emphasis is placed on molecular mechanisms underlying cellular processes, including signal transduction, gene expression networks, and functional responses.",
+      "summary": "This seminar-format course provides an in-depth presentation and discussion of how engineering and biological approaches can be combined to solve prob...",
+      "instructors": [
+        "Prof. Douglas Lauffenburger",
+        "Prof. Peter Dedon",
+        "Prof. Douglas Lauffenburger",
+        "Prof. Peter Dedon"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Bioethics",
+      "course_url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/",
+      "course_number": "24.06J",
+      "description": "This course does not seek to provide answers to ethical questions. Instead, the course hopes to teach students two things. First, how do you recognize ethical or moral problems in science and medicine? When something does not feel right (whether cloning, or failing to clone) — what exactly is the nature of the discomfort? What kind of tensions and conflicts exist within biomedicine? Second, how can you think productively about ethical and moral problems? What processes create them? Why do people disagree about them? How can an understanding of philosophy or history help resolve them? By the end of the course students will hopefully have sophisticated and nuanced ideas about problems in bioethics, even if they do not have comfortable answers.",
+      "summary": "This course does not seek to provide answers to ethical questions.",
+      "instructors": [
+        "Prof. Caspar Hare",
+        "Prof. David Jones",
+        "Prof. Caspar Hare",
+        "Prof. David Jones"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Good Food: Ethics and Politics of Food",
+      "course_url": "https://ocw.mit.edu/courses/24-03-good-food-ethics-and-politics-of-food-spring-2017/",
+      "course_number": "24.03",
+      "description": "This course explores the values (aesthetic, moral, cultural, religious, prudential, political) expressed in the choices of food people eat. Analyzes the decisions individuals make about what to eat, how society should manage food production and consumption collectively, and how reflection on food choices might help resolve conflicts between different values.",
+      "summary": "This course explores the values (aesthetic, moral, cultural, religious, prudential, political) expressed in the choices of food people eat.",
+      "instructors": [
+        "Prof. Sally Haslanger",
+        "Prof. Sally Haslanger"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2017",
+      "product_page_url": "https://ocw.mit.edu/courses/24-03-good-food-ethics-and-politics-of-food-spring-2017/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Molecular Biology for the Auditory System",
+      "course_url": "https://ocw.mit.edu/courses/hst-730-molecular-biology-for-the-auditory-system-fall-2002/",
+      "course_number": "HST.730",
+      "description": "An introductory course in the molecular biology of the auditory system. First half focuses on human genetics and molecular biology, covering fundamentals of pedigree analysis, linkage analysis, molecular cloning, and gene analysis as well as ethical/legal issues, all in the context of an auditory disorder. Second half emphasizes molecular approaches to function and dysfunction of the cochlea, and is based on readings and discussion of research literature.",
+      "summary": "An introductory course in the molecular biology of the auditory system.",
+      "instructors": [
+        "Prof. Bill Sewell",
+        "Prof. Charlie Liberman",
+        "Prof. Chen Zheng-Yi",
+        "Prof. Doug Cotanche",
+        "Prof. Heidi Rehm",
+        "Dr. Marley Kenna",
+        "Prof. Stefan Heller",
+        "Prof. Anne Giersch",
+        "Prof. Bill Sewell",
+        "Prof. Charlie Liberman",
+        "Prof. Chen Zheng-Yi",
+        "Prof. Doug Cotanche",
+        "Prof. Heidi Rehm",
+        "Dr. Marley Kenna",
+        "Prof. Stefan Heller",
+        "Prof. Anne Giersch"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2002",
+      "product_page_url": "https://ocw.mit.edu/courses/hst-730-molecular-biology-for-the-auditory-system-fall-2002/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    },
+    {
+      "course_title": "Biomimetic Principles and Design",
+      "course_url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/",
+      "course_number": "2.A35",
+      "description": "Biomimetics is based on the belief that nature, at least at times, is a good engineer. Biomimesis is the scientific method of learning new principles and processes based on systematic study, observation and experimentation with live animals and organisms. This Freshman Advising Seminar on the topic is a way for freshmen to explore some of MIT's richness and learn more about what they may want to study in later years.",
+      "summary": "Biomimetics is based on the belief that nature, at least at times, is a good engineer.",
+      "instructors": [
+        "Prof. Michael Triantafyllou",
+        "Prof. Michael Triantafyllou"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=genetics"
+      }
+    }
+  ]
+}

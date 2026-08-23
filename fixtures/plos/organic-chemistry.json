@@ -1,0 +1,280 @@
+{
+  "runId": "run_20260823110854_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "organic chemistry",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=organic+chemistry",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:08:54.261Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 0.9333333333333333,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.06666666666666667,
+        "licence": 0.07142857142857142,
+        "year": 0.13333333333333333
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "Screening the organic materials database for superconducting metal-organic frameworks",
+      "authors": [
+        "Alexander Tyner ,",
+        "Alexander V. Balatsky"
+      ],
+      "publication_date": "2024-11-08T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0310211",
+      "license": "© 2024 Tyner, Balatsky. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0310211",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Organic compounds in fluid inclusions of Archean quartz—Analogues of prebiotic chemistry on early Earth",
+      "authors": [
+        "Ulrich Schreiber,",
+        "Christian Mayer ,",
+        "Oliver J. Schmitz,",
+        "Pia Rosendahl,",
+        "Amela Bronja,",
+        "Markus Greule,",
+        "Frank Keppler,",
+        "Ines Mulder,",
+        "Tobias Sattler,",
+        "Heinz F. Schöler"
+      ],
+      "publication_date": "2017-06-14T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0177570",
+      "license": "© 2017 Schreiber et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0177570",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Identifying the underlying challenges that face doctoral education in chemistry",
+      "authors": [
+        "Melissa A. Collini,",
+        "Benedicta Donkor,",
+        "Jordan Harshman"
+      ],
+      "publication_date": "2025-05-21T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0322446",
+      "license": "© 2025 Collini et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0322446",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Metabolically active bacteria detected with click chemistry in low organic matter rainwater",
+      "authors": [
+        "Ryan Guillemette ,",
+        "Matthew C. Harwell,",
+        "Cheryl A. Brown"
+      ],
+      "publication_date": "2023-05-18T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0285816",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285816",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Quantum chemistry reveals thermodynamic principles of redox biochemistry",
+      "authors": [
+        "Adrian Jinich,",
+        "Avi Flamholz,",
+        "Haniu Ren,",
+        "Sung-Jin Kim,",
+        "Benjamin Sanchez-Lengeling,",
+        "Charles A. R. Cotton,",
+        "Elad Noor,",
+        "Alán Aspuru-Guzik,",
+        "Arren Bar-Even"
+      ],
+      "publication_date": "2018-10-24T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1006471",
+      "license": "© 2018 Jinich et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006471",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "The Significance of the 2013 Nobel Prize in Chemistry and the Challenges Ahead",
+      "authors": [
+        "Ruth Nussinov"
+      ],
+      "publication_date": "2014-01-02T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1003423",
+      "license": "© 2014 Ruth Nussinov. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003423",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Decomposition and organic amendments chemistry explain contrasting effects on plant growth promotion and suppression of Rhizoctonia solani damping off",
+      "authors": [
+        "Giuliano Bonanomi,",
+        "Maurizio Zotti,",
+        "Mohamed Idbella,",
+        "Nice Di Silverio,",
+        "Linda Carrino,",
+        "Gaspare Cesarano,",
+        "Abdulaziz M. Assaeed,",
+        "Ahmed M. Abd-ElGawad"
+      ],
+      "publication_date": "2020-04-09T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0230925",
+      "license": "© 2020 Bonanomi et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230925",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "AutoClickChem: Click Chemistry in Silico",
+      "authors": [
+        "Jacob D. Durrant ,",
+        "J. Andrew McCammon"
+      ],
+      "publication_date": "2012-03-15T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pcbi.1002397",
+      "license": "© 2012 Durrant, McCammon. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002397",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Ab Initio Coordination Chemistry for Nickel Chelation Motifs",
+      "authors": [
+        "R. Jesu Jaya Sudan,",
+        "J. Lesitha Jeeva Kumari,",
+        "C. Sudandiradoss"
+      ],
+      "publication_date": "2015-05-18T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0126787",
+      "license": "© 2015 Jesu Jaya Sudan et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0126787",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Distinct Optical Chemistry of Dissolved Organic Matter in Urban Pond Ecosystems",
+      "authors": [
+        "Nicola A. McEnroe,",
+        "Clayton J. Williams,",
+        "Marguerite A. Xenopoulos,",
+        "Petr Porcal,",
+        "Paul C. Frost"
+      ],
+      "publication_date": "2013-11-07T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0080334",
+      "license": "© 2013 McEnroe et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080334",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Status of chemistry lab safety in Nepal",
+      "authors": [
+        "Krishna Prasad Kandel,",
+        "Bhanu Bhakta Neupane,",
+        "Basant Giri"
+      ],
+      "publication_date": "2017-06-23T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0179104",
+      "license": "© 2017 Kandel et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179104",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Mesofluidic Devices for DNA-Programmed Combinatorial Chemistry",
+      "authors": [
+        "Rebecca M. Weisinger,",
+        "Robert J. Marinelli,",
+        "S. Jarrett Wrenn,",
+        "Pehr B. Harbury"
+      ],
+      "publication_date": "2012-03-29T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0032299",
+      "license": "© 2012 Weisinger et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0032299",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Factors That Control the Chemistry of the LOV Domain Photocycle",
+      "authors": [
+        "Josiah P. Zayner,",
+        "Tobin R. Sosnick"
+      ],
+      "publication_date": "2014-01-27T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0087074",
+      "license": "© 2014 Zayner, Sosnick. This is an open-access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0087074",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Addition of External Organic Carbon and Native Soil Organic Carbon Decomposition: A Meta-Analysis",
+      "authors": [
+        "Weidong Zhang,",
+        "Xiaofeng Wang,",
+        "Silong Wang"
+      ],
+      "publication_date": "2013-02-06T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0054779",
+      "license": "© 2013 Zhang et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0054779",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    },
+    {
+      "title": "Tribological performance of organic molybdenum in the presence of organic friction modifier",
+      "authors": [
+        "Weiwei Wang ,",
+        "Zhuangzhuang Liu,",
+        "Qimin Song,",
+        "Xindi Zhang,",
+        "Shengkai Jiao,",
+        "Yao Xu,",
+        "Quanda Xu,",
+        "Dezun Sheng"
+      ],
+      "publication_date": "2021-06-10T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0252203",
+      "license": "© 2021 Wang et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0252203",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=organic%20chemistry"
+      }
+    }
+  ]
+}

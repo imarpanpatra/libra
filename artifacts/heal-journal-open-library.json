@@ -1,0 +1,141 @@
+{
+  "sourceId": "open-library",
+  "collectorId": "c_mt5n0vm2y8m75vmc3",
+  "startedAt": "2026-08-23T10:21:49.075Z",
+  "before": {
+    "source": "open-library",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "title",
+        "message": "'title' is empty in 20 of 20 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 20,
+          "totalRows": 20,
+          "observed": "0%",
+          "expected": ">= 95%"
+        }
+      },
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "authors",
+        "message": "'authors' is empty in 20 of 20 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 20,
+          "totalRows": 20,
+          "observed": "0%",
+          "expected": ">= 80%"
+        }
+      },
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "year",
+        "message": "'year' is empty in 20 of 20 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 20,
+          "totalRows": 20,
+          "observed": "0%",
+          "expected": ">= 50%"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 0,
+        "url": 1,
+        "authors": 0,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0,
+        "url": 0.05,
+        "authors": 0,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": "The Open Library scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"title\" is empty in 20/20 rows (0% filled, expected >= 95%). Find where that value now lives on the page and extract it again. 2) Field \"authors\" is empty in 20/20 rows (0% filled, expected >= 80%). Find where that value now lives on the page and extract it again. 3) Field \"year\" is empty in 20/20 rows (0% filled, expected >= 50%). Find where that value now lives on the page and extract it again.",
+  "healStatus": "awaiting_approval",
+  "previewRows": [
+    {
+      "search_results": [
+        {
+          "title": "Calculus",
+          "authors": "James Stewart",
+          "year": "1986"
+        }
+      ],
+      "product_page_url": "https://openlibrary.org/works/OL100903W/Calculus?edition=key%3A/books/OL27983777M"
+    }
+  ],
+  "verdict": {
+    "decision": "reject",
+    "verdicts": [
+      {
+        "finding": {
+          "code": "low_fill_rate",
+          "severity": "error",
+          "field": "title",
+          "message": "'title' is empty in 20 of 20 rows.",
+          "evidence": {
+            "samples": [],
+            "affectedRows": 20,
+            "totalRows": 20,
+            "observed": "0%",
+            "expected": ">= 95%"
+          }
+        },
+        "outcome": "remaining",
+        "rationale": "The preview still fails this check on 1 row(s)."
+      },
+      {
+        "finding": {
+          "code": "low_fill_rate",
+          "severity": "error",
+          "field": "authors",
+          "message": "'authors' is empty in 20 of 20 rows.",
+          "evidence": {
+            "samples": [],
+            "affectedRows": 20,
+            "totalRows": 20,
+            "observed": "0%",
+            "expected": ">= 80%"
+          }
+        },
+        "outcome": "remaining",
+        "rationale": "The preview still fails this check on 1 row(s)."
+      },
+      {
+        "finding": {
+          "code": "low_fill_rate",
+          "severity": "error",
+          "field": "year",
+          "message": "'year' is empty in 20 of 20 rows.",
+          "evidence": {
+            "samples": [],
+            "affectedRows": 20,
+            "totalRows": 20,
+            "observed": "0%",
+            "expected": ">= 50%"
+          }
+        },
+        "outcome": "remaining",
+        "rationale": "The preview still fails this check on 1 row(s)."
+      }
+    ],
+    "regressions": [],
+    "rowsInspected": 1,
+    "summary": "The proposed template still fails 3 of 3 check(s); production was left untouched."
+  },
+  "decision": "rejected",
+  "reason": "The proposed template still fails 3 of 3 check(s); production was left untouched.",
+  "finishedAt": "2026-08-23T10:24:03.862Z"
+}

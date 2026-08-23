@@ -1,0 +1,1163 @@
+{
+  "runId": "run_20260823115108_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "evolution",
+  "sourceUrl": "https://arxiv.org/search/?query=evolution&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:51:08.017Z",
+  "rowCount": 50,
+  "report": {
+    "source": "arxiv",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 50,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "summary": 1,
+        "licence": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.02,
+        "url": 0.02,
+        "summary": 0.02,
+        "licence": 0.5,
+        "authors": 0.02,
+        "year": 1
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "PRAXIS: Graph-Grounded Tacit Knowledge for Domain Code Generation",
+      "abstract_url": "https://arxiv.org/abs/2608.19784",
+      "abstract": "LLM agents have achieved strong performance on general software engineering tasks, yet struggle with domain-specific code generation. We identify the root cause as the agent's lack of tacit knowledge, including domain-specific business rules, interface contracts, and operational conventions that developers internalize through practice but never document. This knowledge is deeply buried beneath the domain code, dispersed across code entities and their dependency relations, and invisible to the agent that lacks it. These properties make tacit knowledge inherently difficult to retrieve or learn. In this work, we propose PRAXIS, a framework that enables agents to systematically extract, represent, and reuse tacit knowledge for domain code generation. PRAXIS acquires tacit knowledge by simulating human development workflows within the target codebase, distills it into structured units organized on the code dependency graph, and proactively surfaces it to the agent at the point of code interaction. Extensive experiments demonstrate that PRAXIS outperforms state-of-the-art agents equipped with powerful agentic search capabilities, as well as experience-based and skill-based methods. The approach integrates seamlessly into various agent frameworks and LLMs with consistent performance improvements, and supports continual evolution with performance steadily scaling as practice accumulates.",
+      "authors": [
+        "Xue Jiang",
+        "Tianyu Zhang",
+        "Lingwei Wu",
+        "Ziyu Wang",
+        "Ge Li",
+        "Yuan Sui",
+        "Hao Zhu",
+        "Wenpin Jiao",
+        "Zhi Jin",
+        "Yihong Dong"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19784",
+      "primary_subject": "Software Engineering (cs.SE)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19784",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "EnvHarness: Awakening Static Worlds for Agent Learning",
+      "abstract_url": "https://arxiv.org/abs/2608.19880",
+      "abstract": "LLM agents learn by interacting with environments, yet these environments are hand-built and static: blind to an agent's weaknesses, and quickly left behind as it improves. While recent environment generation methods attempt to address this, they require domain-specific pipelines, rely on expensive or unreliable verifiers, and still produce static environments. To alleviate the engineering burden of rebuilding environments from scratch, we propose Environment Harness (EnvHarness), a programmable layer of plug-in components that wraps a static environment to reshape its behavior without modifying the underlying logic. Operating through standard interfaces, EnvHarness applies across diverse domains while ensuring every reshaped environment retains its original verifier. To automate this process, we introduce EnvRigger, which treats the target policy as a black box, observing its execution trajectories to synthesize EnvHarness components targeting diagnosed flaws, and validating them via fresh rollouts. Across five benchmarks in four domains, EnvHarness outperforms both original environments and domain-specific environment generation pipelines, achieving up to a 9.0-point improvement on held-out instances with 9.8% fewer execution steps. Furthermore, EnvHarness provides a superior optimization signal for reinforcement learning, enabling continuous, targeted co-evolution of the policy and its environment.",
+      "authors": [
+        "Chengsong Huang",
+        "Zifeng Wang",
+        "Rujun Han",
+        "Jun Yan",
+        "Yanfei Chen",
+        "Zoey CuiZhu",
+        "Ke Jiang",
+        "Peng Xia",
+        "Han Yu",
+        "Yufan Zhuang",
+        "Yifei Ming",
+        "Jiaqi Pan",
+        "Bhavana Dalvi Mishra",
+        "Jiaxin Huang",
+        "Burak Gokturk",
+        "Tomas Pfister",
+        "Chen-Yu Lee"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19880",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19880",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "SN 2021pfs: A Type Ia Supernova Likely Affected by Progenitor Metallicity, as Revealed by Comparison with Its Twin Counterpart",
+      "abstract_url": "https://arxiv.org/abs/2608.19929",
+      "abstract": "We present extensive photometric and spectroscopic observations of the normal type Ia supernovae (SNe Ia) 2021pfs, which occurred in the Seyfert 2 galaxy NGC 5427 at a redshift 0.009. SN 2021pfs reached an absolute \\textit{B}-band peak magnitude of $M_{\\rm max}(B)=$-19.28 $\\pm$ 0.40 mag. The mag and a post-peak decline rate of $\\Delta m_{15}(B)=$1.13 $\\pm$ 0.06 mag. The observed properties of this nearby SN Ia closely resemble those of SN 2011fe, including the main optical spectroscopic features and photometric evolution. Despite their similar decline rates, SN 2021pfs rose more rapidly in the $U$ band but more slowly in the $r$ and $i$ bands compared to SN 2011fe in very early phases. This photometric difference, particularly at short wavelengths, can introduce a systematic uncertainty of up to $\\sim$12% in distance estimates. Analysis of the host galaxy's local and global environment shows an environment consistent with producing a higher-metallicity progenitor for SN 2021pfs than that of SN this http URL higher progenitor metallicity may explain the observed photometric discrepancy and the resulting distance between SN 2021pfs and SN 2011fe, though a larger sample of such \"twin\" SNe Ia is needed to confirm this trend and assess its impact on cosmological measurements.",
+      "authors": [
+        "Abdusamatjan Iskandar",
+        "Xiaofeng Wang",
+        "Ali Esamdin",
+        "Wenxiong Li",
+        "Xiangyun Zeng",
+        "Ruifeng Huang",
+        "Guoliang Lu",
+        "D. Andrew Howell",
+        "Curtis McCully",
+        "Samuel Wyatt",
+        "Daichi Hiramatsu",
+        "Estefania Padilla Gonzalez",
+        "Craig Pellegrino",
+        "Megan Newsome",
+        "Lluis Galbany",
+        "David J. Sand",
+        "Nathan Smith",
+        "Huei Sears"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19929",
+      "primary_subject": "Solar and Stellar Astrophysics (astro-ph.SR)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19929",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Floquet Theory for Light-Driven Rotation of Dipolar and Multipolar Particles",
+      "abstract_url": "https://arxiv.org/abs/2608.20197",
+      "abstract": "Nano- or micro-particle rotation driven by light has been well known in the fields of optical manipulation and optical physics since the end of the last century. It is viewed as a sort of angular-momentum transfer from light to material, but its microscopic analysis based on the Hamiltonian or the equation of motion has been less developed. We model this rotation with a simple setup of an electrically dipolar or multipolar particle irradiated by circularly polarized laser and comprehensively analyze the Langevin-type equation of motion by using the Floquet theory for dissipative classical systems and the mode separation method. Furthermore, we numerically compute the time evolution of the particle. As a result, we accurately estimate the dependence of the laser-frequency, laser-intensity, particle mass, temperature, and friction (dissipation) on the laser-driven rotation. We determine the ``nonequilibrium phase diagram'' of the laser-driven rotation in a broad parameter regime, which consists of three regimes: the rotation frequency $\\Omega\\propto\\omega^{-1}$, $\\Omega\\propto\\omega^{-3}$, or $\\Omega=\\omega$ ($\\omega$ is the laser frequency). Comparing our theoretical result with some experiments, we show that the result of the overdamped Langevin equation is qualitatively consistent with the experiments.",
+      "authors": [
+        "Amane Takano",
+        "Minoru Kanega",
+        "Masahiro Sato"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20197",
+      "primary_subject": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20197",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Dynamics of Charged Radiating Collapse with Shear and Anisotropy",
+      "abstract_url": "https://arxiv.org/abs/2608.19963",
+      "abstract": "We investigate a charged anisotropic radiating stellar configuration undergoing gravitational collapse in the presence of shear and heat flux within the Einstein Maxwell framework. The interior spacetime is described by a time dependent spherically symmetric geometry and is matched to an exterior charged Vaidya spacetime. The electromagnetic field is incorporated explicitly through Maxwell equations, allowing the electric charge to contribute to the matter variables, mass function, and boundary evolution. The charged junction condition is reduced to a Riccati type differential equation with suitable transformations and exact solution is obtained. The physical properties of the resulting shearing solution are examined through the energy density, radial and tangential pressures, pressure anisotropy, heat flux, electric charge, energy conditions, sound speeds, Herrera cracking criterion, and complexity factor. The energy density and radial pressure remain positive and decrease towards the stellar surface, whereas the tangential pressure remains negative, confirming the anisotropic character of the configuration. Heat transport and electromagnetic effects are strongest in the inner stellar region. The energy and causality conditions are satisfied. The cracking function indicates potential stability against cracking. The complexity factor remains positive, with electric charge providing an additional contribution alongside pressure anisotropy, density inhomogeneity, and dissipative heat flux. These results provide a comprehensive picture of the physical behavior and internal structure of the charged shearing radiative collapse model.",
+      "authors": [
+        "A. Khalid",
+        "Muhammad Bilal Riaz",
+        "S. A. Mardan",
+        "Mustafa Inc"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19963",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19963",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Solutions to a One-Dimensional Combustion-Type Free Boundary Problem via Maximal Regularity",
+      "abstract_url": "https://arxiv.org/abs/2608.19479",
+      "abstract": "We study a one-dimensional free boundary problem arising in combustion theory, where the motion of the interface is governed by a prescribed Neumann boundary flux and a zero Dirichlet boundary condition. We treat both the half-line case and the bounded interval case. For both settings, we employ maximal $L^p$-$L^q$ regularity as our main analytical tool. In the half-line case, the solutions need not decay at infinity, even though the spatial derivatives belong to $L^q(\\mathbb{R}_+)$. To handle the evolution law of the free boundary, we introduce a derivative formulation that avoids second-order boundary traces. By combining maximal $L^p$-$L^q$ regularity and Schauder estimates, we establish the local-in-time existence, uniqueness, and regularity of solutions, as well as the evolution law of the free boundary.",
+      "authors": [
+        "Ken Furukawa",
+        "Yoshikazu Giga",
+        "Naoto Kajiwara"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19479",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19479",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Non-ideal MHD and protostellar feedback effects on disc formation and evolution in numerical simulations of star cluster formation",
+      "abstract_url": "https://arxiv.org/abs/2608.19518",
+      "abstract": "While recent surveys have resolved hundreds of nearby protostellar discs, numerical simulations assuming ideal magnetohydrodynamics (MHD) have historically struggled to achieve disc formation due to efficient angular momentum removal by magnetic torques. Non-ideal MHD effects, relevant at the low ionization fractions typical of molecular clouds, have been shown to reduce the effectiveness of magnetic braking and promote disc formation. In this work, we present the results from a suite of calculations following the gravitational collapse of 50 $M_{\\odot}$ turbulent molecular cloud cores down to the formation and evolution of stellar systems and protostellar discs. We use the radiation-MHD code GIZMO including non-ideal MHD (Ohmic resistivity, ambipolar diffusion, and the Hall effect) and the STARFORGE numerical framework for modeling star formation and stellar feedback. We compare the effects of assuming ideal vs. non-ideal MHD and including sub-grid protostellar jet feedback on disc formation and evolution. Discs form in all of our models but are least massive in the model with ideal MHD and sub-grid jet feedback. Apart from the ideal MHD$+$jets model, we do not observe any significant differences in disc properties between the ideal and non-ideal MHD models; however, ideal MHD discs are embedded in smaller rotating envelopes. Disc sizes are in general agreement with those of observed discs. Jet feedback increases core fragmentation and reduces final stellar masses. Our results suggest that magnetic braking does not efficiently suppress disc formation, regardless of whether ideal or non-ideal MHD is assumed, under the dynamical conditions in which multiple stellar systems form.",
+      "authors": [
+        "Nina Filippova",
+        "Stella S.R. Offner",
+        "Michael Y. Grudic",
+        "Philip F. Hopkins"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19518",
+      "primary_subject": "Solar and Stellar Astrophysics (astro-ph.SR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19518",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Resource-Efficient Bio-Molecular Docking on a NISQ-era Digital Quantum Computer",
+      "abstract_url": "https://arxiv.org/abs/2608.19868",
+      "abstract": "Molecular docking is a vital computational task in drug discovery, wherein the objective is to efficiently identify optimal binding poses between a ligand and a target receptor protein. Due to the combinatorial explosion of possible binding configurations, docking of large and flexible molecules remains a computationally intensive problem, especially at scale. Early studies have revealed that the molecular docking can be re-cast as a maximum vertex-weighted clique problem (MVWCP) problem on a compatibility graph to be solved classically. In this work, we proposed a hybrid quantum-classical approach for molecular docking leveraging the MVWCP formalism with a variational full-basis encoding (FBE) strategy, which enables efficient encoding of classical binary variables with Bloch sphere vectors. We further prove that a global minimizer of the FBE objective can always be chosen to be a pure product state, thereby providing a rigorous justification for its optimization using a unitary variational circuit. The molecular docking problem is first mapped to a cost Hamiltonian that is minimized within a variational framework, optimized via a randomized imaginary time evolution (ITE)-inspired warm start, and gradient-based techniques. Finally, we also executed the circuit on an IBM quantum computer, underlying the feasibility and of quantum-assisted optimization for structure-based drug design and point towards the broader utility of advanced encoding techniques in quantum optimization for computational biology.",
+      "authors": [
+        "Tianqi Chen",
+        "Adrian M. Mak",
+        "Jianguo Li",
+        "Jian Feng Kong",
+        "Chandra Verma",
+        "Sebastian Maurer-Stroh"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19868",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19868",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Loreley: Repository-Scale Program Evolution with Quality-Diversity Search",
+      "abstract_url": "https://arxiv.org/abs/2608.19703",
+      "abstract": "Sequential agent search accumulates changes from its current champion but discards alternative branches; independent proposals preserve breadth but restart from the root. Loreley instead retains complete repository states in a Quality-Diversity (QD) archive and samples them as parents or supplies them as context for later edits. Candidates are Git commits produced in isolated worktrees and judged by a project-supplied evaluator. We compare configured Loreley QD, sequential champion editing, and independent root proposals in a matched Zstandard experiment: seven paired blocks and 48 physical candidate jobs per policy and block (1,008 total), with root-only initialization and each policy's native concurrency. Validation selected a winner at each budget checkpoint; an agent-hidden holdout measured the fixed candidate. At 48 jobs, QD was 0.135% below Sequential Champion (95% BCa interval for the paired effect: -0.556% to +0.161%) and 0.320% above Independent Root (-0.082% to +0.686%). Neither contrast established a QD advantage; Sequential had the highest observed 48-job mean and median. Archive retention and later sampling did occur. Four of seven final QD winners had a non-incumbent state in their primary-parent ancestry under a retrospective one-incumbent rule applied only to the observed QD stream. Including inspiration edges raised the count to six, without showing that supplied context caused an edit. Three earlier capability campaigns produced generation-4, multi-file improvements in two Python libraries and a separate Zstandard revision. Loreley engaged the intended stepping-stone mechanism, but the controlled experiment did not show an endpoint benefit at 48 jobs.",
+      "authors": [
+        "Mohan Chen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19703",
+      "primary_subject": "Software Engineering (cs.SE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19703",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "A stochastic dose-response framework for environmentally persistent pathogens",
+      "abstract_url": "https://arxiv.org/abs/2608.19607",
+      "abstract": "Infectious diseases caused by environmentally persistent pathogens can strongly affect host populations as transmission occurs not only through direct host-host contact but also via indirect exposure to contaminated environments. While in some systems environmental reservoirs help sustain exposure even when infected host numbers are low, reliance on environmental transmission pathway may also increase pathogen extinction risk. Infection risk may depend on both pathogen dose and timing of exposure. Thus, understanding how dose-response, stochasticity, and seasonal changes in host susceptibility or contact rates shape pathogen invasion and persistence remains an important challenge for environmentally transmitted disease systems. To address this, we develop a stochastic dose-response framework that integrates host infection dynamics with an explicit environmental pathogen reservoir. Transmission occurs through both direct contact with infectious hosts and indirect environmental exposure, with infection probability governed by dose-response functions. We focus on stochastic continuous-time Markov chain formulation and use branching process approximation to estimate disease extinction probabilities when infected hosts or environmental pathogen loads are low. We extend the framework to include seasonality in host susceptibility, environmental contact, and host-host contact. As a case study, we apply the model to snake fungal disease. Numerical simulations show that dose-response influences epidemic takeoff and infection levels, while seasonality creates windows of high and low extinction risk. These extinction risks depend strongly on the route and timing of introduction within the seasonal cycle. These results, coupled with global sensitivity analysis, illustrate how stochasticity, nonlinear dose-response, and seasonal timing shape outbreak dynamics for environmentally persistent pathogens.",
+      "authors": [
+        "Mahmudul Bari Hridoy",
+        "Arik Hartmann",
+        "Kate E. Langwig",
+        "Joseph R. Hoyt",
+        "Lauren M. Childs"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19607",
+      "primary_subject": "Populations and Evolution (q-bio.PE)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19607",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Skewness dependence of the pion and kaon generalized parton distributions",
+      "abstract_url": "https://arxiv.org/abs/2608.19867",
+      "abstract": "We investigate the skewness dependence of the pion generalized parton distribution (GPD) at different momentum transfers $-t$ within the covariant Nambu-Jona-Lasinio (NJL) model, employing the Schwinger proper-time regularization scheme to regulate ultraviolet divergences and implement an effective description of quark confinement. We evolve the pion GPDs for various values of $-t$ and $\\xi$ to the scales $\\mu^2=4$ and $27~\\mathrm{GeV}^2$. We find that the valence-quark distributions are suppressed with increasing $-t$ and $\\xi$, with the suppression becoming more pronounced at the lower scale, $\\mu^2=4~\\mathrm{GeV}^2$. In the forward limit, $\\xi=0$ and $-t=0$, the predicted pion valence-quark distribution at $\\mu^2=27~\\mathrm{GeV}^2$ is in good agreement with the available experimental data and the global JAM analysis. The corresponding pion gluon distribution at $\\mu^2=4~\\mathrm{GeV}^2$, obtained through next-to-leading-order (NLO) DGLAP evolution, is also consistent with the JAM analysis. We further find that the pion and kaon valence-quark distributions exhibit a strong dependence on $-t$ but only a weak dependence on $\\xi$, whereas the corresponding gluon distributions show weak dependence on both $-t$ and $\\xi$. The generalized form factors of the pion and kaon at $\\mu^2=4~\\mathrm{GeV}^2$ are in good agreement with the corresponding lattice-QCD results.",
+      "authors": [
+        "Fernando Chandra",
+        "Parada T. P. Hutauruk",
+        "Terry Mart"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19867",
+      "primary_subject": "High Energy Physics - Phenomenology (hep-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19867",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "First Observational Evidence for QPO-like Coevolution between Characteristic Damping Timescales and X-ray Time Lags among AGNs",
+      "abstract_url": "https://arxiv.org/abs/2608.19610",
+      "abstract": "Quasi-periodic oscillations (QPOs) and stochastic variability provide complementary probes of the inner accretion flow around supermassive black holes in active galactic nuclei (AGNs). Previous multi-epoch studies of narrow-line Seyfert 1 galaxy RE~J1034+396 revealed a coevolution between the QPO frequency and the X-ray time lag, but whether the stochastic variability participates in the same structural evolution has remained unclear. We analyze the multi-epoch XMM-Newton observations of RE~J1034+396 and model the soft (0.3--1~keV) and hard (1--4~keV) light curves separately using a damped random walk process. We obtain reliable characteristic damping timescales (CDTs) for 17 observations, with the soft-band CDT consistently longer than its hard-band counterpart. When combined with the X-ray time lag, the hard-band CDT traces a counterclockwise closed loop that closely resembles the previously reported QPO-frequency--time-lag loop, whereas the soft-band CDT exhibits more complex trajectory. Under plausible dynamical, thermal, and viscous interpretations, the hard-band CDT is associated with characteristic scales in the inner hot accretion flow/corona. The observed loops may represent different projections of a common cyclic evolution of the inner accretion flow/corona, as the three timing observables may respond to its dynamical, stochastic, and radiative properties on different timescales. These results provide the first observational support among AGNs for the physical picture in which changes in the spatial extent of the hot inner flow/corona simultaneously affect QPO and stochastic variability.",
+      "authors": [
+        "Haoyang Zhang",
+        "Li Zhang"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19610",
+      "primary_subject": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19610",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Lattice-data-driven specific heat and isentropic bulk modulus of SU(3) gluon matter at finite temperature",
+      "abstract_url": "https://arxiv.org/abs/2608.20031",
+      "abstract": "We investigate the specific heat and isentropic bulk modulus of finite-temperature pure SU(3) gauge matter within a lattice-data-driven phenomenological framework. The equation of state is formulated in terms of a temperature-dependent effective gluon mass constrained { by lattice QCD pressure data as input, allowing the pressure}, trace anomaly, gluon number density, energy per thermally active gluonic mode, and derivative-sensitive response functions to be derived in a thermodynamically consistent manner. The resulting pressure and trace anomaly reproduce the characteristic lattice behavior across the deconfinement region, while the effective gluonic degrees of freedom increase rapidly above $T_c$. The normalized specific heat $C_V/T^3$ develops a pronounced enhancement in the vicinity of $T_c$, reflecting the rapid temperature variation of the energy density across the deconfinement region. The isentropic bulk modulus $K_S/T^4$ also rises sharply across the transition region, indicating a substantial stiffening of the equation of state. At high temperatures, both response functions gradually approach values close to their massless conformal Stefan--Boltzmann reference values, with $\\left(C_V/T^3\\right)_{\\rm SB}=32\\pi^2/15\\simeq 21.06$ and $\\left(K_S/T^4\\right)_{\\rm SB}=32\\pi^2/135\\simeq 2.34$. These findings indicate that the specific heat and isentropic bulk modulus provide complementary constraints on the temperature evolution of nonconformal dynamics in pure SU(3) gauge matter.",
+      "authors": [
+        "Wei Shen",
+        "Zhen-Yan Lu",
+        "Muhammad Waqas",
+        "Xun Chen",
+        "Zhi-Jun Ma",
+        "Guang-Xiong Peng"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20031",
+      "primary_subject": "High Energy Physics - Phenomenology (hep-ph)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20031",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Spin-Inversion Degeneracies in Restricted Inspiral Waveforms for LISA",
+      "abstract_url": "https://arxiv.org/abs/2608.20174",
+      "abstract": "Spin inversions appear in several settings. Analytical work predicts a single spin flip during unequal-mass supermassive binary inspiral, while numerical relativity and post-Newtonian calculations show repeated flip-flop motion in comparable-mass binaries. Secular spin evolution also predicts additional cases driven by spin-induced mass quadrupoles. Whether these effects can be distinguished in gravitational-wave data is still unclear. We combine the secular spin angle equations with a quasi-circular second post-Newtonian frequency evolution and build a restricted waveform weighted by the sky-averaged LISA sensitivity. We study five near-equal-mass injections with detector-frame total mass $M=2\\times10^5M_\\odot$, including Kerr flip-flops and one quadrupole-induced case. Each injection is compared with physically evolving waveforms constrained to have no orbital-plane crossings. We search all four no-inversion sectors, vary the masses, spin magnitudes, and initial spin angles, and maximize over time, phase, and overall amplitude. Large spin motion does not by itself lead to a clearly different waveform in this restricted model. A weak spin that sweeps through $133.26^\\circ$ leaves a residual SNR of $0.806$ at reference signal SNR $\\rho_\\star=100$. A case where both spins cross the orbital plane many times gives the largest residual, $1.641$. The quadrupole case has a secondary-spin range of $128.11^\\circ$ with five crossings, yet the best no-inversion candidate found leaves a residual SNR of only $0.454$. All largest matches found exceed $0.999865$. Within this restricted model, the spin inversion cases are therefore strongly degenerate with no-inversion binaries at $\\rho_\\star=100$. More complete waveforms, including observer-frame precession modulations, higher harmonics, separate polarizations, and the full LISA response, are needed to test whether this degeneracy can be broken.",
+      "authors": [
+        "Kata Karácsonyi",
+        "László Árpád Gergely"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20174",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20174",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Emergence of cooperation: A reputation-modulated reinforcement learning",
+      "abstract_url": "https://arxiv.org/abs/2608.20016",
+      "abstract": "Reputation is widely recognized as a key mechanism for sustaining cooperation. However, most existing game-theoretic models treat reputation primarily as an external factor that modulates payoffs, interaction structures, or strategy update rules. In many social contexts, though, reputation operates primarily as information -- it shapes how individuals interpret their own experiences and assess the behavior of others. To bridge this gap, we propose a spatial prisoner's dilemma game grounded in the reinforcement learning paradigm, in which agents equipped with Q-learning integrate both individual and social information via a locally defined reputation metric to guide their decisions. Our results reveal that reputation-modulated learning significantly promotes the emergence of cooperative behavior, and we observe a discontinuous phase transition from full cooperation to full defection as the temptation increases. Cooperation spreads through the nucleation of cooperative clusters, whereas the disintegration of these clusters drives the system into an absorbing state of complete defection. Overall, this study demonstrates that reputation facilitates cooperation not only by providing direct incentives but also by reshaping the social information landscape that agents rely on for learning and adaptation.",
+      "authors": [
+        "Chenyang Zhao",
+        "Jiqiang Zhang",
+        "Li Chen",
+        "Yong Zou"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20016",
+      "primary_subject": "Physics and Society (physics.soc-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20016",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Constitutive modelling of open-porous neo-Hookean solids",
+      "abstract_url": "https://arxiv.org/abs/2608.19793",
+      "abstract": "Open-porous materials exhibit pronounced compressibility, nonlinear densification, and power-law scaling of stiffness with density. In this work, we propose a thermodynamically consistent compressible neo-Hookean constitutive model for open-porous solids in which porosity serves as the primary governing variable. The strain-energy density is formulated to couple distortional elasticity of the solid skeleton with a volumetric response governed by deformation-induced porosity evolution, including a bounded representation of pore collapse. The formulation introduces a minimal set of parameters, namely the initial porosity, intrinsic skeleton moduli, and a scalar parameter controlling the onset of densification. A key feature of the model is a modified volumetric term in which the response is normalised by the current porosity, ensuring a physically consistent transition from a porous to a densified state without artificial stiffening. In the small-strain limit, the model recovers classical linear elasticity with effective moduli that may be chosen either from homogenisation bounds, such as the Hashin-Shtrikman estimates, or from Gibson-Ashby-type power-law scaling to capture topology-dependent behaviour. At finite strains, the formulation captures the characteristic nonlinear stiffening and convex stress-stretch response associated with progressive pore collapse. The proposed framework thus provides a compact, flexible, and extensible constitutive description that unifies effective-medium consistency with experimentally observed scaling behaviour, and is well suited for finite element implementation and multiscale modelling of highly compressible open-porous materials. The model is finally validated against available experimental data.",
+      "authors": [
+        "Ameya Rege"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19793",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19793",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Repo0: Design-Driven Zero-to-All Code Generation",
+      "abstract_url": "https://arxiv.org/abs/2608.19854",
+      "abstract": "Large language model agents have made substantial progress in code generation, yet most existing systems assume a predefined repository architecture. This assumption does not hold in zero-to-all code generation, where an agent must construct an entire software project directly from natural-language requirements while maintaining a modular repository architecture throughout development. We present Repo0, a continuous structural evolution framework for zero-to-all code generation. Repo0 maintains an explicit architectural state instantiated as a Dual-Directed-Acyclic-Graph (Dual-DAG), consisting of a requirement-level DAG, a component-level DAG, and their alignment relation. Starting from natural-language requirements, it iteratively evolves component boundaries through structural actions guided by modularity metrics until structural convergence, after which the converged architecture guides test-driven development code generation. We evaluate Repo0 on six real-world repositories from RepoCraft using GPT-5 mini and DeepSeek V3.2. Repo0 achieves the highest Functionality Coverage and Pass Rate across all settings. Compared with RPG, the strongest repository-planning baseline, Repo0 improves Functionality Coverage by up to 20.08 percentage points and Pass Rate by up to 29.74 percentage points. Ablation and structural-evolution analyses further demonstrate the importance of the Dual-DAG architectural state, modularity-guided structural evolution, and explicit structural convergence.",
+      "authors": [
+        "Silin Chen",
+        "Haoyi Teng",
+        "Xiaodong Gu",
+        "Yuling Shi",
+        "Jiale Huang",
+        "Yongpan Wang",
+        "Hongyu Zhang",
+        "Haibing Guan"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19854",
+      "primary_subject": "Software Engineering (cs.SE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19854",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Characterizing the temporal evolution of Biermann-battery-driven magnetic reconnection in laser-ablated plasmas",
+      "abstract_url": "https://arxiv.org/abs/2608.19591",
+      "abstract": "This paper presents an experimental investigation of magnetic reconnection between two laser-produced expanding plasmas, focusing on the quantitative evaluation of the reconnection rate and energy conversion under varying initial conditions. By changing the separation distance between the drive laser focal spots (1 mm and 2 mm), we systematically controlled the inflow parameters. The reconnection region was probed using a two-directional laser Thomson scattering (LTS) system, which simultaneously measured the local plasma parameters parallel to the outflows and along the current sheet. Based on our established method incorporating macroscopic energy and mass conservation laws to derive the upstream magnetic field directly from LTS spectra, we characterized the temporal evolution of the current sheet and the reconnection rate. The larger spot separation allows the plasma bubbles to expand for a substantially longer time before the formation of a reconnection current sheet, resulting in different upstream conditions. Nevertheless, both configurations yielded comparable upstream magnetic fields and reconnection rates. These results suggest that the reconnection rate is relatively insensitive to the global inflow conditions and is primarily controlled by the local physics of the reconnection layer once a current sheet is formed.",
+      "authors": [
+        "T. Morita",
+        "Y. Muramoto",
+        "S. Isayama",
+        "M. Edamoto",
+        "M. Hanano",
+        "R. Ishikawa",
+        "Y. Kanesada",
+        "K. Koba",
+        "H. Kondo",
+        "S. Kurimaru",
+        "K. Maeda",
+        "Y. Maenosono",
+        "S. Matsukiyo",
+        "A. Morita",
+        "Y. Nagamatsu",
+        "G. Nakayama",
+        "T. Ogawa",
+        "K. Oshida",
+        "Y. Pan",
+        "K. Sakai",
+        "T. Sano",
+        "Y. Sato",
+        "N. Shimoda",
+        "J. Shiota",
+        "Y. Sudo",
+        "Y. Suzuki",
+        "T. Takezaki",
+        "S. J. Tanaka",
+        "K. Tomita",
+        "S. Ueno",
+        "S. Yakura",
+        "R. Yamazaki",
+        "Y. Sakawa"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19591",
+      "primary_subject": "Plasma Physics (physics.plasm-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19591",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "The nested derivative criterion for determining elementary solutions to certain non-linear PDEs in one-dimensional space-time",
+      "abstract_url": "https://arxiv.org/abs/2608.20150",
+      "abstract": "In this article, we have studied a particular criterion to establish if a particular class of nonlinear PDEs $\\mathcal{O}_t u=\\mathcal{O}_x u $ in unidimensional space-time $(x,t)$ admits elementary solutions respect to the spatial coordinate $x$, through the nested derivative method. Where a nested derivative is a generalization of the usual partial derivative of a order higher than one and, in terms of differentials operators, is a generalization of the Laguerre operator. This method integrated with Liouville's theorem and Galois theory e method by integrate by parts establish if solution of nested derivative equations admits elementary solutions respect with $x$. These solutions could help to study better evolutions of possible physical systems in space-time.",
+      "authors": [
+        "Franceso Maltese"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20150",
+      "primary_subject": "Analysis of PDEs (math.AP)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20150",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Effective Field Theory for Freezing Gravity with Minimally Coupled Matter",
+      "abstract_url": "https://arxiv.org/abs/2608.20085",
+      "abstract": "Freezing gravity (FG), a phantom-crossing dark energy model, was recently proposed in the absence of matter. In this work, we study FG minimally coupled to a perfect fluid through a detailed cosmological perturbation analysis and derive the conditions for the absence of ghost and gradient instabilities. The ghost stability conditions are obtained analytically without taking the high-$k$ limit, yielding the ghost-free range of scales and a finite cutoff when it exists. In the branch where a finite cutoff is already present in vacuum, we find that matter coupling lowers it relative to its vacuum value. Moreover, in the high-$k$ regime, the gradient stability condition guarantees a positive effective gravitational coupling for cold dark matter. We further show that two characteristic properties of FG persist in the presence of matter. First, the background and perturbation sectors remain separated, in the sense that they are controlled by independent sets of parameters, allowing FG to realize arbitrary background evolutions, including phantom crossing, while maintaining stable perturbation dynamics. Second, the scalar degree of freedom of FG becomes non-dynamical in the large-scale limit at linear order, while propagating with a finite speed of sound on small scales. Whether this behavior persists to arbitrarily high orders in perturbation theory, thereby avoiding the potential strong-coupling issue, requires further investigation through a nonlinear perturbation analysis. To make contact with large-scale structure and gravitational lensing observables, we also derive the effective gravitational coupling and gravitational slip within the quasi-static regime and express our results in terms of the EFT parameters.",
+      "authors": [
+        "Zhibang Yao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20085",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20085",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Pressure-tuning of electronic structure of CeTe3 probed by femtosecond collective mode spectroscopy",
+      "abstract_url": "https://arxiv.org/abs/2608.20057",
+      "abstract": "We use femtosecond optical spectroscopy to study the evolution of coherent order-parameter dynamics in the prototypical charge-density-wave (CDW) system CeTe3 under hydrostatic pressure. The CDW transition temperature decreases from approximately 570 K at ambient pressure to near room temperature at approximately 6 GPa. The pressure dependence of the order-parameter recovery dynamics indicates enhanced electron-phonon coupling with increasing pressure, implying that CDW suppression is driven predominantly by the reduction in Fermi-surface nesting. Above 7 GPa, no evidence of CDW order is observed down to cryogenic temperatures. Concurrently, the relaxation dynamics exhibit significant slowing down at low-temperatures, consistent with emerging heavy-electron behaviour due to pressure-enhanced hybridization between localized Ce 4f levels and itinerant carriers.",
+      "authors": [
+        "Chandra V. Kotyada",
+        "Priyanka Yogi",
+        "Amon P. Lanz",
+        "Rolf Heid",
+        "Jonas Tauch",
+        "Manuel Obergfell",
+        "Hanjo Schaefer",
+        "Paula Giraldo-Gallo",
+        "Ian R. Fisher",
+        "Alexej Pashkin",
+        "Jure Demsar"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20057",
+      "primary_subject": "Strongly Correlated Electrons (cond-mat.str-el)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20057",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "A Comparative Study of Coherent and Action-Detected 2D Electronic Spectroscopies of a Multichromophore Photosynthetic System",
+      "abstract_url": "https://arxiv.org/abs/2608.19721",
+      "abstract": "Coherent two-dimensional electronic spectroscopy (C-2DES) is a powerful tool for resolving excitonic structure and dynamics in light-harvesting complexes with dense energy-level manifolds. In contrast, action-detected 2DES has seen limited use on such systems, and its capacity to reveal electronic structure and dynamics remains unclear. Here we compare C-2DES and fluorescence-detected 2DES (F-2DES) on the major plant light-harvesting complex (LHCII) at 78 K. C-2DES resolves excitonic features and their spectral evolution, mapping energy-transfer pathways. F-2DES shows strong cross-peaks, but these are largely time-invariant and dominated by incoherent mixing, obscuring the dynamics. C-2DES is therefore preferred for resolving ultrafast energy transfer in light-harvesting complexes and other large interacting networks. Combined, the two measurements directly quantify the suppression of population dynamics by incoherent mixing, confirming that nearly the entire LHCII trimer network contributes. We also identify pulse-shaper nonlinearities in F-2DES as spurious features, highlighting the need for rigorous artifact suppression.",
+      "authors": [
+        "Edoardo Amarotti",
+        "Ajeet Kumar",
+        "Luca Bolzonello",
+        "David Bina",
+        "Tõnu Pullerits",
+        "Donatas Zigmantas"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19721",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19721",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Cosmic Evolution of the Standard Model Flavor Charges",
+      "abstract_url": "https://arxiv.org/abs/2608.19562",
+      "abstract": "Since all the Standard Model (SM) parameters have been measured to precision at the percent level or smaller, one would aim to have a framework which describes baryogenesis as precise as possible, where the measured SM parameters are used as inputs. At high temperature before the electroweak symmetry breaking, the SM contains 15 approximate $U(1)$ symmetries with the associated flavor charges. To describe the evolutions of these flavor charges in a flavor-basis-covariant manner such that physical observables are flavor-basis-independent, a total of five density matrices in flavor spaces are required: three for quarks and two for leptons. Taking into account the quantum chromodynamics and electroweak sphaleron interactions together with all the Yukawa interactions, we obtain the complete flavor-covariant Boltzmann equations. By imposing chemical equilibrium in the lepton sector, we further derive a new effective quark-flavor-covariant formalism which can be used when baryogenesis occurs through number asymmetry generation in the quark sector. To verify the consistency of this complete formalism, we first apply it to leptogenesis scenarios, reproducing previous results which utilize the effective lepton-flavor-covariant formalism up to small corrections due to the quark chemical equilibrium approximations used in the latter formalism. Then, for the first time, we apply the complete formalism as well as the effective quark-flavor-covariant formalism to a cloistered baryogenesis scenario where number asymmetries are generated in the quark sector, showcasing the good agreement between the results from the two formalisms. Finally, we release the first generic baryogenesis public code BOLEH (BaryOn and Lepton charge Evolution in the Hot big bang) where all the SM interactions are taken into account.",
+      "authors": [
+        "Chee Sheng Fong",
+        "Sergio Manuel Cubides Pérez"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19562",
+      "primary_subject": "High Energy Physics - Phenomenology (hep-ph)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19562",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Biorthogonal Conformal Dynamics in Non-Hermitian Quantum Quenches",
+      "abstract_url": "https://arxiv.org/abs/2608.20156",
+      "abstract": "Global quenches at one-dimensional critical points admit a boundary conformal field theory (BCFT) description in which Euclidean strip correlators are analytically continued to real time. We formulate this construction for interacting non-Hermitian critical systems, where a right ket alone does not specify the dynamical readout and the left covector is part of the microscopic quench protocol. Independent left and right preparations flowing to the same conformal boundary define the two temporal boundaries of a strip with generally complex one-sided extrapolation parameters; linear and antilinear symmetry pairings are exploited to constrain this geometry. In the interacting Yang-Lee spin chain, statically calibrated boundary data determine the biorthogonal dynamics of the complete-character return amplitude, a primary one-point function, and a spatial correlator. The imaginary part of the linear-paired extrapolation parameter predicts the temporal center of an independently evolved antilinear-paired one-point function at the $10^{-3}$ relative level; the same preparation phase controls local phase evolution and the analytic-continuation path of boundary blocks. Further results test this formalism with a direct field-on quench, mixed left and right preparations, and a complex five-state Potts fixed point with complex primary dimensions. These results establish a BCFT framework for biorthogonal global quenches in interacting non-Hermitian critical systems, in which complex temporal-boundary data organize universal post-quench dynamics.",
+      "authors": [
+        "Yifan Liu"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20156",
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20156",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Origin of nucleosynthetic isotope variability in the NC reservoir: Evidence from Ti, Cr, and Mo isotopes",
+      "abstract_url": "https://arxiv.org/abs/2608.19786",
+      "abstract": "Nucleosynthetic isotope anomalies allow distinguishing between non-carbonaceous (NC) and carbonaceous (CC) type meteorites, and have revealed correlated isotope variations especially among NC bodies. Understanding the origin of this NC trend is important for identifying the processes that produced the NC isotope heterogeneity, and for using these isotope anomalies to reconstruct the early evolution of the solar protoplanetary disk. We report mass-independent Ti, Cr, and Mo isotope compositions for a comprehensive set of previously not or only poorly investigated meteorites, as well as acid leachates obtained from the sequential digestion of primitive ordinary chondrites. Some of the samples investigated in this study fill previously identified apparent gaps in the NC trend, suggesting these gaps reflect unrepresentative sampling of a more continuous isotopic trend. Bulk meteorites and leachates exhibit distinct isotope systematics, indicating that the NC isotope variability does not reflect selective thermal processing of presolar carriers in the disk. The NC trend also cannot reflect the continuous addition of CC dust from the outer to the inner disk, because early- and late-formed NC meteorites display largely overlapping isotopic compositions. Instead, we find that the NC isotope heterogeneity is best accounted for by fractionation and mixing among chemically and isotopically distinct dust components, similar to the processes that produced the isotopic variability among carbonaceous chondrites. On this basis we argue for the presence of substructures in the inner disk, which facilitated fractionation and mixing among distinct dust components, and helped preserve a long-lived dust reservoir from which NC planetesimals accreted over an extended period of time.",
+      "authors": [
+        "Elias Wölfer",
+        "Christoph Burkhardt",
+        "Gerrit Budde",
+        "Christian A. Jansen",
+        "Jonas Pape",
+        "Thorsten Kleine"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19786",
+      "primary_subject": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19786",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Energy-Mamba: A Physics-Constrained State-Space Model for Medical Image Classification",
+      "abstract_url": "https://arxiv.org/abs/2608.19813",
+      "abstract": "State-Space Models (SSMs), particularly Mamba, offer linear-time complexity for long-range dependencies, making them attractive for medical imaging with limited annotated data. However, adapting these sequential models to 2D images through unconstrained state evolution causes representational drift, the dynamic hidden state progressively loses fidelity to local image features. We introduce Energy-Mamba, integrating SSM dynamics with physics-informed constraints via a learnable potential energy function that quantifies compatibility between evolving states and static local features. Our Energy-Mamba Block introduces a gradient-based forcing term, computed dynamically via automatic differentiation, that pulls states toward low-energy configurations maintaining local visual fidelity. This formulation mirrors Hamiltonian dynamics: kinetic energy (SSM scan) plus potential energy (our constraint function) govern state trajectories. This architectural prior enables learning implicit constraints for robust, faithful representations, crucial in medical imaging where fine-grained local detail drives accurate diagnosis. Evaluated on four datasets (retinal OCT, chest X-ray, microscopy, abdominal CT), Energy-Mamba achieves state-of-the-art classification performance with significantly fewer parameters, demonstrating that physics-informed grounding can enhance both efficiency and representational quality in medical vision tasks.",
+      "authors": [
+        "Mohamed Mabrok",
+        "Yalda Zafari",
+        "Essam A. Rashed"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19813",
+      "primary_subject": "Image and Video Processing (eess.IV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19813",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Toward Operational Solar Flare Peak Flux Nowcasting: A Strategy Combining Real-Time Data, Machine Learning, and NOAA Flare Detection Criteria",
+      "abstract_url": "https://arxiv.org/abs/2608.20062",
+      "abstract": "We present the RMN strategy (Real-time data, machine learning, and NOAA flare detection criteria) for nowcasting the peak soft X-ray flux of ongoing solar flares under operationally realistic conditions. The strategy combines real-time GOES 0.1-0.8 nm X-ray observations with an attention-based sequence-to-sequence Long Short-Term Memory model. Under the NOAA flare detection criteria, predictions are evaluated at one-minute intervals from three minutes after the cataloged onset to the observed peak using the preceding 60 minutes of X-ray observations. We apply the RMN strategy to C-, M-, and X-class flares observed by GOES-8-18 from 1997 to 2024 using four-fold cross-validation. The major results of this study are as follows. First, the model nowcasts peak soft X-ray flux with RMSE and PE values of 0.26 and 3.11\\% for the $\\geq$C-class group, 0.45 and 5.59\\% for the $\\geq$M-class group, and 0.87 and 12.76\\% for the X-class group. The higher discrepancy toward stronger flare groups indicates that peak-flux prediction is more challenging for higher-intensity flares. Second, the model performance depends on flare rise time and prediction time, with larger errors for longer rise time events and improved performance as the prediction time approaches the flare peak. Shorter rise time events approach their final peak more rapidly, providing a clearer indication of the eventual peak, whereas the larger difference for longer rise time events may partly reflect more complex temporal evolution. Third, empirical coverage based on total uncertainty remains high but decreases for stronger flares, with noise uncertainty contributing more than model uncertainty.",
+      "authors": [
+        "Kangwoo Yi",
+        "Qin Li",
+        "Haodi Jiang",
+        "Meiqi Wang",
+        "Haimin Wang",
+        "Bo Shen"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20062",
+      "primary_subject": "Solar and Stellar Astrophysics (astro-ph.SR)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20062",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Geometric Control of Cat States in High Harmonic Generation",
+      "abstract_url": "https://arxiv.org/abs/2608.20119",
+      "abstract": "High-harmonic generation (HHG) provides a powerful platform for exploring the interaction between intense laser fields and matter on ultrafast timescales. Beyond its conventional description in terms of emitted radiation and electron dynamics, a fully quantum treatment of HHG reveals that the nonlinear light-matter interaction can modify the quantum state of the driving field itself, establishing correlations between the fundamental and harmonic modes. This perspective opens new possibilities for using HHG as a tool to engineer and control nonclassical states of light. In this work, we investigate the geometric properties of optical Schroedinger cat states generated in HHG via conditioning and post-selection. By analyzing the coherent-state displacements induced by different structured driving fields, we characterize the resulting phase-space evolution and the associated geometric phases of the generated quantum states. Particular emphasis is placed on how the polarization and spatial-mode structure of the driving light influence the geometry and evolution of displaced coherent states. Our results demonstrate that structured light offers a versatile means of controlling the geometric dynamics of HHG-generated cat states across the parameter space. Furthermore, we discuss the prospects for realizing genuinely topological optical cat states by exploiting more complex structured light configurations.",
+      "authors": [
+        "Arti Gaharwar",
+        "Rocío Borrego-Varillas",
+        "Marcelo F. Ciappina",
+        "Anna G. Ciriolo",
+        "Javier Rivera-Dean",
+        "Philipp Stammer",
+        "Paraskevas Tzallas",
+        "Emilio Pisanty",
+        "Maciej Lewenstein"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20119",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20119",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Climate change and human mobility will shape dengue emergence risk in Europe",
+      "abstract_url": "https://arxiv.org/abs/2608.20079",
+      "abstract": "The risk of local arbovirus outbreaks in Europe is expected to increase due to climate change, as suggested by the multiplication of arbovirus outbreaks in the last decades. Europe has historically been a non-endemic region, making it vital to pinpoint which populations are potentially exposed -and under which conditions- so we can build truly robust epidemic preparedness capabilities. We introduce an integrated, multi-scale model that fuses a mechanistic transmission engine with a vector abundance framework, all embedded in a mobility-driven metapopulation system capturing human, vector, and air-traffic movement. To this end, we combine climate and population projections with mobility data to estimate and map dengue emergence risk in Europe throughout the 21st century. Additionally, we introduce a dedicated migration model that explores how climate-driven population redistribution could alter these risk this http URL the climate avoids major tipping points, model-derived risk indicators increase substantially under most emissions scenarios. While the spatio-temporal risk will remain largely driven by importation, our results indicate a gradual transition toward an environment-driven regime, particularly under the worst-case emissions scenario. To better anticipate and manage recurrent arbovirus outbreaks, our findings highlight the need to integrate mobility pathways and climate-driven population redistribution into predictive models of vector-borne disease emergence in temperate regions.",
+      "authors": [
+        "Charley Presigny",
+        "Paolo Baglioni",
+        "Pietro Rotondo",
+        "Michele Allegra",
+        "Annalisa Barla",
+        "Manlio De Domenico"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20079",
+      "primary_subject": "Physics and Society (physics.soc-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20079",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "In-situ Time-domain Physical Adjoint Optimization of Complex Wave Dynamics",
+      "abstract_url": "https://arxiv.org/abs/2608.19456",
+      "abstract": "Direct optimization of complex wave dynamics through the intrinsic evolution of physical systems is fundamentally limited by the lack of directly accessible gradients. Adjoint methods provide an exact route to gradient computation and have enabled optimization in numerical solvers and, more recently, in frequency-domain physical platforms. Yet their extension to the time domain has remained out of reach, as reproducing time-reversed propagation appears to require non-causal operations or compensating gain. Here we develop a protocol and experimentally demonstrate that time-domain adjoint dynamics can be realized in-situ in linear physical systems without gain, non-causal elements, or auxiliary backward networks. By combining time remapping with a transformation of system variables, we obtain a physically realizable adjoint evolution that constructs gradients from measurable signals. We experimentally demonstrate the approach in a complex RLC network, realizing in-situ optimization for time-dependent objectives, including time-windowed and broadband responses. This framework unifies physical optimization by enabling both system parameters and source excitations to be optimized within the same platform. Our results close the gap between adjoint theory and physical implementation, establishing a general foundation for hardware-native, in-situ temporal optimization across a broad class of complex dynamical systems.",
+      "authors": [
+        "Hoyeong Kwon",
+        "Arunn Suntharalingam",
+        "Laureano Bulus-Rossini",
+        "Tsampikos Kottos"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19456",
+      "primary_subject": "Optics (physics.optics)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19456",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Co-seismic surface fault displacement captured in videos: image tracking across three earthquakes",
+      "abstract_url": "https://arxiv.org/abs/2608.19656",
+      "abstract": "Cases have been reported in which surface displacements, including co-seismic fault slip, were captured by closed-circuit television (CCTV) cameras. Such video recordings may provide information that is not contained in seismograms recorded at sites away from the fault. We analyzed videos of surface displacement from three earthquakes--the 2018 Hualien earthquake, the 2025 Mandalay earthquake, and the 2026 Kumamoto earthquake--using a unified methodology. To remove the effects of strong ground motion and camera shake, all video frames were translated, scaled, and rotated such that one or two rectangular reference regions in the image remained fixed. We then tracked rectangular regions considered to represent displacement associated with fault motion by calculating image correlation coefficients. This analysis enables the temporal evolution and, in particular, the duration of surface displacement to be estimated while suppressing the effects of strong ground motion. Although the three earthquakes ranged in magnitude from 6.4 to 7.7, the tracked motion lasted approximately 2 s in all three cases, while the motion includes compression of the ground rather than fault slip alone in the Hualien case. Furthermore, comparison with the results of field surveys indicates that the maximum velocity was on the order of 1 m/s in each case. The 2026 Kumamoto earthquake, however, exhibited a more complex velocity history than the other two events. The three earthquakes are known to have involved different mechanisms of surface fault displacement, suggesting that these differences may also influence the complexity of the displacement time histories.",
+      "authors": [
+        "Shiro Hirano"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19656",
+      "primary_subject": "Geophysics (physics.geo-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19656",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Simulation of trapped non-neutral plasma dynamics with rotating wall compression",
+      "abstract_url": "https://arxiv.org/abs/2608.19841",
+      "abstract": "A spectral macroparticle simulation scheme is used to model non-neutral plasma dynamics in a Penning-Malmberg trap. This grid-free numerical scheme is well adapted to the specific geometry of trapped plasmas, with varying longitudinal and transverse profiles in a cylindrical conducting pipe. The cutoff spectral harmonics provide control over the trade-off between accuracy and noise smoothing, which is especially important in the three-dimensional case. We demonstrate the ability of this scheme to obtain the dispersion relation of the plasma modes from the inherent simulation noise, providing a valuable tool for understanding the plasma's behavior. In the presence of a rotating wall drive, we show that the numerical scheme can reproduce the time evolution of the driven eigenmodes, identify the onset of mode mixing with increasing drive amplitude and retrieve the compression rate dependency on the drive frequency, known from the weak drive regime of the rotating wall technique. To the authors' knowledge, such simulations have not been reported in the literature so far.",
+      "authors": [
+        "Luisa Riik",
+        "Oliver Boine-Frankenheim"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19841",
+      "primary_subject": "Plasma Physics (physics.plasm-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19841",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Reinforcement LearningtoHarness Approximation Errors for Long-Time QuantumSimulation",
+      "abstract_url": "https://arxiv.org/abs/2608.20139",
+      "abstract": "Accurate digital quantum simulation at long times is limited by the accumulation of errors inherent to approximate simulation. Here we introduce RL-Trotter, a reinforcement-learning framework that treats unavoidable approximation errors as resources for error correction rather than merely imperfections to suppress. We show that low-dimensional information from conservation laws, such as the energy and energy variance, provides a sufficient learning signal to guide the agent, which learns to adapt a single scalar---the next Trotter step size---without access to the target wave function. By optimizing the entire long-time evolution rather than individual steps, RL-Trotter discovers self-correcting sequences in which later errors compensate for those accumulated earlier, increasing the accuracy of the long-time dynamics. The learned policies are intrinsically robust to measurement noise, substantially reducing measurement overhead. They also generalize to previously unseen, physically similar initial states and transfer from small, classically simulable systems to systems an order of magnitude larger. This enables a practical protocol based on classical pretraining followed by direct deployment or limited fine-tuning on quantum hardware. Our results establish a broader perspective for quantum algorithms: errors in approximate evolution can be orchestrated into resources for accurate and resource-efficient quantum dynamics.",
+      "authors": [
+        "Yu-Bo Shi",
+        "Markus Heyl",
+        "Roderich Moessner",
+        "Marin Bukov",
+        "Hongzheng Zhao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20139",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20139",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Can Stochastic Clocks in FLRW Minisuperspace Prevent Dynamical Singularities?",
+      "abstract_url": "https://arxiv.org/abs/2608.19695",
+      "abstract": "We develop a stochastic extension of the Wheeler--DeWitt equation in FLRW minisuperspace and show that quantum backreaction can dynamically regulate the big bang singularity without imposing external boundary conditions. Using Laplace--Beltrami quantisation and an open-system treatment of coarse-grained graviton modes, we obtain a stochastic Hamiltonian evolution equation in which the diffusion coefficient takes the form $\\sigma(a)\\propto a^2$. This multiplicative noise vanishes at the origin and renders $a=0$ an entrance boundary in Feller's classification, leading to super-exponential suppression of the Laplace--Beltrami weighted stationary density and zero probability flux into the singular point. At large scale factor, the global behaviour depends on the cosmological sector: de Sitter and positive potential-dominated regimes exhibit power-law stationary tails, whereas confining potentials or negative effective cosmological constant lead to an entrance boundary at infinity and a globally normalizable steady state. Taken together, these results indicate that stochastic backreaction arising from semiclassical coarse-graining provides a consistent and dynamical mechanism for singularity avoidance in minisuperspace quantum cosmology.",
+      "authors": [
+        "Pradosh Keshav MV"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19695",
+      "primary_subject": "General Relativity and Quantum Cosmology (gr-qc)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19695",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Outflows in steep density gradients: diversity of behavior and implications for tidal disruption events and luminous fast blue optical transients",
+      "abstract_url": "https://arxiv.org/abs/2608.19512",
+      "abstract": "Powerful explosions may undergo sustained energy injection as a central engine launches a wind into the surrounding gas, generating a forward and a reverse shock separated by a contact discontinuity. During the adiabatic phase, the dynamics depend strongly on the wind-to-ambient density ratio $f \\equiv \\rho_{\\rm w} / \\rho_{\\rm a}$. For $f << 1$, the reverse shock lies well inside the contact discontinuity, and the mechanical energy deposited by the wind is retained in a radially extended, approximately isobaric shocked-wind region whose pressure drives the swept-up ambient shell. For $f \\gg 1$, the reverse shock remains close to the contact, and the expansion is governed by the ram-pressure interaction between the freely expanding wind and the swept-up ambient gas. We use analytic scalings and one-dimensional shock-capturing hydrodynamic simulations to determine how outflows in these two limits evolve in ambient density profiles $\\rho_{\\rm a} \\propto r^{-n}$, where $2 \\leq n \\leq 3$, and whether their shock structures accelerate or coast at constant velocity. For $n > 2$, initially underdense outflows produce accelerating forward shocks whose radii evolve as $R_{\\rm s} \\propto t^{3/(5-n)}$. Because $\\rho_{\\rm w} \\propto r^{-2}$, f increases with radius, causing the reverse-shocked wind region to contract relative to the contact position as the forward shock transitions toward constant-velocity expansion. This occurs when $f \\sim$ a few at $t_{\\rm dec} \\propto f_0^{1/(2-n)}$, where $f_0$ is the initial wind-to-ambient density ratio. By contrast, outflows initialized with $f_0 \\gg 1$ do not develop an extended accelerating phase and remain approximately coasting throughout their adiabatic evolution. We discuss applications to tidal disruption event outflows and luminous fast blue optical transients, whose environments are often inferred to have steep density profiles with $n > 2$.",
+      "authors": [
+        "Benjamin Amend",
+        "Michael Camilo",
+        "Eric R. Coughlin",
+        "Anna Y. Q. Ho",
+        "Jonathan Zrake"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19512",
+      "primary_subject": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+      "license": "by-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19512",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Composition-Driven Phase Evolution in Sm-Doped BiFeO3 via Latent-Field Reconstruction of Atomically Resolved STEM Data",
+      "abstract_url": "https://arxiv.org/abs/2608.19544",
+      "abstract": "Functionalities of ferroelectric materials are governed by the spatial organization and coupling of polarization, strain, lattice rotation, and structural order accessible via atomically resolved scanning transmission electron microscopy (STEM) images. Quantitative interpretation of atomic-resolution STEM data has conventionally relied on locating atomic columns and converting their fitted coordinates into local structural descriptors. Here, we develop a field-based approach in which atomic-resolution images are represented by spatially varying latent Bragg fields, whose amplitudes and phases provide continuous maps of crystalline order, lattice displacement, strain, rotation, and mode-specific residual structure. The observed atomically resolved images are decoded from the latent fields. We apply this framework to image series of Sm-substituted BiFeO3 spanning 0-20% Sm and crossing the composition-driven boundary between the R3c ferroelectric phase and the orthorhombic, nonpolar Pnma phase. Conventional atom-resolved parameterization is used as an independent validation, showing that reconstructed Bragg amplitude tracks local atomic-column intensity and that field-derived shear reproduces unit-cell angular distortions obtained from atom fitting. The combined analysis reveals a systematic evolution from extended ferroelectric domains at low Sm concentration, through the appearance and growth of localized regions with period-doubled Pnma order at intermediate compositions, to a connected Pnma-dominated state at high Sm content. The period-doubled order is accompanied by enhanced shear and lattice rotation and by progressive reorganization of the ferroelectric domain structure. These results establish latent-field reconstruction as a physically interpretable complement to atom finding and provide a unified framework for resolving composition-driven phase evolution in ferroic materials.",
+      "authors": [
+        "Newsha Javanmardi",
+        "Christopher T. Nelson",
+        "Anna N. Morozovska",
+        "Eugene A. Eliseev",
+        "Ichiro Takeuchi",
+        "Sergei V. Kalinin"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19544",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19544",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Correlations at criticality in ecological communities",
+      "abstract_url": "https://arxiv.org/abs/2608.20086",
+      "abstract": "Ecological communities are continually reshaped by invasion, exclusion, and diversification, processes that naturally drive them toward the boundary of dynamical stability. Near such a boundary, a soft mode relaxes increasingly slowly and, under stochastic forcing, is expected to dominate the fluctuations, effectively reducing the dynamics to one dimension and generating strong positive and negative abundance correlations. Such correlations have therefore been proposed as signatures of an imminent transition. Here we show that this expectation can fail even arbitrarily close to criticality. The reason is that spectral softness does not guarantee stochastic visibility: the soft mode must receive enough environmental forcing to dominate the fluctuation background generated by the remaining modes. We demonstrate this mechanism in three ecological scenarios: a synthetic feasible community, a local community assembled by immigration from a regional pool, and a community generated by repeated diversification. In all three, communities approach marginal stability without developing the near-perfect pairwise correlations predicted by the single-mode picture. Thus, proximity to ecological criticality need not be visible in equal-time pairwise correlations.",
+      "authors": [
+        "Akiva Goldberg",
+        "Nadav M. Shnerb"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20086",
+      "primary_subject": "Populations and Evolution (q-bio.PE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20086",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Re-evaluating the resolved mass-metallicity relation with a self-consistent metallicity calibration",
+      "abstract_url": "https://arxiv.org/abs/2608.20239",
+      "abstract": "Aims. The mass-metallicity relation (MZR) is essential for understanding the chemical evolution of galaxies. Whether the star formation rate (SFR) plays a role in setting the metallicity has long been debated. Using various metallicity calibrations can result in different conclusions for this fundamental yet unresolved issue. Methods. We apply a self-consistent metallicity calibration based on photoionization models to re-evaluate the resolved and integrated MZR. We utilize the integral field unit data from SDSS-IV/MaNGA, with $\\sim 3.5\\times10^6$ spaxels and $\\sim$ 4550 galaxies. We compare our preferred metallicity calibration with several strong-line calibrations in the literature and direct method metallicity. We analyze the metallicity residual of MZR to evaluate the effects of SFR and apply the partial correlation coefficient to quantify the effects. Results. The metallicity calibration we used shows the best consistency with the direct method. We provide 3 equations for resolved MZR, and verify that local SFR does not show significant correlation with metallicity. Considering the integrated properties, (s)SFR do not present correlation with the metallicity residuals. The results suggest that an equilibrium of inflow and outflow is favored, and the mass-metallicity relation does not have a secondary dependence on SFR.",
+      "authors": [
+        "Ziming Peng",
+        "Renbin Yan",
+        "Zesen Lin",
+        "Xihan Ji"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20239",
+      "primary_subject": "Astrophysics of Galaxies (astro-ph.GA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20239",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Quantum Dissipative Paraelectricity",
+      "abstract_url": "https://arxiv.org/abs/2608.20168",
+      "abstract": "Whether a quantum system with a double-well effective potential undergoes spontaneous symmetry breaking depends not only on the potential landscape but also on the kinetics and the coupling with additional degrees of freedom. Here we introduce a quasi-exactly solvable model to study this problem in the context of ferroelectrics, with results that apply to a broad class of quantum phase transitions. Exploiting the analytical solutions, we provide a strict definition of the quantum paraelectric regime and identify a distinct quantum ferroelectric regime in which symmetry breaking can be realized without tunneling features. We then show that explicit symmetry breaking cannot be inferred from the order-parameter Hamiltonian alone, but requires additional couplings. This leads us to identify a regime of \\emph{quantum dissipative paraelectricity}, in which observable symmetry breaking is suppressed during the evolution toward the ground state, even when the double-well structure dominates over zero-point quantum fluctuations.",
+      "authors": [
+        "A. Cano"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20168",
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20168",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Towards general embodied intelligence: integrating large language models, knowledge bases, and reasoning capabilities to build the next generation of AI agents",
+      "abstract_url": "https://arxiv.org/abs/2608.19794",
+      "abstract": "The convergence of large language models (LLMs), structured knowledge bases (KBs), and reasoning ability (RA) presents a promising trajectory toward general embodied intelligence (GEI). This paper reviews the evolution of LLM-centered intelligent systems, emphasising their integration with knowledge representation, logical reasoning, and physical embodiment. We analyse LLM architectures, pre-training methods, and inference mechanisms, along with their interaction with external knowledge sources and structured reasoning frameworks. Furthermore, we examine embodied intelligence (EI) paradigms wherein agents learn and act in physical environments. To synthesise these dimensions, we present a conceptual framework that illustrates the synergy among LLMs, KBs, RA, and embodiment, serving as a guiding model for perception, reasoning, and action rather than an implemented engineering architecture. To advance toward GEI, we identify five key challenges: efficient LLM deployment, closed-loop knowledge integration, hybrid symbolic-neural reasoning, perception-action grounding, and continual learning. This survey provides a comprehensive roadmap for developing adaptive, multimodal agents capable of operating in complex, dynamic settings.",
+      "authors": [
+        "Fujiang Yuan",
+        "Xia Huang",
+        "Lusheng Wang",
+        "Jun Ding",
+        "Zhen Tian",
+        "Yuxin Wang",
+        "Shaojie Gu",
+        "Yuki Funabora",
+        "Yanhong Peng",
+        "Zebing Mao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19794",
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19794",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Imaginary time evolution of a quantum system through analytic continuation from real-time quantum simulation",
+      "abstract_url": "https://arxiv.org/abs/2608.19943",
+      "abstract": "Though quantum computing naturally offers an advantage for simulations of real-time quantum systems, implementing Imaginary-Time Evolution (ITE) is comparatively more difficult. Nevertheless, quantum implementations of ITE are useful both in cases where classical implementations have associated sign problems, and also as an exact method of preparing eigenstates on quantum computers. In this work we present an algorithm to obtain ITE of a generic quantum Hamiltonian by performing analytic continuation of measured real-time correlation functions. We present simulations and demonstrations on IBM quantum hardware of 1D Fokker-Planck equations for classical diffusion process and imaginary-time evolution of integrated correlation functions in 1D quantum mechanical scattering as examples to demonstrate the effectiveness of the method.",
+      "authors": [
+        "Peng Guo",
+        "Anto Shibu",
+        "Joshua Lin",
+        "Yong Zhao"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19943",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by-nc-nd/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19943",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "ALOHA IRDCs Molecular Line Follow-up: I. Gas properties and kinematics",
+      "abstract_url": "https://arxiv.org/abs/2608.20238",
+      "abstract": "Infrared Dark Clouds are ideal sites for investigating the initial conditions of massive star and cluster formation. The A Lei Of the Habitat and Assembly of Infrared Dark Clouds (ALOHA IRDCs), a James Clerk Maxwell Telescope (JCMT) Large Program, has mapped nearby IRDCs with SCUBA-2. Complementary molecular line observations are needed to characterise the physical, kinematic, and chemical properties of the dense gas. We aim to determine the thermal, kinematic, and chemical properties of clumps identified in the ALOHA IRDCs, and to assess their evolutionary status and level of star-forming activity. We performed single-pointing K-band and W-band observations towards 56 ALOHA IRDCs clumps using the Effelsberg 100-m and Yebes 40-m telescopes, respectively. We derived NH3 kinetic temperatures using the hyperfine group ratio (HFGR) method and identified infall and shock signatures from HCO+, H13CO+, SiO, and HNCO profiles. Water masers and NH2D emission were used as complementary tracers of chemical evolution and star formation. The clumps exhibit kinetic temperatures of 15-29 K. We detect NH2D emission towards 18 sources, with NH2D centroid velocities consistent with NH3, indicating both species trace the same dense gas component. More than half of the clumps display blue-asymmetric HCO+ profiles, identifying them as infall candidates. Water masers are detected in 22 sources, with prominent velocity ranges and variability. Broad SiO emission (>~20 km/s) indicates strong shocks, while narrower extents (<~6km/s) likely trace large-scale interactions or low-velocity shocks. The widespread infall signatures, shock tracers, masers, and NH2D emission suggest that relatively quiescent, chemically young material can coexist with dynamically active gas affected by early protostellar feedback, providing insight into the coupled physical and chemical evolution of massive IRDC clumps.",
+      "authors": [
+        "Jinjin Xie",
+        "Yaoting Yan",
+        "Zhiyuan Ren",
+        "Jarken Esimbek",
+        "Di Li",
+        "Yan Duan",
+        "Gary A. Fuller",
+        "Nicolas Peretto",
+        "Jingwen Wu",
+        "Wenjin Yang",
+        "Christian Henkel",
+        "Xuepeng Chen",
+        "Qianru He",
+        "Yongxiong Wang",
+        "Keping Qiu",
+        "Ningyu Tang",
+        "Sijia Peng",
+        "Chao-Wei Tsai",
+        "Pham Ngoc Diep",
+        "Hauyu Baobab Liu",
+        "Busaba Kramer",
+        "Kee-Tae Kim",
+        "Ken'ichi Tatematsu",
+        "Mark G. Rawlings",
+        "Maria Jesus Jimenez Donaire",
+        "Gan Luo",
+        "Xin Lyu",
+        "Jiawei Liu",
+        "Yuchen Xing",
+        "Sheng-yuan Liu",
+        "Koichiro Sugiyama",
+        "Ram K. Yadav",
+        "Willem A. Baan",
+        "Gordon Macleod",
+        "Patricio Sanhueza",
+        "Long-Fei Chen",
+        "Chang Won Lee",
+        "Yang Su",
+        "Chen Wang",
+        "Ruili Wang",
+        "Ruilin Xia",
+        "Andrej Sobolev",
+        "Dmitry A. Ladeyschikov",
+        "David Eden",
+        "Woojin Kwon",
+        "Fengwei Xu",
+        "Hongjun Ma",
+        "Daniel Harsono",
+        "Sihan Jiao",
+        "Rowan Smith",
+        "Ke Wang",
+        "Tie Liu",
+        "Guangxing Li",
+        "Xin Guan",
+        "Yuxin He",
+        "Dalei Li",
+        "Xindi Tang",
+        "Chunsheng Luo",
+        "Jianjun Zhou",
+        "Kitiyanee Asanok",
+        "Dan Bintley",
+        "Huei-Ru Vivien Chen",
+        "En Chen",
+        "Chakali Eswaraiah",
+        "Ana Duarte-Cabral",
+        "Siyi Feng",
+        "Ray S. Furuya",
+        "Tomoya Hirota",
+        "Ernar Imanaly",
+        "Xue-Jian Jiang",
+        "Qaynar Jandaolet",
+        "Abay Jengis",
+        "Weiguang Ji",
+        "Yi-Jehng Kuan",
+        "Min-Young Lee",
+        "Chong Li",
+        "Cuihuan Li",
+        "Guodong Li",
+        "Hua-bai Li",
+        "Jiasheng Li",
+        "Yujie Li",
+        "Mengting Liu",
+        "Kuan-Yu Liu",
+        "Shu Liu",
+        "Rong Liu",
+        "Yongquan Luo",
+        "Yingxiu Ma",
+        "Steve Mairs",
+        "Fumitaka Nakamura",
+        "Harriet Parsons",
+        "Jaime Pineda",
+        "Hailiang Shen",
+        "Mingke Sun",
+        "Serikbek Sailanbek",
+        "Nurzhan Shaimoldin",
+        "Ya-Wen Tang",
+        "Antneh Gashaye Tegegne",
+        "Kadirya Tursun",
+        "Glenn J. White",
+        "Gang Wu",
+        "Jifeng Xia",
+        "Yuanzhen Xiong",
+        "Naiping Yu",
+        "Nannan Yue",
+        "Xinyu Yang",
+        "Yuebin Yang",
+        "Miaomiao Zhang",
+        "Chao Zhang",
+        "Shiyu Zhang",
+        "Dongdong Zhou",
+        "Qiao Zhao",
+        "Xiang Zhao",
+        "et al. (12 additional authors not shown)"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20238",
+      "primary_subject": "Astrophysics of Galaxies (astro-ph.GA)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20238",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Dynamic Pseudogap Model",
+      "abstract_url": "https://arxiv.org/abs/2608.19592",
+      "abstract": "We formulate a microscopic theory of pseudogap formation generated by dynamic finite nesting vector ${\\bf Q}$ fluctuations with characteristic oscillation frequency $\\omega_0$, and damping $\\gamma$. Starting from a Hamiltonian describing electrons coupled to a classical Gaussian random field, we derive explicit double-series representations of the single-particle Green's function within an Abelian (commuting) approximation to the exact SU(2) time evolution. The resulting propagator naturally acquires a generalized Bogoliubov structure in which every stochastic scattering history is characterized by an effective dynamic gap, leading to a coherent superposition of dynamically broadened sidebands with complex Poisson weights. A central result of the theory is the emergence of a dynamically generated decoherence scale $\\Gamma_{\\rm eff}$ governing the crossover between two qualitatively different pseudogap regimes. For $\\omega_0>\\Gamma_{\\rm eff}$ the fluctuating field is resolved coherently and the double-series representation provides a controlled description of dynamic sideband formation. Conversely, when $\\Gamma_{\\rm eff}\\gtrsim\\omega_0$, coherence is progressively lost and the theory crosses over to the quasistatic fluctuating-gap regime described by the exact continued-fraction solution. The coherent and quasistatic descriptions are therefore interpreted as two complementary asymptotic limits of the same microscopic dynamic pseudogap model. The detailed results of numerical calculations for electron spectral density and density of states are presented for different sets of model parameters confirming this crossover over the broad range of model parameters.",
+      "authors": [
+        "E.Z. Kuchinskii",
+        "M.V. Sadovskii"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19592",
+      "primary_subject": "Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19592",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Feature Evolution and Migration during Vision Transformer Training",
+      "abstract_url": "https://arxiv.org/abs/2608.20134",
+      "abstract": "We present a novel view on feature evolution in Vision Transformers (ViTs) by visualizing the training process over two dimensions -- network depth (layer) and training time (epochs). We employ Sparse Autoencoders (SAEs) to extract candidate sparse features from CLS-token representations and compare their activation profiles across epoch--layer pairs. This allows us to study feature-level dynamics that are not directly visible from representation-level similarity measures. Furthermore, we demonstrate how this framework of feature evolution allows us to describe feature migration, the change in the layer where a feature is most detectable during training. Our experiments show that migration is concentrated early in training, occurs more often toward earlier layers than toward deeper layers, and declines as feature organization stabilizes. We further find that deeper layers stabilize earlier and more strongly than shallow layers. The results show that our approach can be employed as a tool for understanding how ViTs learn and evolve.",
+      "authors": [
+        "Joonas Järve",
+        "Halil Ibrahim Aysel",
+        "Tarun Khajuria",
+        "Meelis Kull"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20134",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20134",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Auditing and Decomposing Feedback-Driven Evolution in LLM Test Generation under the Oracle Problem",
+      "abstract_url": "https://arxiv.org/abs/2608.19626",
+      "abstract": "Execution feedback is often treated as a self-verifying signal for improving LLM-generated tests. However, when generated inputs are executed on a single accepted program and its outputs are used as ground truth, invalid or underspecified inputs can create spurious fault detections and apparent evolutionary gains. We audit this failure mode in feedback-driven test generation using 142 development tasks, 114 locked external tasks, and 138 held-out tasks, with two code models, three seeds, and fault-cross-fitted real submissions. On external inputs for which three accepted implementations agree, generated outputs match the panel on only 27.79% and 50.12% of cases. A single-reference oracle inflates the measured gain from evolution by 9.46-14.85 percentage points; after auditing, equal-budget independent resampling outperforms mutation-based evolution by 6.01-18.83 points. We further compare a genuine three-round feedback loop with a density-matched placebo. External Real-Placebo differences are +0.13 and -0.50 points, while held-out differences are +1.99 and +0.28 points and do not provide robust evidence of fine-grained feedback benefit. A blinded semantic audit by two software engineering doctoral students classifies 94.41% of panel-disconfirmed inputs as invalid but 3.60% as valid, showing that panel disagreement is informative but not semantic proof. We propose an audit-and-placebo protocol that separates verifier artifacts, interaction scaffolding, and grounded feedback credit in evaluations of self-evolving test generators.",
+      "authors": [
+        "Yunhao Liang",
+        "Chengguang Gan",
+        "Ruixuan Ying",
+        "Hanjun Wei",
+        "Zhe Cui",
+        "Shiwen Ni"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19626",
+      "primary_subject": "Software Engineering (cs.SE)",
+      "license": "nonexclusive-distrib/1.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19626",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Towards Surgical World-Action Modeling: A Preliminary Joint Visual-Trajectory Forecasting for Surgical Motion Planning",
+      "abstract_url": "https://arxiv.org/abs/2608.20284",
+      "abstract": "Reliable surgical planning requires models to anticipate not only how instruments will move, but also how the operative visual state will evolve together with such motion. Existing approaches typically treat future scene generation and instrument trajectory prediction as two separate tasks. Scene-only models cannot directly evaluate the accuracy of future instrument motion at the trajectory level, while trajectory-only models fail to capture the visual consequences of instrument movement, leaving the consistency between predicted trajectories and future scene evolution unaddressed. Jointly forecasting both provides a more complete account of surgical action-scene dynamics by enabling explicit trajectory-level evaluation while simultaneously modeling the corresponding visual evolution. To bridge this gap, we present a preliminary joint visual-trajectory world-action model that simultaneously forecasts future visual states and instrument trajectories from historical surgical observations. Specifically, we encode historical video frames and tool trajectories into latent representations, which are processed by a temporal-spatial encoder and subsequently decoded through separate visual-state and trajectory prediction heads. Based on this preliminary architecture, a chunked autoregressive rollout is repeatedly applied to predict fifteen future steps. The chunked strategy consistently outperforms direct one-shot prediction across all evaluated horizons, improving first-segment PSNR from 18.86 to 23.11 dB and reducing ADE from 45.77 to 22.22 pixels. These results demonstrate the initial feasibility of joint visual-motion forecasting. However, we observe progressive visual degradation and accumulated trajectory errors over longer prediction horizons, which remain important challenges for future surgical world-action modeling.",
+      "authors": [
+        "Weiliang Huang",
+        "Huanrong Liu",
+        "Bob Zhang",
+        "Qi Dou",
+        "Zhen Chen",
+        "Yun Gu",
+        "Guy Rosman",
+        "Qingbiao Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20284",
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "license": "by-nc-sa/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20284",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Novel models of trait evolution via an expansion of Lande's fitness function: The Ornstein-Uhlenbeck process meets the Little Prince's boa",
+      "abstract_url": "https://arxiv.org/abs/2608.20232",
+      "abstract": "Adaptive topographies form the foundation for much of our understanding of evolutionary change. Lande's 1976 influential paper on the adaptive topography of phenotypes demonstrated how the concept is inherent in both phenotypic and genetic models of evolution, and how the concept can be used to test evolutionary hypotheses given data. Here, we revisit and generalize Lande's original derivation of an equation analogous to Wright's genotypic adaptive topography to the case of two fitness components. A move to two fitness components yields novel predictions about the shape and mechanistic underpinnings of the adaptive topography. The optimum of this updated fitness function is a weighted average of the optima of the two fitness components, with weights given by the relative strengths of stabilizing selection on each component. Temporal or spatial heterogeneity in the strengths of selection for each fitness component create novel shapes (asymmetry, bi-modality, or lack thereof) of the overall fitness function, a possibility demonstrated with a case-study from the published literature. Finally, when combined with Lande's approach to generate an Ornstein-Uhlenbeck (OU) model for the evolution of the average phenotype, our fitness formulation leads to a previously unrecognized family of stochastic differential equation models of trait evolution. These results provide mechanistic justification for non-Gaussian fitness functions (often observed in natural systems), provide a path for testing alternative models generating non-Gaussian fitness functions, and pave the way for future study of the interplay of ecological and evolutionary dynamics, such as in the study of evolutionary rescue.",
+      "authors": [
+        "Jose M Ponciano",
+        "Claire Godineau",
+        "Laura Jimenez",
+        "Nicholas Kortessis",
+        "Rosana Zenil-Ferguson",
+        "Robert D Holt"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20232",
+      "primary_subject": "Populations and Evolution (q-bio.PE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20232",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Characterization of a damping channel as a mixture of amplitude damping and anti-damping channels of different parameters",
+      "abstract_url": "https://arxiv.org/abs/2608.20178",
+      "abstract": "Non-unital noise is a fundamental feature of open quantum systems, governing energy exchange and inducing state translations on the Bloch sphere. While such translations can be useful for tasks such as state preparation and channel capacity, unital dynamics where no translation occurs are often preferred in quantum information processing, particularly for error correction. Phase-covariant dynamics provide a general framework encompassing dissipation, excitation, and dephasing processes in qubit systems; however, commonly used models such as the generalized amplitude damping (GAD) channel offer only limited control over these features. In this work, we present a constructive framework for generating a broader class of phase-covariant dynamics by mixing amplitude-damping and anti-damping channels with unequal decay parameters and time-dependent mixing probabilities. This approach enables independent control over contraction and translation, allows continuous tuning between non-unital and unital regimes, and yields an effective dephasing contribution absent in GAD. To characterize these dynamics, we employ the general theorem for P-divisibility and show that it can be used constructively by evaluating it in suitably chosen Hilbert space bases, leading to simplified conditions for both unital and non-unital cases. The framework captures a wide range of behaviors, including CP-divisible, P-divisible but not CP-divisible, and non-P-divisible dynamics. We further show that appropriate mixing can reduce the deviation from the ideal noiseless evolution and that such improvement persists even after tuning the dynamics to the unital regime. Our results provide a flexible approach to engineering open system dynamics beyond standard thermal models, with potential applications in noise control and quantum information processing.",
+      "authors": [
+        "Vijay Pathak",
+        "R. Srikanth"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20178",
+      "primary_subject": "Quantum Physics (quant-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20178",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Discovery of Three Glitches in the previously quiet pulsar PSR J1637$-$4642",
+      "abstract_url": "https://arxiv.org/abs/2608.19555",
+      "abstract": "We present the discovery and analysis of three rotational glitches in the young pulsar PSR J1637$-$4642. The timing observations span from 19 February 2009 to 6 October 2024 (MJD 54881$-$60589) from the Murriyang radio telescope of the Parkes Observatory. The first and strongest glitch occurred around MJD 58352 with a fractional frequency change of $\\Delta\\nu/\\nu \\sim 2.7 \\times 10^{-6}$, while two additional smaller glitches were detected at MJD 59443 and MJD 60445 with fractional changes of $2.2 \\times 10^{-9}$ and $2.8 \\times 10^{-8}$, respectively. Prior to this, the pulsar had shown no glitch activity since its discovery in the Parkes Multibeam survey. Only the first glitch exhibits detectable exponential recovery, with a decay timescale of $\\sim$100 days and a small recovery fraction $\\approx 0.015$, accompanied by a permanent increase in the magnitude of the spin-down rate. Modeling the post-glitch evolution of $\\dot{\\nu}$ within the vortex-creep framework using Bayesian inference gives a superfluid moment-of-inertia fraction $\\approx 0.0187$, consistent with the inner-crust superfluid. These results reinforce the standard superfluid glitch paradigm and demonstrate that even ``quiet'' pulsars can still host substantial glitch activity.",
+      "authors": [
+        "Zhaoyi Wang",
+        "Chuwen Zheng",
+        "Yuhong Zhuang",
+        "Hanyu Zhang",
+        "Peng Liu",
+        "Zhonghao Tu",
+        "Ang Li"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.19555",
+      "primary_subject": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.19555",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    },
+    {
+      "title": "Observables and Anti-Hermitian Generators in Time-Dependent Unitary Coupled Cluster Theory",
+      "abstract_url": "https://arxiv.org/abs/2608.20194",
+      "abstract": "This work presents a time-dependent (TD) unitary coupled-cluster (UCC) formulation for electronic quantum dynamics, including the propagation of excited states and their superpositions, in both single- and multi-reference regimes. Standard TD coupled-cluster techniques offer size-extensivity, but they rely on non-Hermitian bivariational action functionals that break time-reversibility, giving transition matrix elements and amplitude estimators that are asymmetric (though accurate and systematically improvable). Here we use the time-evolution operator as an exponential map driven by TD anti-Hermitian cluster operators and first-order generators. Applying the Dirac-Frenkel action principle, we extract equations of motion governed by Heisenberg-picture-like commutators. This approach connects to our previous non-Hermitian formulations, where observables are expressed in terms of regular and extended cluster operators. From that connection we obtain a generator cluster operator whose unperturbed TD limit leads to the UCC eigenvalue problem. Even though this problem can be exact, the time dependence of the generator holds only at short propagation times, so we use the generator to prepare the initial state and then propagate that state with the formal TD UCC equation of motion. The theory is tested on an extended hard-core Bose-Hubbard ring with connections to neutral atom chains, and we discuss the theory's present limitations and possible extensions.",
+      "authors": [
+        "Martin A. Mosquera"
+      ],
+      "submission_year": 2026,
+      "arxiv_id": "2608.20194",
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "license": "by/4.0",
+      "product_page_url": "https://arxiv.org/abs/2608.20194",
+      "input": {
+        "url": "https://arxiv.org/search/?query=evolution&searchtype=all"
+      }
+    }
+  ]
+}

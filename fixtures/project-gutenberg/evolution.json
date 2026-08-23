@@ -1,0 +1,630 @@
+{
+  "runId": "run_20260823111215_project-gutenberg",
+  "sourceId": "project-gutenberg",
+  "collectorId": "c_mt3h8jokbpg3nuyi8",
+  "topic": "evolution",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/search/?query=evolution",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:12:15.119Z",
+  "rowCount": 25,
+  "report": {
+    "source": "project-gutenberg",
+    "verdict": "pass",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "authors",
+        "message": "25 of 25 rows hold a 'authors' that is not a valid string[].",
+        "evidence": {
+          "samples": [
+            "Peirce, Charles S. (Charles Sanders), 1839-1914",
+            "Jung, C. G. (Carl Gustav), 1875-1961",
+            "Chambers, Robert, 1802-1871"
+          ],
+          "affectedRows": 25,
+          "totalRows": 25,
+          "observed": "25 invalid values",
+          "expected": "every value a valid string[]"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 25,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0.08,
+        "url": 0.04,
+        "authors": 0.32,
+        "licence": 1,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "book_title": "Chance, Love, and Logic: Philosophical Essays by Charles S. Peirce",
+      "book_url": "https://www.gutenberg.org/ebooks/65274",
+      "author": "Peirce, Charles S. (Charles Sanders), 1839-1914",
+      "release_date": "2021-05-07T00:00:00.000Z",
+      "subjects": [
+        "Pragmatism",
+        "Metaphysics",
+        "Science -- Philosophy",
+        "Peirce, Charles S. (Charles Sanders), 1839-1914 -- Bibliography"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Essays, Letters & Speeches",
+        "Philosophy & Ethics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/65274",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Psychology of the Unconscious by C. G. Jung",
+      "book_url": "https://www.gutenberg.org/ebooks/65903",
+      "author": "Jung, C. G. (Carl Gustav), 1875-1961",
+      "release_date": "2021-07-23T00:00:00.000Z",
+      "subjects": [
+        "Subconsciousness",
+        "Psychoanalysis",
+        "Symbolism (Psychology)",
+        "Libido (Psychology)",
+        "Mother and child"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mythology, Legends & Folklore",
+        "Psychiatry/Psychology",
+        "Philosophy & Ethics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/65903",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Vestiges of the Natural History of Creation by Robert Chambers",
+      "book_url": "https://www.gutenberg.org/ebooks/7116",
+      "author": "Chambers, Robert, 1802-1871",
+      "release_date": "2004-12-01T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Creation"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology",
+        "Science - Earth/Agricultural/Farming"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/7116",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Primitive culture, vol. 1 (of 2) : Researches into the development of…",
+      "book_url": "https://www.gutenberg.org/ebooks/70458",
+      "author": "Tylor, Edward B. (Edward Burnett), 1832-1917",
+      "release_date": "2023-04-03T00:00:00.000Z",
+      "subjects": [
+        "Religion",
+        "Mythology",
+        "Prehistoric peoples",
+        "Ethnology",
+        "Civilization -- History",
+        "Language and languages",
+        "Animism",
+        "Social evolution"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Archaeology & Anthropology",
+        "Philosophy & Ethics",
+        "Religion/Spirituality"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/70458",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Origin of Species by Means of Natural Selection by Charles Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/2009",
+      "author": "Darwin, Charles, 1809-1882",
+      "release_date": "1999-12-01T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Natural selection"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Harvard Classics",
+        "Biology",
+        "History - Modern (1750+)",
+        "Science - Biology",
+        "Environmental Issues"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/2009",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Evolution of the Dragon by Grafton Elliot Smith",
+      "book_url": "https://www.gutenberg.org/ebooks/22038",
+      "author": "Smith, Grafton Elliot, 1871-1937",
+      "release_date": "2007-07-10T00:00:00.000Z",
+      "subjects": [
+        "Mythology",
+        "Mythology, Egyptian",
+        "Dragons",
+        "Aphrodite (Greek deity)",
+        "Rain gods -- Egypt",
+        "Incense"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Mythology, Legends & Folklore",
+        "Archaeology & Anthropology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/22038",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Zoonomia; Or, the Laws of Organic Life, Vol. II by Erasmus Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/27600",
+      "author": "Darwin, Erasmus, 1731-1802",
+      "release_date": "2008-12-23T00:00:00.000Z",
+      "subjects": [
+        "Physiology -- Early works to 1800",
+        "Pathology -- Early works to 1800",
+        "Medicine -- Early works to 1800",
+        "Evolution (Biology) -- Early works to 1800"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Physiology",
+        "Health & Medicine"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/27600",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Descent of Man, and Selection in Relation to Sex by Charles Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/2300",
+      "author": "Darwin, Charles, 1809-1882",
+      "release_date": "2000-08-01T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Human beings -- Origin",
+        "Sexual selection in animals",
+        "Sexual dimorphism (Animals)",
+        "Sex differences"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Modern (1750+)",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/2300",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "On the Origin of Species by Means of Natural Selection by Charles Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/22764",
+      "author": "Darwin, Charles, 1809-1882",
+      "release_date": "2007-09-25T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Natural selection"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Best Books Ever Listings",
+        "Biology",
+        "Banned Books from Anne Haight's list",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/22764",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Evolution of Modern Capitalism: A Study of Machine Production by J. A. Hobson",
+      "book_url": "https://www.gutenberg.org/ebooks/28284",
+      "author": "Hobson, J. A. (John Atkinson), 1858-1940",
+      "release_date": "2009-03-09T00:00:00.000Z",
+      "subjects": [
+        "Industries -- History",
+        "Capitalism",
+        "Machinery in the workplace"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Modern (1750+)",
+        "Economics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/28284",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Descent of Man and Selection in Relation to Sex, Vol. I by Charles Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/34967",
+      "author": "Darwin, Charles, 1809-1882",
+      "release_date": "2011-01-15T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Human beings -- Origin",
+        "Sexual selection in animals",
+        "Sexual dimorphism (Animals)",
+        "Sex differences"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/34967",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Reincarnation: A Study in Human Evolution by Théophile Pascal",
+      "book_url": "https://www.gutenberg.org/ebooks/21533",
+      "author": "Pascal, Théophile, 1860-1909",
+      "release_date": "2007-05-19T00:00:00.000Z",
+      "subjects": [
+        "Reincarnation",
+        "Theosophy"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Philosophy & Ethics",
+        "Religion/Spirituality"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/21533",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Theories of Darwin and Their Relation to Philosophy, Religion, and Morality",
+      "book_url": "https://www.gutenberg.org/ebooks/22150",
+      "author": "Schmid, Rudolf, 1828-1907",
+      "release_date": "2007-07-26T00:00:00.000Z",
+      "subjects": [
+        "Religion and science",
+        "Evolution"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology",
+        "Philosophy & Ethics",
+        "Religion/Spirituality"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/22150",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Foundations of the Origin of Species by Charles Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/22728",
+      "author": "Darwin, Charles, 1809-1882",
+      "release_date": "2007-09-22T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Natural selection"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biology",
+        "History - Modern (1750+)",
+        "Science - Biology",
+        "Philosophy & Ethics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/22728",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "On the Origin of Species by Means of Natural Selection by Charles Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/21153",
+      "author": "Darwin, Charles, 1809-1882",
+      "release_date": "2007-04-24T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Natural selection"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Harvard Classics",
+        "Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/21153",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Evolution of Love by Emil Lucka",
+      "book_url": "https://www.gutenberg.org/ebooks/17699",
+      "author": "Lucka, Emil, 1877-1941",
+      "release_date": "2006-02-07T00:00:00.000Z",
+      "subjects": [
+        "Love",
+        "Sex"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Love",
+        "Psychiatry/Psychology",
+        "Philosophy & Ethics"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/17699",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Evolution of Naval Armament by Frederick Leslie Robertson",
+      "book_url": "https://www.gutenberg.org/ebooks/56777",
+      "author": "Robertson, Frederick Leslie",
+      "release_date": "2018-03-18T00:00:00.000Z",
+      "subjects": [
+        "Ordnance, Naval -- History",
+        "Warships -- History",
+        "Naval art and science -- History"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "History - Medieval/Middle Ages",
+        "History - Modern (1750+)",
+        "History - Warfare",
+        "Engineering & Technology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/56777",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "The Evolution of Man by Ernst Haeckel",
+      "book_url": "https://www.gutenberg.org/ebooks/8700",
+      "author": "Haeckel, Ernst, 1834-1919",
+      "release_date": "2005-08-01T00:00:00.000Z",
+      "subjects": [
+        "Evolution",
+        "Human beings -- Origin",
+        "Embryology, Human",
+        "Anatomy, Comparative"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Anthropology",
+        "Science - Biology",
+        "Archaeology & Anthropology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/8700",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "More Letters of Charles Darwin — Volume 1 by Charles Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/2739",
+      "author": "Darwin, Charles, 1809-1882",
+      "release_date": "2001-07-01T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Darwin, Charles, 1809-1882 -- Correspondence",
+        "Naturalists -- Great Britain -- Correspondence"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biographies",
+        "Essays, Letters & Speeches",
+        "History - Modern (1750+)",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/2739",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "On the Origin of Species By Means of Natural Selection by Charles Darwin",
+      "book_url": "https://www.gutenberg.org/ebooks/1228",
+      "author": "Darwin, Charles, 1809-1882",
+      "release_date": "1998-01-03T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Natural selection"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Harvard Classics",
+        "Biology",
+        "Banned Books from Anne Haight's list",
+        "Science - Biology"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/1228",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Evidence as to Man's Place in Nature by Thomas Henry Huxley",
+      "book_url": "https://www.gutenberg.org/ebooks/2931",
+      "author": "Huxley, Thomas Henry, 1825-1895",
+      "release_date": "2001-11-01T00:00:00.000Z",
+      "subjects": [
+        "Evolution",
+        "Human beings -- Origin",
+        "Apes"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Science - Biology",
+        "Archaeology & Anthropology"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/2931",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Creative Evolution by Henri Bergson",
+      "book_url": "https://www.gutenberg.org/ebooks/26163",
+      "author": "Bergson, Henri, 1859-1941",
+      "release_date": "2008-08-01T00:00:00.000Z",
+      "subjects": [
+        "Evolution",
+        "Metaphysics",
+        "Life"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Bestsellers, American, 1895-1923",
+        "Philosophy & Ethics",
+        "Nobel Prizes in Literature"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/26163",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Studies in the Psychology of Sex, Volume 1 by Havelock Ellis",
+      "book_url": "https://www.gutenberg.org/ebooks/13610",
+      "author": "Ellis, Havelock, 1859-1939",
+      "release_date": "2004-08-10T00:00:00.000Z",
+      "subjects": [
+        "Sex",
+        "Sex (Psychology)"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Psychology",
+        "Banned Books from Anne Haight's list",
+        "Psychiatry/Psychology",
+        "Sexuality & Erotica"
+      ],
+      "language": "Englisch",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/13610",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Evolution, Old & New by Samuel Butler",
+      "book_url": "https://www.gutenberg.org/ebooks/23427",
+      "author": "Butler, Samuel, 1835-1902",
+      "release_date": "2007-11-09T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology) -- History"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biology",
+        "History - Modern (1750+)",
+        "Science - Biology",
+        "Archaeology & Anthropology",
+        "Philosophy & Ethics"
+      ],
+      "language": "Engels",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/23427",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    },
+    {
+      "book_title": "Darwin, and After Darwin, Volumes 1 and 3 by George John Romanes",
+      "book_url": "https://www.gutenberg.org/ebooks/24800",
+      "author": "Romanes, George John, 1848-1894",
+      "release_date": "2008-03-11T00:00:00.000Z",
+      "subjects": [
+        "Evolution (Biology)",
+        "Heredity"
+      ],
+      "bookshelves": [
+        "Readers also downloaded",
+        "Biology",
+        "Science - Biology"
+      ],
+      "language": "English",
+      "copyright": "Public domain in the USA.",
+      "product_page_url": "https://www.gutenberg.org/ebooks/24800",
+      "input": {
+        "url": "https://www.gutenberg.org/ebooks/search/?query=evolution"
+      }
+    }
+  ]
+}

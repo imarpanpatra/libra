@@ -337,7 +337,18 @@ export function ReliabilityConsole({ data }: { data: Reliability }): JSX.Element
                       <span style={{ color: 'var(--ink-faint)' }}>not built yet</span>
                     )}
                   </td>
-                  <td className="px-5 py-3 tabular-nums">{source.lastRun?.rowCount ?? '—'}</td>
+                  <td className="px-5 py-3 tabular-nums">
+                    {source.lastRun === null ? (
+                      '—'
+                    ) : (
+                      <>
+                        {source.totalRows.toLocaleString()}
+                        <span className="ml-1.5 text-[11px]" style={{ color: 'var(--ink-faint)' }}>
+                          in {source.runCount} run{source.runCount === 1 ? '' : 's'}
+                        </span>
+                      </>
+                    )}
+                  </td>
                   <td className="px-5 py-3">
                     <Verdict verdict={source.lastRun?.verdict ?? 'unchecked'} />
                   </td>

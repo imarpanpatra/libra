@@ -1,0 +1,58 @@
+{
+  "runId": "run_20260823102826_arxiv",
+  "sourceId": "arxiv",
+  "collectorId": "c_mt3dzcrp2i2guowbyl",
+  "topic": "organic chemistry",
+  "sourceUrl": "https://arxiv.org/search/?query=organic%20chemistry&searchtype=all",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:28:26.398Z",
+  "rowCount": 1,
+  "report": {
+    "source": "arxiv",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "empty_result",
+        "severity": "error",
+        "field": null,
+        "message": "The run returned 1 rows, below the contract floor of 10.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 1,
+          "totalRows": 1,
+          "observed": "1 rows",
+          "expected": ">= 10 rows"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 1,
+      "fillRates": {
+        "title": 0,
+        "url": 0,
+        "summary": 0,
+        "licence": 0,
+        "authors": 0,
+        "year": 0
+      },
+      "uniformity": {
+        "title": 0,
+        "url": 0,
+        "summary": 0,
+        "licence": 0,
+        "authors": 0,
+        "year": 0
+      }
+    }
+  },
+  "healPrompt": "The arXiv scraper is producing bad output. Fix the extraction so the checks below pass. 1) The run returns 1 rows (expected >= 10 rows). The selector that locates result items on the listing page no longer matches — re-locate the repeating item container and re-extract every field from it.",
+  "rows": [
+    {
+      "input": {
+        "url": "https://arxiv.org/search/?query=organic%20chemistry&searchtype=all"
+      },
+      "error": "Crawler error: Navigation failed for https://arxiv.org/search/?query=organic+chemistry&searchtype=all: too many requests",
+      "error_code": "rate_limit"
+    }
+  ]
+}

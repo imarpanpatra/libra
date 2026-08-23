@@ -1,0 +1,415 @@
+{
+  "runId": "run_20260823115123_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "evolution",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=evolution",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:51:23.755Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.05,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.05,
+        "authors": 0.05,
+        "year": 0.2
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Physics I: Classical Mechanics",
+      "course_url": "https://ocw.mit.edu/courses/8-01l-physics-i-classical-mechanics-fall-2005/",
+      "course_number": "8.01L",
+      "description": "8.01L is an introductory mechanics course, which covers all the topics covered in 8.01T. The class meets throughout the fall, and continues throughout the Independent Activities Period (IAP).",
+      "summary": "8.01L is an introductory mechanics course, which covers all the topics covered in 8.01T.",
+      "instructors": [
+        "Dr. George Stephans",
+        "Dr. George Stephans"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/8-01l-physics-i-classical-mechanics-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Dynamics of Complex Systems: Biological and Environmental Coevolution Preceding the Cambrian Explosion",
+      "course_url": "https://ocw.mit.edu/courses/12-517-dynamics-of-complex-systems-biological-and-environmental-coevolution-preceding-the-cambrian-explosion-spring-2005/",
+      "course_number": "12.517",
+      "description": "This seminar will focus on dynamical change in biogeochemical cycles accompanying early animal evolution -- beginning with the time of the earliest known microscopic animal fossils (~600 million years ago) and culminating (~100 million years later) with the rapid diversification of marine animals known as the \"Cambrian explosion.\" Recent work indicates that this period of intense biological evolution was both a cause and an effect of changes in global biogeochemical cycles. We will seek to identify and quantify such coevolutionary changes. Lectures and discussions will attempt to unite the perspectives of quantitative theory, organic geochemistry, and evolutionary biology.",
+      "summary": "This seminar will focus on dynamical change in biogeochemical cycles accompanying early animal evolution -- beginning with the time of the earliest kn...",
+      "instructors": [
+        "Prof. Daniel Rothman",
+        "Prof. Daniel Rothman"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/12-517-dynamics-of-complex-systems-biological-and-environmental-coevolution-preceding-the-cambrian-explosion-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Computer Games and Simulations for Education and Exploration",
+      "course_url": "https://ocw.mit.edu/courses/11-127j-computer-games-and-simulations-for-education-and-exploration-spring-2015/",
+      "course_number": "11.127J",
+      "description": "This course immerses students in the process of building and testing their own digital and board games in order to better understand how we learn from games. We explore the design and use of games in the classroom in addition to research and development issues associated with computer–based (desktop and handheld) and non–computer–based media. In developing their own games, students examine what and how people learn from them (including field testing of products), as well as how games can be implemented in educational settings.",
+      "summary": "This course immerses students in the process of building and testing their own digital and board games in order to better understand how we learn from games.",
+      "instructors": [
+        "Prof. Eric Klopfer",
+        "Prof. Eric Klopfer"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/11-127j-computer-games-and-simulations-for-education-and-exploration-spring-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Marine Isotope Chemistry",
+      "course_url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/",
+      "course_number": "12.744",
+      "description": "The objective of this course is to develop an understanding of principles of marine isotope geochemistry, its systematics, and its application to the study of the behavior and history of the oceans within the earth system. The emphasis is on developing the underlying concepts and theory as well as proficiency in working with practical isotope systems. The course is divided into four sections: nuclear systematics, Earth formation and evolution, stable isotopes, and applications to the ocean system.",
+      "summary": "The objective of this course is to develop an understanding of principles of marine isotope geochemistry, its systematics, and its application to the...",
+      "instructors": [
+        "Dr. Bernhard Peucker-Ehrenbrink",
+        "Dr. Bill Jenkins",
+        "Kyrstin Fornace",
+        "Dr. Bernhard Peucker-Ehrenbrink",
+        "Dr. Bill Jenkins",
+        "Kyrstin Fornace"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Seminar in Geophysics: Thermal and Chemical Evolution of the Earth",
+      "course_url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-thermal-and-chemical-evolution-of-the-earth-spring-2005/",
+      "course_number": "12.570",
+      "description": "The main objective of this cross-disciplinary course is to understand the historical development and the current status of ideas and models, to present and question the constraints from the different research fields, and to investigate if and how the different views on mantle flow can be reconciled with the currently available data.",
+      "summary": "The main objective of this cross-disciplinary course is to understand the historical development and the current status of ideas and models, to presen...",
+      "instructors": [
+        "Prof. Robert Van Der Hilst",
+        "Prof. Robert Van Der Hilst"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-thermal-and-chemical-evolution-of-the-earth-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Human Origins and Evolution",
+      "course_url": "https://ocw.mit.edu/courses/3-987-human-origins-and-evolution-spring-2006/",
+      "course_number": "3.987",
+      "description": "This course examines the dynamic interrelations among physical and behavioral traits of humans, environment, and culture to provide an integrated framework for studying human biological evolution and modern diversity. Topics include issues in morphological evolution and adaptation; fossil and cultural evidence for human evolution from earliest times through the Pleistocene; evolution of tool use and social behavior; modern human variation and concepts of race. The class also studies stone artifacts and fossil specimens.",
+      "summary": "This course examines the dynamic interrelations among physical and behavioral traits of humans, environment, and culture to provide an integrated fram...",
+      "instructors": [
+        "Dr. Harry Merrick",
+        "Dr. Harry Merrick"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/3-987-human-origins-and-evolution-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Evolution and Society",
+      "course_url": "https://ocw.mit.edu/courses/sts-009-evolution-and-society-spring-2012/",
+      "course_number": "STS.009",
+      "description": "This course provides a broad conceptual and historical introduction to scientific theories of evolution and their place in the wider culture. It embraces historical, scientific and anthropological/cultural perspectives grounded in relevant developments in the biological sciences since 1800 that are largely responsible for the development of the modern theory of evolution by natural selection. Students read key texts, analyze key debates (e.g. Darwinian debates in the 19th century, and the creation controversies in the 20th century) and give class presentations.",
+      "summary": "This course provides a broad conceptual and historical introduction to scientific theories of evolution and their place in the wider culture.",
+      "instructors": [
+        "Prof. John Durant",
+        "Jeanne Wildman",
+        "Michaela Thompson",
+        "Prof. John Durant",
+        "Jeanne Wildman",
+        "Michaela Thompson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/sts-009-evolution-and-society-spring-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "IT and Business Transformation",
+      "course_url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/",
+      "course_number": "15.598",
+      "description": "The purpose of this Proseminar in Information Technology and Business Transformation (ITBT) is to provide students with a view of IT-enabled transformation and the strategic issues in the management of IT. The seminar will bring in CIOs, CEOs, and experienced consultants and industry observers to provide their perspectives and tell their stories about the use and management of IT today. Their talks will deal with the new technology, the new applications, the issues of implementation, the changes in industries and companies, and the strategic management of IT. In addition, there will be several case discussions of issues to be decided by senior management, with students taking on the position of executives and consultants. There will also be frameworks presented and used to position all material and speakers. Finally, one session will consist of ITBT alumni discussing career opportunities and issues for students, particularly from MIT, with these interests. Students will gain a perspective of the strategic role of and issues in managing IT as manifested in e-business applications, as a driver and enabler of business transformation, and as an underlying infrastructure resource for all businesses.",
+      "summary": "The purpose of this Proseminar in Information Technology and Business Transformation (ITBT) is to provide students with a view of IT-enabled transform...",
+      "instructors": [
+        "Prof. Cyrus Gibson",
+        "Prof. Cyrus Gibson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Game Design",
+      "course_url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/",
+      "course_number": "CMS.608",
+      "description": "An historical examination and analysis of the evolution and development of games and game mechanics. Topics include a large breadth of genres and types of games, including sports, game shows, games of chance, schoolyard games, board games, roleplaying games, and digital games. Students submit essays documenting research and analysis of a variety of traditional and eclectic games. Project teams required to design, develop, and thoroughly test their original games.",
+      "summary": "An historical examination and analysis of the evolution and development of games and game mechanics.",
+      "instructors": [
+        "Clara Fernandez-Vara",
+        "Doris Rusch",
+        "Jesper Juul",
+        "Philip B. Tan",
+        "Clara Fernandez-Vara",
+        "Doris Rusch",
+        "Jesper Juul",
+        "Philip B. Tan"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Systems Biology",
+      "course_url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/",
+      "course_number": "8.591J",
+      "description": "This course provides an introduction to cellular and population-level systems biology with an emphasis on synthetic biology, modeling of genetic networks, cell-cell interactions, and evolutionary dynamics. Cellular systems include genetic switches and oscillators, network motifs, genetic network evolution, and cellular decision-making. Population-level systems include models of pattern formation, cell-cell communication, and evolutionary systems biology.",
+      "summary": "This course provides an introduction to cellular and population-level systems biology with an emphasis on synthetic biology, modeling of genetic netwo...",
+      "instructors": [
+        "Prof. Jeff Gore",
+        "Prof. Jeff Gore"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate Undergraduate",
+      "term": "Fall 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Evolutionary Psychology",
+      "course_url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/",
+      "course_number": "9.250",
+      "description": "Current research on the evolution and development of cognition and affect, including intuitive physics, biology, and psychology, language, emotions, sexuality, and social relations.",
+      "summary": "Current research on the evolution and development of cognition and affect, including intuitive physics, biology, and psychology, language, emotions, sexuality, and social relations..",
+      "instructors": [
+        "Prof. Steven Pinker",
+        "Prof. Steven Pinker"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 1999",
+      "product_page_url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Disease and Society in America",
+      "course_url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/",
+      "course_number": "STS.005",
+      "description": "This course examines the growing importance of medicine in culture, economics and politics. It uses an historical approach to examine the changing patterns of disease, the causes of morbidity and mortality, the evolution of medical theory and practice, the development of hospitals and the medical profession, the rise of the biomedical research industry, and the ethics of health care in America.",
+      "summary": "This course examines the growing importance of medicine in culture, economics and politics.",
+      "instructors": [
+        "Prof. David Jones",
+        "Prof. David Jones"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Cellular and Molecular Computation",
+      "course_url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/",
+      "course_number": "9.530",
+      "description": "Life as an emergent property of networks of chemical reactions involving proteins and nucleic acids. Mathematical theories of metabolism, gene regulation, signal transduction, chemotaxis, excitability, motility, mitosis, development, and immunity. Applications to directed molecular evolution, DNA computing, and metabolic and genetic engineering.",
+      "summary": "Life as an emergent property of networks of chemical reactions involving proteins and nucleic acids.",
+      "instructors": [
+        "Prof. Sebastian Seung",
+        "Prof. Sebastian Seung"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2000",
+      "product_page_url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Surface Processes and Landscape Evolution",
+      "course_url": "https://ocw.mit.edu/courses/12-163-surface-processes-and-landscape-evolution-fall-2004/",
+      "course_number": "12.163",
+      "description": "The course offers an introduction to quantitative analysis of geomorphic processes, and examines the interaction of climate, tectonics, and surface processes in the sculpting of Earth's surface.",
+      "summary": "The course offers an introduction to quantitative analysis of geomorphic processes, and examines the interaction of climate, tectonics, and surface processes in the sculpting of Earth's surface..",
+      "instructors": [
+        "Ben Crosby",
+        "Prof. Kelin Whipple",
+        "Ben Crosby",
+        "Prof. Kelin Whipple"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/12-163-surface-processes-and-landscape-evolution-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "GlobalHealth Lab",
+      "course_url": "https://ocw.mit.edu/courses/15-s07-globalhealth-lab-spring-2013/",
+      "course_number": "15.S07",
+      "description": "This course pairs faculty-mentored student teams with enterprises on the front lines of health care delivery in sub-Saharan Africa and South Asia. To tackle specific barriers identified by each partnering organization, the course is built around custom-designed projects in strategy, business model innovation, operations, marketing, and technology. Class sessions include interactive cases, practical exercises, and lively conversations with experts, all designed to support project work before, during, and after the intensive two-week onsite collaboration with entrepreneurs, leaders, staff, and stakeholders in the setting. Course assignments include a portfolio of host deliverable, a foundational toolkit designed to support each project, and a distillation of learning from the field.\n\n##### Acknowledgements\n\nSpecial thanks is given to {{% resource_link \"382ee92a-5f4d-4990-b530-e3463cb36db7\" \"Imperial Health Sciences, Unjani Clinic\" %}} and {{% resource_link \"a52807a7-15ac-4da0-8994-95cef38bbf60\" \"L V Prasad Eye Institute\" %}} for allowing their organizations to be featured in the sample student projects on this course site.",
+      "summary": "This course pairs faculty-mentored student teams with enterprises on the front lines of health care delivery in sub-Saharan Africa and South Asia.",
+      "instructors": [
+        "Dr. Anjali Sastry",
+        "Dr. Anjali Sastry"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/15-s07-globalhealth-lab-spring-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Evolution of Physical Oceanography",
+      "course_url": "https://ocw.mit.edu/courses/res-12-000-evolution-of-physical-oceanography-spring-2007/",
+      "course_number": "RES.12-000",
+      "description": "_Evolution of Physical Oceanography_ was created to mark the career of Henry M. Stommel, the leading physical oceanographer of the 20th Century and a longtime MIT faculty member. The authors of the different chapters were asked to describe the evolution of their subject over the history of physical oceanography, and to provide a survey of the state-of-the-art of their subject as of 1980. Many of the chapters in this textbook are still up-to-date descriptions of active scientific fields, and all of them are important historical records. This textbook is made available courtesy of The {{% resource_link \"4eb4bdf2-f567-4b8f-b611-2a8fb8d72c86\" \"MIT Press\" %}}.",
+      "summary": "_Evolution of Physical Oceanography_ was created to mark the career of Henry M.",
+      "instructors": [
+        "Bruce A. Warren",
+        "Carl Wunsch",
+        "Bruce A. Warren",
+        "Carl Wunsch"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/res-12-000-evolution-of-physical-oceanography-spring-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Astrophysics I",
+      "course_url": "https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/",
+      "course_number": "8.901",
+      "description": "This course provides a graduate-level introduction to stellar astrophysics. It covers a variety of topics, ranging from stellar structure and evolution to galactic dynamics and dark matter.",
+      "summary": "This course provides a graduate-level introduction to stellar astrophysics.",
+      "instructors": [
+        "Prof. Deepto Chakrabarty",
+        "Prof. Deepto Chakrabarty"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Photography and Truth",
+      "course_url": "https://ocw.mit.edu/courses/21a-348-photography-and-truth-spring-2008/",
+      "course_number": "21A.348",
+      "description": "Still photography, a practice and form of expression that has worked its way into every facet of social life and every culture in the world, is considered here from the perspectives of history and social science. We will discuss the uses and functions of pictures; how they are to be understood and interpreted; whether they have clear-cut content and meanings; how they shape and are shaped by politics, economics, and social life.",
+      "summary": "Still photography, a practice and form of expression that has worked its way into every facet of social life and every culture in the world, is consid...",
+      "instructors": [
+        "Prof. James Howe",
+        "Prof. James Howe"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/21a-348-photography-and-truth-spring-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Reading Cookbooks: from The Forme of Cury to The Smitten Kitchen",
+      "course_url": "https://ocw.mit.edu/courses/21l-707-reading-cookbooks-from-the-forme-of-cury-to-the-smitten-kitchen-spring-2017/",
+      "course_number": "21L.707",
+      "description": "In this course students will visit the past through cookbooks to learn about what foodstuffs and technologies were available and when, and how religious and nutritional concerns dictated what was eaten and how it was cooked. Students will also learn about the gender dynamics of culinary writing and performances and the roles people played in writing and cooking recipes.",
+      "summary": "In this course students will visit the past through cookbooks to learn about what foodstuffs and technologies were available and when, and how religio...",
+      "instructors": [
+        "Ina Lipkowitz",
+        "Ina Lipkowitz"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2017",
+      "product_page_url": "https://ocw.mit.edu/courses/21l-707-reading-cookbooks-from-the-forme-of-cury-to-the-smitten-kitchen-spring-2017/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    },
+    {
+      "course_title": "Environmental Microbiology",
+      "course_url": "https://ocw.mit.edu/courses/1-89-environmental-microbiology-fall-2004/",
+      "course_number": "1.89",
+      "description": "This class provides a general introduction to the diverse roles of microorganisms in natural and artificial environments. It will cover topics including: cellular architecture, energetics, and growth; evolution and gene flow; population and community dynamics; water and soil microbiology; biogeochemical cycling; and microorganisms in biodeterioration and bioremediation.",
+      "summary": "This class provides a general introduction to the diverse roles of microorganisms in natural and artificial environments.",
+      "instructors": [
+        "Prof. Martin Polz",
+        "Prof. Martin Polz"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/1-89-environmental-microbiology-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=evolution"
+      }
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "runId": "run_20260823115943_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "neuroscience",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=neuroscience",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:59:43.853Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 0.95,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.1,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.05,
+        "authors": 0.10526315789473684,
+        "year": 0.15
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Introduction to Neuroscience",
+      "course_url": "https://ocw.mit.edu/courses/hst-131-introduction-to-neuroscience-fall-2005/",
+      "course_number": "HST.131",
+      "description": "The course will span modern neuroscience from molecular neurobiology to perception and cognition, including the following major topics: anatomy and development of the brain; cell biology of neurons and glia; ion channels and electrical signaling; synaptic transmission, integration, and chemical systems of the brain; sensory systems, from transduction to perception; motor systems; and higher brain functions dealing with memory, language, and affective disorders.",
+      "summary": "The course will span modern neuroscience from molecular neurobiology to perception and cognition, including the following major topics: anatomy and de...",
+      "instructors": [
+        "Dr. David Corey",
+        "Dr. David Corey"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/hst-131-introduction-to-neuroscience-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Indistinguishable From... Magic as Interface, Technology, and Tradition",
+      "course_url": "https://ocw.mit.edu/courses/mas-s66-indistinguishable-from-magic-as-interface-technology-and-tradition-spring-2015/",
+      "course_number": "MAS.S66",
+      "description": "With a focus on the creation of functional prototypes and practicing real magical crafts, this class combines theatrical illusion, game design, sleight of hand, machine learning, camouflage, and neuroscience to explore how ideas from ancient magic and modern stage illusion can inform cutting edge technology.",
+      "summary": "With a focus on the creation of functional prototypes and practicing real magical crafts, this class combines theatrical illusion, game design, sleigh...",
+      "instructors": [
+        "Greg Borenstein",
+        "Dan Novy",
+        "Greg Borenstein",
+        "Dan Novy"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/mas-s66-indistinguishable-from-magic-as-interface-technology-and-tradition-spring-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Neuroscience of Morality",
+      "course_url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/",
+      "course_number": "9.46",
+      "description": "How do we decide whether an action is morally wrong? How do we choose to do what is right? When and why do we punish wrong-doers? Moral behavior and moral evaluation are functions of the human brain. It is just becoming possible to use neuroscientific methods to understand how they work. This course will consider the mechanisms of morality as a question for neuroscientists.",
+      "summary": "How do we decide whether an action is morally wrong? How do we choose to do what is right? When and why do we punish wrong-doers? Moral behavior and moral evaluation are functions of the human brain.",
+      "instructors": [
+        "Prof. Rebecca Saxe",
+        "Prof. Rebecca Saxe"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2017",
+      "product_page_url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Philosophical Issues in Brain Science",
+      "course_url": "https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/",
+      "course_number": "24.08J",
+      "description": "This course provides an introduction to important philosophical questions about the mind, specifically those that are intimately connected with contemporary psychology and neuroscience. Are our concepts innate or are they acquired by experience? And what does it even mean to call a concept 'innate'? Are 'mental images' pictures in the head? Is color in the mind or in the world? Is the mind nothing more than the brain? Can there be a science of consciousness? The course includes guest lectures by philosophers and cognitive scientists.",
+      "summary": "This course provides an introduction to important philosophical questions about the mind, specifically those that are intimately connected with contemporary psychology and neuroscience.",
+      "instructors": [
+        "Prof. Alex Byrne",
+        "Prof. Pawan Sinha",
+        "Prof. Alex Byrne",
+        "Prof. Pawan Sinha"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Introduction to Neuroscience",
+      "course_url": "https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/",
+      "course_number": "9.01",
+      "description": "This course is an introduction to the mammalian nervous system, with emphasis on the structure and function of the human brain. Topics include the function of nerve cells, sensory systems, control of movement, learning and memory, and diseases of the brain.",
+      "summary": "This course is an introduction to the mammalian nervous system, with emphasis on the structure and function of the human brain.",
+      "instructors": [
+        "Prof. Mark Bear",
+        "Prof. Sebastian Seung",
+        "Prof. Mark Bear",
+        "Prof. Sebastian Seung"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Introduction to Neuroanatomy",
+      "course_url": "https://ocw.mit.edu/courses/9-97-introduction-to-neuroanatomy-january-iap-2003/",
+      "course_number": "9.97",
+      "description": "This subject will be an intensive introduction to neuroanatomy, involving lectures, demonstrations, and hands-on laboratories, including a brain dissection. The course will not assume any prior knowledge of neuroanatomy, though some general knowledge of brain structures will be helpful.",
+      "summary": "This subject will be an intensive introduction to neuroanatomy, involving lectures, demonstrations, and hands-on laboratories, including a brain dissection.",
+      "instructors": [
+        "Prof. Chris Moore",
+        "Prof. Chris Moore"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/9-97-introduction-to-neuroanatomy-january-iap-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Introduction to Computational Neuroscience with Neuroblox",
+      "course_url": "https://ocw.mit.edu/courses/res-9-009-introduction-to-computational-neuroscience-with-neuroblox-january-iap-2025/",
+      "course_number": "RES.9-009",
+      "description": "In this course, you will learn the basics of computational neuroscience via hands-on model building in Neuroblox and Julia. You will simulate models from the literature, from single neurons to large circuits with synaptic plasticity, and fit them to neural data. By the end of the course, you will be able to model your data, build your own custom circuit “blox” that may be incorporated into the Neuroblox library, and explore how interventions such as drugs and stimulation probes affect neural circuits.\n\nComputational neuroscience aims to simulate the brain *in silico*, from single synapses to brain-wide networks. The field has matured in tandem with experimental neuroscience, to the point where computational modeling has become an indispensable tool for understanding neuroscience data and motivating future experiments. However, building such models can involve a painstaking process of translating concepts from the literature into working code, then optimizing it to run in a reasonable timeframe.\n\nNeuroblox is a new software platform for computational neuroscience that aims to break down these barriers. It is based on the Julia programming language, built with simplicity, modularity, and performance in mind. It consists of a library of modular computational building blocks (“blox”) that can be easily assembled to simulate brain dynamics in code or via an easy-to-use graphical interface. Our tools bridge scales from spiking neurons to brain waves and fMRI, and have applications to neurology and psychiatry. Moreover, the behavior of multiple model variants can be compared to discriminate between competing hypotheses.\n\nTo learn more about computational neuroscience and the team's research, visit the {{% resource_link \"3102f2b4-a44e-4cc1-b08b-57a12da7837e\" \"Laboratory for Computational Neurodiagnostics website\" %}}.\n\n**Course Audience:** Anyone interested in exploring how the brain works, including how it leads to cognition. \n\n**Course Prerequisites:** Prior coding experience is beneficial but not necessary.\n\n**Course Structure:** Brief presentation of background material, followed by hands-on exercises and open-ended challenges.",
+      "summary": "In this course, you will learn the basics of computational neuroscience via hands-on model building in Neuroblox and Julia.",
+      "instructors": [
+        "Prof. Lilianne Mujica-Parodi",
+        "Prof. Helmut Strey",
+        "Dr. Haris Organtzidis",
+        "Prof. Lilianne Mujica-Parodi",
+        "Prof. Helmut Strey",
+        "Dr. Haris Organtzidis"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate Non-Credit",
+      "term": "January IAP 2025",
+      "product_page_url": "https://ocw.mit.edu/courses/res-9-009-introduction-to-computational-neuroscience-with-neuroblox-january-iap-2025/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Scene Understanding Symposium",
+      "course_url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/",
+      "course_number": "9.459",
+      "description": "What are the circuits, mechanisms and representations that permit the recognition of a visual scene from just one glance? In this one-day seminar on Scene Understanding, speakers from a variety of disciplines - neurophysiology, cognitive neuroscience, visual cognition, computational neuroscience and computer vision - will address a range of topics related to scene recognition, including natural image categorization, contextual effects on object recognition, and the role of attention in scene understanding and visual art. The goal is to encourage exchanges between researchers of all fields of brain sciences in the burgeoning field of scene understanding.",
+      "summary": "What are the circuits, mechanisms and representations that permit the recognition of a visual scene from just one glance? In this one-day seminar on S...",
+      "instructors": [
+        "Prof. Aude Oliva",
+        "Prof. Aude Oliva"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Research Topics in Neuroscience",
+      "course_url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/",
+      "course_number": "9.95-A",
+      "description": "This series of research talks by members of the Department of Brain and Cognitive Sciences introduces students to different approaches to the study of the brain and mind.\n\nTopics include:\n\n*   From Neurons to Neural Networks\n*   Prefrontal Cortex and the Neural Basis of Cognitive Control\n*   Hippocampal Memory Formation and the Role of Sleep\n*   The Formation of Internal Modes for Learning Motor Skills\n*   Look and See: How the Brain Selects Objects and Directs the Eyes\n*   How the Brain Wires Itself",
+      "summary": "This series of research talks by members of the Department of Brain and Cognitive Sciences introduces students to different approaches to the study of the brain and mind.",
+      "instructors": [
+        "Prof. Peter H. Schiller",
+        "Prof. Peter H. Schiller"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "January IAP 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Neural Basis of Learning and Memory",
+      "course_url": "https://ocw.mit.edu/courses/9-03-neural-basis-of-learning-and-memory-fall-2007/",
+      "course_number": "9.03",
+      "description": "This course highlights the interplay between cellular and molecular storage mechanisms and the cognitive neuroscience of memory, with an emphasis on human and animal models of hippocampal mechanisms and function. Class sessions include lectures and discussion of papers.",
+      "summary": "This course highlights the interplay between cellular and molecular storage mechanisms and the cognitive neuroscience of memory, with an emphasis on h...",
+      "instructors": [
+        "Prof. Matt Wilson",
+        "Prof. Suzanne Corkin",
+        "Prof. Matt Wilson",
+        "Prof. Suzanne Corkin"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/9-03-neural-basis-of-learning-and-memory-fall-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Neuroscience and Society",
+      "course_url": "https://ocw.mit.edu/courses/sts-010-neuroscience-and-society-spring-2010/",
+      "course_number": "STS.010",
+      "description": "This course explores the social relevance of neuroscience, considering how emerging areas of brain research at once reflect and reshape social attitudes and agendas. Topics include brain imaging and popular media; neuroscience of empathy, trust, and moral reasoning; new fields of neuroeconomics and neuromarketing; ethical implications of neurotechnologies such as cognitive enhancement pharmaceuticals; neuroscience in the courtroom; and neuroscientific recasting of social problems such as addiction and violence. Guest lectures by neuroscientists, class discussion, and weekly readings in neuroscience, popular media, and science studies.",
+      "summary": "This course explores the social relevance of neuroscience, considering how emerging areas of brain research at once reflect and reshape social attitudes and agendas.",
+      "instructors": [
+        "Prof. Natasha Schüll",
+        "Prof. Natasha Schüll"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/sts-010-neuroscience-and-society-spring-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Cognitive Neuroscience of Remembering: Creating and Controlling Memory",
+      "course_url": "https://ocw.mit.edu/courses/9-93-cognitive-neuroscience-of-remembering-creating-and-controlling-memory-january-iap-2002/",
+      "course_number": "9.93",
+      "description": "This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month.\n\nThis survey course is intended to review memory and its impact on our lives. Memories make us who we are, and make us what we are going to become. The loss of memory in amnesia can cause us to lose ourselves.\n\nMemory provides a bridge between past and present. Through memory, past sensations, feelings, and ideas that have dropped from conscious awareness can be subsequently recovered to guide current thought and action. In this manner, memory allows us to locate our car in the parking lot at the end of the day or guides us to avoid retelling the same joke to the same friend. This seminar will focus on how memories are created and controlled such that we are able to remember the past. Recent insights from non-human electrophysiological and human brain imaging research will be emphasized.",
+      "summary": "This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month.",
+      "instructors": [
+        "Prof. Anthony Wagner",
+        "Prof. Anthony Wagner"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2002",
+      "product_page_url": "https://ocw.mit.edu/courses/9-93-cognitive-neuroscience-of-remembering-creating-and-controlling-memory-january-iap-2002/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Cognitive Neuroscience",
+      "course_url": "https://ocw.mit.edu/courses/9-10-cognitive-neuroscience-spring-2006/",
+      "course_number": "9.10",
+      "description": "This course explores the cognitive and neural processes that support attention, vision, language, motor control, navigation, and memory. It introduces basic neuroanatomy, functional imaging techniques, and behavioral measures of cognition, and discusses methods by which inferences about the brain bases of cognition are made. We consider evidence from patients with neurological diseases (Alzheimer's disease, Parkinson's disease, Huntington's disease, Balint's syndrome, amnesia, and focal lesions from stroke) and from normal human participants.",
+      "summary": "This course explores the cognitive and neural processes that support attention, vision, language, motor control, navigation, and memory.",
+      "instructors": [
+        "Prof. Suzanne Corkin",
+        "Prof. Suzanne Corkin"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/9-10-cognitive-neuroscience-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Special Topics: Social Animals",
+      "course_url": "https://ocw.mit.edu/courses/9-916-special-topics-social-animals-fall-2009/",
+      "course_number": "9.916",
+      "description": "Humans are social animals; social demands, both cooperative and competitive, structure our development, our brain and our mind. This course covers social development, social behaviour, social cognition and social neuroscience, in both human and non-human social animals. Topics include altruism, empathy, communication, theory of mind, aggression, power, groups, mating, and morality. Methods include evolutionary biology, neuroscience, cognitive science, social psychology and anthropology.",
+      "summary": "Humans are social animals; social demands, both cooperative and competitive, structure our development, our brain and our mind.",
+      "instructors": [
+        "Prof. Rebecca Saxe",
+        "Prof. Rebecca Saxe"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/9-916-special-topics-social-animals-fall-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Neuroscience and Behavior",
+      "course_url": "https://ocw.mit.edu/courses/9-01-neuroscience-and-behavior-fall-2003/",
+      "course_number": "9.01",
+      "description": "This course covers the relation of structure and function at various levels of neuronal integration. Topics include functional neuroanatomy and neurophysiology, sensory and motor systems, centrally programmed behavior, sensory systems, sleep and dreaming, motivation and reward, emotional displays of various types, \"higher functions\" and the neocortex, and neural processes in learning and memory.",
+      "summary": "This course covers the relation of structure and function at various levels of neuronal integration.",
+      "instructors": [
+        "Prof. Gerald E. Schneider",
+        "Prof. Gerald E. Schneider"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/9-01-neuroscience-and-behavior-fall-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Systems Neuroscience Lab",
+      "course_url": "https://ocw.mit.edu/courses/9-17-systems-neuroscience-lab-spring-2013/",
+      "course_number": "9.17",
+      "description": "Systems Neuroscience Laboratory consists of a series of laboratories designed to give students experience with basic techniques for conducting systems neuroscience research. It includes sessions on anatomical, neurophysiological, and data acquisition and analysis techniques, and the ways these techniques are used to study nervous system function. Training is provided in the art of scientific writing with feedback designed to improve writing skills. Assignments include weekly preparation for lab sessions, two major research reports and a series of basic computer programming tutorials (MATLAB{{< sup \"®\" >}}). The class involves the use of experimental animals. Enrollment is limited.",
+      "summary": "Systems Neuroscience Laboratory consists of a series of laboratories designed to give students experience with basic techniques for conducting systems neuroscience research.",
+      "instructors": [
+        "Prof. James DiCarlo",
+        "Prof. Kay Tye",
+        "Prof. James DiCarlo",
+        "Prof. Kay Tye"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/9-17-systems-neuroscience-lab-spring-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Brain and Cognitive Sciences Computational Tutorial Series",
+      "course_url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/",
+      "course_number": "RES.9-008",
+      "description": "This is a seminar series led by graduate students and postdocs in the MIT Department of Brain and Cognitive Sciences (BCS) from 2015 to the present, featuring tutorials on computational topics relevant to research on intelligence in neuroscience, cognitive science, and artificial intelligence. These tutorials are aimed at participants with some computational background but who are not experts in these topics.\n\nA computational tutorial can consist of any method, tool, or model that is broadly relevant within neuroscience, cognitive science, and artificial intelligence. The goal is to bring researchers in brain and cognitive sciences closer to researchers developing computational methods. \n\nResources posted here include lecture videos, lecture slides, code and datasets for exercises, background references, and other supplementary material. Typically, each tutorial consists of a short lecture and an interactive part with tutorials or 'office hours' to work through practice problems and discuss how the material may be applied to participants’ research. \n\nThe series was organized by Emily Mackevicius, Jenelle Feather, Nhat Le, Fernanda De La Torre Romo, Greta Tuckute, Ajani Stewart, and Sol Markman, with financial support from BCS. Through 2024, the videos were filmed, edited, and produced by Kris Brewer, Director of Technology at the Center for Brains, Minds, and Machines (CBMM).",
+      "summary": "This is a seminar series led by graduate students and postdocs in the MIT Department of Brain and Cognitive Sciences (BCS) from 2015 to the present, f...",
+      "instructors": [],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Non-Credit",
+      "term": "Fall 2025",
+      "product_page_url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Developmental Cognitive Neuroscience",
+      "course_url": "https://ocw.mit.edu/courses/9-s915-developmental-cognitive-neuroscience-spring-2012/",
+      "course_number": "9.S915",
+      "description": "This course uses neuroscience methods to study the cognitive development of human infants and children. Case studies draw from research on face recognition, language, executive function, representations of objects, number and theory of mind.",
+      "summary": "This course uses neuroscience methods to study the cognitive development of human infants and children.",
+      "instructors": [
+        "Prof. Susan Carey",
+        "Prof. Rebecca Saxe",
+        "Prof. Susan Carey",
+        "Prof. Rebecca Saxe"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2012",
+      "product_page_url": "https://ocw.mit.edu/courses/9-s915-developmental-cognitive-neuroscience-spring-2012/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Neurotechnology in Action",
+      "course_url": "https://ocw.mit.edu/courses/9-123-neurotechnology-in-action-fall-2014/",
+      "course_number": "9.123",
+      "description": "This course, as a part of MIT's {{% resource_link \"56af6430-c97f-4e16-9d9a-bd866cdc2d4d\" \"Center for Neurobiological Engineering curriculum\" %}}, explores cutting-edge neurotechnology that is essential for advances in all aspects of neuroscience, including improvements in existing methods as well as the development, testing and discussion of completely new paradigms. Readings and in-class sessions cover the fields of electrophysiology, light microscopy, cellular engineering, optogenetics, electron microscopy, MRI / fMRI, and MEG / EEG. The course is designed with lectures that cover the background, context, and theoretical descriptions of neurotechnologies, and labs, which provide firsthand demonstrations as well as in situ lab tours.",
+      "summary": "This course, as a part of MIT's {{% resource_link \"56af6430-c97f-4e16-9d9a-bd866cdc2d4d\" \"Center for Neurobiological Engineering curriculum\" %}}, expl...",
+      "instructors": [
+        "Prof. Alan Jasanoff",
+        "Prof. Edward Boyden",
+        "Maxine Jonas",
+        "Prof. Alan Jasanoff",
+        "Prof. Edward Boyden",
+        "Maxine Jonas"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2014",
+      "product_page_url": "https://ocw.mit.edu/courses/9-123-neurotechnology-in-action-fall-2014/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    },
+    {
+      "course_title": "Introduction to Computational Neuroscience",
+      "course_url": "https://ocw.mit.edu/courses/9-29j-introduction-to-computational-neuroscience-spring-2004/",
+      "course_number": "9.29J",
+      "description": "This course gives a mathematical introduction to neural coding and dynamics. Topics include convolution, correlation, linear systems, game theory, signal detection theory, probability theory, information theory, and reinforcement learning. Applications to neural coding, focusing on the visual system are covered, as well as Hodgkin-Huxley and other related models of neural excitability, stochastic models of ion channels, cable theory, and models of synaptic transmission.\n\nVisit the {{% resource_link \"f78893f5-a223-468b-89f1-159d464ff0f7\" \"Seung Lab\" %}} Web site.",
+      "summary": "This course gives a mathematical introduction to neural coding and dynamics.",
+      "instructors": [
+        "Prof. Sebastian Seung",
+        "Prof. Sebastian Seung"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/9-29j-introduction-to-computational-neuroscience-spring-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=neuroscience"
+      }
+    }
+  ]
+}

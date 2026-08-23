@@ -1,0 +1,290 @@
+{
+  "runId": "run_20260823110823_plos",
+  "sourceId": "plos",
+  "collectorId": "c_mt5omm0a2naz7uek9t",
+  "topic": "artificial intelligence",
+  "sourceUrl": "https://journals.plos.org/plosone/search?q=artificial+intelligence",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:08:23.556Z",
+  "rowCount": 15,
+  "report": {
+    "source": "plos",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 15,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "authors": 1,
+        "licence": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.06666666666666667,
+        "url": 0.06666666666666667,
+        "authors": 0.06666666666666667,
+        "licence": 0.06666666666666667,
+        "year": 0.4
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "title": "The use of artificial intelligence to improve mycetoma management",
+      "authors": [
+        "Hyam Omar Ali,",
+        "Lamis Yahia Mohamed Elkheir,",
+        "Ahmed Hassan Fahal"
+      ],
+      "publication_date": "2024-02-08T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pntd.0011914",
+      "license": "© 2024 Ali et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0011914",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "The Interfaces Twitter Elections Dataset: Construction process and characteristics of big social data during the 2022 presidential elections in Brazil",
+      "authors": [
+        "Sylvia Iasulaitis ,",
+        "Alan Demétrius Baria Valejo ,",
+        "Bruno Cardoso Greco ,",
+        "Vinicius Gonçalves Perillo ,",
+        "Guilherme Henrique Messias ,",
+        "Isabella Vicari ,",
+        "with the Interfaces—Center for Sociopolitical Studies of Algorithms and Artificial Intelligence"
+      ],
+      "publication_date": "2025-02-03T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0316626",
+      "license": "© 2025 Iasulaitis et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0316626",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Exploration of the intelligent-auxiliary design of architectural space using artificial intelligence model",
+      "authors": [
+        "Hongyu Li ,",
+        "Qilong Wu,",
+        "Bowen Xing,",
+        "Wenjie Wang"
+      ],
+      "publication_date": "2023-03-03T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0282158",
+      "license": "© 2023 Li et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282158",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Artificial intelligence in orthopaedics: A scoping review",
+      "authors": [
+        "Simon J. Federer ,",
+        "Gareth G. Jones"
+      ],
+      "publication_date": "2021-11-23T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0260471",
+      "license": "© 2021 Federer, Jones. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260471",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "The fifth era of science: Artificial scientific intelligence",
+      "authors": [
+        "Nina Miolane"
+      ],
+      "publication_date": "2025-06-10T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pbio.3003230",
+      "license": "© 2025 Nina Miolane. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003230",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "American public opinion on artificial intelligence in healthcare",
+      "authors": [
+        "Jessica Rojahn ,",
+        "Andrea Palu,",
+        "Steven Skiena,",
+        "Jason J. Jones"
+      ],
+      "publication_date": "2023-11-09T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0294028",
+      "license": "© 2023 Rojahn et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0294028",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Influence of artificial intelligence on ophthalmologists’ judgments in glaucoma",
+      "authors": [
+        "Kenji Kashiwagi ,",
+        "Masahiro Toyoura,",
+        "Xiaoyang Mao,",
+        "Kazuhide Kawase,",
+        "Masaki Tanito,",
+        "Toru Nakazawa,",
+        "Atsuya Miki,",
+        "Kazuhiko Mori,",
+        "Takeshi Yoshitomi"
+      ],
+      "publication_date": "2025-04-16T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0321368",
+      "license": "© 2025 Kashiwagi et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0321368",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Conservatism predicts aversion to consequential Artificial Intelligence",
+      "authors": [
+        "Noah Castelo ,",
+        "Adrian F. Ward"
+      ],
+      "publication_date": "2021-12-20T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0261467",
+      "license": "© 2021 Castelo, Ward. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261467",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Wayfinding artificial intelligence to detect clinically meaningful spots of retinal diseases: Artificial intelligence to help retina specialists in real world practice",
+      "authors": [
+        "Hideki Shiihara,",
+        "Shozo Sonoda,",
+        "Hiroto Terasaki,",
+        "Kazuki Fujiwara,",
+        "Ryoh Funatsu,",
+        "Yousuke Shiba,",
+        "Yoshiki Kumagai,",
+        "Naoto Honda,",
+        "Taiji Sakamoto"
+      ],
+      "publication_date": "2023-03-27T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0283214",
+      "license": "© 2023 Shiihara et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0283214",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Applications of artificial intelligence and urban innovation performance: A quasi-natural experiment based on the pilot zones for the innovative application of artificial intelligence",
+      "authors": [
+        "Shuang Han ,",
+        "Xianmin Sun ,",
+        "Shen Zhong"
+      ],
+      "publication_date": "2025-08-12T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0329729",
+      "license": "© 2025 Han et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0329729",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Rebooting artificial intelligence for health",
+      "authors": [
+        "William Greig Mitchell,",
+        "Judy Gichoya Wawira,",
+        "Leo Anthony Celi"
+      ],
+      "publication_date": "2025-01-17T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pgph.0004171",
+      "license": "© 2025 Mitchell et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0004171",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Retraction: Exploration of the intelligent-auxiliary design of architectural space using artificial intelligence model",
+      "authors": [
+        "The PLOS One Editors"
+      ],
+      "publication_date": "2025-04-23T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0322061",
+      "license": "© 2025 The PLOS One Editors. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0322061",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Bias in artificial intelligence algorithms and recommendations for mitigation",
+      "authors": [
+        "Lama H. Nazer ,",
+        "Razan Zatarah,",
+        "Shai Waldrip,",
+        "Janny Xue Chen Ke,",
+        "Mira Moukheiber,",
+        "Ashish K. Khanna,",
+        "Rachel S. Hicklen,",
+        "Lama Moukheiber,",
+        "Dana Moukheiber,",
+        "Haobo Ma,",
+        "Piyush Mathur"
+      ],
+      "publication_date": "2023-06-22T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pdig.0000278",
+      "license": "© 2023 Nazer et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000278",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Artificial intelligence for classifying uncertain images by humans in determining choroidal vascular running pattern and comparisons with automated classification between artificial intelligence",
+      "authors": [
+        "Shozo Sonoda,",
+        "Hideki Shiihara,",
+        "Hiroto Terasaki,",
+        "Naoko Kakiuchi,",
+        "Ryoh Funatsu,",
+        "Masatoshi Tomita,",
+        "Yuki Shinohara,",
+        "Eisuke Uchino,",
+        "Takuma Udagawa,",
+        "Guangzhou An,",
+        "Masahiro Akiba,",
+        "Hideo Yokota,",
+        "Taiji Sakamoto"
+      ],
+      "publication_date": "2021-05-14T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0251553",
+      "license": "© 2021 Sonoda et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0251553",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    },
+    {
+      "title": "Investigating the correlation between candidate teachers’ acceptance of generative artificial intelligence and artificial intelligence literacy across various disciplines",
+      "authors": [
+        "Berker Kurt,",
+        "Gözdegül Arık Karamık ,",
+        "Ali Özkaya"
+      ],
+      "publication_date": "2026-03-05T00:00:00.000Z",
+      "link": "https://doi.org/10.1371/journal.pone.0342853",
+      "license": "© 2026 Kurt et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+      "product_page_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342853",
+      "input": {
+        "url": "https://journals.plos.org/plosone/search?q=artificial%20intelligence"
+      }
+    }
+  ]
+}

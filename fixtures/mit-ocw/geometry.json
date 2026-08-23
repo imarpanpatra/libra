@@ -1,0 +1,401 @@
+{
+  "runId": "run_20260823115515_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "geometry",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=geometry",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T11:55:15.786Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.15,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.05,
+        "authors": 0.1,
+        "year": 0.2
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Topics in Geometry: Dirac Geometry",
+      "course_url": "https://ocw.mit.edu/courses/18-969-topics-in-geometry-dirac-geometry-fall-2006/",
+      "course_number": "18.969",
+      "description": "This is an introductory (i.e. first year graduate students are welcome and expected) course in generalized geometry, with a special emphasis on Dirac geometry, as developed by Courant, Weinstein, and Severa, as well as generalized complex geometry, as introduced by Hitchin. Dirac geometry is based on the idea of unifying the geometry of a Poisson structure with that of a closed 2-form, whereas generalized complex geometry unifies complex and symplectic geometry. For this reason, the latter is intimately related to the ideas of mirror symmetry.",
+      "summary": "This is an introductory (i.e.",
+      "instructors": [
+        "Prof. Marco Gualtieri",
+        "Prof. Marco Gualtieri"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/18-969-topics-in-geometry-dirac-geometry-fall-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Seminar in Algebra and Number Theory: Computational Commutative Algebra and Algebraic Geometry",
+      "course_url": "https://ocw.mit.edu/courses/18-704-seminar-in-algebra-and-number-theory-computational-commutative-algebra-and-algebraic-geometry-fall-2008/",
+      "course_number": "18.704",
+      "description": "In this undergraduate level seminar series, topics vary from year to year. Students present and discuss the subject matter, and are provided with instruction and practice in written and oral communication. Some experience with proofs required. The topic for fall 2008: Computational algebra and algebraic geometry.",
+      "summary": "In this undergraduate level seminar series, topics vary from year to year.",
+      "instructors": [
+        "Prof. Steven Kleiman",
+        "Prof. Steven Kleiman"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/18-704-seminar-in-algebra-and-number-theory-computational-commutative-algebra-and-algebraic-geometry-fall-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Algebraic Geometry",
+      "course_url": "https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2015/",
+      "course_number": "18.725",
+      "description": "This is the first semester of a two-semester sequence on Algebraic Geometry. The goal of the course is to introduce the basic notions and techniques of modern algebraic geometry. It covers fundamental notions and results about algebraic varieties over an algebraically closed field; relations between complex algebraic varieties and complex analytic varieties; and examples with emphasis on algebraic curves and surfaces. This course is an introduction to the language of schemes and properties of morphisms.",
+      "summary": "This is the first semester of a two-semester sequence on Algebraic Geometry.",
+      "instructors": [
+        "Prof. Roman Bezrukavnikov",
+        "Prof. Roman Bezrukavnikov"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2015",
+      "product_page_url": "https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2015/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Geometric Combinatorics",
+      "course_url": "https://ocw.mit.edu/courses/18-319-geometric-combinatorics-fall-2005/",
+      "course_number": "18.319",
+      "description": "This course offers an introduction to discrete and computational geometry. Emphasis is placed on teaching methods in combinatorial geometry. Many results presented are recent, and include open (as yet unsolved) problems.",
+      "summary": "This course offers an introduction to discrete and computational geometry.",
+      "instructors": [
+        "Dr. Csaba Toth",
+        "Dr. Csaba Toth"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/18-319-geometric-combinatorics-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Geometry of Manifolds",
+      "course_url": "https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/",
+      "course_number": "18.965",
+      "description": "Geometry of Manifolds analyzes topics such as the differentiable manifolds and vector fields and forms. It also makes an introduction to Lie groups, the de Rham theorem, and Riemannian manifolds.",
+      "summary": "Geometry of Manifolds analyzes topics such as the differentiable manifolds and vector fields and forms.",
+      "instructors": [
+        "Prof. Tomasz Mrowka",
+        "Prof. Tomasz Mrowka"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Geometry and Quantum Field Theory",
+      "course_url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/",
+      "course_number": "18.238",
+      "description": "The main goal of this course is to present the basic ideas of quantum field theory (QFT) in a completely rigorous and mathematical way. Topics of the course include generalities on classical and quantum mechanics and field theory, 0-dimensional QFT, 1-dimensional QFT, *d*\\-dimensional QFT, supergeometry and field theories with fermions, and an introduction to 2-dimensional conformal field theory.",
+      "summary": "The main goal of this course is to present the basic ideas of quantum field theory (QFT) in a completely rigorous and mathematical way.",
+      "instructors": [
+        "Prof. Pavel Etingof",
+        "Prof. Pavel Etingof"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2023",
+      "product_page_url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Computational Geometry",
+      "course_url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/",
+      "course_number": "2.158J",
+      "description": "Topics in surface modeling: b-splines, non-uniform rational b-splines, physically based deformable surfaces, sweeps and generalized cylinders, offsets, blending and filleting surfaces. Non-linear solvers and intersection problems. Solid modeling: constructive solid geometry, boundary representation, non-manifold and mixed-dimension boundary representation models, octrees. Robustness of geometric computations. Interval methods. Finite and boundary element discretization methods for continuum mechanics problems. Scientific visualization. Variational geometry. Tolerances. Inspection methods. Feature representation and recognition. Shape interrogation for design, analysis, and manufacturing. Involves analytical and programming assignments.\n\nThis course was originally offered in Course 13 (Department of Ocean Engineering) as 13.472J. In 2005, ocean engineering subjects became part of Course 2 (Department of Mechanical Engineering), and this course was renumbered 2.158J.",
+      "summary": "Topics in surface modeling: b-splines, non-uniform rational b-splines, physically based deformable surfaces, sweeps and generalized cylinders, offsets, blending and filleting surfaces.",
+      "instructors": [
+        "Prof. Nicholas Patrikalakis",
+        "Prof. Takashi Maekawa",
+        "Prof. Nicholas Patrikalakis",
+        "Prof. Takashi Maekawa"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Introduction to Lie Groups",
+      "course_url": "https://ocw.mit.edu/courses/18-755-introduction-to-lie-groups-fall-2004/",
+      "course_number": "18.755",
+      "description": "This course is devoted to the theory of Lie Groups with emphasis on its connections with Differential Geometry. The text for this class is {{% resource_link \"a2543f4c-48f4-43bc-b9d7-9540ac6af101\" \"_Differential Geometry, Lie Groups and Symmetric Spaces_\" %}} by Sigurdur Helgason (American Mathematical Society, 2001).\n\nMuch of the course material is based on Chapter I (first half) and Chapter II of the text. The text however develops basic Riemannian Geometry, Complex Manifolds, as well as a detailed theory of Semisimple Lie Groups and Symmetric Spaces.",
+      "summary": "This course is devoted to the theory of Lie Groups with emphasis on its connections with Differential Geometry.",
+      "instructors": [
+        "Prof. Sigurdur Helgason",
+        "Prof. Sigurdur Helgason"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/18-755-introduction-to-lie-groups-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Topics in Geometry: Mirror Symmetry",
+      "course_url": "https://ocw.mit.edu/courses/18-969-topics-in-geometry-mirror-symmetry-spring-2009/",
+      "course_number": "18.969",
+      "description": "This course will focus on various aspects of mirror symmetry. It is aimed at students who already have some basic knowledge in symplectic and complex geometry (18.966, or equivalent). The geometric concepts needed to formulate various mathematical versions of mirror symmetry will be introduced along the way, in variable levels of detail and rigor.",
+      "summary": "This course will focus on various aspects of mirror symmetry.",
+      "instructors": [
+        "Prof. Denis Auroux",
+        "Prof. Denis Auroux"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/18-969-topics-in-geometry-mirror-symmetry-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Integer Programming and Combinatorial Optimization",
+      "course_url": "https://ocw.mit.edu/courses/15-083j-integer-programming-and-combinatorial-optimization-fall-2009/",
+      "course_number": "15.083J",
+      "description": "The course is a comprehensive introduction to the theory, algorithms and applications of integer optimization and is organized in four parts: formulations and relaxations, algebra and geometry of integer optimization, algorithms for integer optimization, and extensions of integer optimization.",
+      "summary": "The course is a comprehensive introduction to the theory, algorithms and applications of integer optimization and is organized in four parts: formulat...",
+      "instructors": [
+        "Prof. Dimitris Bertsimas",
+        "Prof. Andreas Schulz",
+        "Prof. Dimitris Bertsimas",
+        "Prof. Andreas Schulz"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/15-083j-integer-programming-and-combinatorial-optimization-fall-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Geometry of Manifolds",
+      "course_url": "https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/",
+      "course_number": "18.966",
+      "description": "This is a second-semester graduate course on the geometry of manifolds. The main emphasis is on the geometry of symplectic manifolds, but the material also includes long digressions into complex geometry and the geometry of 4-manifolds, with special emphasis on topological considerations.",
+      "summary": "This is a second-semester graduate course on the geometry of manifolds.",
+      "instructors": [
+        "Prof. Denis Auroux",
+        "Prof. Denis Auroux"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Algebraic Geometry",
+      "course_url": "https://ocw.mit.edu/courses/18-726-algebraic-geometry-spring-2009/",
+      "course_number": "18.726",
+      "description": "This course provides an introduction to the language of schemes, properties of morphisms, and sheaf cohomology. Together with 18.725 Algebraic Geometry, students gain an understanding of the basic notions and techniques of modern algebraic geometry.",
+      "summary": "This course provides an introduction to the language of schemes, properties of morphisms, and sheaf cohomology.",
+      "instructors": [
+        "Prof. Kiran Kedlaya",
+        "Prof. Kiran Kedlaya"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/18-726-algebraic-geometry-spring-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Differential Geometry",
+      "course_url": "https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/",
+      "course_number": "18.950",
+      "description": "This course is an introduction to differential geometry. The course itself is mathematically rigorous, but still emphasizes concrete aspects of geometry, centered on the notion of curvature.",
+      "summary": "This course is an introduction to differential geometry.",
+      "instructors": [
+        "Prof. Paul Seidel",
+        "Prof. Paul Seidel"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Seminar in Geometry",
+      "course_url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/",
+      "course_number": "18.994",
+      "description": "In this course, students take turns in giving lectures. For the most part, the lectures are based on Robert Osserman's classic book _A Survey of Minimal Surfaces_, Dover Phoenix Editions. New York: Dover Publications, May 1, 2002. ISBN: 0486495140.",
+      "summary": "In this course, students take turns in giving lectures.",
+      "instructors": [
+        "Dr. Emma Carberry",
+        "Dr. Emma Carberry"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Topics in Algebraic Geometry: Intersection Theory on Moduli Spaces",
+      "course_url": "https://ocw.mit.edu/courses/18-727-topics-in-algebraic-geometry-intersection-theory-on-moduli-spaces-spring-2006/",
+      "course_number": "18.727",
+      "description": "The topics for this course vary each semester. This semester, the course aims to introduce techniques for studying intersection theory on moduli spaces. In particular, it covers the geometry of homogeneous varieties, the Deligne-Mumford moduli spaces of stable curves and the Kontsevich moduli spaces of stable maps using intersection theory.",
+      "summary": "The topics for this course vary each semester.",
+      "instructors": [
+        "Dr. Izzet Coskun",
+        "Dr. Izzet Coskun"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/18-727-topics-in-algebraic-geometry-intersection-theory-on-moduli-spaces-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Topics in Algebraic Geometry: Algebraic Surfaces",
+      "course_url": "https://ocw.mit.edu/courses/18-727-topics-in-algebraic-geometry-algebraic-surfaces-spring-2008/",
+      "course_number": "18.727",
+      "description": "The main aims of this seminar will be to go over the classification of surfaces (Enriques-Castelnuovo for characteristic zero, Bombieri-Mumford for characteristic p), while working out plenty of examples, and treating their geometry and arithmetic as far as possible.",
+      "summary": "The main aims of this seminar will be to go over the classification of surfaces (Enriques-Castelnuovo for characteristic zero, Bombieri-Mumford for ch...",
+      "instructors": [
+        "Prof. Abhinav Kumar",
+        "Prof. Abhinav Kumar"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2008",
+      "product_page_url": "https://ocw.mit.edu/courses/18-727-topics-in-algebraic-geometry-algebraic-surfaces-spring-2008/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Geometry and Topology in the Plane",
+      "course_url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/",
+      "course_number": "18.900",
+      "description": "This course introduces students to selected aspects of geometry and topology, using concepts that can be visualized easily. We mix geometric topics (such as hyperbolic geometry or billiards) and more topological ones (such as loops in the plane). The course is suitable for students with no prior exposure to differential geometry or topology. Think of it as a moderate hike, overlooking various parts of the geometry and topology landscape. Bits are flat, bits are uphill, there are occasional rocky parts (may be different for everyone), but none that are designed to be cliff faces. The class moves from one topic to the next quickly, so it’s important to learn continuously.",
+      "summary": "This course introduces students to selected aspects of geometry and topology, using concepts that can be visualized easily.",
+      "instructors": [
+        "Prof. Paul Seidel",
+        "Prof. Paul Seidel"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2023",
+      "product_page_url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Algebraic Geometry",
+      "course_url": "https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2003/",
+      "course_number": "18.725",
+      "description": "This course covers the fundamental notions and results about algebraic varieties over an algebraically closed field. It also analyzes the relations between complex algebraic varieties and complex analytic varieties.",
+      "summary": "This course covers the fundamental notions and results about algebraic varieties over an algebraically closed field.",
+      "instructors": [
+        "Prof. Martin Olsson",
+        "Prof. Martin Olsson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2003",
+      "product_page_url": "https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2003/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Introduction to Arithmetic Geometry",
+      "course_url": "https://ocw.mit.edu/courses/18-782-introduction-to-arithmetic-geometry-fall-2013/",
+      "course_number": "18.782",
+      "description": "This course is an introduction to arithmetic geometry, a subject that lies at the intersection of algebraic geometry and number theory. Its primary motivation is the study of classical {{% resource_link \"a7fed7bc-06e4-46e1-b8de-cfa5f163fedd\" \"Diophantine problems\" %}} from the modern perspective of algebraic geometry.",
+      "summary": "This course is an introduction to arithmetic geometry, a subject that lies at the intersection of algebraic geometry and number theory.",
+      "instructors": [
+        "Andrew V. Sutherland",
+        "Andrew V. Sutherland"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2013",
+      "product_page_url": "https://ocw.mit.edu/courses/18-782-introduction-to-arithmetic-geometry-fall-2013/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    },
+    {
+      "course_title": "Double Affine Hecke Algebras in Representation Theory, Combinatorics, Geometry, and Mathematical Physics",
+      "course_url": "https://ocw.mit.edu/courses/18-735-double-affine-hecke-algebras-in-representation-theory-combinatorics-geometry-and-mathematical-physics-fall-2009/",
+      "course_number": "18.735",
+      "description": "Double affine Hecke algebras (DAHA), also called Cherednik algebras, and their representations appear in many contexts: integrable systems (Calogero-Moser and Ruijsenaars models), algebraic geometry (Hilbert schemes), orthogonal polynomials, Lie theory, quantum groups, etc. In this course we will review the basic theory of DAHA and their representations, emphasizing their connections with other subjects and open problems.",
+      "summary": "Double affine Hecke algebras (DAHA), also called Cherednik algebras, and their representations appear in many contexts: integrable systems (Calogero-M...",
+      "instructors": [
+        "Prof. Pavel Etingof",
+        "Prof. Pavel Etingof"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2009",
+      "product_page_url": "https://ocw.mit.edu/courses/18-735-double-affine-hecke-algebras-in-representation-theory-combinatorics-geometry-and-mathematical-physics-fall-2009/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=geometry"
+      }
+    }
+  ]
+}

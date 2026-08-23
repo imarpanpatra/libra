@@ -1,0 +1,409 @@
+{
+  "runId": "run_20260823101648_mit-ocw",
+  "sourceId": "mit-ocw",
+  "collectorId": "c_mt3dz8zmbpycb37k9",
+  "topic": "calculus",
+  "sourceUrl": "https://ocw.mit.edu/search/?q=calculus",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T10:16:48.676Z",
+  "rowCount": 20,
+  "report": {
+    "source": "mit-ocw",
+    "verdict": "pass",
+    "findings": [],
+    "stats": {
+      "totalRows": 20,
+      "fillRates": {
+        "title": 1,
+        "url": 1,
+        "licence": 1,
+        "summary": 1,
+        "authors": 1,
+        "year": 1
+      },
+      "uniformity": {
+        "title": 0.15,
+        "url": 0.05,
+        "licence": 1,
+        "summary": 0.1,
+        "authors": 0.1,
+        "year": 0.3
+      }
+    }
+  },
+  "healPrompt": null,
+  "rows": [
+    {
+      "course_title": "Calculus for Beginners and Artists",
+      "course_url": "https://ocw.mit.edu/courses/res-18-003-calculus-for-beginners-and-artists-spring-2005/",
+      "course_number": "RES.18-003",
+      "description": "This online textbook provides an overview of Calculus in clear, easy to understand language designed for the non-mathematician.\n\n{{% resource_link \"8eaad766-95c3-41e5-9258-a522e5ed2696\" \"Online Publication\" %}}",
+      "summary": "This online textbook provides an overview of Calculus in clear, easy to understand language designed for the non-mathematician.",
+      "instructors": [
+        "Daniel Kleitman",
+        "Daniel Kleitman"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/res-18-003-calculus-for-beginners-and-artists-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Single Variable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "course_number": "18.01SC",
+      "description": "This calculus course covers differentiation and integration of functions of one variable, and concludes with a brief discussion of infinite series. Calculus is fundamental to many scientific disciplines including physics, engineering, and economics.\n\nCourse Format\n\nThis course has been designed for independent study. It includes all of the materials you will need to understand the concepts covered in this subject. The materials in this course include:\n\n- **Lecture Videos** with supporting written notes\n- **Recitation Videos** of problem-solving tips\n- **Worked Examples** with detailed solutions to sample problems\n- **Problem sets** with solutions\n- **Exams** with solutions\n- **Interactive Java Applets** (\"Mathlets\") to reinforce key concepts\n\nContent Development\n\nDavid Jerison     \nArthur Mattuck     \nHaynes Miller     \nBenjamin Brubaker     \nJeremy Orloff\n\nHeidi Burgiel     \nChristine Breiner     \nDavid Jordan     \nJoel Lewis\n\nAbout OCW Scholar\n\nOCW Scholar courses are designed specifically for OCW's single largest audience: independent learners. These courses are substantially more complete than typical OCW courses, and include new custom-created content as well as materials repurposed from previously published courses.",
+      "summary": "This calculus course covers differentiation and integration of functions of one variable, and concludes with a brief discussion of infinite series.",
+      "instructors": [
+        "Prof. David Jerison",
+        "Prof. David Jerison"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Highlights of Calculus",
+      "course_url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/",
+      "course_number": "RES.18-005",
+      "description": "Highlights of Calculus is a series of short videos that introduces the basics of calculus—how it works and why it is important. The intended audience is high school students, college students, or anyone who might need help understanding the subject. The series is divided into three sections:\n\nIntroduction\n\n- Why Professor Strang created these videos\n- How to use the materials\n\nHighlights of Calculus\n\n- Five videos reviewing the key topics and ideas of calculus\n- Applications to real-life situations and problems\n- Additional summary slides and practice problems\n\nDerivatives\n\n- Twelve videos focused on differential calculus\n- More applications to real-life situations and problems\n- Additional summary slides and practice problems\n\nAbout the Instructor\n\nProfessor Gilbert Strang is a renowned mathematics professor who has taught at MIT since 1962. {{% resource_link \"3d84bdff-6952-4314-bf16-0d071c2759b3\" \"Read more about Prof. Strang\" %}}.\n\nAcknowledgements\n\nSpecial thanks to Professor J.C. Nave for his help and advice on the development and recording of this program.\n\nThe video editing was funded by the Lord Foundation of Massachusetts.",
+      "summary": "Highlights of Calculus is a series of short videos that introduces the basics of calculus—how it works and why it is important.",
+      "instructors": [
+        "Prof. Gilbert Strang",
+        "Prof. Gilbert Strang"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Calculus Revisited: Multivariable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/res-18-007-calculus-revisited-multivariable-calculus-fall-2011/",
+      "course_number": "RES.18-007",
+      "description": "Calculus Revisited is a series of videos and related resources that covers the materials normally found in freshman- and sophomore-level introductory mathematics courses. _Multivariable Calculus_ is the second course in the series, consisting of 26 videos, 4 Study Guides, and a set of Supplementary Notes. The series was first released in 1971 as a way for people to review the essentials of calculus. It is equally valuable for students who are learning calculus for the first time.\n\n**About the Instructor**\n\nHerb Gross has taught math as senior lecturer at MIT and was the founding math department chair at Bunker Hill Community College. He is the developer of the {{% resource_link \"93e1d797-1cc4-4a98-bf28-77b52ec250f3\" \"Mathematics As A Second Language\" %}} website, providing arithmetic and algebra materials to elementary and middle school teachers.\n\n**Acknowledgements**\n\nFunding for this resource was provided by the {{% resource_link \"0baa3cb0-2dbd-4550-9ce3-64edb8a3d204\" \"Gabriella and Paul Rosenbaum Foundation\" %}}.\n\n### Other Resources by Herb Gross\n\n[Calculus Revisited: Single Variable Calculus](/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/)\n\n[Calculus Revisited: Complex Variables, Differential Equations, and Linear Algebra](/courses/res-18-008-calculus-revisited-complex-variables-differential-equations-and-linear-algebra-fall-2011/)",
+      "summary": "Calculus Revisited is a series of videos and related resources that covers the materials normally found in freshman- and sophomore-level introductory mathematics courses.",
+      "instructors": [
+        "Prof. Herbert Gross",
+        "Prof. Herbert Gross"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2011",
+      "product_page_url": "https://ocw.mit.edu/courses/res-18-007-calculus-revisited-multivariable-calculus-fall-2011/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Calculus Open Textbook",
+      "course_url": "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/",
+      "course_number": "RES.18-001",
+      "description": "First published in 1991 by {{% resource_link \"8e2bab0b-17ad-414d-8bdd-05a25f1c27a9\" \"Wellesley-Cambridge Press\" %}}, this updated 3rd edition of the book is a useful resource for educators and self-learners alike. It is well organized, covers single variable and multivariable calculus in depth, and is rich with applications. There is also an online {{% resource_link \"431a3397-6884-4494-91e6-9be4bbda31b3\" \"Instructor's Manual\" %}} and a student {{% resource_link \"941579e3-5f78-47fa-bc27-73cacae1ee53\" \"Study Guide\" %}}.",
+      "summary": "First published in 1991 by {{% resource_link \"8e2bab0b-17ad-414d-8bdd-05a25f1c27a9\" \"Wellesley-Cambridge Press\" %}}, this updated 3rd edition of the b...",
+      "instructors": [
+        "Prof. Gilbert Strang",
+        "Prof. Gilbert Strang"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2023",
+      "product_page_url": "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Calculus with Theory",
+      "course_url": "https://ocw.mit.edu/courses/18-014-calculus-with-theory-fall-2010/",
+      "course_number": "18.014",
+      "description": "18.014, Calculus with Theory, covers the same material as 18.01 (Single Variable Calculus), but at a deeper and more rigorous level. It emphasizes careful reasoning and understanding of proofs. The course assumes knowledge of elementary calculus.",
+      "summary": "18.014, Calculus with Theory, covers the same material as 18.01 (Single Variable Calculus), but at a deeper and more rigorous level.",
+      "instructors": [
+        "Christine Breiner",
+        "Christine Breiner"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/18-014-calculus-with-theory-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Multivariable Calculus with Theory",
+      "course_url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/",
+      "course_number": "18.024",
+      "description": "This course is a continuation of [*18.014 Calculus with Theory*](/courses/18-014-calculus-with-theory-fall-2010/)*.* It covers the same material as [*18.02 Multivariable Calculus*](/courses/18-02sc-multivariable-calculus-fall-2010/), but at a deeper level, emphasizing careful reasoning and understanding of proofs. There is considerable emphasis on linear algebra and vector integral calculus.",
+      "summary": "This course is a continuation of [*18.014 Calculus with Theory*](/courses/18-014-calculus-with-theory-fall-2010/)*.* It covers the same material as [*...",
+      "instructors": [
+        "Christine Breiner",
+        "Christine Breiner"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2011",
+      "product_page_url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Single Variable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+      "course_number": "18.01",
+      "description": "This introductory calculus course covers differentiation and integration of functions of one variable, with applications.",
+      "summary": "This introductory calculus course covers differentiation and integration of functions of one variable, with applications..",
+      "instructors": [
+        "Prof. David Jerison",
+        "Prof. David Jerison"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Calculus I: Single Variable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/",
+      "course_number": "18.01",
+      "description": "Master the calculus of derivatives, integrals, coordinate systems, and infinite series.\n\nIn this three-part series you will learn the mathematical notation, physical meaning, and geometric interpretation of a variety of calculus concepts. Along with the fundamental computational skills required to solve these problems, you will also gain insight into real-world applications of these mathematical ideas.\n\n- {{% resource_link \"9201f1e9-a249-49d1-abf0-5f1c23af6038\" \"Part 1: Differentiation\" %}}\n- {{% resource_link \"b8fbb007-fed4-4c6c-adde-d1dc5d0ca6c2\" \"Part 2: Integration\" %}}\n- {{% resource_link \"e19bc5ac-1801-441f-9c39-71b8cd23b80b\" \"Part 3: Coordinate Systems & Infinite Series\" %}}\n\nThis series of courses is part of the {{% resource_link \"0a5e1358-db40-41d0-b509-68a12a61b63c\" \"Open Learning Library\" %}}, which is free to use. You have the option to sign up and enroll in the courses if you want to track your progress, or you can view and use all the materials without enrolling.",
+      "summary": "Master the calculus of derivatives, integrals, coordinate systems, and infinite series.",
+      "instructors": [
+        "Prof. David Jerison",
+        "Prof. Gigliola Staffilani",
+        "Dr. Jennifer French Kamrin",
+        "Prof. Stephen Wang",
+        "Prof. David Jerison",
+        "Prof. Gigliola Staffilani",
+        "Dr. Jennifer French Kamrin",
+        "Prof. Stephen Wang"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2020",
+      "product_page_url": "https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Advanced Calculus for Engineers",
+      "course_url": "https://ocw.mit.edu/courses/18-075-advanced-calculus-for-engineers-fall-2004/",
+      "course_number": "18.075",
+      "description": "This course analyzes the functions of a complex variable and the calculus of residues. It also covers subjects such as ordinary differential equations, partial differential equations, Bessel and Legendre functions, and the Sturm-Liouville theory.",
+      "summary": "This course analyzes the functions of a complex variable and the calculus of residues.",
+      "instructors": [
+        "Dr. Dionisios Margetis",
+        "Prof. John W. M. Bush",
+        "Dr. Dionisios Margetis",
+        "Prof. John W. M. Bush"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Fall 2004",
+      "product_page_url": "https://ocw.mit.edu/courses/18-075-advanced-calculus-for-engineers-fall-2004/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Special Topics in Mathematics with Applications: Linear Algebra and the Calculus of Variations",
+      "course_url": "https://ocw.mit.edu/courses/2-035-special-topics-in-mathematics-with-applications-linear-algebra-and-the-calculus-of-variations-spring-2007/",
+      "course_number": "2.035",
+      "description": "This course forms an introduction to a selection of mathematical topics that are not covered in traditional mechanical engineering curricula, such as differential geometry, integral geometry, discrete computational geometry, graph theory, optimization techniques, calculus of variations and linear algebra. The topics covered in any particular year depend on the interest of the students and instructor. Emphasis is on basic ideas and on applications in mechanical engineering. This year, the subject focuses on selected topics from linear algebra and the calculus of variations. It is aimed mainly (but not exclusively) at students aiming to study mechanics (solid mechanics, fluid mechanics, energy methods etc.), and the course introduces some of the mathematical tools used in these subjects. Applications are related primarily (but not exclusively) to the microstructures of crystalline solids.",
+      "summary": "This course forms an introduction to a selection of mathematical topics that are not covered in traditional mechanical engineering curricula, such as...",
+      "instructors": [
+        "Prof. Rohan Abeyaratne",
+        "Prof. Rohan Abeyaratne"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Graduate",
+      "term": "Spring 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/2-035-special-topics-in-mathematics-with-applications-linear-algebra-and-the-calculus-of-variations-spring-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Multivariable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+      "course_number": "18.02SC",
+      "description": "This course covers differential, integral and vector calculus for functions of more than one variable. These mathematical tools and methods are used extensively in the physical sciences, engineering, economics and computer graphics.\n\nThe materials have been organized to support independent study. The website includes all of the materials you will need to understand the concepts covered in this subject. The materials in this course include:\n\n- **Lecture Videos** recorded on the MIT campus\n- **Recitation Videos** with problem-solving tips\n- **Examples** of solutions to sample problems\n- **Problems** for you to solve, with solutions\n- **Exams** with solutions\n- **Interactive Java Applets** (\"Mathlets\") to reinforce key concepts\n\nContent Development\n\nDenis Auroux   \nArthur Mattuck   \nJeremy Orloff   \nJohn Lewis\n\nHeidi Burgiel   \nChristine Breiner   \nDavid Jordan   \nJoel Lewis",
+      "summary": "This course covers differential, integral and vector calculus for functions of more than one variable.",
+      "instructors": [
+        "Prof. Denis Auroux",
+        "Prof. Denis Auroux"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Matrix Calculus for Machine Learning and Beyond",
+      "course_url": "https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/",
+      "course_number": "18.S096",
+      "description": "We all know that calculus courses such as {{% resource_link \"54fb3d8f-10d8-493c-94d7-17d7859a8c87\" \"*18.01 Single Variable Calculus*\" %}} and {{% resource_link \"6fcb92d1-f2a8-467a-b462-14945ef4fca6\" \"*18.02 Multivariable Calculus*\" %}} cover univariate and vector calculus, respectively. Modern applications such as machine learning and large-scale optimization require the next big step, \"matrix calculus\" and calculus on arbitrary vector spaces.\n\nThis class covers a coherent approach to matrix calculus showing techniques that allow you to think of a matrix holistically (not just as an array of scalars), generalize and compute derivatives of important matrix factorizations and many other complicated-looking operations, and understand how differentiation formulas must be reimagined in large-scale computing.",
+      "summary": "We all know that calculus courses such as {{% resource_link \"54fb3d8f-10d8-493c-94d7-17d7859a8c87\" \"*18.01 Single Variable Calculus*\" %}} and {{% reso...",
+      "instructors": [
+        "Prof. Alan Edelman",
+        "Prof. Steven G. Johnson",
+        "Prof. Alan Edelman",
+        "Prof. Steven G. Johnson"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "January IAP 2023",
+      "product_page_url": "https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Multivariable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-spring-2006/",
+      "course_number": "18.02",
+      "description": "This course covers vector and multi-variable calculus. It is the second semester in the freshman calculus sequence. Topics include Vectors and Matrices, Partial Derivatives, Double and Triple Integrals, and Vector Calculus in 2 and 3-space.",
+      "summary": "This course covers vector and multi-variable calculus.",
+      "instructors": [
+        "Prof. David Jerison",
+        "Prof. Arthur Mattuck",
+        "Prof. David Jerison",
+        "Prof. Arthur Mattuck"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2006",
+      "product_page_url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-spring-2006/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Multivariable Calculus Recitation Notes",
+      "course_url": "https://ocw.mit.edu/courses/res-18-016-multivariable-calculus-recitation-notes-fall-2024/",
+      "course_number": "RES.18-016",
+      "description": "These lecture notes and exercises (with solutions) cover MIT's multivariable calculus sequence as taught in Fall 2024.\n\nThe course {{% resource_link \"b1b23869-9420-48ad-8d89-d860466bb8a5\" \"*18.02 Multivariable Calculus*\" %}} is a General Institute Requirement ({{% resource_link \"cb237e13-d1b4-497e-b539-edec0c3d3365\" \"GIR\" %}}); every MIT student must pass this class in order to graduate. The first third of the course is dedicated to briefly covering some basic linear algebra. The rest of the course covers the traditional multivariable calculus topics including vectors and matrices, partial derivatives, double and triple integrals, and vector calculus in 2D and 3D space.\n\nThese notes were created by Evan Chen, a recitation instructor in the Fall 2024 instance of *18.02 Multivariable Calculus*. They have not been checked for accuracy by the instructor of that class or by other MIT faculty members. The notes will be updated as needed. {{% resource_link \"abb38942-4342-4e12-a47a-51caf739d8a0\" \"Comments, suggestions, and corrections are welcomed\" %}}.",
+      "summary": "These lecture notes and exercises (with solutions) cover MIT's multivariable calculus sequence as taught in Fall 2024.",
+      "instructors": [
+        "Dr. Evan Chen",
+        "Dr. Evan Chen"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2024",
+      "product_page_url": "https://ocw.mit.edu/courses/res-18-016-multivariable-calculus-recitation-notes-fall-2024/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Calculus of Several Variables",
+      "course_url": "https://ocw.mit.edu/courses/18-022-calculus-of-several-variables-fall-2010/",
+      "course_number": "18.022",
+      "description": "This is a variation on {{% resource_link \"b84a999c-a59b-48cb-9d03-5706ee360d81\" \"*18.02 Multivariable Calculus*\" %}}. It covers the same topics as in 18.02, but with more focus on mathematical concepts.\n\nAcknowledgement\n\nProf. McKernan would like to acknowledge the contributions of Lars Hesselholt to the development of this course.",
+      "summary": "This is a variation on {{% resource_link \"b84a999c-a59b-48cb-9d03-5706ee360d81\" \"*18.02 Multivariable Calculus*\" %}}.",
+      "instructors": [
+        "Prof. James McKernan",
+        "Prof. James McKernan"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/18-022-calculus-of-several-variables-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Calculus Revisited: Single Variable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/",
+      "course_number": "RES.18-006",
+      "description": "Calculus Revisited is a series of videos and related resources that covers the materials normally found in a freshman-level introductory calculus course. The series was first released in 1970 as a way for people to review the essentials of calculus. It is equally valuable for students who are learning calculus for the first time.\n\nAbout the Instructor\n\nHerb Gross has taught math as senior lecturer at MIT and was the founding math department chair at Bunker Hill Community College. He is the developer of the {{% resource_link \"6a68f96b-d21e-4eab-b0ae-318a15e57741\" \"Mathematics As A Second Language\" %}} website, providing arithmetic and algebra materials to elementary and middle school teachers.\n\nAcknowledgements\n\nFunding for this resource was provided by the {{% resource_link \"28f01667-d1e6-4ff2-89c3-6f3aa411bb1b\" \"Gabriella and Paul Rosenbaum Foundation\" %}}.\n\n### Other Resources by Herb Gross\n\n[Calculus Revisited: Multivariable Calculus](/courses/res-18-007-calculus-revisited-multivariable-calculus-fall-2011/)\n\n[Calculus Revisited: Complex Variables, Differential Equations, and Linear Algebra](/courses/res-18-008-calculus-revisited-complex-variables-differential-equations-and-linear-algebra-fall-2011/)",
+      "summary": "Calculus Revisited is a series of videos and related resources that covers the materials normally found in a freshman-level introductory calculus course.",
+      "instructors": [
+        "Prof. Herbert Gross",
+        "Prof. Herbert Gross"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2010",
+      "product_page_url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Multivariable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/",
+      "course_number": "18.02",
+      "description": "This course covers vector and multi-variable calculus. It is the second semester in the freshman calculus sequence. Topics include vectors and matrices, partial derivatives, double and triple integrals, and vector calculus in 2 and 3-space.\n\nMIT OpenCourseWare offers another version of 18.02, from the Spring 2006 term. Both versions cover the same material, although they are taught by different faculty and rely on different textbooks. Multivariable Calculus (18.02) is taught during the Fall and Spring terms at MIT, and is a required subject for all MIT undergraduates.",
+      "summary": "This course covers vector and multi-variable calculus.",
+      "instructors": [
+        "Prof. Denis Auroux",
+        "Prof. Denis Auroux"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2007",
+      "product_page_url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Single Variable Calculus",
+      "course_url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2005/",
+      "course_number": "18.01",
+      "description": "This introductory calculus course covers differentiation and integration of functions of one variable, with applications.",
+      "summary": "This introductory calculus course covers differentiation and integration of functions of one variable, with applications..",
+      "instructors": [
+        "Prof. Jason Starr",
+        "Prof. Jason Starr"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Fall 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    },
+    {
+      "course_title": "Calculus with Applications",
+      "course_url": "https://ocw.mit.edu/courses/18-013a-calculus-with-applications-spring-2005/",
+      "course_number": "18.013A",
+      "description": "This is an undergraduate course on differential calculus in one and several dimensions. It is intended as a one and a half term course in calculus for students who have studied calculus in high school. The format allows it to be entirely self contained, so that it is possible to follow it without any background in calculus.",
+      "summary": "This is an undergraduate course on differential calculus in one and several dimensions.",
+      "instructors": [
+        "Daniel Kleitman",
+        "Daniel Kleitman"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "course_level": "Undergraduate",
+      "term": "Spring 2005",
+      "product_page_url": "https://ocw.mit.edu/courses/18-013a-calculus-with-applications-spring-2005/",
+      "input": {
+        "url": "https://ocw.mit.edu/search/?q=calculus"
+      }
+    }
+  ]
+}

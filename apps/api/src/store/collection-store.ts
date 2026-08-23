@@ -48,6 +48,9 @@ export interface SourceHealth {
   homepage: string;
   collectorId: string | null;
   rungs: string[];
+  /** Rows contributed across every run, not just the most recent one. */
+  totalRows: number;
+  runCount: number;
   /** Null when the source has never been collected. */
   lastRun: {
     runId: string;
@@ -88,6 +91,31 @@ export class CollectionStore {
   }
 
   /**
+   * Topics worth offering a learner, which is not the same as topics collected.
+   *
+   * The test fixture is collected under `books` and `books-constant`, and those
+   * are page states rather than subjects: `books-constant` is the run where
+   * every card shows the site footer notice instead of its own licence. Listed
+   * beside `calculus` and `genetics` they read as debris, and the first thing
+   * anyone asked on seeing them was what they were.
+   *
+   * They are not hidden, only unadvertised. Both remain in {@link topics}, in
+   * the corpus totals, and in full on the reliability console, which is where a
+   * deliberately broken run belongs. A topic is offered here when at least one
+   * source that is not a fixture has been collected for it, so this cannot
+   * drift from the registry the way a hardcoded exclusion list would.
+   */
+  climbableTopics(): string[] {
+    const fixtures = new Set(
+      this.#registry.sources.filter((source) => source.fixture).map((source) => source.id),
+    );
+    const climbable = this.#runs
+      .filter((run) => !fixtures.has(run.sourceId))
+      .map((run) => run.topic);
+    return [...new Set(climbable)].sort();
+  }
+
+  /**
    * Builds the ladder for a topic.
    *
    * Matching is case-insensitive and trimmed, because the topic arrives from a
@@ -103,10 +131,14 @@ export class CollectionStore {
 
   ladder(topic: string, currentYear: number): Ladder & { collected: boolean } {
     const needle = topic.trim().toLowerCase();
-    const matching = this.#resources.filter((resource) =>
-      this.#runs.some(
-        (run) => run.topic.toLowerCase() === needle && run.sourceId === resource.sourceId,
-      ),
+    // Matched on the topic the row was actually collected for, not on whether
+    // its source happens to have *a* run for this topic. The old test admitted
+    // every resource from any source with a matching run, so once arXiv had been
+    // asked about genetics, its calculus rows were candidates for the genetics
+    // ladder too and only the text filter kept them out. Provenance carries the
+    // question each row answered, so the ladder can select on it exactly.
+    const matching = this.#resources.filter(
+      (resource) => resource.provenance.topic.trim().toLowerCase() === needle,
     );
     return {
       ...buildLadder(
@@ -134,12 +166,17 @@ export class CollectionStore {
   /** Per-source health for the reliability console. */
   health(): SourceHealth[] {
     return this.#registry.sources.map((source) => {
-      const latest = this.#runs
-        .filter((run) => run.sourceId === source.id)
-        .sort((a, b) => b.collectedAt.localeCompare(a.collectedAt))[0];
+      const mine = this.#runs.filter((run) => run.sourceId === source.id);
+      const latest = [...mine].sort((a, b) => b.collectedAt.localeCompare(a.collectedAt))[0];
 
       return {
         sourceId: source.id,
+        // Everything this source has contributed, across every run. The console
+        // used to print the last run's count under a column headed "Rows",
+        // which read as the source's total and was not: Project Gutenberg
+        // showed 25 while holding 138 across six topics.
+        totalRows: mine.reduce((sum, run) => sum + run.rowCount, 0),
+        runCount: mine.length,
         name: source.name,
         operator: source.operator,
         homepage: source.homepage,
@@ -222,6 +259,7 @@ function buildResource(
     provenance: {
       collectorId: run.collectorId,
       snapshotId: null,
+      topic: run.topic,
       // The item's own page when the row carries one, otherwise the listing
       // it came from. Read through the canonical alias, since each scraper
       // names this field differently.
