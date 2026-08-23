@@ -38,13 +38,14 @@
  * avoidable, so it is avoided.
  */
 
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ScraperClient } from '../packages/brightdata/src/index.ts';
 import { readArgs } from './lib/args.ts';
 import {
   buildHealPrompt,
   canonicaliseRow,
+  flattenPageRecords,
   runOracle,
   verifyHealPreview,
   type HealVerdict,
@@ -62,7 +63,17 @@ import {
 
 interface Args {
   source: string;
-  topic: string;
+  /** Null when not given, so the failing run can supply it. */
+  topic: string | null;
+  /**
+   * The page to heal against, when it is not the one `search_url` builds.
+   *
+   * The fixture serves the same catalogue at four paths and only one of them is
+   * broken at a time. Without this the loop always healed the root, which is the
+   * intact page — so it repaired whatever the healthy page happened to look
+   * like and never saw the break at all.
+   */
+  url: string | null;
   dryRun: boolean;
   resume: boolean;
 }
@@ -85,17 +96,47 @@ interface HealJournalEntry {
 type Journal = (entry: Omit<HealJournalEntry, 'finishedAt'>) => void;
 
 function parseArgs(argv: readonly string[]): Args {
-  const args = readArgs(argv, ['source', 'topic'], ['dry-run', 'resume']);
+  const args = readArgs(argv, ['source', 'topic', 'url'], ['dry-run', 'resume']);
   const source = args.get('source');
   if (source === null) {
-    throw new Error('Usage: heal --source <source-id> [--topic "..."] [--dry-run] [--resume]');
+    throw new Error(
+      'Usage: heal --source <source-id> [--topic "..."] [--url <page>] [--dry-run] [--resume]',
+    );
   }
   return {
     source,
-    topic: args.get('topic') ?? 'fourier transform',
+    topic: args.get('topic'),
+    url: args.get('url'),
     dryRun: args.has('dry-run'),
     resume: args.has('resume'),
   };
+}
+
+/**
+ * The topic of this source's most recent failing run, or null when none fails.
+ *
+ * Read from the fixtures on disk rather than asked for, because the operator
+ * running a heal knows the source is unhealthy and should not also have to know
+ * which of sixteen topics is the unhealthy one.
+ */
+function failingTopic(sourceId: string): string | null {
+  const dir = join(REPO_ROOT, 'fixtures', sourceId);
+  if (!existsSync(dir)) return null;
+
+  const failing = readdirSync(dir)
+    .filter((file) => file.endsWith('.json'))
+    .map(
+      (file) =>
+        JSON.parse(readFileSync(join(dir, file), 'utf8')) as {
+          topic: string;
+          collectedAt: string;
+          report: { verdict: string } | null;
+        },
+    )
+    .filter((run) => run.report?.verdict === 'fail')
+    .sort((a, b) => b.collectedAt.localeCompare(a.collectedAt));
+
+  return failing[0]?.topic ?? null;
 }
 
 function summarise(label: string, report: OracleReport): void {
@@ -151,9 +192,21 @@ async function decide(input: {
   }
 
   const promote = verdict.decision === 'promote';
-  console.log(
-    `\n  Decision: ${promote ? 'APPROVE and save to production' : 'REJECT and leave production untouched'}`,
-  );
+  // The verdict and the action are printed separately, because they are not the
+  // same thing and the difference is the argument this project makes. A preview
+  // too small to judge is `inconclusive`, not `reject`: the template was never
+  // shown to be wrong, only never shown to be right. Printing REJECT for both
+  // told an operator a fix had failed when the truth was that nothing had been
+  // learned — confident wrongness in the console of the tool built to catch it.
+  // Production is left untouched either way, so only the wording was ever at
+  // stake, which is exactly why it was easy to get wrong and worth fixing.
+  const ACTION = {
+    promote: 'APPROVE and save to production',
+    reject: 'REJECT and leave production untouched',
+    inconclusive: 'DO NOT PROMOTE, and leave production untouched',
+  } as const;
+  console.log(`\n  Verdict: ${verdict.decision.toUpperCase()}`);
+  console.log(`  Action:  ${ACTION[verdict.decision]}`);
   console.log(`  ${verdict.summary}`);
 
   // The approval itself can fail: a heal left at the gate long enough expires,
@@ -221,8 +274,21 @@ async function main(): Promise<void> {
   const collectorId = source.scraper.collector_id;
   if (collectorId === null) throw new Error(`Source "${source.id}" has no collector yet.`);
 
+  // Heal against whatever is actually broken.
+  //
+  // The default was the literal `fourier transform`, which meant healing a
+  // source could collect a topic that is perfectly healthy, report "nothing to
+  // heal", and leave the failing run untouched. Simple English Wikipedia hit
+  // exactly that: its photosynthesis run was missing six titles while fourier
+  // transform passed with no findings, so the loop spent a run to conclude the
+  // wrong thing. A heal is a response to a failure, and the failure has a topic.
+  const topic = args.topic ?? failingTopic(source.id) ?? 'fourier transform';
+  if (args.topic === null && topic !== 'fourier transform') {
+    console.log(`  healing against "${topic}", the most recent failing run`);
+  }
+
   const client = new ScraperClient();
-  const url = searchUrlFor(source, args.topic);
+  const url = args.url ?? searchUrlFor(source, topic);
 
   const journal: Journal = (entry) => {
     const path = join(REPO_ROOT, 'artifacts', `heal-journal-${source.id}.json`);
@@ -236,7 +302,7 @@ async function main(): Promise<void> {
   // ---- resume: judge a heal that is already waiting at the gate ----------
   if (args.resume) {
     const healPath = join(REPO_ROOT, 'artifacts', `heal-${source.id}.json`);
-    const fixturePath = join(REPO_ROOT, 'fixtures', source.id, `${topicSlug(args.topic)}.json`);
+    const fixturePath = join(REPO_ROOT, 'fixtures', source.id, `${topicSlug(topic)}.json`);
     if (!existsSync(healPath) || !existsSync(fixturePath)) {
       throw new Error(
         `--resume needs both a pending heal (${healPath}) and the failing run that caused it ` +
@@ -272,7 +338,16 @@ async function main(): Promise<void> {
 
   // ---- step 1: is production actually broken? ---------------------------
   console.log(`Running ${collectorId} (production) against ${url}`);
-  const productionRows = await client.run({ collectorId, urls: [url], version: 'production' });
+  // Unwrapped before anything counts rows, exactly as `collect` and the heal
+  // replay do. Without it a Discovery collector that answers a listing with one
+  // page record arrives as a single row, and the loop diagnoses `empty_result`
+  // on a page that is perfectly healthy — then writes a prompt telling the AI
+  // its item selector no longer matches, which is false, and pays for a repair
+  // to a break that does not exist. That happened to the Openshelf fixture: a
+  // good page, a fabricated diagnosis, and a regression the gate had to catch.
+  const productionRows = flattenPageRecords(
+    await client.run({ collectorId, urls: [url], version: 'production' }),
+  );
   const before = runOracle(productionRows.map(canonicaliseRow), contract, {
     observedKeys: [...new Set(productionRows.flatMap((row) => Object.keys(row)))],
   });

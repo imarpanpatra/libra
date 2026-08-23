@@ -1,0 +1,99 @@
+[
+  {
+    "books": [
+      {
+        "title": "Alice's Adventures in Wonderland",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "authors": "Lewis Carroll",
+        "year": 1865
+      },
+      {
+        "title": "Beowulf",
+        "url": "https://www.gutenberg.org/ebooks/16328",
+        "authors": "Anonymous, trans. Lesslie Hall",
+        "year": 1892
+      },
+      {
+        "title": "The Adventures of Tom Sawyer",
+        "url": "https://www.gutenberg.org/ebooks/74",
+        "authors": "Mark Twain",
+        "year": 1876
+      },
+      {
+        "title": "College Physics 2e",
+        "url": "https://openstax.org/details/books/college-physics-2e",
+        "authors": "Paul Peter Urone, Roger Hinrichs",
+        "year": 2022
+      },
+      {
+        "title": "Calculus, Volume 1",
+        "url": "https://openstax.org/details/books/calculus-volume-1",
+        "authors": "Gilbert Strang, Edwin Herman",
+        "year": 2016
+      },
+      {
+        "title": "Chemistry 2e",
+        "url": "https://openstax.org/details/books/chemistry-2e",
+        "authors": "Paul Flowers, Klaus Theopold",
+        "year": 2019
+      },
+      {
+        "title": "Linear Algebra",
+        "url": "https://en.wikibooks.org/wiki/Linear_Algebra",
+        "authors": "Wikibooks contributors",
+        "year": 2024
+      },
+      {
+        "title": "Algorithms",
+        "url": "https://en.wikibooks.org/wiki/Algorithms",
+        "authors": "Wikibooks contributors",
+        "year": 2023
+      },
+      {
+        "title": "Digital Signal Processing",
+        "url": "https://en.wikibooks.org/wiki/Digital_Signal_Processing",
+        "authors": "Wikibooks contributors",
+        "year": 2024
+      },
+      {
+        "title": "Attention Is All You Need",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "authors": "Ashish Vaswani and others",
+        "year": 2017
+      },
+      {
+        "title": "Deep Residual Learning for Image Recognition",
+        "url": "https://arxiv.org/abs/1512.03385",
+        "authors": "Kaiming He and others",
+        "year": 2015
+      },
+      {
+        "title": "On the Origin of Species",
+        "url": "https://www.gutenberg.org/ebooks/2009",
+        "authors": "Charles Darwin",
+        "year": 1859
+      },
+      {
+        "title": "Philosophiae Naturalis Principia Mathematica",
+        "url": "https://www.gutenberg.org/ebooks/28233",
+        "authors": "Isaac Newton",
+        "year": 1687
+      },
+      {
+        "title": "A Mathematical Theory of Communication",
+        "url": "https://www.gutenberg.org/ebooks/33283",
+        "authors": "Claude E. Shannon",
+        "year": 1948
+      },
+      {
+        "title": "Euclid's Elements, Book I",
+        "url": "https://www.gutenberg.org/ebooks/37729",
+        "authors": "Euclid, trans. Thomas Heath",
+        "year": 1908
+      }
+    ],
+    "input": {
+      "url": "https://openshelf-l5da.onrender.com/placeholder/"
+    }
+  }
+]

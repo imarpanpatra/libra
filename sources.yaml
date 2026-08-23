@@ -40,6 +40,53 @@ rungs:
     blurb: The primary sources the whole field is built on.
 
 sources:
+  - id: simple-wikipedia
+    name: Simple English Wikipedia
+    homepage: https://simple.wikipedia.org
+    operator: Wikimedia Foundation -- US 501(c)(3) non-profit
+    rungs: [school]
+    search_url: https://simple.wikipedia.org/w/index.php?search={query}
+    primary_rung: school
+    default_format: article
+    # Site-wide CC BY-SA, stated for the project rather than the article, so
+    # every row here reads "check first" and none earns the reuse badge. Same
+    # treatment as Wikibooks, and correct: a licence that covers a whole wiki
+    # has not been shown to cover the page in front of you.
+    licence_item_level: false
+    # PARKED IN DRAFT IN SCRAPER STUDIO, ON PURPOSE. Do not re-enable to collect
+    # another topic without rebuilding the collector first.
+    #
+    # It was specified as one listing page per topic -- MediaWiki shows twenty
+    # results, and the ladder displays three per rung -- and the generated
+    # template paginates instead. photosynthesis returned 194 rows, astronomy
+    # 1,093, and evolution over 3,000 before it was stopped. Costed at $0.02,
+    # billed about $8. Every page after the first was bought and can never be
+    # shown.
+    #
+    # The rows already collected are committed under fixtures/simple-wikipedia
+    # and need no re-run. Fixing this properly is a heal with the instruction to
+    # read only the first page of results and not follow pagination.
+    scraper:
+      type: discovery
+      collector_id: c_mt5stdbaxcakxksnt
+    eligibility:
+      public: true
+      government: false
+      requires_login: false
+      paywalled: false
+      personal_data: false
+      robots_reviewed: true
+      justification: >-
+        Wikimedia Foundation project, an independent US non-profit rather than a
+        government body. Every article is public and editable without an
+        account. Added because the school rung had exactly one real supplier and
+        it is switched off, so every topic but one opened on an empty first
+        step. Simple English Wikipedia exists to explain a subject to a reader
+        with no background in it, which is the school rung's definition rather
+        than an approximation of it. The alternatives were blocked to automated
+        requests (CK-12) or run by public universities and excluded by the rule
+        above.
+
   - id: wikibooks
     name: Wikibooks
     homepage: https://en.wikibooks.org

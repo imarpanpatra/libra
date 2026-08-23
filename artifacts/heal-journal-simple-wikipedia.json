@@ -1,0 +1,91 @@
+{
+  "sourceId": "simple-wikipedia",
+  "collectorId": "c_mt5stdbaxcakxksnt",
+  "startedAt": "2026-08-23T12:55:07.356Z",
+  "before": {
+    "source": "simple-wikipedia",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "warn",
+        "field": "summary",
+        "message": "2 of 196 rows hold a 'summary' shorter than the 10 characters the contract requires.",
+        "evidence": {
+          "samples": [
+            "See text",
+            "See text"
+          ],
+          "affectedRows": 2,
+          "totalRows": 196,
+          "observed": "2 out-of-range values",
+          "expected": "every value at least 10 characters"
+        }
+      },
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "title",
+        "message": "'title' is empty in 6 of 196 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 6,
+          "totalRows": 196,
+          "observed": "97%",
+          "expected": ">= 100%"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 196,
+      "fillRates": {
+        "title": 0.9693877551020408,
+        "url": 1,
+        "summary": 0.9030612244897959
+      },
+      "uniformity": {
+        "title": 0.010526315789473684,
+        "url": 0.00510204081632653,
+        "summary": 0.011299435028248588
+      }
+    }
+  },
+  "healPrompt": "The Simple English Wikipedia scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"title\" is empty in 6/196 rows (97% filled, expected >= 100%). Find where that value now lives on the page and extract it again.",
+  "healStatus": "awaiting_approval",
+  "previewRows": [
+    {
+      "article_title": "Photosynthesis",
+      "article_url": "https://simple.wikipedia.org/wiki/Photosynthesis",
+      "article_snippet": "Photosynthesis is a process in which green plants...rbon dioxide and water , and oxygen is released.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Photosynthesis"
+    }
+  ],
+  "verdict": {
+    "decision": "inconclusive",
+    "verdicts": [
+      {
+        "finding": {
+          "code": "low_fill_rate",
+          "severity": "error",
+          "field": "title",
+          "message": "'title' is empty in 6 of 196 rows.",
+          "evidence": {
+            "samples": [],
+            "affectedRows": 6,
+            "totalRows": 196,
+            "observed": "97%",
+            "expected": ">= 100%"
+          }
+        },
+        "outcome": "inconclusive",
+        "rationale": "This check needs at least 5 rows and the preview has 1."
+      }
+    ],
+    "regressions": [],
+    "rowsInspected": 1,
+    "summary": "The preview was too small to demonstrate that anything was fixed."
+  },
+  "decision": "inconclusive",
+  "reason": "The preview was too small to demonstrate that anything was fixed.",
+  "finishedAt": "2026-08-23T12:59:18.357Z"
+}

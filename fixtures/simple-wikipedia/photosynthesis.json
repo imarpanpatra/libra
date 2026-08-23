@@ -1,0 +1,1783 @@
+{
+  "runId": "run_20260823125158_simple-wikipedia",
+  "sourceId": "simple-wikipedia",
+  "collectorId": "c_mt5stdbaxcakxksnt",
+  "topic": "photosynthesis",
+  "sourceUrl": "https://simple.wikipedia.org/w/index.php?search=photosynthesis",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T12:51:58.538Z",
+  "rowCount": 194,
+  "report": {
+    "source": "simple-wikipedia",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "schema_violation",
+        "severity": "error",
+        "field": "summary",
+        "message": "4 of 194 rows hold a 'summary' shorter than the 20 characters the contract requires.",
+        "evidence": {
+          "samples": [
+            "Noctiluca miliaris",
+            "See text",
+            "Life on Earth:"
+          ],
+          "affectedRows": 4,
+          "totalRows": 194,
+          "observed": "4 out-of-range values",
+          "expected": "every value at least 20 characters"
+        }
+      },
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "title",
+        "message": "'title' is empty in 6 of 194 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 6,
+          "totalRows": 194,
+          "observed": "97%",
+          "expected": ">= 100%"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 194,
+      "fillRates": {
+        "title": 0.9690721649484536,
+        "url": 1,
+        "summary": 0.9020618556701031
+      },
+      "uniformity": {
+        "title": 0.010638297872340425,
+        "url": 0.005154639175257732,
+        "summary": 0.011428571428571429
+      }
+    }
+  },
+  "healPrompt": "The Simple English Wikipedia scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"title\" is empty in 6/194 rows (97% filled, expected >= 100%). Find where that value now lives on the page and extract it again. 2) Field \"summary\" holds values of the wrong shape in 4/194 rows (every value at least 20 characters). Examples: \"Noctiluca miliaris\", \"See text\", \"Life on Earth:\". Select the correct element and coerce the value before output.",
+  "rows": [
+    {
+      "article_title": "Phloem",
+      "article_url": "https://simple.wikipedia.org/wiki/Phloem",
+      "article_snippet": "In vascular plants , phloem is the living tissue made up of small tubes which carry watery sap containing sugar and other organic nutrients to all parts of the plant where the nutrients are used for growth, or stored until needed. The sugar is made by photosynthesis . In trees , the phloem is the innermost layer of the bark , therefore the name, that comes from the Greek word φλοιος ( phloios ) for \"bark\".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Phloem",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Pelagic zone",
+      "article_url": "https://simple.wikipedia.org/wiki/Pelagic_zone",
+      "article_snippet": "The pelagic zone is the open sea or ocean that is not near the coast . The name comes from the Greek πέλαγος ( pélagos ), which might be translated as \"open sea\".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Pelagic_zone",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Phototroph",
+      "article_url": "https://simple.wikipedia.org/wiki/Phototroph",
+      "article_snippet": "Phototrophs ( photo = light, troph = nutrition) or photoautotrophs are organisms which carry out photosynthesis .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Phototroph",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Cyanobacteria",
+      "article_url": "https://simple.wikipedia.org/wiki/Cyanobacteria",
+      "article_snippet": "The taxonomy is under revision [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cyanobacteria",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Adenosine diphosphate",
+      "article_url": "https://simple.wikipedia.org/wiki/Adenosine_diphosphate",
+      "article_snippet": "Adenosine diphosphate (or ADP ) is the chemical that plants make ATP from, during photosynthesis . A chemical compound that can be converted to ATP with the addition of one phosphate group.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Adenosine_diphosphate",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Transpiration",
+      "article_url": "https://simple.wikipedia.org/wiki/Transpiration",
+      "article_snippet": "Transpiration is the evaporation of water from plants , especially leaves . It is a type of translocation and part of the water cycle . The amount of water lost by a plant depends on its size, the light intensity, temperature, humidity , wind speed , and soil water supply. The process of Transpiration helps in regulating temperature in the plant.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Transpiration",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Calvin cycle",
+      "article_url": "https://simple.wikipedia.org/wiki/Calvin_cycle",
+      "article_snippet": "The Calvin cycle (also known as the Benson-Calvin cycle ) is the set of chemical reactions that take place in chloroplasts during photosynthesis .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Calvin_cycle",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Light-dependent reaction",
+      "article_url": "https://simple.wikipedia.org/wiki/Light-dependent_reaction",
+      "article_snippet": "In photosynthesis , a light-dependent reaction uses light energy from the sun to split water which has been taken in by the organism . Water, when split, gives oxygen , hydrogen , and electrons . These electrons move through structures in chloroplasts and, by chemiosmosis , make ATP .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Light-dependent_reaction",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Primary production",
+      "article_url": "https://simple.wikipedia.org/wiki/Primary_production",
+      "article_snippet": "Primary production is the synthesis of organic compounds from carbon dioxide . It occurs by photosynthesis . Light is its source of energy. It also occurs through chemosynthesis , which uses the oxidation or reduction of inorganic chemical compounds as its source of energy.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Primary_production",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Plant",
+      "article_url": "https://simple.wikipedia.org/wiki/Plant",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Plant",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Photosystem II",
+      "article_url": "https://simple.wikipedia.org/wiki/Photosystem_II",
+      "article_snippet": "Photosystem II is a large protein complex. It is the first protein complex in the light-dependent reactions of oxygenic photosynthesis .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Photosystem_II",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Leaf",
+      "article_url": "https://simple.wikipedia.org/wiki/Leaf",
+      "article_snippet": "A leaf is a green above-ground plant organ . Its main functions are photosynthesis and gas exchange. A leaf is flat so it absorbs the most light, and thin, so that the sunlight can get to the chloroplasts in the cells. Most leaves have stomata , which open and close. They regulate carbon dioxide , oxygen , and water vapour exchange with the atmosphere .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Leaf",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Photosynthesis",
+      "article_url": "https://simple.wikipedia.org/wiki/Photosynthesis",
+      "article_snippet": "Photosynthesis is a process in which green plants make their own food from sunlight , using the help of leaves to produce sugar . It is the process by which these organisms convert light energy into chemical energy , which is used to produce food. Photosynthesis is the process by which plant cells containing chlorophyll produce food substances ( glucose and starch ) from carbon dioxide and water , and oxygen is released.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Photosynthesis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Plant community",
+      "article_url": "https://simple.wikipedia.org/wiki/Plant_community",
+      "article_snippet": "A plant community (sometimes \"photosynthesis\" or \"photosynthesis\") is a collection or association of plant species within a designated geographical unit, which forms a relatively uniform patch, distinguishable from neighboring patches of different vegetation types.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Plant_community",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Photorespiration",
+      "article_url": "https://simple.wikipedia.org/wiki/Photorespiration",
+      "article_snippet": "Photorespiration , or \"'photo-respiration'\", is a process in plant metabolism . A sugar has oxygen added to it by the enzyme ( RuBisCO ), instead of carbon dioxide during normal photosynthesis . This process reduces efficiency of photosynthesis.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Photorespiration",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Dole effect",
+      "article_url": "https://simple.wikipedia.org/wiki/Dole_effect",
+      "article_snippet": "The Dole effect is a way of explaining the inequality between the heavy isotope 18 O and the lighter isotope 16 O. There are different isotopes of oxygen on earth. The atmosphere contains mostly 18 O, the oxygen in seawater is mostly 16 O. This is caused by the respiration of plants and animals . It is balanced by photosynthesis . Photosynthesis emits the same oxygen isotope as that of water. Malcolm Dole first described this effect in 1935. [ 1 ] [ 2 ] It is named Dole effect today.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dole_effect",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Eating",
+      "article_url": "https://simple.wikipedia.org/wiki/Eating",
+      "article_snippet": "Eating is taking in food to get energy or nutrients or for enjoyment . People and animals need to eat because they cannot make their own food inside their bodies like plants . All plants ' energy comes from the Sun . Plants take the Sun's energy, and they are eaten as food. The animals then eat each other for their energy.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Eating",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Ecosystem",
+      "article_url": "https://simple.wikipedia.org/wiki/Ecosystem",
+      "article_snippet": "An ecosystem (or ecological system) is a large community of living organisms (plants, animals and microbes ) and non-living components in a particular area. [ 2 ] The living and physical components are linked together through nutrient cycles and energy flows. [ 3 ] Ecosystems are of any size, but usually they are in specific places.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Ecosystem",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Crassulacean acid metabolism",
+      "article_url": "https://simple.wikipedia.org/wiki/Crassulacean_acid_metabolism",
+      "article_snippet": "CAM (also know as Crassulacen Acid Metabolism) is a form of carbon fixation in which not much water is lost and it is a special survival strategy used by plants that live in hot and dry place.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Crassulacean_acid_metabolism",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Chloroplast",
+      "article_url": "https://simple.wikipedia.org/wiki/Chloroplast",
+      "article_snippet": "A chloroplast is a small organelle inside the cells of plants and algae . They absorb light to make sugar in a process called photosynthesis . The sugar can be stored in the form of starch .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chloroplast",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Product (chemistry)",
+      "article_url": "https://simple.wikipedia.org/wiki/Product_(chemistry)",
+      "article_snippet": "In chemistry , the products are the final result of a chemical reaction . [ 1 ] The reaction changes reactants into products. In more complex processes in the chemical industry , \"product\" usually means the main chemical that people want to make, while other products are called byproducts .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Product_(chemistry)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Phyllotaxis",
+      "article_url": "https://simple.wikipedia.org/wiki/Phyllotaxis",
+      "article_snippet": "Phylotaxy or phylotaxis is the mode of arrangement of leaves on the stem of a plant (from Ancient Greek phýllon \"leaf\" and táxis \"arrangement\").",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Phyllotaxis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Chlorella",
+      "article_snippet": "Chlorella is a genus of single-cell green algae . It is in the division Chlorophyta . It is microscopic in size and round in shape.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chlorella",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Plastid",
+      "article_url": "https://simple.wikipedia.org/wiki/Plastid",
+      "article_snippet": "A plastid is a self-reproducing organelle of plants and algae . A plastome is the DNA genome of a plastid. [ 1 ] p341 They are like tiny machines inside cells : each makes or stores important chemicals used by the plant.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Plastid",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Palisade cell",
+      "article_url": "https://simple.wikipedia.org/wiki/Palisade_cell",
+      "article_snippet": "Palisade cells are special cells in the leaves of plants . They are the main place where photosynthesis takes place. They absorb light so photosynthesis can take place.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Palisade_cell",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Cotyledon",
+      "article_url": "https://simple.wikipedia.org/wiki/Cotyledon",
+      "article_snippet": "A cotyledon , or seed leaf , is a leaf that is stored in a seed. When the seed sprouts, the cotyledons are the first leaves that the plant has. Monocot plants have only one cotyledon, and other plants have two. Cotyledons often look very different from the other leaves, so they are not called true leaves.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cotyledon",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Grow light",
+      "article_url": "https://simple.wikipedia.org/wiki/Grow_light",
+      "article_snippet": "A grow light or plant light is an artificial light source, generally an electric light . It is designed to make plant growth faster by creating an electromagnetic spectrum . It is like photosynthesis . Grow lights are used in areas where there is either no naturally occurring light.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Grow_light",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Autotroph",
+      "article_url": "https://simple.wikipedia.org/wiki/Autotroph",
+      "article_snippet": "An autotroph (from Greek autos = self and trophe = nutrition) is an organism that makes organic compounds from simple molecules .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Autotroph",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Endothermic reaction",
+      "article_url": "https://simple.wikipedia.org/wiki/Endothermic_reaction",
+      "article_snippet": "An endothermic reaction is a chemical reaction that takes in energy from the surroundings. The opposite of an endothermic reaction is an exothermic reaction . Reversible reactions are where the products can react to remake the original reactants. The energy is usually transferred as heat energy: the reaction absorbs heat. The temperature decrease can sometimes be detected using a thermometer. Some examples of endothermic reactions are:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Endothermic_reaction",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Nicotinamide adenine dinucleotide phosphate",
+      "article_url": "https://simple.wikipedia.org/wiki/Nicotinamide_adenine_dinucleotide_phosphate",
+      "article_snippet": "NADP ( nicotinamide adenine dinucleotide phosphate ) (formula C 21 H 29 N 7 O 17 P 3 ) is a coenzyme that carries electrical energy used in cellular processes. When a hydrogen atom is added, NADP becomes charged and is renamed NADPH. NADP is used extensively during the Krebs ( citric acid ) cycle and during glycolysis and in the light-dependent reactions of photosynthesis .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Nicotinamide_adenine_dinucleotide_phosphate",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Plant physiology",
+      "article_url": "https://simple.wikipedia.org/wiki/Plant_physiology",
+      "article_snippet": "Plant physiology is the part of botany which studies how plants work. That is the physiology of plants . [ 1 ] Using a variety of methods, botanists study how plants reproduce , grow , get nutrients , photosynthesise , get water, and so on.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Plant_physiology",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Mesoarchaean",
+      "article_url": "https://simple.wikipedia.org/wiki/Mesoarchaean",
+      "article_snippet": "The Mesoarchaean ( Mesoarchean ) is the third geological era in the Archaean eon. It began 3.2 billion years ago, and ended 2.8 billion years ago. [ 1 ] Before the Mesoarchaean era was the Palaeoarchaean era. After the Mesoarchaean era was the Neoarchaean .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mesoarchaean",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Chlorophyll",
+      "article_url": "https://simple.wikipedia.org/wiki/Chlorophyll",
+      "article_snippet": "Chlorophyll is a pigment that gives plants their green colour. Chlorophyll is a chemical in the chloroplasts of plants. It allows plants to absorb and use light. Energy from the light is used in photosynthesis to make glucose . This contains lots of stored energy which the plant needs to release. It does this through respiration . This energy is then used when the plant grows or repairs damage. Chlorophyll also makes the stem and leaf of the plant green.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chlorophyll",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Great Oxygenation Event",
+      "article_url": "https://simple.wikipedia.org/wiki/Great_Oxygenation_Event",
+      "article_snippet": "The Great Oxygenation Event ( GOE ) [ 1 ] was the creation of free oxygen in our atmosphere . It was caused by cyanobacteria doing photosynthesis . It took a very long time, from three billion years ago to about one billion years ago. [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Great_Oxygenation_Event",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Sunlight",
+      "article_url": "https://simple.wikipedia.org/wiki/Sunlight",
+      "article_snippet": "Sunlight is the light and energy that comes from the Sun . When this energy reaches the earth 's surface , it is called insolation . What we experience as sunlight is really solar radiation . It is the radiation and heat from the Sun in the form of electromagnetic waves .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sunlight",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Phytochrome",
+      "article_url": "https://simple.wikipedia.org/wiki/Phytochrome",
+      "article_snippet": "Phytochromes are a type of protein that is sensitive to light . They can be found in plants , bacteria , and fungi . There are two types of red-sensitive phytochromes. Type I is sensitive to far-red light. Type II is sensitive to red light. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Phytochrome",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Diaphoretickes",
+      "article_url": "https://simple.wikipedia.org/wiki/Diaphoretickes",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Diaphoretickes",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Stromatolite",
+      "article_url": "https://simple.wikipedia.org/wiki/Stromatolite",
+      "article_snippet": "Stromatolites [ 1 ] are special rock -like structures. They usually form in shallow water.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Stromatolite",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Neoarchaean",
+      "article_url": "https://simple.wikipedia.org/wiki/Neoarchaean",
+      "article_snippet": "The Neoarchaean ( Neoarchean ) is the last geological era in the Archaean eon. It began 2.8 billion years ago and ended 2.5 billion years ago. [ 1 ] Before the Neoarchaean era was the Mesoarchaean era and before the Palaeoproterozoic .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Neoarchaean",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Respiration",
+      "article_url": "https://simple.wikipedia.org/wiki/Respiration",
+      "article_snippet": "Respiration is how nutrients change into useful energy in a cell. During respiration, energy is released in a form that can be used by cells . All living things respire. Both plant and animal cells use respiration to release energy from glucose .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Respiration",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Gas exchange",
+      "article_url": "https://simple.wikipedia.org/wiki/Gas_exchange",
+      "article_snippet": "Exchange of gases or gas exchange is carried out by organisms . Animals breathe out carbon dioxide and breathe in oxygen . Plants use carbon dioxide to carry out photosynthesis , making oxygen. Plants only do this when there is light . Plants breathe day and night.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gas_exchange",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Rhyacian",
+      "article_url": "https://simple.wikipedia.org/wiki/Rhyacian",
+      "article_snippet": "The Rhyacian is the second geological period in the Palaeoproterozoic that began 2.3 billion years ago, and ended at 2.05 billion years ago. Before it was the Siderian It is followed by the Orosirian .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Rhyacian",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Siderian",
+      "article_url": "https://simple.wikipedia.org/wiki/Siderian",
+      "article_snippet": "The Siderian is the first geological period in the Palaeoproterozoic that began 2.5 billion years ago, and ended at 2.3 billion years ago. Before it was the Neoarchaean It is followed by the Rhyacian .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Siderian",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Carbon cycle",
+      "article_url": "https://simple.wikipedia.org/wiki/Carbon_cycle",
+      "article_snippet": "The carbon cycle is the way carbon is stored and replaced on Earth . Some of the main events take hundreds of millions of years, others happen annually.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carbon_cycle",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Light curve",
+      "article_url": "https://simple.wikipedia.org/wiki/Light_curve",
+      "article_snippet": "In astronomy , a light curve is a graph that shows the brightness of light from a celestial object or region, over a certain amount of time.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Light_curve",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Melvin Calvin",
+      "article_url": "https://simple.wikipedia.org/wiki/Melvin_Calvin",
+      "article_snippet": "Melvin Ellis Calvin (April 8, 1911 – January 8, 1997) [ 2 ] was an American chemist . He discovered the Calvin cycle (with Andrew Benson and James Bassham). He was awarded the 1961 Nobel Prize in Chemistry for this work. Calvin spent most of his five-decade career at the University of California, Berkeley .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Melvin_Calvin",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Seaweed",
+      "article_url": "https://simple.wikipedia.org/wiki/Seaweed",
+      "article_snippet": "Seaweed is a term used for several kinds of algae that is endemic to the ocean . Red algae , green algae and brown algae are commonly considered to be seaweed.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Seaweed",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Chalk",
+      "article_url": "https://simple.wikipedia.org/wiki/Chalk",
+      "article_snippet": "Chalk is a type of limestone . It was made by calcareous (CaCO 3 ) skeletons of tiny planktonic algae called coccoliths . They live in the sea in huge numbers. They make chalk (CO 2 ) as a by-product of their photosynthesis . The chalk cliffs of Dover and elsewhere were made when England was below the equator in a tropical sea. It was in the Upper Cretaceous , when the Earth was even warmer than now. There are coccoliths today, but not the same species as formed the white cliffs.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chalk",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Carbon dioxide",
+      "article_url": "https://simple.wikipedia.org/wiki/Carbon_dioxide",
+      "article_snippet": "Carbon dioxide (CO 2 ) is a chemical compound and is acidic. It is a gas at room temperature . It is made of one carbon and two oxygen atoms . People and most animals release carbon dioxide when they breathe out. Also, every time something organic is burnt (or a fire is made), it makes carbon dioxide. Plants use carbon dioxide to make food . This process is called photosynthesis . [ 1 ] The properties of carbon dioxide were studied by the Scottish scientist Joseph Black in the 1750s.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carbon_dioxide",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Bioenergetics",
+      "article_url": "https://simple.wikipedia.org/wiki/Bioenergetics",
+      "article_snippet": "Bioenergetics is the study of energy transfer within living systems. For living organisms to function, they must transfer energy within their systems and between other organisms. These transfers happen following the laws of bioenergetics, which are themselves restatements of laws of thermodynamics .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Bioenergetics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Sam Ruben",
+      "article_url": "https://simple.wikipedia.org/wiki/Sam_Ruben",
+      "article_snippet": "Samuel Ruben (born Charles Rubenstein , November 5, 1913 – September 28, 1943) was an American scientist who discovered more things about photosynthesis . With Martin Kamen , he co-discovered the synthesis of the isotope carbon-14 in 1940.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sam_Ruben",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Photochemistry",
+      "article_url": "https://simple.wikipedia.org/wiki/Photochemistry",
+      "article_snippet": "Photochemistry is the study of chemical reactions with light. There are many natural examples. One is photosynthesis , how plants make oxygen from carbon dioxide and water . Another is making vitamin D in the body.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Photochemistry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Andrew Benson",
+      "article_url": "https://simple.wikipedia.org/wiki/Andrew_Benson",
+      "article_snippet": "Andrew Alm Benson (September 24, 1917 – January 16, 2015) was an American biologist and a professor of biology at the University of California, San Diego until his retirement in 1989. He was known for his work in understanding the carbon cycle in plants. [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Andrew_Benson",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Terrestrial planet",
+      "article_url": "https://simple.wikipedia.org/wiki/Terrestrial_planet",
+      "article_snippet": "A terrestrial planet, or rocky planet, is a planet that is mostly composed of silicate , rocks and metals . Earth is the \"original\" terrestrial planet. When astronomers started understanding the kinds of planet they extended the term to include our nearest rocky neighbours: Mercury , Venus and Mars .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Terrestrial_planet",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Glucose",
+      "article_url": "https://simple.wikipedia.org/wiki/Glucose",
+      "article_snippet": "Glucose ( C 6 H 12 O 6 ) is a simple carbohydrate , or sugar . It is one of several kinds of sugars. It is important because cells in an organism use it as a source of energy . Turning glucose into energy is called cellular respiration , which is done inside the cells of a living organism. Excess glucose is converted to fats and are stored in adipose tissues.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Glucose",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Photodissociation",
+      "article_url": "https://simple.wikipedia.org/wiki/Photodissociation",
+      "article_snippet": "Photodissociation , photolysis , or photodecomposition is a chemical reaction in which a chemical compound is broken down by photons . One or more photons interact with the target molecule .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Photodissociation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Stomata",
+      "article_url": "https://simple.wikipedia.org/wiki/Stomata",
+      "article_snippet": "In botany , a stoma ( plural = stomata ) is a tiny opening or pore . It is found on plant leaves and stems, and any other green parts of the plant. It is used for gas exchange. Stomata are mostly found on the under-surface of plant leaves . [ 1 ] all plants have stomata.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Stomata",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Variegated leaf",
+      "article_url": "https://simple.wikipedia.org/wiki/Variegated_leaf",
+      "article_snippet": "A variegated leaf is a type of leaf.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Variegated_leaf",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Food chain",
+      "article_url": "https://simple.wikipedia.org/wiki/Food_chain",
+      "article_snippet": "A food chain shows the feeding relationship between different organisms in a particular environment and/or habitat .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Food_chain",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Unicellular organism",
+      "article_url": "https://simple.wikipedia.org/wiki/Unicellular_organism",
+      "article_snippet": "Unicellular organisms are organisms that have one cell . They are divided into two quite different types, from different classification kingdoms .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Unicellular_organism",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Hydrothermal vent",
+      "article_url": "https://simple.wikipedia.org/wiki/Hydrothermal_vent",
+      "article_snippet": "A hydrothermal vent is an opening in the seabed of the Earth by which geothermal energy escapes. Sea water enters, becomes very hot, and rises. The hottest ones carry many black chemicals and are called black smoker s. Scientists have found fewer white smokers. Heat escapes from underground in many places. If they are on land, they are usually hot springs , geysers , or fumaroles . Many archaea and bacteria live near hydrothermal vents. They support giant tube worms , clams and shrimp , and many other eukaryotes . The earliest known life forms are thought to have lived near such vents. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Hydrothermal_vent",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Schlumbergera",
+      "article_url": "https://simple.wikipedia.org/wiki/Schlumbergera",
+      "article_snippet": "Schlumbergera is a genus of cacti . The genus includes six species , originally found in south-eastern Brazil . These cacti, along with a number of cultivars are common houseplants . They are also known as Christmas Cactus or Thanksgiving Cactus . This name refers to the time of the year when the cacti flourish, in Europe . In the wild, the cacti grow on trees as epiphytes or rocks, and can form shrubss up to 1.2 metres (3.9 ft) high. The cacti do not have leaves, the green stem segments do photosynthesis . Charles Lemaire first described them in 1858. It is named after Frédéric Schlumberger a cactus collector and plant breeder.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Schlumbergera",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Assimilation (biology)",
+      "article_url": "https://simple.wikipedia.org/wiki/Assimilation_(biology)",
+      "article_snippet": "Assimilation in biology , is the combination of two processes which get nutrients for cells .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Assimilation_(biology)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Absorption (electromagnetic radiation)",
+      "article_url": "https://simple.wikipedia.org/wiki/Absorption_(electromagnetic_radiation)",
+      "article_snippet": "In physics, Wave absorption is the transfer of energy from a wave to a medium. A medium is a solid, liquid, or gas. Wave absorption occurs when a wave such as a sound or light hits a medium or object and travels through the medium. The wave then transfers its energy to the object.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Absorption_(electromagnetic_radiation)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Chemical potential",
+      "article_url": "https://simple.wikipedia.org/wiki/Chemical_potential",
+      "article_snippet": "Chemical Potential Energy is the energy stored up in substances due to their chemical bonds . It is energy that is stored in chemicals . One example of how this plays a part in real life is through plants . The plants make energy with chemical potential energy by the process of photosynthesis . Other organisms eat the plants to get energy and so on. Energy is passed from one organism to another. This is how chemical potential energy works in the environment . Another common example is the energy stored in gasoline . [ 1 ] When the car is turned on, the chemical energy in the gas is converted into mechanical energy to move the car. [ 2 ] The law of conservation of energy says energy cannot be created or destroyed. [ 3 ] It can only be changed from one form into another. [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chemical_potential",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Algae",
+      "article_url": "https://simple.wikipedia.org/wiki/Algae",
+      "article_snippet": "Algae (singular: alga, plural: algae) are plant -like living things. They make food from sunlight by photosynthesis . The study of algae is called phycology or algology .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Algae",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Organomagnesium chemistry",
+      "article_url": "https://simple.wikipedia.org/wiki/Organomagnesium_chemistry",
+      "article_snippet": "Organomagnesium chemistry is the scientific study of chemical compounds that have carbon and magnesium atoms. These chemicals are called organomagnesium compounds .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Organomagnesium_chemistry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Atlantic Plain",
+      "article_url": "https://simple.wikipedia.org/wiki/Atlantic_Plain",
+      "article_snippet": "The Atlantic Plain is one of eight different United States physiographic (Physical part of) regions. The Atlantic Coast of the United States comprises the coastal states of Delaware , Florida , Maine , North Carolina , Maryland , New Jersey , New York , South Carolina , and Virginia . The land next to the Atlantic coast are made up of sandy beaches , marshlands , bays , and barrier islands . This big part is made up of the Continental Shelf and Coastal Plain provinces. It is the flattest of the U.S. physiographic divisions and is over 2,200 miles (3,500 km) in length from Cape Cod to the Mexican border and goes south an additional 1,000 miles (1,600 km) to the Yucatán Peninsula . The central and southern Atlantic Coast is seen by barrier and drowned valley coasts . The coastal Atlantic plain features long barriers interrupted by inlets, large embayments with drowned river valleys, and extensive wetlands and marshes. The Atlantic plain slowly lowers to sea level from the inland highlands in a series of terraces . This continues far into the Atlantic and Gulf of Mexico , forming the continental shelf . The difference at the land-sea interface is so hard to see that the boundary between them is often indistinct(hard to see), especially along stretches of the Louisiana bayous and the Florida Everglades .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Atlantic_Plain",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Epiphyte",
+      "article_url": "https://simple.wikipedia.org/wiki/Epiphyte",
+      "article_snippet": "An epiphyte is a plant which grows on another plant , without being a parasite. The term is also be used for bacteria , fungi , lichens and mosses which grow on plants. However, most epiphytes (89%) are flowering plants ; and about a third of all ferns are epiphytes. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Epiphyte",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Carbon sink",
+      "article_url": "https://simple.wikipedia.org/wiki/Carbon_sink",
+      "article_snippet": "A carbon sink is a natural or artificial reservoir that stores carbon-containing chemical compounds for a long period. Carbon sinks absorb more carbon than they release.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carbon_sink",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Parenchyma",
+      "article_url": "https://simple.wikipedia.org/wiki/Parenchyma",
+      "article_snippet": "Parenchyma forms the bulk of plant ground tissue , where they may be specialised to function in photosynthesis , storage, or transport. Parenchyma is integral to vascular tissue, where it provides a route of exchange for materials within and between the xylem and the phloem .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Parenchyma",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Archaean",
+      "article_url": "https://simple.wikipedia.org/wiki/Archaean",
+      "article_snippet": "The Archaean (or Archean) eon is the geological period after the Hadean and before the Proterozoic . It is one of the four main time periods ( eons ) of Earth history. The Archaean lasted from 4,000 million years ago (mya) to 2,500 mya. It contains the first sedimentary rocks , and the first fossil life forms, which were cyanobacteria , [ 1 ] and acritarchs . [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Archaean",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Biological pigment",
+      "article_url": "https://simple.wikipedia.org/wiki/Biological_pigment",
+      "article_snippet": "Biological pigments are pigments which are chemical colours .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Biological_pigment",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Green sulfur bacteria",
+      "article_url": "https://simple.wikipedia.org/wiki/Green_sulfur_bacteria",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Green_sulfur_bacteria",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Noctiluca_scintillans",
+      "article_snippet": "Noctiluca miliaris",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Noctiluca_scintillans",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Non-vascular plant",
+      "article_url": "https://simple.wikipedia.org/wiki/Non-vascular_plant",
+      "article_snippet": "Simple nonvascular plants Green algae Complex nonvascular plants Bryophyta , mosses Marchantiophyta , liverworts Anthocerotophyta , hornworts",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Non-vascular_plant",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Cryogenian",
+      "article_url": "https://simple.wikipedia.org/wiki/Cryogenian",
+      "article_snippet": "The Cryogenian is a geological period, from ~720 million years ago (mya) to 635 mya. It lies in the middle Proterozoic eon before the Ediacaran period.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cryogenian",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Light-independent reaction",
+      "article_url": "https://simple.wikipedia.org/wiki/Light-independent_reaction",
+      "article_snippet": "In photosynthesis , a light-independent reaction takes place in plant chloroplasts . In this process, sugars are made from carbon dioxide .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Light-independent_reaction",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Euglena",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Euglena",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Sea",
+      "article_url": "https://simple.wikipedia.org/wiki/Sea",
+      "article_snippet": "A sea is a large body of salt water . It may be an ocean , or may be a large saltwater lake which like the Caspian Sea , lacks a natural outlet.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sea",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Reactant",
+      "article_url": "https://simple.wikipedia.org/wiki/Reactant",
+      "article_snippet": "In chemistry , reactant is the term for the ingredients for a chemical reaction . [ 1 ] Reactants are changed into products by the reaction, and are written on the left side of a chemical equation . The words \"reactant\" and \" reagent \" are often used to mean the same things, even though they are formally different.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Reactant",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Chemical reaction",
+      "article_url": "https://simple.wikipedia.org/wiki/Chemical_reaction",
+      "article_snippet": "A chemical reaction happens when one or more chemicals are changed into one or more other chemicals.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chemical_reaction",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Red algae",
+      "article_url": "https://simple.wikipedia.org/wiki/Red_algae",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Red_algae",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Gibbs free energy",
+      "article_url": "https://simple.wikipedia.org/wiki/Gibbs_free_energy",
+      "article_snippet": "Gibbs free energy is the available energy in a chemical reaction. [ 1 ] It was calculated by Josiah Willard Gibbs .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gibbs_free_energy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "List of biochemistry topics",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_biochemistry_topics",
+      "article_snippet": "This is a list of all the articles related to biochemistry . Top of page — Related pages — Other websites",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_biochemistry_topics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Weathering",
+      "article_url": "https://simple.wikipedia.org/wiki/Weathering",
+      "article_snippet": "Weathering is the breaking down of rocks , soil and their minerals through direct contact with the Earth's atmosphere, waters, or living things. It is a natural process.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Weathering",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Electron transport chain",
+      "article_url": "https://simple.wikipedia.org/wiki/Electron_transport_chain",
+      "article_snippet": "An electron transport chain (ETC) is how a cell gets energy from sunlight in photosynthesis . Electron transport chains also occur in reduction/oxidation (\" redox \") reactions, such as the oxidation of sugars in cellular respiration .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Electron_transport_chain",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Continental shelf",
+      "article_url": "https://simple.wikipedia.org/wiki/Continental_shelf",
+      "article_snippet": "A continental shelf is the part of the continent that is under water. The shelf was part of the land during the ice ages in the glacial periods , but under water in the interglacial periods . We are at present in an interglacial period. [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Continental_shelf",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Bioinorganic chemistry",
+      "article_url": "https://simple.wikipedia.org/wiki/Bioinorganic_chemistry",
+      "article_snippet": "Bioinorganic chemistry studies the role of metals in biology . It also studies natural phenomena such as the behaviour of metalloproteins and artificially introduced metals in medicine and toxicology . Many biological processes such as respiration depend on some inorganic molecules. Bioinorganic chemistry also includes the study of inorganic models or mimics that imitate the way metalloproteins work. It is a mix of biochemistry and inorganic chemistry . Bioinorganic chemistry studies the implications for biology of electron-transfer proteins , substrate bindings and activation, atom and group chemistry as well as metal properties.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Bioinorganic_chemistry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Protist",
+      "article_url": "https://simple.wikipedia.org/wiki/Protist",
+      "article_snippet": "Protists are single-celled eukaryotes (which are organisms with a nucleus ). The term Protista was first used by Ernst Haeckel in 1866. [ 1 ] The protists are not a natural group, or clade , since they have no common origin. Like algae or invertebrates , they are often grouped together for convenience.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Protist",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Carotene",
+      "article_url": "https://simple.wikipedia.org/wiki/Carotene",
+      "article_snippet": "Carotenes are a type of pigment made mostly by plants . Carotenes and related chemicals called carotenoids are used to gather energy for photosynthesis and are the reason for the colour of many plants and fruits .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carotene",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Alveolus",
+      "article_url": "https://simple.wikipedia.org/wiki/Alveolus",
+      "article_snippet": "An alveolus (plural: alveoli ) is a word used in anatomy for hollow cavities, which are empty areas within a body .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Alveolus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Golden algae",
+      "article_url": "https://simple.wikipedia.org/wiki/Golden_algae",
+      "article_snippet": "The Chrysophyceae ( golden-brown algae or golden algae ) are a large group of algae found mostly in freshwater . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Golden_algae",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Kelp",
+      "article_url": "https://simple.wikipedia.org/wiki/Kelp",
+      "article_snippet": "Kelp is a type of marine seaweed . It is a brown algae . There are many different kinds of kelp. Kelp grow in large forests , usually near the surface of the water . It grows in nutrient rich saltwater. [ 1 ] Some kelp grow very fast (up to 30 cm a day). Kelp can reach a length of up to 60 metres. The blades are kept afloat by gas-filled bladders.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Kelp",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Lichen",
+      "article_url": "https://simple.wikipedia.org/wiki/Lichen",
+      "article_snippet": "Lichens are a symbiosis of at least two quite different organisms . The partnership always involves a fungus , which lives with one or more partners which can do photosynthesis . The photobiont [ 1 ] partner may be a green alga and/or a cyanobacterium . [ 2 ] p5,6,13",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Lichen",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Carotenoid",
+      "article_url": "https://simple.wikipedia.org/wiki/Carotenoid",
+      "article_snippet": "Carotenoids (or tetraterpenoids ) are organic pigments . They are found in the chloroplasts and chromoplasts of plants , and also some bacteria and fungi .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carotenoid",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Lamellibrachia",
+      "article_url": "https://simple.wikipedia.org/wiki/Lamellibrachia",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Lamellibrachia",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Carbon Based Lifeforms",
+      "article_url": "https://simple.wikipedia.org/wiki/Carbon_Based_Lifeforms",
+      "article_snippet": "Carbon Based Lifeforms is a Swedish electronic music duo. It was formed in Gothenburg in 1996 by Johannes Hedberg and Daniel Vadestrid ( né Ringström).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carbon_Based_Lifeforms",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Microbial mat",
+      "article_url": "https://simple.wikipedia.org/wiki/Microbial_mat",
+      "article_snippet": "A microbial mat is a multi-layered sheet of microorganisms , mainly bacteria and archaea . They were first described by Paracelsus (~1519), [ 2 ] p1 but their full significance was not realised until the last quarter of the 20th century.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Microbial_mat",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Rhizobia",
+      "article_url": "https://simple.wikipedia.org/wiki/Rhizobia",
+      "article_snippet": "Rhizobia are Gram-negative soil bacteria which grow inside the root nodules of legumes (the pea family: Fabaceae ).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Rhizobia",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Anabaena",
+      "article_url": "https://simple.wikipedia.org/wiki/Anabaena",
+      "article_snippet": "Anabena is a genus of plankton species. They fall under a type of bacteria called cyanobacteria . [ 1 ] They have the ability to perform photosynthesis , as well as the ability to convert nitrogen in the air to ammonia, in water. They form mutually beneficial relationships, called symbiotic relationships with some plants. Anabaena can make neurotoxins . It protects the plants from being eaten by wildlife. However, some species of Anabena have been used as a natural fertilizer in rice fields.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Anabaena",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Carl Correns",
+      "article_url": "https://simple.wikipedia.org/wiki/Carl_Correns",
+      "article_snippet": "Carl Erich Correns (10 September 1864 – 14 February 1933) was a German botanist and geneticist . His research into heredity led to his rediscovery of Gregor Mendel 's earlier work.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carl_Correns",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Radiocarbon dating",
+      "article_url": "https://simple.wikipedia.org/wiki/Radiocarbon_dating",
+      "article_snippet": "Radiocarbon dating , also known as the C14 dating method , is a way of telling how old an object is. It is a type of radiometric dating .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Radiocarbon_dating",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "André Jagendorf",
+      "article_url": "https://simple.wikipedia.org/wiki/Andr%C3%A9_Jagendorf",
+      "article_snippet": "André Tridon Jagendorf (October 21, 1926 – March 13, 2017) was an American plant biologist and educator. He was a Liberty Hyde Bailey Professor Emeritus in the Section of Plant Biology [ 1 ] [ 2 ] at Cornell University . He was known for providing direct evidence that chloroplasts synthesize adenosine triphosphate (ATP) using the chemiosmotic mechanism proposed by Peter Mitchell . [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Andr%C3%A9_Jagendorf",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Translocation (botany)",
+      "article_url": "https://simple.wikipedia.org/wiki/Translocation_(botany)",
+      "article_snippet": "Translocation in vascular plants means the movement of organic molecules and some mineral ions . Movement of water from the soil to the leaves occurs in xylem vessels as the result of Transpiration. Transpiration , the evaporation of water from leaves, causes a pull on the water column due to the forces of cohesion between water molecules formed due to hydrogen bonds which causes the water to move upwards. Organic materials, mainly produced in the leaves, are moved around the plant in the living cells of the phloem by a process called translocation.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Translocation_(botany)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Solar energy",
+      "article_url": "https://simple.wikipedia.org/wiki/Solar_energy",
+      "article_snippet": "Solar energy is a type of energy that comes from the sun's heat. People have been using solar energy for thousands of years in different ways, such as heating, cooking, and drying. Nowadays, it is also used to create electricity in areas where other sources of power are not available, such as remote locations and even outer space .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Solar_energy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Cellular respiration",
+      "article_url": "https://simple.wikipedia.org/wiki/Cellular_respiration",
+      "article_snippet": "Cellular respiration is what cells do to break up sugars to get energy they can use. Cellular respiration takes in food and uses it to create ATP , a chemical which the cell uses for energy.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cellular_respiration",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Photocatalysis",
+      "article_url": "https://simple.wikipedia.org/wiki/Photocatalysis",
+      "article_snippet": "Photocatalysis is using light as a catalyst to increase the rate of a photoreaction. Most known photoreactions begin when light creates a free radical in the reaction system. Light can have a lot of energy and is able to break chemical bonds. For example some things fade or lose their color when left in sunlight. When light breaks the chemical bonds, free radicals are produced. A free radical is a molecule , atom or an ion that needs an electron . The free radical will take electrons from other molecules or atoms and this starts chemical reactions . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Photocatalysis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Venus flytrap",
+      "article_url": "https://simple.wikipedia.org/wiki/Venus_flytrap",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Venus_flytrap",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Biological rhythms",
+      "article_url": "https://simple.wikipedia.org/wiki/Biological_rhythms",
+      "article_snippet": "Biological rhythms are the repeating cycles of activity which occur in living organisms. The best-known example is the daily or circadian rhythm , which fits the cycle of day and night.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Biological_rhythms",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Elysia",
+      "article_snippet": "See text",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Elysia",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Grass",
+      "article_url": "https://simple.wikipedia.org/wiki/Grass",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Grass",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Oxygen",
+      "article_url": "https://simple.wikipedia.org/wiki/Oxygen",
+      "article_snippet": "Oxygen is a chemical element . It has the symbol O and atomic number 8. It is a colorless, odorless, and tasteless gas at 25 degrees Celsius at Standard atmosphere (a pressure). Oxygen is part of the air we breathe. It makes up about 21% of Earth’s atmosphere . It is the third most common element in the universe , after hydrogen and helium . Oxygen is part of the chalcogen group on the periodic table . Oxygen is very reactive, meaning it easily combines with other elements. It often forms oxides , like iron oxide (rust) or carbon dioxide (CO₂). It supports combustion , which means it helps things burn, but it does not burn by itself. In its most common form, oxygen exists as a diatomic molecule (O₂), meaning two oxygen atoms are joined together. There is also a special form called ozone (O₃), made of three oxygen atoms. Ozone is more reactive than normal oxygen and helps protect Earth by blocking harmful ultraviolet (UV) rays from the Sun. Oxygen supports respiration , the process living things use to turn food into energy. [ 3 ] [ 4 ] [ 5 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Oxygen",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Biology",
+      "article_url": "https://simple.wikipedia.org/wiki/Biology",
+      "article_snippet": "Biology is the science that studies life , living things , and the evolution of life. Living things include animals , plants , fungi (such as mushrooms ), and microorganisms such as bacteria and archaea .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Biology#Photosynthesis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Archaea",
+      "article_url": "https://simple.wikipedia.org/wiki/Archaea",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Archaea",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Glycolysis",
+      "article_url": "https://simple.wikipedia.org/wiki/Glycolysis",
+      "article_snippet": "Glycolysis is a metabolic process in most organisms. It is the first stage in cellular respiration . It allows both aerobic and anaerobic respiration. Glycolysis releases only a small amount of energy. The word \"glycolysis\" comes from the Greek words γλυκύς (meaning \"sweet\") and λύσις (meaning \"rupture\").",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Glycolysis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Nitrogen cycle",
+      "article_url": "https://simple.wikipedia.org/wiki/Nitrogen_cycle",
+      "article_snippet": "The nitrogen cycle is the way that nitrogen in nature is changed into many different forms that are used by living organism[s].",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Nitrogen_cycle",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Microorganism",
+      "article_url": "https://simple.wikipedia.org/wiki/Microorganism",
+      "article_snippet": "A micro-organism or microbe is an organism which is microscopic , which means that they are so small that people cannot see them with the naked eye. The study of microorganisms is called microbiology .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Microorganism",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Quantum biology",
+      "article_url": "https://simple.wikipedia.org/wiki/Quantum_biology",
+      "article_snippet": "Quantum biology is the study of quantum mechanics , theoretical chemistry , and biology . This study cannot be explained by classical physics . This is why quantum mechanics must be used. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Quantum_biology",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Biology",
+      "article_url": "https://simple.wikipedia.org/wiki/Biology",
+      "article_snippet": "Biology is the science that studies life , living things , and the evolution of life. Living things include animals , plants , fungi (such as mushrooms ), and microorganisms such as bacteria and archaea .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Biology",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Ananda Marga",
+      "article_url": "https://simple.wikipedia.org/wiki/Ananda_Marga",
+      "article_snippet": "Ananda Marga (Path of Bliss) is a spiritual philosophy and set of practices to incorporate into one's life, as one sees fit. Ananda Marga Pracaraka Samgha (Society for the Propagation of the Path of Bliss) is a society and organization based on it. It was founded in Bihar , India in 1955 by Prabhat Ranjan Sarkar (1921-1990). His spiritual name is Shrii Shrii Anandamurti. The movement defines its mission as service to all and individual self-realization. Each human being can express their spiritual, mental and physical potentialities through development in those spheres, and a disciplined way of life helps in this regard. As a religion Ananda Marga is usually classified within the new religious movements as originating in the Hindu traditions. It's 16 points are practices one can adopt. [ 1 ] Tantra and Yoga is a important part. [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Ananda_Marga",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Biomass",
+      "article_url": "https://simple.wikipedia.org/wiki/Biomass",
+      "article_snippet": "Biomass is a basic term in ecology , and in the energy production industry . Organic waste such as dead plant and animal material, animal dung and kitchen waste can be converted into gaseous fuel called biogas . The organic waste is decomposed by bacteria in biogas digesters to emit biogas which is essentially a mixture of methane and carbon dioxide .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Biomass",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Biological process",
+      "article_url": "https://simple.wikipedia.org/wiki/Biological_process",
+      "article_snippet": "Biology is the science that deals with living things. In general:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Biological_process",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Organic chemistry",
+      "article_url": "https://simple.wikipedia.org/wiki/Organic_chemistry",
+      "article_snippet": "Organic chemistry is the study of chemical compounds that contain carbon . Carbon has the ability to form a chemical bond with a wide variety of chemical elements and other carbon atoms because of its 4 valence, or outermost, electrons. This allows a nearly unlimited number of combinations, called organic compounds . The subject of carbon compounds is called organic chemistry because all known organisms , or living things, are made up of water and carbon compounds. Organic chemistry largely involves the synthesis, or formation, of organic products by chemical reaction using different reactants and reagents, the substances used up during a reaction. Several different areas of chemistry expand on the concepts and principles of organic chemistry, including biochemistry , microbiology , organometallic chemistry and medicine .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Organic_chemistry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Climate change",
+      "article_url": "https://simple.wikipedia.org/wiki/Climate_change",
+      "article_snippet": "Climate change refers to long-term changes in temperature , precipitation , and other atmospheric conditions on Earth .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Climate_change",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Nudibranch",
+      "article_url": "https://simple.wikipedia.org/wiki/Nudibranch",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Nudibranch",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "100,000-year problem",
+      "article_url": "https://simple.wikipedia.org/wiki/100,000-year_problem",
+      "article_snippet": "The amount of incoming solar radiation, also called insolation determines the temperature on Earth. This temperature rises and falls according to the strength of radiation given off by the sun , the distance from the earth to the sun, and the tilt of the Earth's axis of rotation. However, the recent change between glacial and inter-glacial states that occurs on a circa 100,000 year ( 100 ka ) timescale, does not correlate well with these factors. This is known as the 100,000 year problem .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/100,000-year_problem",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Myco-heterotrophy",
+      "article_url": "https://simple.wikipedia.org/wiki/Myco-heterotrophy",
+      "article_snippet": "Myco-heterotrophy is a relationship between certain plants and fungi . The plant gets all or part of its food from parasitism on fungi, not from photosynthesis .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Myco-heterotrophy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Huronian glaciation",
+      "article_url": "https://simple.wikipedia.org/wiki/Huronian_glaciation",
+      "article_snippet": "The Huronian glaciation (or Makganyene glaciation) lasted from 2400 million years ago (mya) to 2100 mya, during the Paleoproterozoic era .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Huronian_glaciation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Plant stem",
+      "article_url": "https://simple.wikipedia.org/wiki/Plant_stem",
+      "article_snippet": "A stem is one of two main structural axes of a vascular plant . The stem is normally divided into nodes and internodes, the nodes hold leaves , flowers, cones , axillary buds , or other stems etc.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Plant_stem",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Sulfur cycle",
+      "article_url": "https://simple.wikipedia.org/wiki/Sulfur_cycle",
+      "article_snippet": "The sulfur cycle is the way sulfur moves between rocks, waterways and living systems.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sulfur_cycle",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Jellyfish",
+      "article_url": "https://simple.wikipedia.org/wiki/Jellyfish",
+      "article_snippet": "Jellyfish are animals of the phylum Cnidaria . They are a monophyletic clade , the Medusozoa . [ 1 ] Most of them live in the oceans, in salt water. They eat small sea animals like plankton and little fish, and float in the sea. Only a few jellyfish live in fresh water.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Jellyfish",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "K/T extinction event",
+      "article_url": "https://simple.wikipedia.org/wiki/K/T_extinction_event",
+      "article_snippet": "The Cretaceous – Tertiary extinction event , now called the Cretaceous– Palaeogene extinction event , [ 1 ] was about 65.5 million years ago. [ 2 ] It may be called the K/T extinction event or K/Pg event for short. This is the famous event which killed all of the dinosaurs at the end of the Cretaceous period.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/K/T_extinction_event",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Coral",
+      "article_url": "https://simple.wikipedia.org/wiki/Coral",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Coral",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "First law of thermodynamics",
+      "article_url": "https://simple.wikipedia.org/wiki/First_law_of_thermodynamics",
+      "article_snippet": "The first law of thermodynamics is that energy can neither be created nor destroyed; it can change only from one form to another . The law forms the basis of the principle of conservation of energy . This means that anything that uses energy is changing the energy from one kind of energy to another. For example, exercising changes energy from food into kinetic (motion) energy. Another example: In the Sun (or any star), nuclear fusion changes mass into heat and light ( electromagnetic radiation ), which travels to Earth and is used by plants to create food ( chemical energy ) by photosynthesis , which can be eaten by animals allowing them to move (kinetic energy). Energy only ever changes its form; it is neither created nor destroyed. This is why perpetual motion machines do not exist and could never exist; it would break a fundamental law of physics .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/First_law_of_thermodynamics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "RuBisCO",
+      "article_url": "https://simple.wikipedia.org/wiki/RuBisCO",
+      "article_snippet": "Ribulose-1,5-bisphosphate carboxylase oxygenase , better known as RuBisCO , [ note 1 ] is an enzyme that catalyzes the first major step of carbon fixation in the Calvin cycle . Carbon fixation is how the atoms of atmospheric carbon dioxide are made available to organisms in the form of energy-rich molecules such as glucose . RuBisCO splits 6-C molecules into two equal parts.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/RuBisCO",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Michael Grätzel",
+      "article_url": "https://simple.wikipedia.org/wiki/Michael_Gr%C3%A4tzel",
+      "article_snippet": "Michael Grätzel (born 11 May 1944) [ 3 ] is a German chemist.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Michael_Gr%C3%A4tzel",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Chemical compound",
+      "article_url": "https://simple.wikipedia.org/wiki/Chemical_compound",
+      "article_snippet": "A chemical compound is a substance made of two or more different elements joined together by chemical bonds in a fixed ratio . Many compounds are made of separate molecules . Each molecule has the same number and types of atoms. For example, every water molecule has two hydrogen atoms and one oxygen atom . Other compounds do not have separate molecules. Instead, their atoms are arranged in a large, repeating network. For example, sodium chloride (table salt) is made of equal numbers of sodium and chlorine atoms , but they are all connected in a big crystal structure . [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chemical_compound",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Atmosphere of Earth",
+      "article_url": "https://simple.wikipedia.org/wiki/Atmosphere_of_Earth",
+      "article_snippet": "The Earth's atmosphere is the layer of gases around the Earth . It is held in place by Earth's gravity . It is today made up mainly of nitrogen (78.1%). It also has plentiful oxygen (20.9%) and small amounts of argon (0.9%), carbon dioxide (~ 0.035%), water vapor , and other gases. The atmosphere protects life on Earth by absorbing (taking) ultraviolet rays from the Sun . It makes our days cooler and our nights warmer.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Atmosphere_of_Earth",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Plant colour",
+      "article_url": "https://simple.wikipedia.org/wiki/Plant_colour",
+      "article_snippet": "Plant colors are very noticeable, especially in flowering plants , and especially the color green . Plants are green because it is a functional color. They photosynthesise , and the chlorophyll they use happens to be green. However, flowering plants show many other colors. Blue is quite rare, though bluebells are a famous exception. Apparently the color is difficult to make by the usual plant biochemistry. It is also rare in animals, so if it is difficult for plants to make, presumably it is difficult for animals to make.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Plant_colour",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Rhizodeposition",
+      "article_url": "https://simple.wikipedia.org/wiki/Rhizodeposition",
+      "article_snippet": "What is Rhizodeposition:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Rhizodeposition",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Euglenozoa",
+      "article_url": "https://simple.wikipedia.org/wiki/Euglenozoa",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Euglenozoa",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Cactus",
+      "article_url": "https://simple.wikipedia.org/wiki/Cactus",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cactus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Adenosine triphosphate",
+      "article_url": "https://simple.wikipedia.org/wiki/Adenosine_triphosphate",
+      "article_snippet": "Adenosine triphosphate ( ATP ) is a special molecule that all living things use to get energy for their activities. You can think of it like a rechargeable battery for cells . Each ATP molecule is built from three main parts: a base called adenine , a sugar called ribose , and three phosphate groups linked in a row. The bonds between the phosphate groups store a lot of energy, and when one of these bonds is broken, the cell can use the released energy to do work.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Adenosine_triphosphate",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Coral bleaching",
+      "article_url": "https://simple.wikipedia.org/wiki/Coral_bleaching",
+      "article_snippet": "Coral bleaching occurs when stony corals turn white.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Coral_bleaching",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Natural abundance",
+      "article_url": "https://simple.wikipedia.org/wiki/Natural_abundance",
+      "article_snippet": "Natural abundance refers to the amount of a particular isotope of an element that is found naturally on Earth . Isotopes are different forms of an element that have the same number of protons but different numbers of neutrons. For example, carbon has two stable isotopes: carbon-12 (with 6 neutrons) and carbon-13 (with 7 neutrons ). The natural abundance of these isotopes tells us how much of each isotope is present in a natural sample of carbon.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Natural_abundance",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Kelp forest",
+      "article_url": "https://simple.wikipedia.org/wiki/Kelp_forest",
+      "article_snippet": "Kelp forests are a type of marine ecosystem that is present around colonies of kelp ; they contain rich biodiversity . Kelp can stretch 2-30 meters or more (up to 60 m in Macrocystis pyrifera ) from their anchors on the sea floor to the surface . It provides a vertical infrastructure that is home to many fish and invertebrate species . Kelp forests also often attract mammalian visitors, including whales , sea lions , sea otters , and SCUBA -diving humans .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Kelp_forest",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Analytical chemistry",
+      "article_url": "https://simple.wikipedia.org/wiki/Analytical_chemistry",
+      "article_snippet": "Analytical chemistry is the part of chemistry that focuses on finding out what a substance is, how much of it there is, and what it is made of. It helps scientists figure out exactly what’s in a sample and in what amounts through analysis . A simple job would be to see how much zinc is in a piece of brass . This type of chemistry is very important in many fields. It is used in medicine to check drugs , in the environment to test air and water , in crime labs to study evidence, in factories to make sure products are safe, and in food testing to check for harmful chemicals. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Analytical_chemistry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Manganese",
+      "article_url": "https://simple.wikipedia.org/wiki/Manganese",
+      "article_snippet": "Manganese is chemical element 25 on the periodic table . Its symbol is Mn . (Some people get it confused with magnesium , the symbol is Mg). Manganese is used a lot in steel to make it stronger. This is the main use for manganese metal. Manganese compounds, particularly manganese(IV) oxide, are used in alkaline cells and Leclanche cells. Manganese metal is also alloyed with aluminium.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Manganese",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Star",
+      "article_url": "https://simple.wikipedia.org/wiki/Star",
+      "article_snippet": "A star is a very large ball of bright, glowing , hot matter in space. That matter is called plasma . Stars are held together by gravity . They emit light because they are very hot. The Sun is an example of a star. It is at the center of the solar system .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Star",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Sun",
+      "article_url": "https://simple.wikipedia.org/wiki/Sun",
+      "article_snippet": "The Sun , also known as Sol , is a star at the center of the solar system . It is a white star that gives off different types of energy such as infrared energy (heat), ultraviolet light , radio waves and light. It gives off the light and heat that make life on Earth possible. Without it, Earth would be a frozen, lifeless place. It is a huge ball of hot gases, mostly hydrogen and helium .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sun",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Earth",
+      "article_url": "https://simple.wikipedia.org/wiki/Earth",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Earth",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Evolution of the eye",
+      "article_url": "https://simple.wikipedia.org/wiki/Evolution_of_the_eye",
+      "article_snippet": "The evolution of the eye is an example of a homologous organ which many animals have.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Evolution_of_the_eye",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "History of the Earth",
+      "article_url": "https://simple.wikipedia.org/wiki/History_of_the_Earth",
+      "article_snippet": "The history of the Earth describes the most important events and stages in the development of the planet Earth from its formation to the present day.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/History_of_the_Earth",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Earth science",
+      "article_url": "https://simple.wikipedia.org/wiki/Earth_science",
+      "article_snippet": "Earth science is an all-covering term for the sciences related to the planet Earth . [ 2 ] Earth science may also be called geoscience . Geoscience is the study of the architecture of the Earth.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Earth_science",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Chemistry",
+      "article_url": "https://simple.wikipedia.org/wiki/Chemistry",
+      "article_snippet": "Chemistry is the science that studies what everything is made of and how it changes. It looks at matter , which is anything that takes up space. Chemistry tries to understand how matter is built, how it behaves, and how it can change. Chemistry explores how tiny particles called atoms and molecules come together, break apart, or rearrange to form new substances. People often call chemistry the “central science” because it connects other sciences like physics (which studies energy and forces ) and biology (which studies living things ). Chemistry helps explain things all around us, like why iron rusts , how food gives us energy , and how soap cleans our hands. [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chemistry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Plankton",
+      "article_url": "https://simple.wikipedia.org/wiki/Plankton",
+      "article_snippet": "Plankton are drifting organisms that live in the surface layers of the ocean . They live in the top layer of the ocean, called the epipelagic zone . They are not strong enough to swim against ocean currents. The term is in contrast to nekton , who can control their movements. [ 1 ] There are three groups:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Plankton",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Mycorrhiza",
+      "article_url": "https://simple.wikipedia.org/wiki/Mycorrhiza",
+      "article_snippet": "A mycorrhiza (Greek for fungus roots ) is a symbiotic association between a fungus and the roots of a plant . [ 1 ] [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mycorrhiza",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Plant cell",
+      "article_url": "https://simple.wikipedia.org/wiki/Plant_cell",
+      "article_snippet": "Like all organisms , plants have cells . Plant cells have a nucleus with chromosomes and DNA , and they have mitochondria . Those are common to all eukaryotic cells. But in some ways they are different from animal cells and the cells of other eukaryotes .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Plant_cell",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Cell",
+      "article_url": "https://simple.wikipedia.org/wiki/Cell",
+      "article_snippet": "In biology , the cell is the basic structure of organisms . All living things are made up of cells, from the organs in the human body to the parts of plants . All cells are made by the division of cells that already exist ( pre-existing cells).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cell",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Life",
+      "article_url": "https://simple.wikipedia.org/wiki/Life",
+      "article_snippet": "Life on Earth:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Life",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Dinosaur",
+      "article_url": "https://simple.wikipedia.org/wiki/Dinosaur",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dinosaur",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Ice algae",
+      "article_url": "https://simple.wikipedia.org/wiki/Ice_algae",
+      "article_snippet": "Ice algae and snow algae are algae and cyanobacteria which grow on long-lasting snow and ice fields like glaciers. When liquid water is available between the snow and ice crystals, they may color the surface green, yellow or red during the summer months. The red pigment of some species is an intracellular protection against excessive visual light and ultraviolet radiation of the sun, which otherwise can cause photoinhibition of photosynthesis or mutations . Without it, the algae at the surface would suffer chromosome breaks and DNA mutations.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Ice_algae",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Trophic state index",
+      "article_url": "https://simple.wikipedia.org/wiki/Trophic_state_index",
+      "article_snippet": "The trophic state index (TSI) is a measure of how much nutrient , such as nitrogen and phosphorus are in a lake, or other body of water. Nutrients increase plant growth, and raise the trophic levels. The TSI can be used to make an estimate of the biological condition of a lake. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Trophic_state_index",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Snowball Earth",
+      "article_url": "https://simple.wikipedia.org/wiki/Snowball_Earth",
+      "article_snippet": "Snowball Earth or Icehouse Earth refers to times when the Earth 's surface was nearly or entirely frozen. The occurrence of Snowball (or Slushball) Earths is still controversial. However, it is probable that widespread glaciation occurred in periods of the Proterozoic .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Snowball_Earth",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Dickinsonia",
+      "article_snippet": "See text",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dickinsonia",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "James Lovelock",
+      "article_url": "https://simple.wikipedia.org/wiki/James_Lovelock",
+      "product_page_url": "https://simple.wikipedia.org/wiki/James_Lovelock",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Ice planet",
+      "article_url": "https://simple.wikipedia.org/wiki/Ice_planet",
+      "article_snippet": "An ice planet or icy planet is a type of planet that has a rocky core, but an icy crust. Ice planets consist of a global cyrosphere.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Ice_planet",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Hydroponics",
+      "article_url": "https://simple.wikipedia.org/wiki/Hydroponics",
+      "article_snippet": "Hydroponics or Hydro-culture is the method of growing plants in the nutrients they need instead of soil . The plant foods are simply put in water . [ 1 ] Vegetables, flowers and herbs can all be grown in water.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Hydroponics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Organelle",
+      "article_url": "https://simple.wikipedia.org/wiki/Organelle",
+      "article_snippet": "In cell biology , an organelle is a part of a cell that does a specific job.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Organelle",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Emerging technologies",
+      "article_url": "https://simple.wikipedia.org/wiki/Emerging_technologies",
+      "article_snippet": "Emerging technologies are technologies whose development, practical applications, or both are still largely unrealized. These technologies are generally new but also include old technologies finding new applications. Emerging technologies are often perceived as capable of changing the status quo .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Emerging_technologies",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Big Bang",
+      "article_url": "https://simple.wikipedia.org/wiki/Big_Bang",
+      "article_snippet": "The Big Bang is a physical theory about how the universe started expanding, and then made the stars and galaxies we see today. The Big Bang is the name that scientists use for the most common theory of the universe , [ 2 ] [ 3 ] [ 4 ] from the very early stages to the present day. [ 5 ] [ 6 ] [ 7 ] The most commonly considered alternatives are called the Steady State theory and Plasma cosmology , according to both of which the universe has no beginning or end. [ 8 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Big_Bang",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Cosmology",
+      "article_url": "https://simple.wikipedia.org/wiki/Cosmology",
+      "article_snippet": "Cosmology is the branch of astronomy that deals with the universe . [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cosmology",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Gravity",
+      "article_url": "https://simple.wikipedia.org/wiki/Gravity",
+      "article_snippet": "Gravity , or gravitation is one of the fundamental forces of the universe . It is an attraction, or pull, between any two objects with mass . We discuss it here in three parts:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gravity",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Origin of life",
+      "article_url": "https://simple.wikipedia.org/wiki/Origin_of_life",
+      "article_snippet": "The origin of life on Earth is a scientific problem which is not yet solved. There are many ideas , but few clear facts . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Origin_of_life",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Universe",
+      "article_url": "https://simple.wikipedia.org/wiki/Universe",
+      "article_snippet": "The universe is space and everything in it. [ 1 ] [ 2 ] [ 3 ] [ 4 ] It is made of billions of stars , planets , and enormous clouds of gas separated by huge voids of space. It is believed that an event called the Big Bang started the expansion of the universe.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Universe",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Tree",
+      "article_url": "https://simple.wikipedia.org/wiki/Tree",
+      "article_snippet": "A tree is a tall plant with a trunk and branches made of wood .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Tree",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Evolution",
+      "article_url": "https://simple.wikipedia.org/wiki/Evolution",
+      "article_snippet": "Evolution is a biological process. It is how living things change over time and how new species develop. The theory of evolution explains how evolution works, and how living and extinct things have come to be the way they are.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Evolution",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Water",
+      "article_url": "https://simple.wikipedia.org/wiki/Water",
+      "article_snippet": "Water intoxication (see also Dihydrogen monoxide parody ) Water ( H 2 O ) is a simple chemical compound made of two hydrogen atoms and one oxygen atom . It is clear, has no taste or smell , and is almost colorless. All living things need water to survive. [ 17 ] Water molecules stick together because of hydrogen bonds . These bonds give water special properties. For example, water has high surface tension , and can dissolve many substances. Water exists in three forms on Earth : solid (ice), liquid (water), and gas (water vapor). The word \"water\" comes from the Old English word wæter. [ 18 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Water",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Crafoord Prize",
+      "article_url": "https://simple.wikipedia.org/wiki/Crafoord_Prize",
+      "article_snippet": "The Crafoord Prize is an annual science prize established in 1980 by Holger and Anna-Greta Crafoord. It is administered by the Royal Swedish Academy of Sciences .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Crafoord_Prize",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "BoardGameGeek",
+      "article_url": "https://simple.wikipedia.org/wiki/BoardGameGeek",
+      "article_snippet": "BoardGameGeek ( BGG ) is a website . It has a database of board games . [ 1 ] [ 2 ] The website allows for users to review and rate board games. [ 3 ] [ 4 ] [ 5 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/BoardGameGeek",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Rolling and wheels in the natural world",
+      "article_url": "https://simple.wikipedia.org/wiki/Rolling_and_wheels_in_the_natural_world",
+      "article_snippet": "There are two ways that natural and man-made things can use rotation to move around. One way is for the entire thing to roll . The other way is for part of the thing to turn while the rest does not, like a wheel or a propeller . Some living things move around by rolling, but no living things seem to use wheels. Biologists have written about the reasons for this. [ 1 ] [ 2 ] Writers of science fiction and fantasy have invented many animals with wheels. [ 3 ] [ 4 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Rolling_and_wheels_in_the_natural_world",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "History of the geologic time scale",
+      "article_url": "https://simple.wikipedia.org/wiki/History_of_the_geologic_time_scale",
+      "article_snippet": "This article describes the history of the geologic time scale . The principles were first laid down by Nicolaus Steno in the late 17th century. Steno argued that rock layers (or strata ) are laid down in succession, and that each represents a \"slice\" of time.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/History_of_the_geologic_time_scale",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Tendril",
+      "article_url": "https://simple.wikipedia.org/wiki/Tendril",
+      "article_snippet": "In botany , a tendril is a specialized thread-like stem, leaf or petiole used by climbing plants to hold and climb onto objects or onto other plants for support. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Tendril",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Spaceship Earth",
+      "article_url": "https://simple.wikipedia.org/wiki/Spaceship_Earth",
+      "article_snippet": "Spaceship Earth (or Spacecraft Earth or Spaceship Planet Earth ) is a world view encouraging everyone on Earth to act as a harmonious crew working toward the greater good.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Spaceship_Earth",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Age of Earth",
+      "article_url": "https://simple.wikipedia.org/wiki/Age_of_Earth",
+      "article_snippet": "The age of the Earth is estimated at a little over 4.5 billion years. [ 1 ] Working this out was a difficult problem to solve. For most of human history , the basic facts about the planet were unknown. The problem was tackled by Earth scientists in the twentieth century. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Age_of_Earth",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "List of MeSH codes (H01)",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_MeSH_codes_(H01)",
+      "article_snippet": "The following is a list of \"H\" codes for Medical Subject Headings (MeSH), as defined by the United States National Library of Medicine (NLM).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_MeSH_codes_(H01)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Timeline of the far future",
+      "article_url": "https://simple.wikipedia.org/wiki/Timeline_of_the_far_future",
+      "article_snippet": "The ultimate fate of our universe may be the heat death of the universe or the big rip . Before that happens, it is possible to predict that the following will happen.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Timeline_of_the_far_future",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Copley Medal",
+      "article_url": "https://simple.wikipedia.org/wiki/Copley_Medal",
+      "article_snippet": "The Copley Medal is awarded by the Royal Society for the most important scientific discoveries.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Copley_Medal",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Earliest known life forms",
+      "article_url": "https://simple.wikipedia.org/wiki/Earliest_known_life_forms",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Earliest_known_life_forms",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Science tourism",
+      "article_url": "https://simple.wikipedia.org/wiki/Science_tourism",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Science_tourism",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Letharia_vulpina",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Letharia_vulpina",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "Xerophyte",
+      "article_url": "https://simple.wikipedia.org/wiki/Xerophyte",
+      "article_snippet": "Xerophytes are plants which are adapted to dry/ desert areas. They are a type of succulent plant . To survive these harsh conditions, they have special features. [ 1 ] For example, a cactus has white hairs which help to prevent water loss. Another example is manzanita plants, which have a thick waxy coating and keep their leaves vertical to the sun.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Xerophyte",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    },
+    {
+      "article_title": "History of the creation–evolution controversy",
+      "article_url": "https://simple.wikipedia.org/wiki/History_of_the_creation%E2%80%93evolution_controversy",
+      "article_snippet": "The creation–evolution controversy has a long history . [ 1 ] Scientists had some ideas how evolution works. Because these theories contradict the creation myth in the Book of Genesis , religious people and organizations questioned these ideas. For a long time, only the priests could read the Bible, which was written in Latin or in Greek . It was only the priests who interpreted the texts in the Bible. The priests often said that the Book of Genesis should not be read literally and taught it as an allegory . With the advent of the printing press, the Bible was translated into other languages. More people were able to read and write , and more literal understandings of scripture flourished. This allowed some religious persons and groups to challenge scientists who supported evolution , such as biologists Thomas Henry Huxley and Ernst Haeckel . [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/History_of_the_creation%E2%80%93evolution_controversy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=photosynthesis"
+      }
+    }
+  ]
+}

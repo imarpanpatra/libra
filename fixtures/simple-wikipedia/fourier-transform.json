@@ -1,0 +1,347 @@
+{
+  "runId": "run_20260823124709_simple-wikipedia",
+  "sourceId": "simple-wikipedia",
+  "collectorId": "c_mt5stdbaxcakxksnt",
+  "topic": "fourier transform",
+  "sourceUrl": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T12:47:09.199Z",
+  "rowCount": 37,
+  "report": null,
+  "healPrompt": null,
+  "rows": [
+    {
+      "article_title": "Silicon",
+      "article_url": "https://simple.wikipedia.org/wiki/Silicon",
+      "article_snippet": "Silicon is a chemical element . Its atomic number is 14 on the periodic table . Its symbol is Si . It is a hard, brittle crystalline solid . It is a tetravalent metalloid and semiconductor . It is a member of group 14 in the periodic table.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Silicon",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Fourier series",
+      "article_url": "https://simple.wikipedia.org/wiki/Fourier_series",
+      "article_snippet": "Joseph Fourier said that it is possible to use sine waves to approximate another function . This is a series in the mathematical sense. This theory can be generalized to the Fourier transform . Mathematical analysis of these functions is called Fourier analysis .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Fourier_series",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Time domain",
+      "article_url": "https://simple.wikipedia.org/wiki/Time_domain",
+      "article_snippet": "Time domain is the display of mathematical graph with respect to time. The time can be in the form of discrete time (for digital signal) or in continuous time (for analogue signal ). A Fourier transform may convert time domain graph into a frequency domain graph.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Time_domain",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Laplace transform",
+      "article_url": "https://simple.wikipedia.org/wiki/Laplace_transform",
+      "article_snippet": "The Laplace transform is a way to turn functions into other functions in order to do certain calculations more easily. This way of turning functions to other functions is very similar to U Substitution . The aim of this change is to be able to turn the hard work of integration into a simple algebraic addition and subtraction , just as logarithms allow one to add and subtract instead of multiplying and dividing. An example of its use is in ruin theory , which is a subject of actuarial science with regards to insurance .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Laplace_transform",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Mass spectrum",
+      "article_url": "https://simple.wikipedia.org/wiki/Mass_spectrum",
+      "article_snippet": "A mass spectrum is an intensity versus m/z ( mass-to-charge ratio ) plot that represents a chemical analysis . [ 1 ] The mass spectrum of a sample is a pattern representing the distribution of ions by mass (more correctly: mass-to-charge ratio ) in a sample. It is a histogram usually made using an instrument called a mass spectrometer . Not all mass spectra of a given substance are the same. It can depend on the operating conditions of the instrument. For example, some mass spectrometers break the analyte molecules into many pieces; others observe the intact molecular masses with little fragmentation . A mass spectrum can represent many different types of information based on the type of mass spectrometer and the specific experiment ; however, all plots of intensity vs. mass-to-charge are called \"mass spectra\".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mass_spectrum",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Harmonic analysis",
+      "article_url": "https://simple.wikipedia.org/wiki/Harmonic_analysis",
+      "article_snippet": "Harmonic analysis is a branch of mathematics that looks at the theoretical foundations of digital signal processing . A continuous signal can be drawn as a wave , or as a combination of several waves. Fourier transforms and Fourier series are among the main tools used for signal analysis. Today, this field has many uses, which also include quantum mechanics and neuroscience .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Harmonic_analysis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Block processing",
+      "article_url": "https://simple.wikipedia.org/wiki/Block_processing",
+      "article_snippet": "Block processing is a method in digital signal processing (DSP) to handle large amounts of data by splitting it into smaller parts, called \"blocks.\" This method helps in real-time processing by reducing the time needed to process each part of the data. Instead of handling each sample individually, block processing works with multiple samples at once, which can be more efficient for tasks like filtering and convolution.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Block_processing",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Filter (electronics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Filter_(electronics)",
+      "article_snippet": "Electronic filters are electrical circuits which perform signal processing functions, specifically to remove unwanted frequency components from the signal, to enhance wanted ones, or both. Electronic filters can be:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Filter_(electronics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Discrete cosine transform",
+      "article_url": "https://simple.wikipedia.org/wiki/Discrete_cosine_transform",
+      "article_snippet": "A discrete cosine transform is a math process that can be used to make things like MP3s , and JPEGs smaller. It does this by breaking the sound or picture into different frequencies .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Discrete_cosine_transform",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Wavelet",
+      "article_url": "https://simple.wikipedia.org/wiki/Wavelet",
+      "article_snippet": "A Wavelet is a mathematical function used to write down a function or signal in terms of other functions that are simpler to study. Many signal processing tasks can be seen in terms of a wavelet transform . Informally speaking, the signal can be seen under the lens with a magnification given by the scale of the wavelet. In doing so, we can see only the information that is determined by the shape of the wavelet used.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Wavelet",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Electrical impedance",
+      "article_url": "https://simple.wikipedia.org/wiki/Electrical_impedance",
+      "article_snippet": "Electrical impedance is the amount of opposition that a circuit presents to current or voltage change.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Electrical_impedance",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Joseph Fourier",
+      "article_url": "https://simple.wikipedia.org/wiki/Joseph_Fourier",
+      "article_snippet": "Jean Baptiste Joseph Fourier (21 March 1768 – 30 May 1830) was a French mathematician and physicist . He is best known for starting the investigation of Fourier series . He used them for work on problems of heat flow. Fourier also helped the discovery of the greenhouse effect , by suggesting the atmosphere might act as an insulator . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Joseph_Fourier",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Analytical chemistry",
+      "article_url": "https://simple.wikipedia.org/wiki/Analytical_chemistry",
+      "article_snippet": "Analytical chemistry is the part of chemistry that focuses on finding out what a substance is, how much of it there is, and what it is made of. It helps scientists figure out exactly what’s in a sample and in what amounts through analysis . A simple job would be to see how much zinc is in a piece of brass . This type of chemistry is very important in many fields. It is used in medicine to check drugs , in the environment to test air and water , in crime labs to study evidence, in factories to make sure products are safe, and in food testing to check for harmful chemicals. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Analytical_chemistry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Inverse (mathematics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Inverse_(mathematics)",
+      "article_snippet": "Inversion (or finding the inverse ) is an idea from mathematics , which is about finding a number, function or mathematical structure which is different from the current one, but which has similar properties. The simplest case of this is negation: Given a positive number , find the negative number which has the same value, except for the sign.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Inverse_(mathematics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Fourier analysis",
+      "article_url": "https://simple.wikipedia.org/wiki/Fourier_analysis",
+      "article_snippet": "Fourier analysis is a branch of analysis that looks at how more complex functions can be built with simpler ones. It is also known as classical harmonic analysis . It is named after Joseph Fourier who first used it in the 19th century. The process itself is called Fourier transform . Fourier analysis is widely used in fields such as physics , partial differential equations , number theory , combinatorics , signal processing , imaging, probability theory , statistics , option pricing , cryptography , numerical analysis , acoustics , oceanography , sonar , optics , diffraction , geometry and protein structure analysis.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Fourier_analysis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Fourier inversion theorem",
+      "article_url": "https://simple.wikipedia.org/wiki/Fourier_inversion_theorem",
+      "article_snippet": "In mathematics , the Fourier inversion theorem says that for many types of functions it is possible to recover a function from its Fourier transform . Intuitively it may be viewed as the statement that if we know all frequency and phase information about a wave then we may reconstruct the original wave precisely.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Fourier_inversion_theorem",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Richard R. Ernst",
+      "article_url": "https://simple.wikipedia.org/wiki/Richard_R._Ernst",
+      "article_snippet": "Richard Robert Ernst (14 August 1933 – 4 June 2021) was a Swiss physical chemist . [ 1 ] He was born in Winterthur , Switzerland . Ernst won the Nobel Prize in Chemistry in 1991 for his works on the creation of Fourier transform Nuclear Magnetic Resonance (NMR) spectroscopy [ 2 ] while at Varian Associates in Palo Alto , California . [ 3 ] [ 4 ] [ 5 ] [ 6 ] [ 7 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Richard_R._Ernst",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Carbon",
+      "article_url": "https://simple.wikipedia.org/wiki/Carbon",
+      "article_snippet": "Carbon is a very important chemical element , with a chemical symbol of C . All known life on Earth needs it to survive. Carbon has atomic mass 12 and atomic number 6. It is a nonmetal , meaning that it is not a metal .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carbon",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Infrared spectroscopy",
+      "article_url": "https://simple.wikipedia.org/wiki/Infrared_spectroscopy",
+      "article_snippet": "Infrared spectroscopy (sometimes called Infrared spectrometry ) is a physical analysis method that uses infrared light . Typically, infrared spectroscopy uses a wavelength between 800nm and 1mm. The method can be used for quantitative analyses of known substances, or of the structural properties of unknown substances. Raman spectroscopy is another method that produces similar results. The main method used in infrared spectroscopy today is Fourier transform infrared spectroscopy , which uses Fourier transforms .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Infrared_spectroscopy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Fourier transform",
+      "article_url": "https://simple.wikipedia.org/wiki/Fourier_transform",
+      "article_snippet": "The Fourier transform is a mathematical function that can be used to find the base frequencies that a wave is made of. Imagine playing a chord on a piano. When played, the sounds of the notes of the chord mix together and form a sound wave . This works because each of the different note's waves interfere with each other by adding together or canceling out at different points in the wave. A Fourier transform takes this complex wave and is able to find the frequencies that made it, meaning it can find the notes that a chord is made from.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Fourier_transform",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Qubit",
+      "article_url": "https://simple.wikipedia.org/wiki/Qubit",
+      "article_snippet": "A Qubit (or quantum bit or QBit ) is a unit of measure used in quantum computing .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Qubit",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Bell's theorem",
+      "article_url": "https://simple.wikipedia.org/wiki/Bell%27s_theorem",
+      "article_snippet": "Bell's theorem , also called \"Bell's inequality,\" is a thought experiment . When joined with real experiments, it shows there are no hidden variables which can explain some of the consequences of quantum mechanics. This study, closely related to quantum mechanics , was done by John Stewart Bell . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Bell%27s_theorem",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "INTLAB",
+      "article_url": "https://simple.wikipedia.org/wiki/INTLAB",
+      "article_snippet": "INTLAB (INTerval LABoratory) is an interval arithmetic library [ 1 ] [ 2 ] [ 3 ] [ 4 ] using MATLAB . It is available in Windows and Linux , macOS . It was developed by S.M. Rump from Hamburg University of Technology. INTLAB was used to develop other MATLAB-based libraries such as VERSOFT [ 5 ] and INTSOLVER,. [ 6 ] It was also used to solve some problems in the Hundred-dollar, Hundred-digit Challenge problems. [ 7 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/INTLAB",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Real-time DSP implementation techniques",
+      "article_url": "https://simple.wikipedia.org/wiki/Real-time_DSP_implementation_techniques",
+      "article_snippet": "Real-time digital signal processing ( DSP ) refers to the use of DSP algorithms that operate within strict time constraints, ensuring that input data is processed and output is delivered within a specified time frame. Real-time processing is critical in applications where low-latency responses are required, such as telecommunications, audio processing, radar systems, and embedded control systems.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Real-time_DSP_implementation_techniques#I)_Fast_Fourier_Transform_(FFT):",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Schrödinger equation",
+      "article_url": "https://simple.wikipedia.org/wiki/Schr%C3%B6dinger_equation",
+      "article_snippet": "The Schrödinger equation is a differential equation (a type of equation that involves an unknown function rather than an unknown number) that forms the basis of quantum mechanics , one of the most accurate theories of how subatomic particles behave. It is a mathematical equation that was thought of by Erwin Schrödinger in 1925 . It defines a wave function of a particle or system (group of particles) which has a certain value at every point in space for every given time. [ 1 ] These values have no physical meaning (in fact, they are mathematically complex ), yet the wave function contains all information that can be known about a particle or system. This information can be found by mathematically manipulating the wave function to return real values relating to physical properties such as position , momentum , energy , etc. The wave function can be thought of as a picture of how this particle or system acts with time and describes it as fully as possible. − ℏ 2 2 m ∂ 2 ∂ x 2 Ψ ( x , t ) + V ( x ) Ψ ( x , t ) = i ℏ ∂ ∂ t Ψ ( x , t ) {\\displaystyle -{\\frac {\\hbar ^{2}}{2m}}{\\frac {\\partial ^{2}}{\\partial x^{2}}}\\Psi (x,\\,t)+V(x)\\Psi (x,t)=i\\hbar {\\frac {\\partial }{\\partial t}}\\Psi (x,\\,t)}",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Schr%C3%B6dinger_equation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Quantum computer",
+      "article_url": "https://simple.wikipedia.org/wiki/Quantum_computer",
+      "article_snippet": "A quantum computer is a model of how to build a computer . The idea is that quantum computers can use certain ideas from quantum mechanics , such as superposition and entanglement , to perform operations on data . The basic principle behind quantum computation is that quantum properties can be used to represent data and perform operations on it. [ 1 ] A theoretical model is the quantum Turing machine , also known as the universal quantum computer.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Quantum_computer",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Letterlike Symbols",
+      "article_url": "https://simple.wikipedia.org/wiki/Letterlike_Symbols",
+      "article_snippet": "Letterlike Symbols is a Unicode block (a group of symbols in Unicode ). It has 80 symbols. Many of these symbols are used in mathematics and look like letters.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Letterlike_Symbols",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Overlap Save method",
+      "article_url": "https://simple.wikipedia.org/wiki/Overlap_Save_method",
+      "article_snippet": "The overlap-save method is a technique used in digital signal processing (DSP) to perform convolution on long signals efficiently. Convolution is a mathematical operation that combines two signals to produce a third signal, often used in filtering or modifying signals in DSP.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Overlap_Save_method",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Uncertainty principle",
+      "article_url": "https://simple.wikipedia.org/wiki/Uncertainty_principle",
+      "article_snippet": "The Uncertainty principle is also called the Heisenberg's uncertainty principle . Werner Heisenberg stumbled on a secret of the universe: Nothing has a definite position , a definite trajectory , or a definite momentum . Trying to pin a thing down to one definite position will make its momentum less well pinned down, and vice-versa . In everyday life we can successfully measure the position of an automobile at a definite time and then measure its direction and speed ( assuming it is coasting along at a steady rate) in the next few moments . That is because the uncertainties in position and velocity are so small that we could not detect them. We assume, quite correctly , that the trajectory of the automobile will not be noticeably changed when we drop a marker on the ground and click a stopwatch at the same time to note the car's position in time and space.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Uncertainty_principle",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Time-domain spectroscopy",
+      "article_url": "https://simple.wikipedia.org/wiki/Time-domain_spectroscopy",
+      "article_snippet": "Time-domain spectroscopy is a type of spectroscopy that measures the power of electromagnetic radiation as a function of time. Normal spectroscopy is frequency-domain spectroscopy. It measures radiation as a function of frequency or wavelength . Time-domain spectroscopy usually requires the use of Fourier transforms .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Time-domain_spectroscopy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Shor's algorithm",
+      "article_url": "https://simple.wikipedia.org/wiki/Shor%27s_algorithm",
+      "article_snippet": "Shor's algorithm is a quantum algorithmic computing process for cryptography . [ 1 ] Basically, it solves the following problem: Given an integer N {\\displaystyle N} , find its prime factors .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Shor%27s_algorithm",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Real-time DSP implementation techniques",
+      "article_url": "https://simple.wikipedia.org/wiki/Real-time_DSP_implementation_techniques",
+      "article_snippet": "Real-time digital signal processing ( DSP ) refers to the use of DSP algorithms that operate within strict time constraints, ensuring that input data is processed and output is delivered within a specified time frame. Real-time processing is critical in applications where low-latency responses are required, such as telecommunications, audio processing, radar systems, and embedded control systems.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Real-time_DSP_implementation_techniques",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Environmental humanities",
+      "article_url": "https://simple.wikipedia.org/wiki/Environmental_humanities",
+      "article_snippet": "The environmental humanities (also called the ecological humanities ) is an interdisciplinary field of research that brings together many environmental subfields in the humanities . These include environmental literature, environmental philosophy , environmental history , science and technology studies , environmental anthropology , [ 1 ] and environmental communication . [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Environmental_humanities",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Amber",
+      "article_url": "https://simple.wikipedia.org/wiki/Amber",
+      "article_snippet": "Amber is the common name for fossil resin . It occurs in different colours, and is widely used for making jewellery and other ornaments. Although not mineralized , amber is sometimes considered as a gemstone .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Amber",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Bertrand Russell",
+      "article_url": "https://simple.wikipedia.org/wiki/Bertrand_Russell",
+      "article_snippet": "Bertrand Arthur William Russell, 3rd Earl Russell OM FRS (18 May 1872 – 2 February 1970) was a British philosopher , logician , and mathematician . He was born in Wales , but spent most of his life in England . He worked mostly in the 20th century . He won the Nobel Prize in Literature in 1950.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Bertrand_Russell",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "Socialist Party of Great Britain",
+      "article_url": "https://simple.wikipedia.org/wiki/Socialist_Party_of_Great_Britain",
+      "article_snippet": "Social democracy Other",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Socialist_Party_of_Great_Britain",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    },
+    {
+      "article_title": "List of MeSH codes (E05)",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_MeSH_codes_(E05)",
+      "article_snippet": "The following is a partial list of the \"E\" codes for Medical Subject Headings (MeSH), as defined by the United States National Library of Medicine (NLM).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_MeSH_codes_(E05)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=fourier%20transform"
+      }
+    }
+  ]
+}

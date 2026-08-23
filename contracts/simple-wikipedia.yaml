@@ -1,0 +1,54 @@
+# Extraction contract for Simple English Wikipedia.
+#
+# Read from the search listing, which states the title, the link and a snippet
+# for every hit. That snippet is why this source is worth having twice over: it
+# is the first school-rung source with a `summary` at all, and the ladder scores
+# and filters on summary text. PLOS, Open Library and Openshelf return none, and
+# the rows that reach a rung from those sources do so on their titles alone.
+#
+# There is no `licence` field, and its absence is the honest answer rather than
+# an omission. The project is CC BY-SA as a whole and states nothing per
+# article, so the registry declares `licence_item_level: false` and every row
+# resolves to a "check first" badge that never claims reuse. Extracting the
+# footer notice into a `licence` column would produce exactly the failure this
+# project was built to catch: a field that is 100% populated, entirely uniform,
+# and says nothing about the page it is attached to.
+#
+#   title maxUniformity 0.2 - MediaWiki returns distinct article titles, so any
+#     repetition means a page-level element was captured instead of the result
+#     heading.
+#
+#   summary minFillRate 0.8 - not 1.0. A search that lands on a redirect or a
+#     very short stub can return a hit with no snippet, and failing the source
+#     for the wiki's own stubs would blame the collector for reading correctly.
+
+source: simple-wikipedia
+minRows: 5
+
+fields:
+  title:
+    type: string
+    minFillRate: 1.0
+    minLength: 2
+    maxUniformity: 0.2
+
+  url:
+    type: url
+    minFillRate: 1.0
+    # Every result is an article on the same wiki. Anything off-host means the
+    # collector picked up navigation, an interwiki link or a sister project.
+    sameHostAs: simple.wikipedia.org
+
+  summary:
+    type: string
+    minFillRate: 0.8
+    # Ten, not twenty. The wiki really does answer some searches with a snippet
+    # of "See text" or a bare binomial like "Noctiluca miliaris" — four of 194
+    # on photosynthesis. Those are the source's own words for a stub, not a
+    # collector that truncated something, and failing the run for them would be
+    # the contract arguing with the page.
+    minLength: 10
+    # A snippet is prose from the article, so a couple of genuinely terse ones
+    # among two hundred is not breakage. Above this it is.
+    maxViolationRate: 0.05
+    maxUniformity: 0.2

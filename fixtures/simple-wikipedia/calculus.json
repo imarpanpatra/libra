@@ -1,0 +1,2313 @@
+{
+  "runId": "run_20260823132209_simple-wikipedia",
+  "sourceId": "simple-wikipedia",
+  "collectorId": "c_mt5stdbaxcakxksnt",
+  "topic": "calculus",
+  "sourceUrl": "https://simple.wikipedia.org/w/index.php?search=calculus",
+  "templateVersion": "production",
+  "collectedAt": "2026-08-23T13:22:09.583Z",
+  "rowCount": 253,
+  "report": {
+    "source": "simple-wikipedia",
+    "verdict": "fail",
+    "findings": [
+      {
+        "code": "low_fill_rate",
+        "severity": "error",
+        "field": "title",
+        "message": "'title' is empty in 5 of 253 rows.",
+        "evidence": {
+          "samples": [],
+          "affectedRows": 5,
+          "totalRows": 253,
+          "observed": "98%",
+          "expected": ">= 100%"
+        }
+      }
+    ],
+    "stats": {
+      "totalRows": 253,
+      "fillRates": {
+        "title": 0.9802371541501976,
+        "url": 1,
+        "summary": 0.9841897233201581
+      },
+      "uniformity": {
+        "title": 0.008064516129032258,
+        "url": 0.003952569169960474,
+        "summary": 0.008032128514056224
+      }
+    }
+  },
+  "healPrompt": "The Simple English Wikipedia scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"title\" is empty in 5/253 rows (98% filled, expected >= 100%). Find where that value now lives on the page and extract it again.",
+  "rows": [
+    {
+      "article_title": "Integral",
+      "article_url": "https://simple.wikipedia.org/wiki/Integral",
+      "article_snippet": "In calculus , an integral is the space under a graph of an equation (sometimes said as \"the area under a curve\"). An integral is the reverse of a derivative , and integral calculus is the opposite of differential calculus . A derivative is the steepness (or \"slope\"), as the rate of change, of a curve. The word \"integral\" can also be used as an adjective meaning \"related to integers \".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Integral_calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Infinitesimal",
+      "article_url": "https://simple.wikipedia.org/wiki/Infinitesimal",
+      "article_snippet": "Infinitesimals are quantities that are too small to measure.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Infinitesimal#Infinitesimal_calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Propositional logic",
+      "article_url": "https://simple.wikipedia.org/wiki/Propositional_logic",
+      "article_snippet": "Propositional logic is a formal system in mathematics and logic . Other names for the system are propositional calculus and sentential calculus . The system is made of a set of propositions . Each proposition has a truth value , being either true or false. Propositions can be represented by capital roman letters such as P {\\displaystyle P} , Q {\\displaystyle Q} and R {\\displaystyle R} , and joined together using logical connectives to make new propositions. Examples for logical connectives that are used often are logical and ( ∧ {\\displaystyle \\land } ), logical or ( ∨ {\\displaystyle \\lor } ), logical if ( → {\\displaystyle \\rightarrow } ), logical if and only if ( ↔ {\\displaystyle \\leftrightarrow } ) and logical not ( ¬ {\\displaystyle \\lnot } ). [ 1 ] [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Propositional_calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Calculus of variations",
+      "article_url": "https://simple.wikipedia.org/wiki/Calculus_of_variations",
+      "article_snippet": "The calculus of variations is a field of mathematical analysis . It usually deals with functions defined on the real numbers , and with finding minima and maxima of such functions. When finding a minimum or maximum, there are often additional conditions that need to be satisfied. In the 18th century, mathematicians such as Leonhard Euler and Joseph-Louis Lagrange made this kind of calculus popular.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Calculus_of_variations",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Fundamental theorem of calculus",
+      "article_url": "https://simple.wikipedia.org/wiki/Fundamental_theorem_of_calculus",
+      "article_snippet": "The fundamental theorem of calculus is central to the study of calculus . It is the theorem that shows the relationship between the derivative and the integral and between the definite integral and the indefinite integral. It is broken into two parts, the first fundamental theorem of calculus and the second fundamental theorem of calculus.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Fundamental_theorem_of_calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Gradient",
+      "article_url": "https://simple.wikipedia.org/wiki/Gradient",
+      "article_snippet": "In vector calculus , the gradient of a multivariate function measures how steep a curve is. On a graph of the function , it is the slope of the tangent of that curve. More generally, it is a vector that points in the direction in which the function grows the fastest. Its coordinates are partial derivatives of that function. The gradient of a function f is often written as ∇ f {\\displaystyle \\nabla f} or grad ⁡ f {\\displaystyle \\operatorname {grad} f} . [ 1 ] [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gradient",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Divergence",
+      "article_url": "https://simple.wikipedia.org/wiki/Divergence",
+      "article_snippet": "In mathematics , divergence is a differential operator that takes a vector field and turns it into a scalar field . In a vector field, each point of the field is associated with a vector ; in a scalar field, each point of the field is associated with a scalar . The divergence tells us how much the vector field is \"radiating\" outward or inward at a point.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Divergence",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Multiple integral",
+      "article_url": "https://simple.wikipedia.org/wiki/Multiple_integral",
+      "article_snippet": "In calculus and mathematical analysis , an integral is a way to calculate the limiting value a function with one variable will tend towards. Graphically, this can then be shown as the area under the graph of the function . In multivariate calculus , It is also possible to calculate integrals for functions with more than one variable . These integrals are commonly referred to as multiple integrals .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Multiple_integral",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Vector calculus",
+      "article_url": "https://simple.wikipedia.org/wiki/Vector_calculus",
+      "article_snippet": "Vector calculus is a branch of mathematics that investigates vector fields and how they change over time. Vector calculus usually studies two- or three-dimensional vector fields, but can be used in higher dimensions, too. It is a part of the study of multivariable calculus . Vector calculus is useful in physics and engineering because of how it can look at electromagnetic and gravitational fields.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Vector_calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Real analysis",
+      "article_url": "https://simple.wikipedia.org/wiki/Real_analysis",
+      "article_snippet": "Real analysis is an area of mathematics that deals with sets and sequences of real numbers , as well as functions of one or more real variables . It provides a rigorous logical foundation to calculus , the study of continuous change. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Real_analysis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Multivariable calculus",
+      "article_url": "https://simple.wikipedia.org/wiki/Multivariable_calculus",
+      "article_snippet": "In calculus , multivariable calculus or multivariate calculus is the extension of regular, one-dimensional calculus to more than one dimension. Most of the concepts from calculus, such as continuity and chain rule , still work in more than one dimension, though sometimes with greater complexity and counter-intuitive result.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Multivariable_calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Lambda calculus",
+      "article_url": "https://simple.wikipedia.org/wiki/Lambda_calculus",
+      "article_snippet": "In mathematical logic and computer science , lambda calculus , also λ -calculus , is a formal system (a system that can be used to figure out different logical theories and ideas). It was made to explore different ways of creating and using mathematical functions , and it lays out rules for doing this. It is also a tool for exploring recursion , and it has been used to explain what a computable function is. It was made by Alonzo Church and Stephen Cole Kleene in the 1930s . In 1936, Church used lambda calculus to show that there is no solution to the Entscheidungsproblem . [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Lambda_calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Leibniz–Newton calculus controversy",
+      "article_url": "https://simple.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy",
+      "article_snippet": "The Leibniz–Newton calculus controversy refers to the dispute over the development of calculus in the late 17th century, primarily between Isaac Newton and Gottfried Wilhelm Leibniz . Both mathematicians independently developed calculus, but their approaches and notations differed significantly.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Partial derivative",
+      "article_url": "https://simple.wikipedia.org/wiki/Partial_derivative",
+      "article_snippet": "In multivariable calculus , the partial derivative of a function is the derivative of one variable in the function while supposing all other variables to act as constants whose derivative is zero. In other words, a partial derivative essentially holds all variables constant except the one being differentiated. Partial derivatives are often used in multivariable functions.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Partial_derivative",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Calculus",
+      "article_url": "https://simple.wikipedia.org/wiki/Calculus",
+      "article_snippet": "Calculus is a branch of mathematics that describes continuous change .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Integral",
+      "article_url": "https://simple.wikipedia.org/wiki/Integral",
+      "article_snippet": "In calculus , an integral is the space under a graph of an equation (sometimes said as \"the area under a curve\"). An integral is the reverse of a derivative , and integral calculus is the opposite of differential calculus . A derivative is the steepness (or \"slope\"), as the rate of change, of a curve. The word \"integral\" can also be used as an adjective meaning \"related to integers \".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Integral",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Propositional logic",
+      "article_url": "https://simple.wikipedia.org/wiki/Propositional_logic",
+      "article_snippet": "Propositional logic is a formal system in mathematics and logic . Other names for the system are propositional calculus and sentential calculus . The system is made of a set of propositions . Each proposition has a truth value , being either true or false. Propositions can be represented by capital roman letters such as P {\\displaystyle P} , Q {\\displaystyle Q} and R {\\displaystyle R} , and joined together using logical connectives to make new propositions. Examples for logical connectives that are used often are logical and ( ∧ {\\displaystyle \\land } ), logical or ( ∨ {\\displaystyle \\lor } ), logical if ( → {\\displaystyle \\rightarrow } ), logical if and only if ( ↔ {\\displaystyle \\leftrightarrow } ) and logical not ( ¬ {\\displaystyle \\lnot } ). [ 1 ] [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Propositional_logic",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Chesterfield (UK Parliament constituency)",
+      "article_url": "https://simple.wikipedia.org/wiki/Chesterfield_(UK_Parliament_constituency)",
+      "article_snippet": "Chesterfield is a constituency of the Parliament of the United Kingdom in Derbyshire , England . It has been represented in the House of Commons by Labour politician Toby Perkins since 2010 . It was first created in 1885.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chesterfield_(UK_Parliament_constituency)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Infinitesimal",
+      "article_url": "https://simple.wikipedia.org/wiki/Infinitesimal",
+      "article_snippet": "Infinitesimals are quantities that are too small to measure.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Infinitesimal",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Gottfried Leibniz",
+      "article_url": "https://simple.wikipedia.org/wiki/Gottfried_Leibniz",
+      "article_snippet": "Gottfried Wilhelm Leibniz (also Leibnitz or von Leibniz ) [ 1 ] 1 July 1 (21 June OS ) 1646 – 14 November 1716) was a German intellectual who wrote mostly in French and Latin . He played an important role in both philosophy and mathematics . He invented calculus independently of Newton , and his notation for derivatives is the one in general use since then. [ 2 ] He also invented the binary system , foundation of modern computers .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gottfried_Leibniz",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Curl",
+      "article_url": "https://simple.wikipedia.org/wiki/Curl",
+      "article_snippet": "In vector calculus , the curl is a vector operator that describes the infinitesimal rotation of a vector field in three-dimensional Euclidean space . At every point in the field, the curl of that point is represented by a vector. Curl is an extension of torque .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Curl",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Maximum and minimum",
+      "article_url": "https://simple.wikipedia.org/wiki/Maximum_and_minimum",
+      "article_snippet": "In mathematics , the maximum and minimum of a set A is the largest and smallest element of A. They are written as max ( A ) {\\displaystyle \\max(A)} and min ( A ) {\\displaystyle \\min(A)} , respectively. [ 1 ] Similarly, the maximum and minimum of a function are the largest and smallest value that the function takes at a given point. [ 2 ] [ 3 ] [ 4 ] Together, they are known as the extrema (the plural of extremum). [ 5 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Maximum_and_minimum",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Differential calculus",
+      "article_url": "https://simple.wikipedia.org/wiki/Differential_calculus",
+      "article_snippet": "Differential calculus , a branch of calculus , is the study of finding out the rate of change of a variable compared to another variable, by using functions . It is a way to find out how a shape changes from one point to the next, without needing to divide the shape into an infinite number of pieces. Differential calculus is the opposite of integral calculus . It was developed in the 1670s and 1680s by Sir Isaac Newton and Gottfried Leibniz .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Differential_calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Tartar",
+      "article_url": "https://simple.wikipedia.org/wiki/Tartar",
+      "article_snippet": "Tartar could mean:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Tartar",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Abbas Bahri",
+      "article_url": "https://simple.wikipedia.org/wiki/Abbas_Bahri",
+      "article_snippet": "Abbas Bahri (1 January 1955 – 10 January 2016) was a Tunisian mathematician. [ 1 ] He was the winner of the Fermat Prize and the Langevin Prize in mathematics. [ 1 ] He was a professor of mathematics at Rutgers University .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Abbas_Bahri",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Tangent (geometry)",
+      "article_url": "https://simple.wikipedia.org/wiki/Tangent_(geometry)",
+      "article_snippet": "In geometry , a tangent is a straight line that touches a curve at one point . At the place where they touch, the line and the curve both have the same slope (they are both \"going in the same direction\"). For this reason, a tangent line is a good approximation of the curve near that point. The curve and the tangent line are almost exactly the same near the intersection point.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Tangent_(geometry)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Derivative (mathematics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Derivative_(mathematics)",
+      "article_snippet": "In mathematics (particularly in differential calculus ), the derivative is a way to show how steep a function is at a given point. Derivatives are similar to the slope of a line, but can be used for other curves as well. They are sometimes called the \" instantaneous rate of change \" of a function.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Derivative_(mathematics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Limit (mathematics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Limit_(mathematics)",
+      "article_snippet": "In mathematics , a limit is the value that a function comes close to as the input comes close to some value. [ 1 ] When we use a function to solve a problem, sometimes certain values can not be used as inputs to the function, but we can see what the function comes close to when the input comes close to the value. Limits can be used to explain what happens in these cases.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Limit_(mathematics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "First derivative test",
+      "article_url": "https://simple.wikipedia.org/wiki/First_derivative_test",
+      "article_snippet": "In calculus , the first derivative test is used to find local maxima and minima of a function . The first derivative test can be used to determine intervals of increase and intervals of decrease. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/First_derivative_test",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Field axioms",
+      "article_url": "https://simple.wikipedia.org/wiki/Field_axioms",
+      "article_snippet": "Field axioms are the rules a field satisfies. [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Field_axioms",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Mathematics",
+      "article_url": "https://simple.wikipedia.org/wiki/Mathematics",
+      "article_snippet": "Mathematics is the study of numbers , shapes , and patterns and letters . The word comes from the Greek μάθημα (máthema), meaning \" science , knowledge , or learning \", and is sometimes shortened to math or maths .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mathematics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Limit of a function",
+      "article_url": "https://simple.wikipedia.org/wiki/Limit_of_a_function",
+      "article_snippet": "In calculus , a branch of mathematics, the limit of a function is the behavior of a certain function near a selected input value for that function. Limits are one of the main calculus topics, along with derivatives , integration , and differential equations .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Limit_of_a_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Differential operator",
+      "article_url": "https://simple.wikipedia.org/wiki/Differential_operator",
+      "article_snippet": "In mathematics (particularly in differential calculus ), a differential operator is an operator that takes a function as input, and returns a function as a result. Differential operators will differentiate the function in one or more variables . Probably the best known differential operator is differentiation itself, which is commonly written using d d x {\\displaystyle {\\tfrac {d}{dx}}} (in Leibniz's notation) and D {\\displaystyle D} (in Euler's notation ). [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Differential_operator",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Amber Valley (UK Parliament constituency)",
+      "article_url": "https://simple.wikipedia.org/wiki/Amber_Valley_(UK_Parliament_constituency)",
+      "article_snippet": "Amber Valley is a constituency of the Parliament of the United Kingdom in Derbyshire , England . Conservative politician Nigel Mills has represented the constituency in the House of Commons since 2010 . It was first created in 1983 from three older constituencies.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Amber_Valley_(UK_Parliament_constituency)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Derby North (UK Parliament constituency)",
+      "article_url": "https://simple.wikipedia.org/wiki/Derby_North_(UK_Parliament_constituency)",
+      "article_snippet": "Derby North ( / ˈ d ɑːr b i / ) is a constituency of the Parliament of the United Kingdom made up of a part of Derby . It has been represented in the House of Commons by Labour politician Catherine Atkinson since 2024 . It was first created in 1950. It has been called a marginal seat since 2001.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Derby_North_(UK_Parliament_constituency)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Differential geometry",
+      "article_url": "https://simple.wikipedia.org/wiki/Differential_geometry",
+      "article_snippet": "Differential geometry is a field of mathematics . It uses differential and integral calculus as well as linear algebra to study problems of geometry . The theory of the plane, as well as curves and surfaces in Euclidean space are the basis of this study. Big discoveries were made in the 18th and 19th century. In geometry, the sum of the angles of a triangle is 180 degrees. Carl Friedrich Gauß wondered whether triangle bearings of ships really has a sum of angles of exactly 180 degrees; with this question he was among the pioneers of modern differential geometry.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Differential_geometry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Pierre de Fermat",
+      "article_url": "https://simple.wikipedia.org/wiki/Pierre_de_Fermat",
+      "article_snippet": "Pierre de Fermat (17 August 1601 – 12 January 1665) was a French lawyer at the Parlement of Toulouse , southern France , and a mathematician . Many people see him as the father of modern calculus .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Pierre_de_Fermat",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Lambda expression",
+      "article_url": "https://simple.wikipedia.org/wiki/Lambda_expression",
+      "article_snippet": "Lambda expression may mean:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Lambda_expression",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Derivation",
+      "article_url": "https://simple.wikipedia.org/wiki/Derivation",
+      "article_snippet": "A derivative is something created from a primary source , which can mean different things. [ source? ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Derivation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Zeno's paradoxes",
+      "article_url": "https://simple.wikipedia.org/wiki/Zeno%27s_paradoxes",
+      "article_snippet": "Zeno's paradoxes are a famous set of thought-provoking stories or puzzles created by Zeno of Elea in the mid-5th century BC. Philosophers , physicists , and mathematicians have argued for 25 centuries over how to answer the questions raised by Zeno's paradoxes.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Zeno%27s_paradoxes",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Mathematical analysis",
+      "article_url": "https://simple.wikipedia.org/wiki/Mathematical_analysis",
+      "article_snippet": "Mathematical analysis is a part of mathematics . It is often shortened to analysis . It looks at functions , sequences and series . These have useful properties and characteristics that can be used in engineering . Mathematical analysis provides a rigorous logical foundation to calculus , [ 1 ] which studies continuous functions , differentiation and integration . [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mathematical_analysis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Isaac Newton",
+      "article_url": "https://simple.wikipedia.org/wiki/Isaac_Newton",
+      "article_snippet": "Sir Isaac Newton FRS PRS (25 December 1643 – 31 March 1727 ) was an English physicist , mathematician and astronomer . He is well known for his work on the laws of motion , optics , gravity , and calculus also, he presents his theory of universal gravitation and three laws of motion . [ 5 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Isaac_Newton",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Area",
+      "article_url": "https://simple.wikipedia.org/wiki/Area",
+      "article_snippet": "Area is the amount of space a two dimensional (flat) surface takes up. It is useful because it is how much of a material is needed to make a hollow container. Area is the amount of surface covered by a close object or shape.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Area",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Prefix notation",
+      "article_url": "https://simple.wikipedia.org/wiki/Prefix_notation",
+      "article_snippet": "Prefix notation is a mathematical notation . It is a way to write down equations and other mathematical formulae . Prefix notation is also known as Polish notation . The notation was invented by Jan Łukasiewicz in 1920 . He wanted to simplify writing logic equations.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Prefix_notation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Tehrik-e-Istiqlal",
+      "article_url": "https://simple.wikipedia.org/wiki/Tehrik-e-Istiqlal",
+      "article_snippet": "The Tehrik-e-Istiqlal Pakistan (Urdu: تحریک استقلال) was a political party which was once the second most popular political party in Pakistan . It was formed by Air Marshal Retd. Asghar Khan in 1970.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Tehrik-e-Istiqlal",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Gradient (disambiguation)",
+      "article_url": "https://simple.wikipedia.org/wiki/Gradient_(disambiguation)",
+      "article_snippet": "Gradient could mean:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gradient_(disambiguation)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "College",
+      "article_url": "https://simple.wikipedia.org/wiki/College",
+      "article_snippet": "College is an educational school where people go to learn and earn an academic degree upon graduation . The requirement to enter college is different in different countries, but in most countries, the student must have a high school diploma or equivalent (in the United States and Canada , a GED ).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/College",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Calculator",
+      "article_url": "https://simple.wikipedia.org/wiki/Calculator",
+      "article_snippet": "A calculator is a machine which allows people to do math operations more easily. For example, most calculators will add , subtract , multiply , and divide . Some also do square roots , and more complex calculators can help with calculus and draw function graphs. Smartphones and computers usually have a calculator app.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Calculator",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Indeterminate form",
+      "article_url": "https://simple.wikipedia.org/wiki/Indeterminate_form",
+      "article_snippet": "In calculus , an indeterminate form is an expression that has no single solution. There may be no solution, only one, or multiple depending on how the problem is looked at. Indeterminate forms tell us more analysis is needed to come to a conclusion. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Indeterminate_form",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Laws_of_Form",
+      "article_snippet": "Laws of Form is a book by George Spencer-Brown published in 1969. It is about logic , mathematics , and philosophy . The mathematical systems that Spencer-Brown presented in the book are known by the names \" calculus of indications\", \"distinction calculus\", and often just \"LOF\".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Laws_of_Form",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Epsilon",
+      "article_url": "https://simple.wikipedia.org/wiki/Epsilon",
+      "article_snippet": "Epsilon (uppercase/lowercase Ε ε ), is the letter of the Greek alphabet , used to represent the \"e\" sound in Ancient and Modern Greek. In the system of Greek numerals , it has a value of 5. Letters that came from it include the Roman E and Cyrillic Е . It is also used in calculus to represent a very small number (particularly in proofs involving limit ). In set theory , a typographical variant of epsilon can be used to represent the statement \"a is a member of set A\" (symbolically a ∈ A {\\displaystyle a\\in A} ). [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Epsilon",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Johann Bernoulli",
+      "article_url": "https://simple.wikipedia.org/wiki/Johann_Bernoulli",
+      "article_snippet": "Johann Bernoulli (6 August 1667 – 1 January 1748) was a Swiss Calvinist mathematician . Several men in his family were mathematicians, including his brother Jacob Bernoulli . He is known for his work on infinitesimal calculus , and teaching Leonhard Euler when he was young.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Johann_Bernoulli",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "1670s",
+      "article_url": "https://simple.wikipedia.org/wiki/1670s",
+      "article_snippet": "The 1670s was a decade that began on 1 January 1670 and ended on 31 December 1679. It is distinct from the decade known as the 168th decade which began on January 1, 1671 and ended on December 31, 1680.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/1670s",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Witham (UK Parliament constituency)",
+      "article_url": "https://simple.wikipedia.org/wiki/Witham_(UK_Parliament_constituency)",
+      "article_snippet": "Witham is a constituency in the House of Commons of the UK Parliament . It was created in 2010. Since then it has been represented by Priti Patel . Patel is a member of the Conservative Party. She was the Home Secretary between 2019 and 2022 in the cabinet of Boris Johnson .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Witham_(UK_Parliament_constituency)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "James Stewart (mathematician)",
+      "article_url": "https://simple.wikipedia.org/wiki/James_Stewart_(mathematician)",
+      "article_snippet": "James Drewry Stewart (March 29, 1941 – December 3, 2014) was a Canadian mathematician , violinist , and the professor emeritus of mathematics at McMaster University .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/James_Stewart_(mathematician)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Karl Weierstraß",
+      "article_url": "https://simple.wikipedia.org/wiki/Karl_Weierstra%C3%9F",
+      "article_snippet": "Karl Theodor Wilhelm Weierstraß (31 October 1815 - 19 February 1897) was a German mathematician . Most of his work is about using logic as a thorough foundation of analysis . He mainly used power series for this. He also provided foundations for the theory of elliptic functions , complex analysis , differential geometry and the calculus of variations . The Bolzano-Weierstrass theorem is named in his honour: according to the theorem, every bounded sequence of real numbers has at least one limit point. He criticised earlier mathematicians for using assumptions too often, and being too vague in their definitions.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Karl_Weierstra%C3%9F",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "1736",
+      "article_url": "https://simple.wikipedia.org/wiki/1736",
+      "article_snippet": "1736 ( MDCCXXXVI ) was a leap year starting on Sunday in the Gregorian calendar and a leap year starting on Thursday in the Julian calendar .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/1736",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "List of mathematics topics",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_mathematics_topics",
+      "article_snippet": "There are a number of topics in mathematics . Some of them include:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_mathematics_topics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Bolsover (UK Parliament constituency)",
+      "article_url": "https://simple.wikipedia.org/wiki/Bolsover_(UK_Parliament_constituency)",
+      "article_snippet": "Bolsover ( / ˈ b ɒ l s ˌ oʊ v ər / , / ˈ b ɒ l z ˌ oʊ v ər / and commonly / b oʊ z ər / ) is a constituency of the Parliament of the United Kingdom in Derbyshire . It has been represented by Labour politician Natalie Fleet in the House of Commons since 2024 . It was represented by Labour politician Dennis Skinner for nearly 50 years, from 1970 until he lost in 2019 to Conservative politician Mark Fletcher .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Bolsover_(UK_Parliament_constituency)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Second derivative",
+      "article_url": "https://simple.wikipedia.org/wiki/Second_derivative",
+      "article_snippet": "In physics and mathematics (particularly in differential calculus ), the second derivative is the derivative of the derivative of a function , say f ( x ) {\\displaystyle f(x)} . The second derivative has many real-life applications, especially in the study of mathematical optimization and acceleration . Second derivatives can be notated in several ways, some of which are",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Second_derivative",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Particle physics",
+      "article_url": "https://simple.wikipedia.org/wiki/Particle_physics",
+      "article_snippet": "Particle physics is a branch of physics that studies tiny pieces of elements, known as particles . These particles are extremely small pieces that build up the world around us. They are best described in the language of math: calculus , the imaginary number , and group theory (which describes symmetry).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Particle_physics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Delta",
+      "article_url": "https://simple.wikipedia.org/wiki/Delta",
+      "article_snippet": "Delta (uppercase/lowercase Δ δ ), is a letter of the Greek alphabet , used to represent the \"d\" sound in Ancient and Modern Greek. In the system of Greek numerals , it has a value of 4. Letters that came from it include the Roman D and Cyrillic Д .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Delta",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Alonzo Church",
+      "article_url": "https://simple.wikipedia.org/wiki/Alonzo_Church",
+      "article_snippet": "Alonzo Church (June 14, 1903 – August 11, 1995) was an American mathematician and logician who made major contributions to mathematical logic and the foundations of theoretical computer science . He is best known for the lambda calculus , Church's thesis and the Church-Rosser theorem .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Alonzo_Church",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Cartesian coordinate system",
+      "article_url": "https://simple.wikipedia.org/wiki/Cartesian_coordinate_system",
+      "article_snippet": "In mathematics and geometry , the Cartesian coordinate system is a coordinate system used to give the location of points on a plane by using two numbers for each point. It is also called the rectangular coordinate system . The numbers are usually called the x {\\displaystyle x} coordinate and the y {\\displaystyle y} coordinate or sometimes the abscissa and ordinate . To find the coordinates of a point, two perpendicular lines , called axes (singular: axis ), are drawn. The point where the axes meet is the coordinate origin , written (0,0). The x {\\displaystyle x} coordinate gives the position of a point measured along the x {\\displaystyle x} axis, and the y {\\displaystyle y} coordinate gives the position along the y {\\displaystyle y} axis. The coordinate system stretch's on to infinity in both axes.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cartesian_coordinate_system",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Prospect_(magazine)",
+      "article_snippet": "Prospect is a monthly British general-interest magazine, specializing in politics , economics , culture, arts, and current affairs .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Prospect_(magazine)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Computer engineering",
+      "article_url": "https://simple.wikipedia.org/wiki/Computer_engineering",
+      "article_snippet": "Computer engineering is the practice of making computers and their parts. Computer engineers are always trying to make new parts smaller and better. They can also work on software, especially software for embedded systems (specialized electronics like cell-phones and satellite receivers, not a general-purpose computer).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Computer_engineering",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Tacit programming",
+      "article_url": "https://simple.wikipedia.org/wiki/Tacit_programming",
+      "article_snippet": "Tacit programming (or point-free programming ) is the style of programming functions where the parameter is not mentioned. Instead, the functions are defined using combinators and higher-level abstractions like map (which applies a function to each element of a list). [ 1 ] It is commonly used in functional programming languages like Haskell .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Tacit_programming",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Civil engineering",
+      "article_url": "https://simple.wikipedia.org/wiki/Civil_engineering",
+      "article_snippet": "Civil engineering is the term for the work of designing and building infrastructure. It usually means large structures, like bridges , dams , buildings , roads , and tunnels . It may also be applied to smaller structures like residential buildings. It also covers complicated networks such as water , irrigation , and sewerage networks. Civil engineers can be involved in all stages in the life of infrastructure , from planning and construction to maintenance and demolition. Civil engineering often overlaps with architecture .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Civil_engineering",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Differential coefficient",
+      "article_url": "https://simple.wikipedia.org/wiki/Differential_coefficient",
+      "article_snippet": "In mathematics , differential coefficient is a term out of use now. The former differential coefficient of a function f ( x ) is now called its derivative df ( x )/ dx . It is the (not necessarily constant) multiplicative factor or coefficient of the differential dx in the differential df ( x ).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Differential_coefficient",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Currying",
+      "article_url": "https://simple.wikipedia.org/wiki/Currying",
+      "article_snippet": "Currying is a technique used in mathematics and computer science that consists of changing a function that takes several arguments into a number of functions that each take one argument. Mathematicians Moses Schönfinkel [ 1 ] [ 2 ] [ 3 ] and Gottlob Frege laid the groundwork for this technique, which is named after Haskell Brooks Curry . [ 4 ] [ 5 ] Currying is used in Lambda calculus . Some programming languages , such as ML and Haskell say that functions can only have one argument.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Currying",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Dirac delta function",
+      "article_url": "https://simple.wikipedia.org/wiki/Dirac_delta_function",
+      "article_snippet": "The Dirac delta function , often written as δ ( x ) {\\displaystyle \\delta (x)} , is a made-up concept by mathematician Paul Dirac . It is a really pointy and skinny function that pokes out a point along a wave. Loosely speaking, it has the value of zero everywhere except at x = 0 {\\displaystyle x=0} , in such a way that the area between the function and the x -axis adds up to 1. [ 1 ] The delta function is often used in sampling theory, where its pointiness is useful for getting clean samples.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dirac_delta_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "History of mathematics",
+      "article_url": "https://simple.wikipedia.org/wiki/History_of_mathematics",
+      "article_snippet": "The history of mathematics is how mathematics has developed over time.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/History_of_mathematics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Trigonometry",
+      "article_url": "https://simple.wikipedia.org/wiki/Trigonometry",
+      "article_snippet": "Trigonometry (from the Greek trigonon = three angles and metron = measure ) is a part of elementary mathematics dealing with angles , triangles and trigonometric functions such as sine (abbreviated sin), cosine (abbreviated cos) and tangent (abbreviated tan). [ 1 ] [ 2 ] It has some connection to geometry , although there is disagreement on exactly what that connection is; for some, trigonometry is just a section of geometry.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Trigonometry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/The_Adventures_of_Tintin_(TV_series)",
+      "article_snippet": "The Adventures of Tintin is a Canadian-French animated television series . It is co-produced , and animated by French animation studio Ellipse Programme and Canada-based studio Nelvana Limited . The series is based on the comic book series by Belgian cartoonist Hergé ( French pronunciation: ​ [ɛʁʒe] ). [ 1 ] It has 39 episodes and 3 seasons. The series was first broadcast in France and Canada between 1991 to 1992. [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/The_Adventures_of_Tintin_(TV_series)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Logic programming",
+      "article_url": "https://simple.wikipedia.org/wiki/Logic_programming",
+      "article_snippet": "Logic programming is using mathematical logic to write computer programs . There are specialized programming languages where the user can directly enter logical statements. Probably the best-known of these languages is called Prolog . Alonzo Church used a form of logic programming in what is known as lambda calculus today. Logic programming has also been used in LISP .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Logic_programming",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Antonio Ambrosetti",
+      "article_url": "https://simple.wikipedia.org/wiki/Antonio_Ambrosetti",
+      "article_snippet": "Antonio Ambrosetti (November 25, 1944 – November 20, 2020) was an Italian mathematician . He worked in the fields of partial differential equations and calculus of variations .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Antonio_Ambrosetti",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Gilbert Strang",
+      "article_url": "https://simple.wikipedia.org/wiki/Gilbert_Strang",
+      "article_snippet": "William Gilbert Strang (born November 27, 1934) is an American mathematician . His works focused on finite element theory , the calculus of variations , wavelet analysis and linear algebra . He teaches Introduction to Linear Algebra , Computational Science and Engineering, and Matrix Methods at the Massachusetts Institute of Technology . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gilbert_Strang",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Alessio Figalli",
+      "article_url": "https://simple.wikipedia.org/wiki/Alessio_Figalli",
+      "article_snippet": "Alessio Figalli (born 2 April 1984) is an Italian mathematician working primarily on calculus of variations and partial differential equations . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Alessio_Figalli",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Church (disambiguation)",
+      "article_url": "https://simple.wikipedia.org/wiki/Church_(disambiguation)",
+      "article_snippet": "Church could mean:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Church_(disambiguation)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Arithmetic",
+      "article_url": "https://simple.wikipedia.org/wiki/Arithmetic",
+      "article_snippet": "In mathematics , arithmetic is the basic study of numbers . The four basic arithmetic operations are addition , subtraction , multiplication , and division , although other operations such as exponentiation and roots are also studied in arithmetic. [ 1 ] [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Arithmetic",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Commutative property",
+      "article_url": "https://simple.wikipedia.org/wiki/Commutative_property",
+      "article_snippet": "The commutative property says that the order of the numbers when adding or multiplying can be changed without changing the answer. For example, both 2 + 8 {\\displaystyle 2+8} and 8 + 2 {\\displaystyle 8+2} are equal to 10, and both 5 × 7 {\\displaystyle 5\\times 7} and 7 × 5 {\\displaystyle 7\\times 5} are equal to 35. This can be done with any numbers, or with more than two numbers.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Commutative_property",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Jacob Bernoulli",
+      "article_url": "https://simple.wikipedia.org/wiki/Jacob_Bernoulli",
+      "article_snippet": "Jacob Bernoulli (also known as James' or Jacques ) (December 27, 1654 – August 16, 1705) was a Swiss mathematician. He mainly contributed to Analytic geometry , Probability theory , Variable calculus . Bernoulli's inequality which is often taught in high schools was named to honor him. Bernoulli, together with Newton and Leibniz , was considered the first ones who developed the Differential calculus and Integral but he researched deeper insights. His book on Probability Theory had not been published until 1713, 8 years after Bernoulli's death. He had a younger brother 12 years younger who was also a famous mathematician Johann Bernoulli . The Bernoulli family later had many talented mathematicians.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Jacob_Bernoulli",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Ashfield (UK Parliament constituency)",
+      "article_url": "https://simple.wikipedia.org/wiki/Ashfield_(UK_Parliament_constituency)",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Ashfield_(UK_Parliament_constituency)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Mathematics Subject Classification",
+      "article_url": "https://simple.wikipedia.org/wiki/Mathematics_Subject_Classification",
+      "article_snippet": "The Mathematics Subject Classification (MSC) system is an alphanumeric ordering system for categorizing or arranging mathematical topics, similar to how a library arranges or orders their books on the shelves. The system was invented by the American Mathematical Society based on two major mathematical publishers: Mathematical Reviews and Zentralblatt MATH. The MSC system is used by many journals of mathematics which ask authors to list the MSC subject codes in their papers when submitted for publication. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mathematics_Subject_Classification",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Integration",
+      "article_url": "https://simple.wikipedia.org/wiki/Integration",
+      "article_snippet": "Integration may be any of the following:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Integration",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Mathematical notation",
+      "article_url": "https://simple.wikipedia.org/wiki/Mathematical_notation",
+      "article_snippet": "Mathematical notation is a system in mathematics that uses symbols to represent objects and ideas. In mathematics and other exact sciences like physics or computer science , problems often need to be presented in some way. In such representations, different symbols have different meanings:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mathematical_notation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Leonhard Euler",
+      "article_url": "https://simple.wikipedia.org/wiki/Leonhard_Euler",
+      "article_snippet": "Leonhard Euler (pronounced Leonard Oiler ) (April 15, 1707 – September 7, 1783) was a Swiss mathematician and physicist . He spent most of his adult life in Russia and Germany .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Leonhard_Euler",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Haskell",
+      "article_url": "https://simple.wikipedia.org/wiki/Haskell",
+      "article_snippet": "Haskell / ˈ h æ s k əl / [ 3 ] is a purely functional programming language . It is named after Haskell Brooks Curry , a U.S. mathematician who contributed a lot to logic . Haskell is based on lambda calculus and uses the Greek letter lambda as its logo. The main implementations are the Glasgow Haskell Compiler (GHC), and Hugs, a Haskell interpreter.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Haskell",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "GeoGebra",
+      "article_url": "https://simple.wikipedia.org/wiki/GeoGebra",
+      "article_snippet": "GeoGebra is a computer program for teaching geometry , algebra , statistics , and calculus . It can be used on Windows , macOS , Linux , Android tablets, iPadOS , and web browsers .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/GeoGebra",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Analysis",
+      "article_url": "https://simple.wikipedia.org/wiki/Analysis",
+      "article_snippet": "Analysis is the process of breaking a complex topic or substance into smaller parts to gain a better understanding of it. The technique has been applied in the study of mathematics and logic since before Aristotle (384–322 B.C. ), though analysis as a formal concept is a relatively recent development. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Analysis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Probability theory",
+      "article_url": "https://simple.wikipedia.org/wiki/Probability_theory",
+      "article_snippet": "Probability theory is the part of mathematics that studies random situations. [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] Probability theory usually studies random events, random variables , stochastic processes , and non-deterministic events (events that do not follow a simple pattern ).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Probability_theory",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Absolute value",
+      "article_url": "https://simple.wikipedia.org/wiki/Absolute_value",
+      "article_snippet": "In mathematics , the absolute value of a real number x {\\displaystyle x} , written as | x | {\\displaystyle |x|} or abs ( x ) {\\displaystyle {\\text{abs}}(x)} , is the value of x {\\displaystyle x} when the sign is dropped (or x {\\displaystyle x} without its sign). [ 1 ] [ 2 ] That is, | x | = x {\\displaystyle |x|=x} for a positive x {\\displaystyle x} , | x | = − x {\\displaystyle |x|=-x} for a negative x {\\displaystyle x} , and | 0 | = 0 {\\displaystyle |0|=0}",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Absolute_value",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "The Adventures of Tintin",
+      "article_url": "https://simple.wikipedia.org/wiki/The_Adventures_of_Tintin",
+      "article_snippet": "The Adventures of Tintin ( French : Les Aventures de Tintin ) is a Belgian comic strip , created by Hergé (Georges Remi) starting in the late 1920s and into the 1970s. They were originally written and published in French , but have been translated into many languages and are popular around the world.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/The_Adventures_of_Tintin",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Constant function",
+      "article_url": "https://simple.wikipedia.org/wiki/Constant_function",
+      "article_snippet": "In mathematics , a constant function is a function whose output value is the same for every input value. [ 1 ] [ 2 ] [ 3 ] For example, the function y ( x ) = 4 {\\displaystyle y(x)=4} is a constant function because the value of y ( x ) {\\displaystyle y(x)} is 4 regardless of the input value x {\\displaystyle x} (see image).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Constant_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Difference quotient",
+      "article_url": "https://simple.wikipedia.org/wiki/Difference_quotient",
+      "article_snippet": "The difference quotient is a formula that finds the average rate of change of any function between two points. In calculus , the difference quotient is the formula used for finding the derivative , which is the limit of the difference quotient between two points as they get closer and closer to each other (this limit is also the rate of change of a function at a single point). The difference quotient was formulated by Isaac Newton .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Difference_quotient",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Fermat's theorem (stationary points)",
+      "article_url": "https://simple.wikipedia.org/wiki/Fermat%27s_theorem_(stationary_points)",
+      "article_snippet": "In calculus , Fermat's theorem states that if a function has a local maximum or minimum at some point, then the derivative at that point must be zero if it exists.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Fermat%27s_theorem_(stationary_points)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Continuous function",
+      "article_url": "https://simple.wikipedia.org/wiki/Continuous_function",
+      "article_snippet": "A mathematical function is called continuous if, roughly said, a small change in the input only causes a small change in the output. If this is not the case, the function is discontinuous . Functions defined on the real numbers , with one input and one output variable, will show as an uninterrupted line (or curve) . They can be drawn without lifting the pen off of the page . The definition given above was made by Augustin-Louis Cauchy . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Continuous_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Roger Penrose",
+      "article_url": "https://simple.wikipedia.org/wiki/Roger_Penrose",
+      "article_snippet": "Sir Roger Penrose Kt OM FRS (born 8 August 1931) is an English mathematical physicist . He is Emeritus Rouse Ball Professor of Mathematics at the University of Oxford and emeritus fellow of Wadham College .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Roger_Penrose",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Brachistochrone curve",
+      "article_url": "https://simple.wikipedia.org/wiki/Brachistochrone_curve",
+      "article_snippet": "A Brachistochrone curve is the fastest path for a ball to roll between two points that are at different heights. A ball can roll along the curve faster than a straight line between the points. And the bottom one would be faster then the top.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Brachistochrone_curve",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Vector field",
+      "article_url": "https://simple.wikipedia.org/wiki/Vector_field",
+      "article_snippet": "A vector field is a function that assigns to every point in space a vector . It can be imagined as a collection of arrows, each one attached to a different point in space. For example, the wind (the velocity of air) can be represented by a vector field. This is because in every point one can write an arrow showing the direction of the wind and its strength.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Vector_field",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Radian",
+      "article_url": "https://simple.wikipedia.org/wiki/Radian",
+      "article_snippet": "The radian (symbol: rad ) is a unit of measuring angles . It is shown by the symbol \"rad\" [ 1 ] or, less often, c (for circular measure). The radian was once an SI supplementary unit , but was changed to a derived unit in 1995. In a circular sector with a central angle of one radian, the arc length is equal to the length of the radius of the circle it is part of.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Radian",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Physics",
+      "article_url": "https://simple.wikipedia.org/wiki/Physics",
+      "article_snippet": "Physics is the science of how things move in space and time and how the universe works. It studies matter and forces .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Physics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Uxbridge and South Ruislip (UK Parliament constituency)",
+      "article_url": "https://simple.wikipedia.org/wiki/Uxbridge_and_South_Ruislip_(UK_Parliament_constituency)",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Uxbridge_and_South_Ruislip_(UK_Parliament_constituency)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Dependent and independent variables",
+      "article_url": "https://simple.wikipedia.org/wiki/Dependent_and_independent_variables",
+      "article_snippet": "In an experiment , the parts being studied can be classed as either dependent or independent variables . The dependent variable is the possible outcome of the experiment; the effect . It depends on what happens to other variables in the experiment. The dependent variable is basically the part that you are changing. For example, if you want to know how much light a plant needs to grow, the amount of growth is the dependent. If you wanted to see if a plant would grow better in hot or cold areas your independent variable would be the temperature of the air.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dependent_and_independent_variables",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Pentacontagon",
+      "article_url": "https://simple.wikipedia.org/wiki/Pentacontagon",
+      "article_snippet": "In geometry , a pentacontagon or pentecontagon or 50-gon is a fifty-sided polygon . [ 1 ] [ 2 ] The sum of any pentacontagon's interior angles is 8640 degrees.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Pentacontagon",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Charles Babbage",
+      "article_url": "https://simple.wikipedia.org/wiki/Charles_Babbage",
+      "article_snippet": "Sir Charles Babbage (26 December 1791 – 18 October 1871) was an English mathematician , analytical philosopher , mechanical engineer and computer scientist . He was the first person to invent the idea of a computer that could be programmed. Unfinished parts of his mechanisms are on display in the London Science Museum .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Charles_Babbage",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Series",
+      "article_url": "https://simple.wikipedia.org/wiki/Series",
+      "article_snippet": "A series is a group of similar things that are all related to the same topic.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Series",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Ordinary differential equation",
+      "article_url": "https://simple.wikipedia.org/wiki/Ordinary_differential_equation",
+      "article_snippet": "An ordinary differential equation (often shortened to ODE ) is a differential equation which contains one free variable, and its derivatives . Ordinary differential equations are used for many scientific models and predictions. The term ordinary is used to differentiate them from partial differential equations , which contain more than one free variable, and their derivatives.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Ordinary_differential_equation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Hilbert space",
+      "article_url": "https://simple.wikipedia.org/wiki/Hilbert_space",
+      "article_snippet": "A Hilbert space is a mathematical concept covering the extra-dimensional use of Euclidean space in more than three dimensions. A Hilbert space uses the mathematics of two and three dimensions to describe outcomes in more than three dimensions. It is named after David Hilbert .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Hilbert_space",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Mathematical constant",
+      "article_url": "https://simple.wikipedia.org/wiki/Mathematical_constant",
+      "article_snippet": "A mathematical constant is a number , which has a special meaning for calculations . For example, the constant π (pronounced \"pie\") means the ratio of a circle's circumference to its diameter . [ 1 ] [ 2 ] This value is always the same for any circle. A mathematical constant is often a real, non-integral number of interest. [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mathematical_constant",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "George Biddell Airy",
+      "article_url": "https://simple.wikipedia.org/wiki/George_Biddell_Airy",
+      "article_snippet": "Sir George Biddell Airy (27 July 1801–2 January 1892) was an English mathematician and astronomer , Astronomer Royal from 1835 to 1881 . His many achievements include work on planetary orbits , measuring the mean density of the Earth , a method of solution of two-dimensional problems in solid mechanics and, in his role as Astronomer Royal, establishing Greenwich at the location of the prime meridian . His reputation has been tarnished by allegations that, through his inaction, Britain lost the opportunity of priority in the discovery of Neptune .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/George_Biddell_Airy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Ehrenfried von Tschirnhaus",
+      "article_url": "https://simple.wikipedia.org/wiki/Ehrenfried_von_Tschirnhaus",
+      "article_snippet": "Ehrenfried Walther von Tschirnhaus (or Tschirnhausen) (10 April 1651 – 11 October 1708) was a German mathematician , [ 1 ] physicist , doctor, and philosopher .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Ehrenfried_von_Tschirnhaus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Limit of a sequence",
+      "article_url": "https://simple.wikipedia.org/wiki/Limit_of_a_sequence",
+      "article_snippet": "In mathematics , a sequence is an ordered set of mathematical objects (most notably a list of numbers). In some cases, the sequence tends towards a limit , in which case the limit is denoted using the symbol lim {\\displaystyle \\lim } (as in lim n → ∞ a n {\\displaystyle \\lim _{n\\to \\infty }a_{n}} ), [ 1 ] and the sequence is said to be convergent , [ 2 ] otherwise it is divergent . [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Limit_of_a_sequence",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Hexacontagon",
+      "article_url": "https://simple.wikipedia.org/wiki/Hexacontagon",
+      "article_snippet": "A hexacontagon or 60-gon is a shape with 60 sides and 60 corners . [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Hexacontagon",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Inductor",
+      "article_url": "https://simple.wikipedia.org/wiki/Inductor",
+      "article_snippet": "An inductor is an electrical device used in electrical circuits because it acts like inertia in the electrical circuit. Just like inertia opposes the change in state of motion, inductor opposes the change in electric current .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Inductor",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Giuseppe Peano",
+      "article_url": "https://simple.wikipedia.org/wiki/Giuseppe_Peano",
+      "article_snippet": "Giuseppe Peano (August 27, 1858 – April 20, 1932) was an Italian mathematician and language expert. He wrote over 200 books and papers and was a pioneer in mathematical logic and set theory . He introduced important symbols still used in math today and created the Peano axioms , which describe natural numbers . He also worked on mathematical induction, a key tool in proving mathematical statements. Most of his career was spent teaching at the University of Turin. Peano even invented a simple version of Latin called Latino sine flexione (\"Latin without inflections\").",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Giuseppe_Peano",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Dagmar R. Henney",
+      "article_url": "https://simple.wikipedia.org/wiki/Dagmar_R._Henney",
+      "article_snippet": "Dagmar Renate Kirchner Henney (May 6, 1931 – September 16, 2023) was a German-born American mathematician and professor of calculus , finite mathematics, and measure and integration at George Washington University in Washington, D.C. . She was also known for her works to the study of additive set-values and Banach spaces . She was born in Berlin . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dagmar_R._Henney",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "College Scholastic Ability Test",
+      "article_url": "https://simple.wikipedia.org/wiki/College_Scholastic_Ability_Test",
+      "article_snippet": "College Scholastic Ability Test , known as Su-Neung , is a national standardized university entrance test in South Korea . The test is held on second Thursday of November of every year. The Korea Institute for Curriculum and Evaluation (KICE) conducts and supervises the test. A person who wants to go to university must take the test. Its result is accepted by most of universities in Korea. It is a typical criterion to judge whether the person is allowed to go to a university.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/College_Scholastic_Ability_Test",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Gallstone",
+      "article_url": "https://simple.wikipedia.org/wiki/Gallstone",
+      "article_snippet": "A gallstone , also called a shav-stone , is a stone -like object ( calculus ) formed inside the gallbladder . Gallstones may pass into other parts of the biliary tract . If the stones pass out of the gallbladder they may cause extreme pain , which requires surgery or other treatment . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gallstone",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Linear mapping",
+      "article_url": "https://simple.wikipedia.org/wiki/Linear_mapping",
+      "article_snippet": "In mathematics (particularly in linear algebra ), a linear mapping (or linear transformation) is a mapping f between vector spaces that preserves addition and scalar multiplication . [ 1 ] [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Linear_mapping",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Infimum and supremum",
+      "article_url": "https://simple.wikipedia.org/wiki/Infimum_and_supremum",
+      "article_snippet": "In mathematics , the infimum or greatest lower bound of a set A , written as inf ( A ) {\\displaystyle \\inf(A)} , is the greatest element among all lower bounds of A . Similarly, the supremum or least upper bound of A , written as sup ( A ) {\\displaystyle \\sup(A)} , is the smallest element among all upper bounds of A . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Infimum_and_supremum",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Discrete mathematics",
+      "article_url": "https://simple.wikipedia.org/wiki/Discrete_mathematics",
+      "article_snippet": "Discrete mathematics is the study of mathematical structures that are discrete rather than continuous . In contrast to real numbers that vary \"smoothly\", discrete mathematics studies objects such as integers , graphs , and statements in logic . [ 1 ] These objects do not vary smoothly, but have distinct, separated values. [ 2 ] Discrete mathematics therefore excludes topics in \"continuous mathematics\" such as calculus and analysis . Discrete objects can often be counted using integers. Mathematicians say that this is the branch of mathematics dealing with countable sets [ 3 ] (sets that have the same cardinality as subsets of the natural numbers , including rational numbers but not real numbers). However, there is no exact, universally agreed, definition of the term \"discrete mathematics.\" [ 4 ] Many times, discrete mathematics is described less by what is included than by what is excluded: continuously varying quantities and related notions.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Discrete_mathematics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Fermat's theorem (disambiguation)",
+      "article_url": "https://simple.wikipedia.org/wiki/Fermat%27s_theorem_(disambiguation)",
+      "article_snippet": "The mathematician Pierre de Fermat made many important discoveries in his career. Multiple theorems are named after him.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Fermat%27s_theorem_(disambiguation)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Perceptron",
+      "article_url": "https://simple.wikipedia.org/wiki/Perceptron",
+      "article_snippet": "In machine learning , the perceptron (or McCulloch-Pitts neuron ) is an algorithm to separate two categories of data with a straight boundary. A list of numbers called the weights describe the boundary.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Perceptron",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Carl Gustav Jacob Jacobi",
+      "article_url": "https://simple.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi",
+      "article_snippet": "Carl Gustav Jacob Jacobi ( / dʒ ə ˈ k oʊ b i / ; [ 7 ] German: [jaˈkoːbi] ; 10 December 1804 – 18 February 1851) was a German mathematician who contributed to elliptic functions, differential equations , determinants , and number theory . He was the first Jewish mathematician to be appointed professor at a German university. [ 8 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Integration by substitution",
+      "article_url": "https://simple.wikipedia.org/wiki/Integration_by_substitution",
+      "article_snippet": "In calculus , integration by substitution is a method of evaluating an antiderivative or a definite integral by applying a change of variables. It is the integral counterpart of the chain rule for differentiation . The solution for a system can be usually found by utilizing graphing, but it may not be the most precise method. [ 1 ] For a definite integral, it can be shown as follows:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Integration_by_substitution",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Taylor series",
+      "article_url": "https://simple.wikipedia.org/wiki/Taylor_series",
+      "article_snippet": "A Taylor series is an idea used in computer science , calculus , chemistry, physics and other kinds of higher-level mathematics . It is a series that is used to create an estimate (guess) of what a function looks like . There is also a special kind of Taylor series called a Maclaurin series .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Taylor_series",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Relation (mathematics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Relation_(mathematics)",
+      "article_snippet": "In mathematics , an n-ary relation on n sets , is any subset of Cartesian product of the n sets (i.e., a collection of n-tuples ), [ 1 ] with the most common one being a binary relation, a collection of order pairs from two sets containing an object from each set. [ 2 ] The relation is homogeneous when it is formed with one set.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Relation_(mathematics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Numerical analysis",
+      "article_url": "https://simple.wikipedia.org/wiki/Numerical_analysis",
+      "article_snippet": "Numerical analysis studies different algorithms to get approximations for problems of mathematical analysis . Approximations are used for the following reasons:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Numerical_analysis",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Hamiltonian path",
+      "article_url": "https://simple.wikipedia.org/wiki/Hamiltonian_path",
+      "article_snippet": "A Hamiltonian path is a path in a graph which contains each vertex of the graph exactly once. A Hamiltonian cycle is a Hamiltonian path, which is also a cycle . Knowing whether such a path exists in a graph, as well as finding it is a fundamental problem of graph theory . It is much more difficult than finding an Eulerian path , which contains each edge exactly once. The problem of finding a Hamiltonian path is NP-complete . There are two classes of graphs: directed and undirected graphs. In directed graphs, an edge can only be travelled in one direction, in undirected graphs it can be travelled in both directions. The Travelling Salesman Problem is an instance of this problem. Its task is to find the shortest Hamiltonian cycle, usually in a directed graph, with weight (or distances) attached to the edges.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Hamiltonian_path",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Wolfram Research",
+      "article_url": "https://simple.wikipedia.org/wiki/Wolfram_Research",
+      "article_snippet": "40°05′50″N 88°14′44″W / 40.097128°N 88.245690°W / 40.097128; -88.245690 Wolfram Research is an US-based technology company . It was named after their founder. They are known for creating many computational products that supports scientific researchers .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Wolfram_Research",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Pierre-Simon Laplace",
+      "article_url": "https://simple.wikipedia.org/wiki/Pierre-Simon_Laplace",
+      "article_snippet": "Pierre-Simon Laplace (23 March 1749 – 5 March 1827), later Marquis de Laplace, was a French mathematician and astronomer .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Pierre-Simon_Laplace",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Dot product",
+      "article_url": "https://simple.wikipedia.org/wiki/Dot_product",
+      "article_snippet": "In linear algebra and vector calculus , the dot product is an operation that takes two vectors as input, yielding a scalar number as output. Such a number depends on the length of both vectors and the angle enclosed by the two vectors.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dot_product",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Anonymous function",
+      "article_url": "https://simple.wikipedia.org/wiki/Anonymous_function",
+      "article_snippet": "In computer science and mathematics , an anonymous function is a function with no name. Usually, a function is written like: f ( x ) = x 2 − x + 42 {\\displaystyle f(x)=x^{2}-x+42} . It can be written anonymously as x → x 2 − x + 42 {\\displaystyle x\\rightarrow x^{2}-x+42} . Anonymous functions exist in most functional programming languages and most other programming languages where functions are values .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Anonymous_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Dental plaque",
+      "article_url": "https://simple.wikipedia.org/wiki/Dental_plaque",
+      "article_snippet": "Dental plaque is a biofilm of microorganisms (mostly bacteria , but also fungi ) that grows on surfaces within the mouth . It is a sticky colorless deposit at first, but when it forms tartar , it is often brown or pale yellow. It is commonly found between the teeth, on the front of teeth, behind teeth, on chewing surfaces, along the gumline , or below the gum line cervical margins (subgingival). [ 1 ] Dental plaque is also known as microbial plaque, oral biofilm, dental biofilm, dental plaque biofilm, and bacterial plaque biofilm. Bacterial plaque is one of the major causes for dental decay and gum disease. [ 1 ] It has been observed that differences in the make-up of dental plaque germs exist between men and women, particularly in the presence of periodontitis . [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dental_plaque",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Finite element method",
+      "article_url": "https://simple.wikipedia.org/wiki/Finite_element_method",
+      "article_snippet": "The finite element method is a numerical method of solving systems of differential equations . [ 1 ] [ 2 ] They are used extensively in many fields of engineering because they require very little knowledge of mathematics beyond basic algebra to use. [ 1 ] [ 2 ] It belongs to the Methods of Weighted residuals . [ 3 ] The problem is formulated such that some conditions are satisfied exactly, while others are satisfied only approximately or numerically (i.e., the \"residual\" being the difference between the exact solution and the approximate solution is weighted and minimized to get the best approximation ).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Finite_element_method",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Acceleration",
+      "article_url": "https://simple.wikipedia.org/wiki/Acceleration",
+      "article_snippet": "Acceleration is a measure of how fast velocity changes. Acceleration is the change of velocity divided by the change of time . Acceleration is a vector , and therefore includes both a size and a direction . Acceleration is also a change in speed and direction. There is:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Acceleration",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Electromagnetic radiation",
+      "article_url": "https://simple.wikipedia.org/wiki/Electromagnetic_radiation",
+      "article_snippet": "Electromagnetic waves are waves that contain an electric field and a magnetic field and carry energy . They travel at the speed of light [ 1 ] (299,792,458 meters per second).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Electromagnetic_radiation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Reverse of a number",
+      "article_url": "https://simple.wikipedia.org/wiki/Reverse_of_a_number",
+      "article_snippet": "The reverse of a number is a mathematical method to obtain from a number another written in the opposite way to the first.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Reverse_of_a_number",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Matrix (mathematics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Matrix_(mathematics)",
+      "article_snippet": "In mathematics , a matrix (plural: matrices ) is a list of a list of numbers, where each list in the list has the same number of numbers. It's often represented as rectangle of numbers , arranged in rows and columns . The rows are each left-to-right ( horizontal ) lines, and the columns go top-to-bottom ( vertical ). The top-left cell is at row 1, column 1 (see diagram at right) .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Matrix_(mathematics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "List of scientists from Africa",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_scientists_from_Africa",
+      "article_snippet": "This is a list of scientists from Africa .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_scientists_from_Africa",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Product rule",
+      "article_url": "https://simple.wikipedia.org/wiki/Product_rule",
+      "article_snippet": "In differential calculus , the product rule is a rule that helps calculate derivates that have multiplication.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Product_rule",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Laplace operator",
+      "article_url": "https://simple.wikipedia.org/wiki/Laplace_operator",
+      "article_snippet": "In mathematics , the Laplace operator or Laplacian is a differential operator . It is the divergence of the gradient of a function on Euclidean space . It is usually written as the symbols ∇·∇, ∇ 2 or ∆. [ 1 ] [ 2 ] The Laplacian ∆ f ( p ) of a function f at a point p , up to a constant depending on the dimension, is the rate at which the average value of f over spheres centered at p , deviates from f ( p ) as the radius of the sphere grows. In a Cartesian coordinate system , the Laplacian is given by the sum of second partial derivatives of the function with respect to each independent variable . [ 1 ] [ 3 ] In other coordinate systems such as cylindrical and spherical coordinates , the Laplacian also has a useful form.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Laplace_operator",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Exponential function",
+      "article_url": "https://simple.wikipedia.org/wiki/Exponential_function",
+      "article_snippet": "In mathematics , the exponential function is a function that grows quicker and quicker. More precisely, it is the function exp ⁡ ( x ) = e x {\\displaystyle \\exp(x)=e^{x}} , where e is Euler's constant , an irrational number that is approximately 2.71828. [ 1 ] [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Exponential_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Infinity",
+      "article_url": "https://simple.wikipedia.org/wiki/Infinity",
+      "article_snippet": "Infinity ( ∞ {\\displaystyle \\infty } ) is a mathematical concept which is about things that never end. It is written in a single digit. Infinity means many different things, depending on when it is used. The word is from Latin origin, meaning \"with endless\". Infinity goes on forever, so sometimes space, numbers, and other things are said to be 'infinite', because they never come to a stop.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Infinity",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Dallas McKennon",
+      "article_url": "https://simple.wikipedia.org/wiki/Dallas_McKennon",
+      "article_snippet": "Dallas Raymond McKennon (July 19, 1919 – July 14, 2009), sometimes credited as Dal McKennon , was an American actor. He had many roles as a voice actor in a career lasting over 50 years. [ 1 ] His best-known roles were that of Gumby for Art Clokey , Archie Andrews for Filmation's Archie series, and the main voice of Buzz Buzzard in the Woody Woodpecker cartoons.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Dallas_McKennon",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Chain rule",
+      "article_url": "https://simple.wikipedia.org/wiki/Chain_rule",
+      "article_snippet": "In differential calculus , the chain rule is a way of finding the derivative of a function . It is used where the function is within another function. This is called a composite function .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chain_rule",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Boolean expression",
+      "article_url": "https://simple.wikipedia.org/wiki/Boolean_expression",
+      "article_snippet": "In computer science , a Boolean expression is an expression used in programming languages that produces either true or false when evaluated. [ 1 ] Boolean expressions are often used by conditionals in computer programs to decide which code to run.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Boolean_expression",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Computer Algebra System",
+      "article_url": "https://simple.wikipedia.org/wiki/Computer_Algebra_System",
+      "article_snippet": "A computer algebra system (CAS) is a large computer program that helps people with mathematics and algebra . It changes and moves around (manipulates) mathematical equations and expressions containing numbers and symbols called variables . Variables can stand for known or unknown values that can be solved for, or can be replaced with any value. It always keeps the formula exactly the same mathematically as the original equation or expression, unless it is being transformed, by a transformation algorithm .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Computer_Algebra_System",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Division by zero",
+      "article_url": "https://simple.wikipedia.org/wiki/Division_by_zero",
+      "article_snippet": "In mathematics , a number can not be divided by zero . Observe:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Division_by_zero",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Gresham College",
+      "article_url": "https://simple.wikipedia.org/wiki/Gresham_College",
+      "article_snippet": "Gresham College is an institution of higher learning in London . It does not enroll students and does not award any degrees . It was founded in 1597 under the will of Sir Thomas Gresham .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Gresham_College",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Eigenvalues and eigenvectors",
+      "article_url": "https://simple.wikipedia.org/wiki/Eigenvalues_and_eigenvectors",
+      "article_snippet": "Linear algebra talks about types of functions called transformations . In that context, an eigenvector is a vector —different from the null vector —which does not change direction after the transformation (except if the transformation turns the vector to the opposite direction). The vector may change its length, or become zero (\"null\"). The eigenvalue is the value of the vector's change in length, and is typically denoted by the symbol λ {\\displaystyle \\lambda } . [ 1 ] The word \"eigen\" is a German word, which means \"own\" or \"typical\". [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Eigenvalues_and_eigenvectors",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Function (mathematics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Function_(mathematics)",
+      "article_snippet": "In mathematics , a function is a mathematical object that produces an output , when given an input (which could be a number , a vector , or anything that can exist inside a set of things).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Function_(mathematics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Sum",
+      "article_url": "https://simple.wikipedia.org/wiki/Sum",
+      "article_snippet": "The sum of two numbers is their value added together. This operation is called additive summation or addition . There are many ways of writing sums, including:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sum",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Kirby",
+      "article_url": "https://simple.wikipedia.org/wiki/Kirby",
+      "article_snippet": "Kirby is a common place name, surname , and given name , derived from Old Norse , meaning church settlement. [ 1 ] Other common uses include:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Kirby",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Age of Enlightenment",
+      "article_url": "https://simple.wikipedia.org/wiki/Age_of_Enlightenment",
+      "article_snippet": "The Age of Enlightenment was an 18th-century intellectual movement in Europe to make people more aware about science rather than religion and tradition. It was heavily influenced by philosophers like Locke , Voltaire , Diderot and Kant . It was also known as the Age of Reason . The Enlightenment grew partly out of the earlier scientific revolution and the ideas of René Descartes .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Age_of_Enlightenment",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Convective available potential energy",
+      "article_url": "https://simple.wikipedia.org/wiki/Convective_available_potential_energy",
+      "article_snippet": "In meteorology , convective available potential energy (commonly abbreviated as CAPE ), [ 1 ] is a measure of the ability of air to support upward motion of air that can lead to storm formation. Some conditions, usually very warm, moist air that cools with height, can make storms. That causes the CAPE value (a measurement of potential energy ) would be higher. In opposite conditions, the CAPE value would be low.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Convective_available_potential_energy",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Division by zero",
+      "article_url": "https://simple.wikipedia.org/wiki/Division_by_zero",
+      "article_snippet": "In mathematics , a number can not be divided by zero . Observe:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Division_by_zero#Calculus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Antiderivative",
+      "article_url": "https://simple.wikipedia.org/wiki/Antiderivative",
+      "article_snippet": "Antidifferentiation (also called indefinite integration ) is the process of finding a certain function in calculus . It is the opposite of differentiation . It is a way of processing a function to give another function (or class of functions) called an antiderivative. Antidifferentiation is like integration —but without limits. This is why it is called indefinite integration. When represented as single letters, antiderivatives often take the form of capital roman letters such as F {\\displaystyle F} and G {\\displaystyle G} . [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Antiderivative",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Sequence",
+      "article_url": "https://simple.wikipedia.org/wiki/Sequence",
+      "article_snippet": "A sequence is a word meaning \"a set of related events, movements or items that follow each other in a particular order\". [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sequence",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Fourier transform",
+      "article_url": "https://simple.wikipedia.org/wiki/Fourier_transform",
+      "article_snippet": "The Fourier transform is a mathematical function that can be used to find the base frequencies that a wave is made of. Imagine playing a chord on a piano. When played, the sounds of the notes of the chord mix together and form a sound wave . This works because each of the different note's waves interfere with each other by adding together or canceling out at different points in the wave. A Fourier transform takes this complex wave and is able to find the frequencies that made it, meaning it can find the notes that a chord is made from.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Fourier_transform",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Eta (disambiguation)",
+      "article_url": "https://simple.wikipedia.org/wiki/Eta_(disambiguation)",
+      "article_snippet": "Eta or ETA may mean:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Eta_(disambiguation)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Kim Ungyong",
+      "article_url": "https://simple.wikipedia.org/wiki/Kim_Ungyong",
+      "article_snippet": "Kim Ung-yong (born 8 March 1962) was a Korean child prodigy . He was able to read and write in Japanese , Korean , German and English before he turned four years old. At the age of four, on 2 November 1967, he answered differential and integral calculus questions on Japanese television , showed that he could speak German, English, Japanese and Korean, and write poetry. Kim was listed in the Guiness Book of World Records under \"Highest IQ \"; the book guessed the boy's score at \"over 200.\"",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Kim_Ungyong",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Masaki Kashiwara",
+      "article_url": "https://simple.wikipedia.org/wiki/Masaki_Kashiwara",
+      "article_snippet": "Masaki Kashiwara ( Japanese : 柏原 正樹 , Hepburn : Kashiwara Masaki ; born January 30, 1947) is a Japanese mathematician. He is a professor at the Kyoto University Institute for Advanced Study (KUIAS). He is known for his works to algebraic analysis , microlocal analysis , D -module theory, Hodge theory , sheaf theory and representation theory . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Masaki_Kashiwara",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Eudoxus of Cnidus",
+      "article_url": "https://simple.wikipedia.org/wiki/Eudoxus_of_Cnidus",
+      "article_snippet": "Eudoxus of Cnidus (/ˈjuːdəksəs/; Ancient Greek : Εὔδοξος ὁ Κνίδιος , Eúdoxos ho Knídios ; c. 390 – c. 340 BC) was an ancient Greek astronomer , mathematician , physician, and lawmaker. He was a student of Archytas and Plato . Eudoxus is known for developing the theory of concentric spheres and making significant contributions to mathematics, including work on the method of exhaustion.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Eudoxus_of_Cnidus",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "November 11",
+      "article_url": "https://simple.wikipedia.org/wiki/November_11",
+      "article_snippet": "November 11 is the 315th day of the year (316th in leap years ) in the Gregorian calendar . There are 50 days remaining until the end of the year.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/November_11",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Polar coordinate system",
+      "article_url": "https://simple.wikipedia.org/wiki/Polar_coordinate_system",
+      "article_snippet": "In mathematics , the polar coordinate system is a two-dimensional coordinate system in which each point on a plane is determined by a distance from a reference point and an angle from a reference direction.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Polar_coordinate_system",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Geneva",
+      "article_url": "https://simple.wikipedia.org/wiki/Geneva",
+      "article_snippet": "Geneva ( pronounced /dʒɨˈniːvə/ , French : Genève IPA: [ʒənɛv] , German : Genf ( help · info ) [gɛnf] , Italian : Ginevra [dʒiˈneːvra] , Romansh : Genevra ) is the second biggest city in Switzerland . Only Zürich is bigger. Geneva is the biggest city in Romandy (the French-speaking part of Switzerland).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Geneva",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Sofya Kovalevskaya",
+      "article_url": "https://simple.wikipedia.org/wiki/Sofya_Kovalevskaya",
+      "article_snippet": "Sofya Vasilyevna Kovalevskaya ( Russian: Софья Васильевна Ковалевская ), born Sofya Vasilyevna Korvin-Krukovskaya ( 15 January [ O.S. 3 January ] 1850 – 10 February 1891), was a Russian mathematician who contributed to analysis , partial differential equations and mechanics . She was a pioneer for women in mathematics around the world – the first woman to obtain a doctorate (in the modern sense) in mathematics, the first woman appointed to a full professorship in Northern Europe and one of the first women to work for a scientific journal as an editor. [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sofya_Kovalevskaya",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Linear function",
+      "article_url": "https://simple.wikipedia.org/wiki/Linear_function",
+      "article_snippet": "In basic mathematics , a linear function is a function whose graph is a straight line in 2-dimensions (2D, see images). [ 1 ] An example is: y =2 x – 1. In higher mathematics, a linear function often refers to a linear mapping . [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Linear_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Circle",
+      "article_url": "https://simple.wikipedia.org/wiki/Circle",
+      "article_snippet": "A circle is a round, two-dimensional shape. All points on the edge of the circle are at the same distance from the center.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Circle",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Constitutional economics",
+      "article_url": "https://simple.wikipedia.org/wiki/Constitutional_economics",
+      "article_snippet": "Constitutional economics is a program of joint study of economics and constitutionalism . It is often described as \"the economic analysis of constitutional law.\" Constitutional economics tries to explain the selection of constitutional rules \"limiting the choices and activities of economic and political agencies.\" This is different from the approach of traditional economics. [ 1 ] Also, constitutional economics studies how well economic decisions of the state agree with the existing constitutional economic rights of its citizens.\" [ 2 ] For example, proper distribution of economic and financial resources of the state is a big question for every nation. Constitutional economics tries bringing together constitutional economic rights of the citizens and economic policy of the state. [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Constitutional_economics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Heaviside function",
+      "article_url": "https://simple.wikipedia.org/wiki/Heaviside_function",
+      "article_snippet": "The Heaviside function , often written as H (x), is a non-continuous function whose value is zero for a negative input and one for a positive input.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Heaviside_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Cabot High School",
+      "article_url": "https://simple.wikipedia.org/wiki/Cabot_High_School",
+      "article_snippet": "Cabot High School (CHS) is a public high school for students in grades nine through twelve in Cabot, Arkansas . Cabot High School is administered by the Cabot Public School District, which covers Cabot, Austin, Ward, and northern Lonoke County. CHS has been accredited by the North Central Association since 1967.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cabot_High_School",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Equivalent width",
+      "article_url": "https://simple.wikipedia.org/wiki/Equivalent_width",
+      "article_snippet": "The equivalent width is the strength of a spectral line . A continuum is a graph of intensity (on the y axis ) versus wavelength (on the x axis ). The spectral line (or line profile) is then placed on the graph. A rectangle is then put on the graph. It has the height of the continuum level (or continuum intensity). Its width is chosen so that the rectangle has the same amount of area as the area between the spectral line and the continuum level. The width of that rectangle is the equivalent width. The equivalent width is used in astronomy to compare emission lines or absorption lines . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Equivalent_width",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Martin Gardner",
+      "article_url": "https://simple.wikipedia.org/wiki/Martin_Gardner",
+      "article_snippet": "Martin Gardner (October 21, 1914 – May 22, 2010) [ 1 ] [ 2 ] was an American writer.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Martin_Gardner",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Priti Patel",
+      "article_url": "https://simple.wikipedia.org/wiki/Priti_Patel",
+      "article_snippet": "Priti Sushil Patel [ 2 ] (born 29 March 1972) is a British politician who has been the Shadow Foreign Secretary since 2024. She has been the Member of Parliament (MP) for Witham in Essex since 2010 . She was International Development Secretary from 2016 to 2017. In July 2019, Patel became Home Secretary for the Boris Johnson administration. Patel is a member of the Conservative Party . Her ideas and policies are inspired by Margaret Thatcher .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Priti_Patel",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Renaissance man",
+      "article_url": "https://simple.wikipedia.org/wiki/Renaissance_man",
+      "article_snippet": "The term Renaissance man or polymath is used for a very clever man who is good at many different things. It is named after the Renaissance period of history (from the 14th century to the 16th or 17th century in Europe ). two of the best-known people from this time were Leonardo da Vinci and Michelangelo . Leonardo da Vinci was a famous painter but was also a scientist , philosopher , engineer , and mathematician . Michelangelo was an extraordinary sculptor , painter, architect , and poet . They are known as two of the highest examples of Renaissance men. [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Renaissance_man",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "October 29",
+      "article_url": "https://simple.wikipedia.org/wiki/October_29",
+      "article_snippet": "October 29 is the 302nd day of the year (303rd in leap years ) in the Gregorian calendar . There are 63 days remaining until the end of the year.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/October_29",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Oliver Heaviside",
+      "article_url": "https://simple.wikipedia.org/wiki/Oliver_Heaviside",
+      "article_snippet": "Oliver Heaviside ( Camden , London 18 May 1850 – Torquay , Devon 3 February 1925) was a self-taught English electrical engineer , mathematician , and physicist .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Oliver_Heaviside",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Surface integral",
+      "article_url": "https://simple.wikipedia.org/wiki/Surface_integral",
+      "article_snippet": "In mathematics , a surface integral is a definite integral taken over a surface (which may be a curve set in space ). Just as a line integral allows one to integrate over an arbitrary curve (of one dimension ), a surface integral can be thought of as a double integral integrating over a two-dimensional surface. Given a surface, one may integrate over its scalar fields (that is, functions which return numbers as values), or its vector fields (that is, functions which return vectors as values).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Surface_integral",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Charles Sanders Peirce",
+      "article_url": "https://simple.wikipedia.org/wiki/Charles_Sanders_Peirce",
+      "article_snippet": "Charles Sanders Peirce ( / p ɜːr s / [ 1 ] [ 2 ] PURSS ; September 10, 1839 – April 19, 1914) was an American philosopher , logician , mathematician , and scientist. He is sometimes known as \"the father of pragmatism \". He was known for his works in logic, mathematics, philosophy, scientific methodology , and semiotics . Peirce was born in Cambridge, Massachusetts .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Charles_Sanders_Peirce",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Mean_Girls",
+      "article_snippet": "Mean Girls is a 2004 American teen comedy movie directed by Mark Waters, produced by Lorne Michaels , written by Tina Fey and starring Lindsay Lohan . The supporting cast includes Rachel McAdams , Fey, Tim Meadows, Amy Poehler , Ana Gasteyer, Lacey Chabert , Lizzy Caplan , Daniel Franzese, Neil Flynn, Jonathan Bennett, and Amanda Seyfried in her feature film debut. The film follows Cady Heron, a naïve teenager who transfers to an American high school after years of homeschooling in Africa, where she quickly befriends outcasts Janis Ian and Damian Leigh, with the former in particular forming a plan to exact revenge on Regina George, the queen bee of an envied clique known as the \"Plastics\".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mean_Girls",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Big O notation",
+      "article_url": "https://simple.wikipedia.org/wiki/Big_O_notation",
+      "article_snippet": "In mathematics and computer science , Big O notation is a way of comparing rates of growth of different functions . It is often used to compare the efficiency of different algorithms , which is done by calculating how much memory is needed, and how much time it takes to complete.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Big_O_notation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Pia Nalli",
+      "article_url": "https://simple.wikipedia.org/wiki/Pia_Nalli",
+      "article_snippet": "Pia Maria Nalli ( Palermo , Kingdom of Italy , February 10, 1886 - Catania , Italy , September 27, 1964) was an Italian mathematician known for her work on summability of Fourier series , on Morera's theorem for analytic functions in several variables and for finding the solution to the Fredholm integral equation of the third kind for the first time. [ 1 ] Her research interests ranged from algebraic geometry to functional analysis and tensor analysis. She was a speaker at the International Congress of Mathematicians in 1928.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Pia_Nalli",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Logic",
+      "article_url": "https://simple.wikipedia.org/wiki/Logic",
+      "article_snippet": "Logic is the study of reasoning . The rules of logic let philosophers make logical deductions about the world. Logic helps us decide whether something can be true or false .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Logic",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Masturbation",
+      "article_url": "https://simple.wikipedia.org/wiki/Masturbation",
+      "article_snippet": "Masturbation is when a person touches themselves in many areas of the body ( sex organs ), such as the penis and vagina . It often is done to feel pleasure . Sometimes, masturbation results an orgasm . Some religions say it is bad, [ verification needed ] but the modern view [ when? ] is that it is a normal and healthy thing to do.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Masturbation",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Set",
+      "article_url": "https://simple.wikipedia.org/wiki/Set",
+      "article_snippet": "A set is an idea from mathematics . A set has members (also called elements ). A set is defined by its members, so any two sets with the same members are the same (i.e., if set X {\\displaystyle {\\mathit {X}}} and set Y {\\displaystyle {\\mathit {Y}}} have the same members, then X = Y {\\displaystyle {\\mathit {X}}={\\mathit {Y}}} ).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Set",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Rupert Lowe",
+      "article_url": "https://simple.wikipedia.org/wiki/Rupert_Lowe",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Rupert_Lowe",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "List of MeSH codes (A12)",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_MeSH_codes_(A12)",
+      "article_snippet": "The following is a partial list of the \"A\" codes for Medical Subject Headings (MeSH), as defined by the United States National Library of Medicine (NLM).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_MeSH_codes_(A12)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Simple harmonic motion",
+      "article_url": "https://simple.wikipedia.org/wiki/Simple_harmonic_motion",
+      "article_snippet": "A thing that is moving back and forth is said to be vibrating . Another word for vibration is oscillation . A special way of vibrating or oscillating is called simple harmonic motion . When measuring motion , it is normal to make a graph with time on one axis and distance on the other. Sometimes, when something moves its distance from a fixed point it looks like a sine wave in that kind of graph. In mathematics and physics , this is called simple harmonic motion (sometimes shortened as SHM ). This movement will happen when the force towards the fixed point is proportional to the distance from the point (the force goes down as much as the distance goes up) and always acts towards that point. Some examples are a weight on a spring and a simple pendulum (for small oscillations). These are not perfect examples, but they are close to having simple harmonic motion.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Simple_harmonic_motion",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Quantum mechanics",
+      "article_url": "https://simple.wikipedia.org/wiki/Quantum_mechanics",
+      "article_snippet": "Quantum mechanics explains how the universe works with things that are even smaller than atoms. It is also called quantum physics or quantum theory . Mechanics is the part of physics that explains how things move and quantum is the Latin word for 'how much'. A quantum of energy is the least amount possible (or the least extra amount), and quantum mechanics describes how that energy moves.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Quantum_mechanics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Logarithmic spiral",
+      "article_url": "https://simple.wikipedia.org/wiki/Logarithmic_spiral",
+      "article_snippet": "A logarithmic spiral , equiangular spiral or growth spiral is a special kind of spiral curve which often appears in nature. The logarithmic spiral was first described by Descartes and later extensively investigated by Jakob Bernoulli , who called it Spira mirabilis , \"the marvelous spiral\".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Logarithmic_spiral",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Recursive self-improvement",
+      "article_url": "https://simple.wikipedia.org/wiki/Recursive_self-improvement",
+      "article_snippet": "In artificial intelligence , recursive self-improvement (RSI) refers to an artificial general intelligence (AGI) system that autonomously enhances its own intelligence and capabilities, potentially leading to a superintelligence or rapid intelligence explosion. [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Recursive_self-improvement",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Ampère's circuital law",
+      "article_url": "https://simple.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law",
+      "article_snippet": "Ampère's circuital law , discovered by André-Marie Ampère in 1826, [ 1 ] relates the magnetic field around a closed loop to the electric current passing through the loop. It is now one of Maxwell's equations , which form the basis of classical electromagnetism .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Decay product",
+      "article_url": "https://simple.wikipedia.org/wiki/Decay_product",
+      "article_snippet": "When an unstable atomic nucleus undergoes radioactive decay , it makes a decay product . This product is the remaining nuclide left over after the decay process. Decay often occurs in a order called a decay chain, where one nuclide changes into another through a series of steps. [ 1 ] For example, uranium -238 decays to thorium -234, which further decays to protactinium -234m, and so on, until it reaches a stable isotope like lead-206. These decay products are crucial for understanding radioactivity and managing radioactive waste .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Decay_product",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Classical mechanics",
+      "article_url": "https://simple.wikipedia.org/wiki/Classical_mechanics",
+      "article_snippet": "Classical mechanics is the part of physics that describes how everyday things move and how their motion changes because of forces . If we know how things are moving now, classical mechanics allows us to predict how they will move in the future and how they were moving in the past. We can use classical mechanics to predict how things like planets and rockets move.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Classical_mechanics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Israel Gelfand",
+      "article_url": "https://simple.wikipedia.org/wiki/Israel_Gelfand",
+      "article_snippet": "Israel Moiseevich Gelfand , also written Israïl Moyseyovich Gel'fand , or Izrail M. Gelfand ( Yiddish : ישראל געלפֿאַנד , Russian : Изра́иль Моисе́евич Гельфа́нд ; 2 September [ O.S. 20 August ] 1913 – 5 October 2009) was a famous Soviet mathematician . He worked on many branches of mathematics, including group theory and other areas related to differential equations .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Israel_Gelfand",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Geek",
+      "article_url": "https://simple.wikipedia.org/wiki/Geek",
+      "article_snippet": "The word geek is a slang word. It has many different meanings. It can mean a person who enjoys computers and knows a lot about them. It used to mean a carnival worker \"who bit the heads off of chickens and rats.\" [ 1 ] One dictionary says that a geek is \"a peculiar or otherwise dislikable person, especially one who is perceived to be overly intellectual\". [ 2 ] This means \"a strange and un-likeable person, especially one who is thought to be very clever\".",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Geek",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Sophie Germain",
+      "article_url": "https://simple.wikipedia.org/wiki/Sophie_Germain",
+      "article_snippet": "Marie-Sophie Germain (April 1, 1776 – June 27, 1831) was a French mathematician , physicist , and philosopher who made important contributions to differential geometry and number theory . She was born in 1776 in an era of revolution . In many ways Sophie embodied the spirit of revolution into which she was born. She was a middle-class female who went against the wishes of her family and the social prejudices of the time to become a highly recognized mathematician. It took a long time for her to be recognized and appreciated for her contributions to the field of mathematics, but she did not give up. Even today, it is felt that she was never given as much credit as she was due for the contributions she made in number theory and mathematical physics because she was a woman.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sophie_Germain",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Riemann zeta function",
+      "article_url": "https://simple.wikipedia.org/wiki/Riemann_zeta_function",
+      "article_snippet": "In mathematics , the Riemann zeta function is an important function in number theory . It is related to the distribution of prime numbers . It also has uses in other areas such as physics , probability theory , and applied statistics . It is named after the German mathematician Bernhard Riemann , who wrote about it in the memoir \" On the Number of Primes Less Than a Given Quantity \", published in 1859.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Riemann_zeta_function",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "University of Cambridge",
+      "article_url": "https://simple.wikipedia.org/wiki/University_of_Cambridge",
+      "article_snippet": "The University of Cambridge (also called Cambridge University ) is in Cambridge , England . It is the second-oldest university in all English-speaking countries. It is one of the world's leading places of learning.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/University_of_Cambridge",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Science",
+      "article_url": "https://simple.wikipedia.org/wiki/Science",
+      "article_snippet": "Science is what we do to find out about the natural world. [ 1 ] [ 2 ] There are different kinds of science. Natural sciences study nature and the physical world. They include biology , chemistry , geology , astronomy , and physics . Social sciences study people and how societies work. They include, psychology , sociology , and economics . Applied sciences use the things we learn from science to solve problems. They include, engineering and medicine . Science uses mathematics , computer science and logic , which are sometimes called \"formal sciences\". Science makes observations and experiments . Science produces correct facts , scientific laws, and theories . [ 2 ] [ 3 ] 'Science' also refers to the large amount of knowledge that has been found using this process. [ 4 ] [ 5 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Science",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Brentwood College School",
+      "article_url": "https://simple.wikipedia.org/wiki/Brentwood_College_School",
+      "article_snippet": "Brentwood College School is a boarding school for boys and girls that helps students get ready for university . [ 1 ] This school is in a small town called Mill Bay on Vancouver Island in British Columbia , Canada . The school has modern classrooms, a theatre , and science labs . The school is next to the ocean . Students study the ocean and can go sailing , rowing , canoeing , and kayaking .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Brentwood_College_School",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "P versus NP problem",
+      "article_url": "https://simple.wikipedia.org/wiki/P_versus_NP_problem",
+      "article_snippet": "P versus NP is one of the Millennium Problems , and of great interest to people working with computers and in mathematics . One way of asking it is, \"Can every solved problem whose answer can be checked quickly by a computer, also be quickly solved by a computer?\" Math problems are referred to as P or NP, whether they are solvable in a given finite set of time with the problem itself being the upper limit. P problems have their solution time bound to a polynomial and so are relatively fast for computers to solve, and so are considered \"easy\". NP problems are fast (and so \"easy\") for a computer to check, but are not necessarily easy to solve.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/P_versus_NP_problem",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Boolean algebra",
+      "article_url": "https://simple.wikipedia.org/wiki/Boolean_algebra",
+      "article_snippet": "In mathematics , Boolean algebra is an algebra for binary digits (where 0 means false and 1 means true). [ 1 ] It is equipped with three operators : conjunction (AND), disjunction (OR) and negation (NOT). [ 2 ] It uses normal math symbols, but it does not work in the same way. It is named for George Boole , [ 3 ] who invented it in the middle 19th century. Boolean algebra did not get much attention except from mathematicians until the 20th century, when engineers began using it for logic gates .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Boolean_algebra",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Field (physics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Field_(physics)",
+      "article_snippet": "In physics , a field means that a physical quantity is assigned to every point in space (or, more generally, spacetime ). A field is seen as extending throughout a large region of space so that it influences everything. The strength of a field usually varies over a region. Michael Faraday became the first to coin the term \"field\", in 1849. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Field_(physics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Mathematical physics",
+      "article_url": "https://simple.wikipedia.org/wiki/Mathematical_physics",
+      "article_snippet": "In applied mathematics, a branch of mathematics , mathematical physics refers to the knowledge made up of equations and ideas which scientists look to for assistance in modeling , describing, or solving problems in physics or related areas. These equations [ 1 ] and ideas are derived from areas of pure mathematics . The equations form a consistent structure. [ 2 ] An example of a so-called structure is a noncommutative space .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mathematical_physics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Vector Symbolic Architecture",
+      "article_url": "https://simple.wikipedia.org/wiki/Vector_Symbolic_Architecture",
+      "article_snippet": "Vector Symbolic Architecture ( VSA ) is a kind of vector algebra used in an embedding space [ en ] to represent symbol manipulation [ en ] as vector operations. [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] [ 7 ] [ 8 ] [ 9 ] [ 10 ] [ 11 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Vector_Symbolic_Architecture",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Differential scanning calorimeter",
+      "article_url": "https://simple.wikipedia.org/wiki/Differential_scanning_calorimeter",
+      "article_snippet": "Differential scanning calorimetry (DSC), is an analysis tool widely used in materials sciences, thermochemistry , drug purity and food quality testing. [ 1 ] Its speed and ease of operation give instant information about the thermodynamic characteristics that play an important role in understanding complex processes during the formation of substances; for instance, polymer cross-linking, heat exchange due to folding and unfolding of proteins or formation mechanism of single or double stranded DNA. [ 2 ] [ 3 ] The DSC was firstly invented in 1962 by E.S. Watson and M.J. O’Neil and made available to the market in 1963 at the Analytical Chemistry and Applied Spectroscopy conference held in Pittsburgh. [ 4 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Differential_scanning_calorimeter",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Mathematical logic",
+      "article_url": "https://simple.wikipedia.org/wiki/Mathematical_logic",
+      "article_snippet": "Mathematical logic is a field of mathematics that tries to formalize logic so that it can be used for mathematics more easily. Logic is about reasoning, and mathematical logic shows this with symbols . Most of mathematical logic was developed in the 19th and 20th century.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Mathematical_logic",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Applied mathematics",
+      "article_url": "https://simple.wikipedia.org/wiki/Applied_mathematics",
+      "article_snippet": "Applied mathematics is a field of mathematics which uses mathematics to solve problems of other branches of science . The contrary notion is pure mathematics . There are many fields:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Applied_mathematics",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Decidability theory",
+      "article_url": "https://simple.wikipedia.org/wiki/Decidability_theory",
+      "article_snippet": "Decidability theory is a branch of mathematics . Suppose there is a set , and there is an element. There is also an algorithm . The algorithm will simply check if the element belongs to the set or not. If the algorithm stops (after a limited time) and has reached a decision, if the element is in the set or not, this is called decidable .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Decidability_theory",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Laplace transform",
+      "article_url": "https://simple.wikipedia.org/wiki/Laplace_transform",
+      "article_snippet": "The Laplace transform is a way to turn functions into other functions in order to do certain calculations more easily. This way of turning functions to other functions is very similar to U Substitution . The aim of this change is to be able to turn the hard work of integration into a simple algebraic addition and subtraction , just as logarithms allow one to add and subtract instead of multiplying and dividing. An example of its use is in ruin theory , which is a subject of actuarial science with regards to insurance .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Laplace_transform",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Contour integral",
+      "article_url": "https://simple.wikipedia.org/wiki/Contour_integral",
+      "article_snippet": "In complex analysis , contour integration is a way to calculate an integral around a contour on the complex plane . In other words, it is a way of integrating along the complex plane.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Contour_integral",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Predicate logic",
+      "article_url": "https://simple.wikipedia.org/wiki/Predicate_logic",
+      "article_snippet": "In logic and philosophy, predicate logic is a system of mathematical logic . It uses predicates to express the state of certain things, which are \"incomplete propositions \" with a placeholder for objects or subjects that must be inserted in order to obtain a valid proposition.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Predicate_logic",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Computability theory",
+      "article_url": "https://simple.wikipedia.org/wiki/Computability_theory",
+      "article_snippet": "Computability theory is part of computer science . Scientists want to know what can be computed, and what can not.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Computability_theory",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Harmonic series (mathematics)",
+      "article_url": "https://simple.wikipedia.org/wiki/Harmonic_series_(mathematics)",
+      "article_snippet": "In mathematics , the harmonic series is the divergent infinite series:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Harmonic_series_(mathematics)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Rule of inference",
+      "article_url": "https://simple.wikipedia.org/wiki/Rule_of_inference",
+      "article_snippet": "A rule of inference , inference rule , or transformation rule is a tool used in logic . A rule of inference can take one or more statements, called premises , and return some other statement, called a conclusion. For example, the rule of inference called modus ponens takes two premises, one in the form \"If p then q\" and another in the form \"p\", and returns the conclusion \"q\". The rule is valid with respect to the semantics of classical logic , in the sense that if the premises are true, then so is the conclusion.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Rule_of_inference",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Decision theory",
+      "article_url": "https://simple.wikipedia.org/wiki/Decision_theory",
+      "article_snippet": "Decision theory is a mathematical theory about how to best reach a decision . This is done using probability theory , statistics and logical reasoning . A decision can be made in different ways. Decision theory usually picks the best decision by looking at the consequences each way to decide might have.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Decision_theory",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Russell's paradox",
+      "article_url": "https://simple.wikipedia.org/wiki/Russell%27s_paradox",
+      "article_snippet": "Russell's paradox is a paradox in naive set theory that is named after Bertrand Russell , who described it in 1901. German mathematician Ernst Zermelo discovered it in 1898, but did not publish the idea. The paradox highlights some problems that set theory had at the time. When Georg Cantor developed the theory in the 1880s, he already suspected that his theory would lead to such problems.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Russell%27s_paradox",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "List of common misconceptions",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_common_misconceptions",
+      "article_snippet": "This is a list of popular wrong ideas and beliefs about notable topics. Each has been discussed in published literature.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_common_misconceptions",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Numerical integration",
+      "article_url": "https://simple.wikipedia.org/wiki/Numerical_integration",
+      "article_snippet": "Numerical integration is the term used for a number of methods to find an approximation for an integral . [ 1 ] Numerical integration has also been called quadrature . Very often, it is not possible to solve integration analytically , for example when the data consists of a number of distinct measurements , or when the antiderivative is not known, and it is difficult, impractical or impossible to find it. In such cases, the integral can be written as a mathematical function defined over the interval in question, plus a function giving the error.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Numerical_integration",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Hilbert's problems",
+      "article_url": "https://simple.wikipedia.org/wiki/Hilbert%27s_problems",
+      "article_snippet": "In 1900, the mathematician David Hilbert published a list of 23 unsolved mathematical problems. The list of problems turned out to be very influential.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Hilbert%27s_problems",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Axiom",
+      "article_url": "https://simple.wikipedia.org/wiki/Axiom",
+      "article_snippet": "An axiom is a concept in logic . It is a statement which is assumed to be true without question, and which does not require proof . It is also known as a postulate (as in the parallel postulate ). [ 1 ] The axiom is to be used as the premise or starting point for further reasoning or arguments, [ 2 ] usually in logic or in mathematics . [ 3 ] [ 4 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Axiom",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Turing machine",
+      "article_url": "https://simple.wikipedia.org/wiki/Turing_machine",
+      "article_snippet": "Turing machine is a term from computer science . A Turing machine is a system of rules, states and transitions rather than a real machine. It was first described in 1936 by English mathematician and computer scientist Alan Turing . There are two purposes for a Turing machine: deciding formal languages and solving mathematical functions . Turing machines are one of the most important formal models in the study of computer science.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Turing_machine",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Formal language",
+      "article_url": "https://simple.wikipedia.org/wiki/Formal_language",
+      "article_snippet": "In mathematics , computer science and linguistics , a formal language is one that has a particular set of symbols, and whose expressions are made according to a particular set of rules. The symbol L {\\displaystyle {\\mathcal {L}}} is often used as a variable for formal languages in logic . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Formal_language",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Kidney stone disease",
+      "article_url": "https://simple.wikipedia.org/wiki/Kidney_stone_disease",
+      "article_snippet": "Kidney stone disease , also known as nephrolithiasis or urolithiasis , is when a solid piece of material (kidney stones, also known as renal calculi) forms in the kidney or bladder . From there, most travel down the urinary tract . [ 1 ] Kidney stones typically form in the kidney and leave the body during urination . [ 1 ] A small stone may pass without causing symptoms (90% or more) within 3 months. [ 1 ] Kidney and bladder stones have been known to be fatal . A US founding father, Benjamin Franklin , had kidney stones.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Kidney_stone_disease",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Euclidean geometry",
+      "article_url": "https://simple.wikipedia.org/wiki/Euclidean_geometry",
+      "article_snippet": "Euclidean geometry is a system in mathematics . People think Euclid was the first person who described it; therefore, it bears his name. He first described it in his textbook Elements . The book was the first systematic discussion of geometry as it was known at the time. In the book, Euclid first assumes a few axioms . These form the base for later work. They are intuitively clear. Starting from those axioms, other theorems can be proven .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Euclidean_geometry",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Set theory",
+      "article_url": "https://simple.wikipedia.org/wiki/Set_theory",
+      "article_snippet": "Set theory is the study of sets in mathematics . Sets are collections of objects . We refer to these objects as \"elements\" or \"members\" of the set. To write a set, one wraps the numbers in {curly brackets}, and separates them with commas. For example. the set { 1 , 2 , 3 } {\\displaystyle \\{1,2,3\\}} holds 1, 2, and 3. Sets are also often referred to using capital roman letters such as A {\\displaystyle A} , B {\\displaystyle B} , C {\\displaystyle C} . [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Set_theory",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "List of Latin phrases (A)",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_Latin_phrases_(A)",
+      "article_snippet": "This page lists direct English translations of Latin phrases , such as veni vidi vici and et cetera . Some of the phrases are translations of older Greek phrases , because Greek rhetoric and literature reached its peak centuries before that of ancient Rome .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_Latin_phrases_(A)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Rare earth element",
+      "article_url": "https://simple.wikipedia.org/wiki/Rare_earth_element",
+      "article_snippet": "Rare earth elements (\"REEs\") are a set of seventeen chemical elements . They include the fifteen lanthanides plus scandium and yttrium . [ 2 ] Scandium and yttrium are rare earth elements since they are often found in the same ore deposits as the lanthanides and have similar chemical properties.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Rare_earth_element",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_url": "https://simple.wikipedia.org/wiki/Serial_Experiments_Lain",
+      "article_snippet": "Serial Experiments Lain is an anime series. It was made by Yasuyuki Ueda . It first started airing on July 6, 1998 and ended on September 28, 1998. [ 1 ] It was made by Triangle Staff . [ 2 ] It follows a young girl named Lain Iwakura she explores her connection to a digital network called the Wired. The theme song for the series is \"Duvet\" by the British rock band Bôa . [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Serial_Experiments_Lain",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Implicit derivative",
+      "article_url": "https://simple.wikipedia.org/wiki/Implicit_derivative",
+      "article_snippet": "Implicit derivatives are derivatives of implicit functions . This means that they are not in the form of y = f ( x ) {\\displaystyle y=f(x)} (explicit function), and are instead in the form 0 = f ( x , y ) {\\displaystyle 0=f(x,y)} (implicit function). It might not be possible to rearrange the function into the form y = f ( x ) {\\displaystyle y=f(x)} . To use implicit differentiation, we use the chain rule ,",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Implicit_derivative",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Power series",
+      "article_url": "https://simple.wikipedia.org/wiki/Power_series",
+      "article_snippet": "In mathematics , a power series (in one variable ) is an infinite series of the form",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Power_series",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Lumberton High School",
+      "article_url": "https://simple.wikipedia.org/wiki/Lumberton_High_School",
+      "article_snippet": "34°38′46″N 78°59′55″W / 34.6462°N 78.99863°W / 34.6462; -78.99863 Lumberton High School is a high school located in Lumberton , North Carolina [ 1 ] for grades 9-12 (freshman-senior). [ 2 ] It is run by the Public Schools of Robeson County , [ 3 ] as it is in Robeson County, North Carolina . It offers the following courses:",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Lumberton_High_School",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Riemann sum",
+      "article_url": "https://simple.wikipedia.org/wiki/Riemann_sum",
+      "article_snippet": "In mathematics , the Riemann sum is a method of approximating the integral of a function over an interval . One representation of the integral, is the area under a curve in a graph. The Riemann sum is calculated by splitting the region into equal parts. In each part, the function is replaced by a shape. Shapes that are commonly used are rectangles , trapezoids , parabolas and cubics .The area of the similar shape can then be calculated. This method is often used when finding the closed form integral is difficult or impossible. The shapes used also influence how accurate the approximation is. More complex shapes give a higher accuracy, but this also means that calculating the approximation becomes more difficult.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Riemann_sum",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Chinese herbology",
+      "article_url": "https://simple.wikipedia.org/wiki/Chinese_herbology",
+      "article_snippet": "Chinese herbology is the study or practise of using herbs, some being Chinese, or used in China traditionally. However, Chinese herbs are not limited to growing in China. In the right climate and soil types, many of the herbs used can be grown overseas. People all over the world use Chinese herbs for their features. The features (or effects) can be helpful and are trusted by Chinese herbalists to help people, but can also not be helpful in some cases, and to lower the negative effects or risk the herb the herb is well studied. Other things that might be done are using the correct dose, and not mixing herbs together which do not interact well.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Chinese_herbology",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Cantor's diagonal argument",
+      "article_url": "https://simple.wikipedia.org/wiki/Cantor%27s_diagonal_argument",
+      "article_snippet": "Cantor's diagonal argument is a mathematical method to prove that two infinite sets have the same cardinality . [ a ] Cantor published articles on it in 1877, 1891 and 1899. His first proof of the diagonal argument was published in 1890 in the journal of the German Mathematical Society (Deutsche Mathematiker-Vereinigung). [ 2 ] According to Cantor, two sets have the same cardinality, if it is possible to associate an element from the second set to each element of the first set, and to associate an element of the first set to each element of the second set .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cantor%27s_diagonal_argument",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Stevo Todorčević",
+      "article_url": "https://simple.wikipedia.org/wiki/Stevo_Todor%C4%8Devi%C4%87",
+      "article_snippet": "Stevo Todorčević ( Serbian Cyrillic : Стево Тодорчевић ; born February 9, 1955 ) is a Canadian-French-Serbian mathematician , a logician and active in set theory and its applications to pure mathematics . [ 2 ] He is a Canada Research Chair Professor in mathematics at the University of Toronto , [ 3 ] and a senior director of research at the Centre national de la recherche scientifique (CNRS) in Paris . [ 4 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Stevo_Todor%C4%8Devi%C4%87",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Turing Award",
+      "article_url": "https://simple.wikipedia.org/wiki/Turing_Award",
+      "article_snippet": "The ACM A.M. Turing Award is an annual prize given by the Association for Computing Machinery (ACM) to \"an individual selected for contributions of a technical nature made to the computing community\". [ 1 ] It is named after Alan Turing and is given each year in New York City . It is the highest award that could be given to a computer scientist . [ 2 ] and the \" Nobel Prize of computing \". [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Turing_Award",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Cardinality",
+      "article_url": "https://simple.wikipedia.org/wiki/Cardinality",
+      "article_snippet": "In mathematics , the cardinality of a set means the number of its elements . For example, the set A = {2, 4, 6} contains 3 elements, and therefore A has a cardinality of 3. The cardinality of a set A can also be represented as | A | {\\displaystyle |A|} . [ 1 ] [ 2 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Cardinality",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Bisection method",
+      "article_url": "https://simple.wikipedia.org/wiki/Bisection_method",
+      "article_snippet": "The bisection method is a way to estimate solutions for single equations . When we solve one equation, this method can help us to get a number that is very close to the real solution.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Bisection_method",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Anders P. Ravn",
+      "article_url": "https://simple.wikipedia.org/wiki/Anders_P._Ravn",
+      "article_snippet": "Professor Anders Peter Ravn (29 October 1947 – 1 August 2019) was a Danish computer scientist . [ 2 ] [ 3 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Anders_P._Ravn",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Sobolev space",
+      "article_url": "https://simple.wikipedia.org/wiki/Sobolev_space",
+      "article_snippet": "The Sobolev space is a function space in mathematics . These functions all have a norm . This norm is a combination of L p -norms of the function together with its derivatives up to a given order. The derivatives are understood in a suitable weak sense to make the space complete , i.e. a Banach space . Intuitively, a Sobolev space is a space of functions with sufficiently many derivatives for some application domain, such as partial differential equations ,. They are equipped with a norm that measures both the size and regularity of a function.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Sobolev_space",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Inflection point",
+      "article_url": "https://simple.wikipedia.org/wiki/Inflection_point",
+      "article_snippet": "An inflection point is a point on a curve where the curve changes from being concave (going up, then down) to convex (going down, then up), or the other way around.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Inflection_point",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Wavelet transform",
+      "article_url": "https://simple.wikipedia.org/wiki/Wavelet_transform",
+      "article_snippet": "The wavelet transform is a time - frequency representation of a signal . For example, we use it for noise reduction , feature extraction or signal compression .",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Wavelet_transform",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "List of Martin Gardner Mathematical Games columns",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_Martin_Gardner_Mathematical_Games_columns",
+      "article_snippet": "Martin Gardner wrote 288 consecutive \"Mathematical Games\" columns for the magazine Scientific American . The first one was in January 1957. The last one was in December 1980. After 1980 other people wrote some of the columns. Gardner created 9 more columns during that time. The last Mathematical Games column appeared in June 1986. The list below shows all the 297 columns that Gardner wrote.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_Martin_Gardner_Mathematical_Games_columns",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Vector Laplacian",
+      "article_url": "https://simple.wikipedia.org/wiki/Vector_Laplacian",
+      "article_snippet": "Pierre-Simon de Laplace used an operator in order to be able to model the movement of stars. This operator, later named Laplace operator , is used on functions of scalars . The Laplace operator, which is also called scalar Laplacian, applies to scalar fields and returns a scalar quantity. The Vector Laplacian applies to the vector fields and returns a vector quantity. When computed in rectangular Cartesian coordinates, the returned vector field is equal to the vector field of the scalar Laplacian applied on the individual elements.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Vector_Laplacian",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "L'Hôpital's rule",
+      "article_url": "https://simple.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule",
+      "article_snippet": "L'Hôpital's rule is a mathematical rule that can calculate limits of an indeterminate form using derivatives . When the rule is used (it can be used multiple times), it turns an indeterminate form into a value that can be solved.",
+      "product_page_url": "https://simple.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Jesse Douglas",
+      "article_url": "https://simple.wikipedia.org/wiki/Jesse_Douglas",
+      "article_snippet": "Jesse Douglas (3 July 1897 – 7 September 1965) was an American mathematician. He is a Fields Medalist known for his general solution to Plateau's problem. [ 1 ]",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Jesse_Douglas",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "Arc length",
+      "article_url": "https://simple.wikipedia.org/wiki/Arc_length",
+      "product_page_url": "https://simple.wikipedia.org/wiki/Arc_length",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    },
+    {
+      "article_title": "List of MeSH codes (C23)",
+      "article_url": "https://simple.wikipedia.org/wiki/List_of_MeSH_codes_(C23)",
+      "article_snippet": "The following is a partial list of the \"C\" codes for Medical Subject Headings (MeSH), as defined by the United States National Library of Medicine (NLM).",
+      "product_page_url": "https://simple.wikipedia.org/wiki/List_of_MeSH_codes_(C23)",
+      "input": {
+        "url": "https://simple.wikipedia.org/w/index.php?search=calculus"
+      }
+    }
+  ]
+}

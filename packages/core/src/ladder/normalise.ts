@@ -72,7 +72,20 @@ export function flattenPageRecords(
 
 /** Canonical field to the source keys that may carry it, best first. */
 const FIELD_ALIASES = {
-  title: ['title', 'course_title', 'page_title', 'name', 'heading', 'book_title'],
+  // Scraper Studio names fields `<entity>_<field>` more often than not, and the
+  // entity is whatever the description called the thing: `course_title` from a
+  // description about courses, `book_title` about books, `article_title` about
+  // articles. Each new source adds another prefix rather than reusing one, so
+  // this list grows by a name per collector and that is the design working.
+  title: [
+    'title',
+    'course_title',
+    'page_title',
+    'article_title',
+    'name',
+    'heading',
+    'book_title',
+  ],
   // `product_page_url` is Scraper Studio's own house style for the link out of
   // a listing row — it named the field that way on a collector generated from a
   // description that never used the word "product". Left out, the alias list
@@ -84,11 +97,20 @@ const FIELD_ALIASES = {
     'absolute_url',
     'page_url',
     'product_page_url',
+    'article_url',
     'course_url',
     'abstract_url',
     'book_url',
   ],
-  summary: ['summary', 'description', 'abstract', 'excerpt', 'snippet', 'first_paragraph'],
+  summary: [
+    'summary',
+    'description',
+    'abstract',
+    'excerpt',
+    'snippet',
+    'article_snippet',
+    'first_paragraph',
+  ],
   licence: ['licence', 'license', 'license_text', 'licence_text', 'rights', 'copyright'],
   authors: ['authors', 'author', 'instructors', 'instructor', 'contributors', 'creator'],
   year: [

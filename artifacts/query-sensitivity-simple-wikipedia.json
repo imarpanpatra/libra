@@ -1,0 +1,16 @@
+{
+  "sourceId": "simple-wikipedia",
+  "collectorId": "c_mt5stdbaxcakxksnt",
+  "topics": [
+    "fourier transform",
+    "photosynthesis"
+  ],
+  "verdict": "sensitive",
+  "overlap": 0.02702702702702703,
+  "firstRowCount": 37,
+  "secondRowCount": 194,
+  "sharedExamples": [
+    "https://simple.wikipedia.org/wiki/analytical_chemistry"
+  ],
+  "summary": "3% overlap across two unrelated topics; the collector responds to its query."
+}
