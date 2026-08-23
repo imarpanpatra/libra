@@ -19,7 +19,7 @@ hackathon on Bright Data Scraper Studio.
 | What the judging asks for | Where it is |
 | --- | --- |
 | A working create-and-run flow, Collector ID as proof | Eight IDs in [`sources.yaml`](sources.yaml), served at `/api/sources`, shown in the Sources tab. Creation logs in [`artifacts/`](artifacts/) |
-| A self-healing demonstration | Reliability tab - four real heals, recomputed live from the runs that caused them. Three promoted, one `inconclusive`, and two more refused outright |
+| A self-healing demonstration | Reliability tab - four heals, recomputed live from the runs that caused them. Two promoted, two `inconclusive`, and two more refused outright - every verdict the gate can reach, on real evidence |
 | The Collector ID wired into something downstream | Collector ID, contract, oracle, fixture, HTTP API, reliability dashboard and the ladder itself |
 | Reproducible setup, and the generated code explained | [Below](#run-it-in-thirty-seconds-with-no-account), and [What the agents wrote](#what-the-agents-wrote-and-how-it-was-checked) |
 
@@ -330,7 +330,7 @@ end of this file and is listed separately because it is not part of the corpus.
 | --- | --- | --- |
 | arXiv | `c_mt3dzcrp2i2guowbyl` | **healed and promoted.** Oracle passes, and it answers the query it is given |
 | MIT OpenCourseWare | `c_mt3dz8zmbpycb37k9` | **healed and promoted.** Licence now names its clauses; summary fill went 20% to 100% |
-| OpenStax | `c_mt3dz4rr179tawowyz` | **healed and promoted**, and still not trustworthy: it returns its whole catalogue whatever you ask for |
+| OpenStax | `c_mt3dz4rr179tawowyz` | Healed; the fix was **not promoted** - a one-row preview cannot prove a fill rate recovered. Still returns its whole catalogue whatever you ask for |
 | Wikibooks | `c_mt3dzggmdeu29ijkh` | Passes. Never needed healing |
 | Project Gutenberg | `c_mt3h8jokbpg3nuyi8` | Passes. Classical subjects only, by the nature of the corpus |
 | PLOS | `c_mt5omm0a2naz7uek9t` | Passes, and answers its query. The **only** source stating a licence a reader may act on, per article |

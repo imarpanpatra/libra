@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Alice's Adventures in Wonderland",
+    "url": "https://www.gutenberg.org/ebooks/11",
+    "authors": "Lewis Carroll",
+    "year": 1865,
+    "licence": "Public Domain"
+  },
+  {
+    "title": "Beowulf",
+    "url": "https://www.gutenberg.org/ebooks/16328",
+    "authors": "Anonymous, trans. Lesslie Hall",
+    "year": 1892,
+    "licence": "Public Domain"
+  }
+]

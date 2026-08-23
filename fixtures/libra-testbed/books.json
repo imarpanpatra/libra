@@ -1,27 +1,63 @@
 {
-  "runId": "run_20260823132031_libra-testbed",
+  "runId": "run_20260823151348_libra-testbed",
   "sourceId": "libra-testbed",
   "collectorId": "c_mt4n3xip2odel1hwl4",
   "topic": "books",
   "sourceUrl": "https://openshelf-l5da.onrender.com/placeholder/",
   "templateVersion": "production",
-  "collectedAt": "2026-08-23T13:20:31.749Z",
+  "collectedAt": "2026-08-23T15:13:48.088Z",
   "rowCount": 15,
   "report": {
     "source": "libra-testbed",
     "verdict": "fail",
     "findings": [
       {
-        "code": "low_fill_rate",
+        "code": "schema_violation",
         "severity": "error",
         "field": "licence",
-        "message": "'licence' is empty in 15 of 15 rows.",
+        "message": "15 of 15 rows hold a 'licence' shorter than the 6 characters the contract requires.",
         "evidence": {
-          "samples": [],
+          "samples": [
+            "n/a",
+            "n/a",
+            "n/a"
+          ],
           "affectedRows": 15,
           "totalRows": 15,
-          "observed": "0%",
-          "expected": ">= 100%"
+          "observed": "15 out-of-range values",
+          "expected": "every value at least 6 characters"
+        }
+      },
+      {
+        "code": "template_constant",
+        "severity": "error",
+        "field": "licence",
+        "message": "'licence' holds the same value in 15 of 15 rows, which reads as a template constant rather than extracted data.",
+        "evidence": {
+          "samples": [
+            "n/a"
+          ],
+          "affectedRows": 15,
+          "totalRows": 15,
+          "observed": "100% identical",
+          "expected": "<= 60% identical"
+        }
+      },
+      {
+        "code": "boilerplate_value",
+        "severity": "error",
+        "field": "licence",
+        "message": "15 of 15 rows captured page furniture in 'licence' instead of content.",
+        "evidence": {
+          "samples": [
+            "n/a",
+            "n/a",
+            "n/a"
+          ],
+          "affectedRows": 15,
+          "totalRows": 15,
+          "observed": "15 boilerplate values",
+          "expected": "no loading, error or consent text"
         }
       }
     ],
@@ -31,109 +67,124 @@
         "title": 1,
         "url": 1,
         "authors": 1,
-        "licence": 0,
+        "licence": 1,
         "year": 1
       },
       "uniformity": {
         "title": 0.06666666666666667,
         "url": 0.06666666666666667,
         "authors": 0.2,
-        "licence": 0,
+        "licence": 1,
         "year": 0.13333333333333333
       }
     }
   },
-  "healPrompt": "The Openshelf (controlled test fixture) scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"licence\" is empty in 15/15 rows (0% filled, expected >= 100%). Find where that value now lives on the page and extract it again.",
+  "healPrompt": "The Openshelf (controlled test fixture) scraper is producing bad output. Fix the extraction so the checks below pass. 1) Field \"licence\" holds values of the wrong shape in 15/15 rows (every value at least 6 characters). Examples: \"n/a\", \"n/a\", \"n/a\". Select the correct element and coerce the value before output. 2) Field \"licence\" returns the identical value in 15/15 rows, so it is reading a page-level constant rather than the per-item value. Examples: \"n/a\". Scope the selector inside the individual item, not the page header or footer. If the value is rendered as a link, take the link target rather than its text, since the text is often a fixed label. 3) Field \"licence\" captured page furniture instead of content in 15/15 rows. Examples: \"n/a\", \"n/a\", \"n/a\". Wait for the real content to render and select the content node.",
   "rows": [
     {
       "title": "Alice's Adventures in Wonderland",
       "url": "https://www.gutenberg.org/ebooks/11",
       "authors": "Lewis Carroll",
-      "year": 1865
+      "year": 1865,
+      "licence": "n/a"
     },
     {
       "title": "Beowulf",
       "url": "https://www.gutenberg.org/ebooks/16328",
       "authors": "Anonymous, trans. Lesslie Hall",
-      "year": 1892
+      "year": 1892,
+      "licence": "n/a"
     },
     {
       "title": "The Adventures of Tom Sawyer",
       "url": "https://www.gutenberg.org/ebooks/74",
       "authors": "Mark Twain",
-      "year": 1876
+      "year": 1876,
+      "licence": "n/a"
     },
     {
       "title": "College Physics 2e",
       "url": "https://openstax.org/details/books/college-physics-2e",
       "authors": "Paul Peter Urone, Roger Hinrichs",
-      "year": 2022
+      "year": 2022,
+      "licence": "n/a"
     },
     {
       "title": "Calculus, Volume 1",
       "url": "https://openstax.org/details/books/calculus-volume-1",
       "authors": "Gilbert Strang, Edwin Herman",
-      "year": 2016
+      "year": 2016,
+      "licence": "n/a"
     },
     {
       "title": "Chemistry 2e",
       "url": "https://openstax.org/details/books/chemistry-2e",
       "authors": "Paul Flowers, Klaus Theopold",
-      "year": 2019
+      "year": 2019,
+      "licence": "n/a"
     },
     {
       "title": "Linear Algebra",
       "url": "https://en.wikibooks.org/wiki/Linear_Algebra",
       "authors": "Wikibooks contributors",
-      "year": 2024
+      "year": 2024,
+      "licence": "n/a"
     },
     {
       "title": "Algorithms",
       "url": "https://en.wikibooks.org/wiki/Algorithms",
       "authors": "Wikibooks contributors",
-      "year": 2023
+      "year": 2023,
+      "licence": "n/a"
     },
     {
       "title": "Digital Signal Processing",
       "url": "https://en.wikibooks.org/wiki/Digital_Signal_Processing",
       "authors": "Wikibooks contributors",
-      "year": 2024
+      "year": 2024,
+      "licence": "n/a"
     },
     {
       "title": "Attention Is All You Need",
       "url": "https://arxiv.org/abs/1706.03762",
       "authors": "Ashish Vaswani and others",
-      "year": 2017
+      "year": 2017,
+      "licence": "n/a"
     },
     {
       "title": "Deep Residual Learning for Image Recognition",
       "url": "https://arxiv.org/abs/1512.03385",
       "authors": "Kaiming He and others",
-      "year": 2015
+      "year": 2015,
+      "licence": "n/a"
     },
     {
       "title": "On the Origin of Species",
       "url": "https://www.gutenberg.org/ebooks/2009",
       "authors": "Charles Darwin",
-      "year": 1859
+      "year": 1859,
+      "licence": "n/a"
     },
     {
       "title": "Philosophiae Naturalis Principia Mathematica",
       "url": "https://www.gutenberg.org/ebooks/28233",
       "authors": "Isaac Newton",
-      "year": 1687
+      "year": 1687,
+      "licence": "n/a"
     },
     {
       "title": "A Mathematical Theory of Communication",
       "url": "https://www.gutenberg.org/ebooks/33283",
       "authors": "Claude E. Shannon",
-      "year": 1948
+      "year": 1948,
+      "licence": "n/a"
     },
     {
       "title": "Euclid's Elements, Book I",
       "url": "https://www.gutenberg.org/ebooks/37729",
       "authors": "Euclid, trans. Thomas Heath",
-      "year": 1908
+      "year": 1908,
+      "licence": "n/a"
     }
   ]
 }
