@@ -7,7 +7,7 @@ import type { Finding, FindingVerdict, HealReplay as Replay, ReplayStage } from 
 /**
  * The heal loop, on screen, on demand.
  *
- * Three collectors were repaired during the build and the interesting part
+ * Four collectors were repaired during the build and the interesting part
  * happened in a terminal: a run failed, a prompt was written from the failure,
  * and the loop refused to promote the fix until it had checked it. None of that
  * was visible in the product, which meant the strongest thing Libra does could

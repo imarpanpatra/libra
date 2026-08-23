@@ -13,13 +13,18 @@ import type { Finding, Reliability, RunSummary } from '../lib/types.ts';
  */
 
 /**
- * The three collectors that were healed.
+ * The collectors that were healed.
  *
  * Named here rather than derived, because the API only offers a replay where a
  * complete before/prompt/preview/after trail exists on disk, and asking for one
  * that does not is a 404 the console should never provoke.
+ *
+ * The cost of that is a list that can fall behind the evidence: the Openshelf
+ * heal was on disk, served by `/api/heals`, and invisible on this page for
+ * being absent from these three strings. **Add the source here when its
+ * journal, run and healed-run land in `artifacts/`.**
  */
-const HEALED = new Set(['arxiv', 'mit-ocw', 'openstax']);
+const HEALED = new Set(['arxiv', 'mit-ocw', 'openstax', 'libra-testbed']);
 
 function Verdict({ verdict }: { verdict: 'pass' | 'fail' | 'unchecked' }): JSX.Element {
   const tone =
@@ -279,10 +284,11 @@ export function ReliabilityConsole({ data }: { data: Reliability }): JSX.Element
             className="mb-4 max-w-2xl text-[13px] leading-relaxed"
             style={{ color: 'var(--ink-soft)' }}
           >
-            Three collectors broke against the real sites and were repaired. Press a button and the
-            same oracle the CLI uses re-checks the rows each one returned, before and after &mdash;
-            findings, repair prompt and promotion decision all computed on the spot, not played back
-            from a stored report.
+            Every collector below broke and was repaired &mdash; three against real third-party
+            sites, one against a fixture broken on purpose. Press a button and the same oracle the
+            CLI uses re-checks the rows each one returned, before and after &mdash; findings, repair
+            prompt and promotion decision all computed on the spot, not played back from a stored
+            report.
           </p>
           <div className="mb-14 grid gap-4">
             {healed.map((source) => (

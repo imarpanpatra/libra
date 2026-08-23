@@ -23,6 +23,7 @@ import { ScraperClient } from '../packages/brightdata/src/index.ts';
 import {
   buildHealPrompt,
   canonicaliseRow,
+  flattenPageRecords,
   runOracle,
   type OracleReport,
 } from '../packages/core/src/index.ts';
@@ -34,53 +35,54 @@ interface Args {
   topic: string;
   from: string | null;
   version: 'production' | 'dev';
+  /**
+   * The page these rows actually came from, when it is not the one
+   * `search_url` builds.
+   *
+   * The test fixture serves the same catalogue at three paths — intact, class
+   * renamed, licence constant — so a broken run is collected from `/broken/`
+   * while `search_url` still describes the root. Without this the fixture
+   * records the root as its provenance, and every card's evidence panel then
+   * links a reader to a page that does not contain the value it is explaining.
+   * That is exactly the confident wrongness the oracle exists to catch, so it
+   * is not acceptable in the fixture that demonstrates the oracle.
+   */
+  url: string | null;
 }
 
 function parseArgs(argv: readonly string[]): Args {
   // Positional order matches the documented flag order, because npm strips the
   // flag names and leaves their values behind in exactly that sequence.
-  const args = readArgs(argv, ['source', 'topic', 'from', 'version']);
+  const args = readArgs(argv, ['source', 'topic', 'from', 'version', 'url']);
   const source = args.get('source');
   const topic = args.get('topic');
   if (source === null || topic === null) {
-    throw new Error('Usage: collect --source <source-id> --topic "<topic>" [--from <file>] [--version dev]');
+    throw new Error(
+      'Usage: collect --source <source-id> --topic "<topic>" ' +
+        '[--from <file>] [--version dev] [--url <page these rows came from>]',
+    );
   }
   return {
     source,
     topic,
     from: args.get('from'),
     version: args.get('version') === 'dev' ? 'dev' : 'production',
+    url: args.get('url'),
   };
 }
 
 /**
- * Unwraps a Discovery collector that returns one record per page.
+ * Unwraps a page record and says so.
  *
- * Scraper Studio may answer a listing page with a single record holding the
- * results in a nested array -- `[{ books: [...15 objects], input: {...} }]` --
- * rather than one record per item. The data is right and the shape is not:
- * the oracle would see one row, fail `minRows`, and report a break that is
- * really a wrapper.
- *
- * Flattening only happens when *every* record has exactly one array-valued
- * property and that array holds objects. A normal flat run has no array-valued
- * properties at all, so it falls through untouched.
+ * The unwrapping itself lives in core, because the heal replay reads these
+ * same files back and has to reach the same row count. Only the line printed
+ * about it belongs to the script.
  */
 function flatten(rows: Array<Record<string, unknown>>): Array<Record<string, unknown>> {
-  if (rows.length === 0) return rows;
-
-  const nested = rows.map((row) => {
-    const arrays = Object.values(row).filter(
-      (value): value is Array<Record<string, unknown>> =>
-        Array.isArray(value) && value.length > 0 && value.every((item) => typeof item === 'object' && item !== null),
-    );
-    return arrays.length === 1 ? arrays[0] : null;
-  });
-
-  if (nested.some((items) => items === null)) return rows;
-
-  const flattened = nested.flat() as Array<Record<string, unknown>>;
-  console.log(`  unwrapped ${rows.length} page record(s) into ${flattened.length} rows`);
+  const flattened = flattenPageRecords(rows);
+  if (flattened.length !== rows.length) {
+    console.log(`  unwrapped ${rows.length} page record(s) into ${flattened.length} rows`);
+  }
   return flattened;
 }
 
@@ -124,7 +126,7 @@ async function main(): Promise<void> {
   const registry = loadRegistry();
   const source = findSource(registry, args.source);
   const contract = loadContract(args.source);
-  const sourceUrl = searchUrlFor(source, args.topic);
+  const sourceUrl = args.url ?? searchUrlFor(source, args.topic);
 
   if (source.scraper.collector_id === null && args.from === null) {
     throw new Error(
@@ -136,7 +138,11 @@ async function main(): Promise<void> {
   let rows: Array<Record<string, unknown>>;
   if (args.from !== null) {
     // Replaying a saved run costs nothing and keeps development off the meter.
+    // The URL is printed even though nothing is fetched, because it is what the
+    // fixture will claim as provenance and a replay is exactly where that can
+    // silently be the wrong page.
     console.log(`Replaying ${args.from}`);
+    console.log(`  provenance recorded as ${sourceUrl}`);
     rows = JSON.parse(readFileSync(join(REPO_ROOT, args.from), 'utf8')) as Array<
       Record<string, unknown>
     >;

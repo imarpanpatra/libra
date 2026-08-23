@@ -20,6 +20,45 @@ import {
  * cannot yield a title and a URL is rejected rather than half-built.
  */
 
+/**
+ * Unwraps a Discovery collector that answers with one record per *page*.
+ *
+ * Scraper Studio may return a listing as a single record holding the results in
+ * a nested array — `[{ books: [...15 objects], input: {...} }]` — rather than
+ * one record per item. The data is right and the shape is not: every consumer
+ * downstream counts rows, so one page record reads as a one-row run that fails
+ * `minRows`, and the report describes a break that is really a wrapper.
+ *
+ * Flattening only happens when *every* record has exactly one array-valued
+ * property and that array holds objects. A flat run has no array-valued
+ * properties at all and falls through untouched, so this is safe to apply to
+ * any run without knowing which shape it is.
+ *
+ * This lives in core rather than in the collect script because the heal replay
+ * reads the same raw files back off disk and has to reach the same row count.
+ * While it was a private helper in the script, a page-record collector was
+ * flattened on the way into a fixture and not on the way into the console —
+ * so the console judged a healthy 15-row heal as a one-row failure.
+ */
+export function flattenPageRecords(
+  rows: ReadonlyArray<Record<string, unknown>>,
+): Array<Record<string, unknown>> {
+  if (rows.length === 0) return [...rows];
+
+  const nested = rows.map((row) => {
+    const arrays = Object.values(row).filter(
+      (value): value is Array<Record<string, unknown>> =>
+        Array.isArray(value) &&
+        value.length > 0 &&
+        value.every((item) => typeof item === 'object' && item !== null),
+    );
+    return arrays.length === 1 ? arrays[0] : null;
+  });
+
+  if (nested.some((items) => items === null)) return [...rows];
+  return nested.flat() as Array<Record<string, unknown>>;
+}
+
 /** Canonical field to the source keys that may carry it, best first. */
 const FIELD_ALIASES = {
   title: ['title', 'course_title', 'page_title', 'name', 'heading', 'book_title'],

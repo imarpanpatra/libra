@@ -4,6 +4,7 @@ import { parse as parseYaml } from 'yaml';
 import {
   buildHealPrompt,
   canonicaliseRow,
+  flattenPageRecords,
   runOracle,
   sourceContractSchema,
   verifyHealPreview,
@@ -19,7 +20,7 @@ import type { Config } from '../config.ts';
 /**
  * Replaying a heal, from the evidence it left behind.
  *
- * Three collectors were repaired during the build, and the interesting part —
+ * Four collectors were repaired during the build, and the interesting part —
  * the failing run, the prompt written from it, the refusal to promote without
  * checking — happened in a terminal and left nothing on screen. This module
  * puts it back on screen.
@@ -123,18 +124,31 @@ export function buildHealReplay(config: Config, sourceId: string): HealReplay | 
     return null;
   }
 
-  const broken = brokenRaw.map((row) => canonicaliseRow(row as Row));
-  const healed = healedRaw.map((row) => canonicaliseRow(row as Row));
-  const preview = (journal.previewRows ?? []).map((row) => canonicaliseRow(row as Row));
+  // Unwrapped before anything counts rows. A Discovery collector that answers
+  // a listing with one page record would otherwise arrive here as a single row
+  // and be judged a collapsed run — the collect script unwraps on the way in,
+  // so the replay has to unwrap on the way back out or the two disagree.
+  const brokenRows = flattenPageRecords(brokenRaw as Array<Record<string, unknown>>);
+  const healedRows = flattenPageRecords(healedRaw as Array<Record<string, unknown>>);
+  const previewRows = flattenPageRecords(
+    (journal.previewRows ?? []) as Array<Record<string, unknown>>,
+  );
 
-  const before = stage(broken, contract, brokenRaw);
-  const after = stage(healed, contract, healedRaw);
+  const broken = brokenRows.map((row) => canonicaliseRow(row as Row));
+  const healed = healedRows.map((row) => canonicaliseRow(row as Row));
+  const preview = previewRows.map((row) => canonicaliseRow(row as Row));
+
+  // The unwrapped rows, not the raw file: `observedKeys` is meant to name the
+  // fields the collector returned, and a page record's only key is the name of
+  // the array it wraps.
+  const before = stage(broken, contract, brokenRows);
+  const after = stage(healed, contract, healedRows);
 
   // The prompt is regenerated from the findings just computed, not read back
   // from the journal, so what the console shows is provably what these
   // findings produce today.
   const beforeReport = runOracle(broken, contract, {
-    observedKeys: [...new Set(brokenRaw.flatMap((row) => Object.keys(row as object)))],
+    observedKeys: [...new Set(brokenRows.flatMap((row) => Object.keys(row)))],
   });
   const prompt = buildHealPrompt(beforeReport, sourceId, MAX_HEAL_PROMPT_CHARS);
   const verdict = verifyHealPreview(preview, contract, beforeReport);
